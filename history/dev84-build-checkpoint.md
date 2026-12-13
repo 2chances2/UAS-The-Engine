@@ -1,0 +1,8 @@
+# dev84 / v0.8.4 — candidate build checkpoint
+Parent: verified dev83 source SHA-256 58e77e3a43071bc350c5aa8ceded1eef6c81eb61e91c511b6d4258ab4b78aaf1.
+Candidate artifact: dev84.sh, 209999 bytes, 2548 newline lines, SHA-256 4e02d06327fd0173e1846d74234cf5614ded1a79619d9fa6d27fff06fe4612bc.
+Status: generated and locally syntax-checked; physical TCL execution pending. dev83 remains latest physically verified release.
+Changes: targeted reconnect for offline local ADB; stop on unauthorized and unexpected model/UID; bounded boot readiness authorization guard; two-sample Shizuku process health and separate client consent gate; TLS property and external connection qualification; read-only OEM/AVB and independent recovery planning; release-specific reports, checkpoints, locks and boot hook receipts; four additional graph tasks integrated with prior 65 tasks.
+Commands: bash dev84.sh connectivity recover (focused recovery and registration with backup); bash dev84.sh connectivity audit; bash dev84.sh bootloader qualify; bash dev84.sh bootloader plan; bash dev84.sh (full inherited AI workflow); tcl boot repair (refresh hook after review); tcl boot proof (genuine new automatic receipt required).
+Tests: Bash syntax and menu passed. Mock connector authorized, unauthorized, offline, wrong model and wrong UID cases passed. No physical test, bootloader unlock, firmware flash or reboot performed. No proof of external TLS connection or client authorization.
+Artifact is delivered in ChatGPT; this commit records the candidate metadata and progress only, not the script itself. Preserve prior dev83 and do not treat proposed dev84 tasks as physically completed.
