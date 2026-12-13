@@ -16,4 +16,4 @@ Historical chronology is reconstructed from available source files and reports, 
 - dev78: physical reports including three-run cumulative log, native Shizuku startup recovery; boot proof unresolved.
 - dev79–82: source revisions, integrated research, native hardware, persistent evidence and capability work; no independent physical validation established.
 - dev83: stage-gated engineering factory, 65-task run physically verified on Dec 13, 2026; registered controller with backup, 27 PASS, 37 PARTIAL, 1 HOLD.
-- dev84: proposed connectivity/recovery batch (see history/dev84-plan.md); not released.
+- dev84: implemented four focused qualification tasks and physically executed Dec 13, 2026 at 16:04–16:05 EST; 28 PASS, 40 PARTIAL, 1 HOLD, 0 FAIL/SKIP. Source and physical history archived. TLS, Shizuku authorization/persistence, OEM unlocking and independent recovery remain unqualified. dev85 not built.
