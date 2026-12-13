@@ -5,9 +5,9 @@ Evolution TV.
 Private engineering repository for device intelligence, diagnostics, repeatable recovery and version-controlled development. The TCL 75Q750G is the initial reference device; the architecture is intended to expand to other devices only after model-specific qualification.
 
 ## Current checkpoint
-- Latest physically executed controller: v0.8.3 (dev83), 2026-12-13.
-- 65 assignments processed: 27 PASS, 37 PARTIAL, 1 HOLD, 0 FAIL/SKIP. Production acceptance remains HOLD.
-- Next proposed release: v0.8.4 (dev84), focused on authorized ADB, Shizuku, and boot recovery.
+- Latest physically executed controller: v0.8.4 (dev84), 2026-12-13, 16:04–16:05 EST.
+- 69 assignments processed: 28 PASS, 40 PARTIAL, 1 HOLD, 0 FAIL/SKIP. Production acceptance remains HOLD.
+- Next development: qualify TLS, Shizuku client/auto-start, actual boot receipt, and independent recovery; dev85 not yet built.
 - The local orchestration is deterministic; no running cloud LLM or remote autonomous agent is claimed.
 
 ## Repository scope
