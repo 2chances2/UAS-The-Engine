@@ -1,0 +1,1649 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# TCL_ADVANCED_SYSTEM_DEP_MANAGER
+# TCL Advanced System v0.7.7 | parent 0.7.6 | Android upgrade preflight revision 1
+# AIO terminal integration. No replacement system APKs, no flash/unlock.
+set -uo pipefail
+umask 077
+VERSION=0.7.7
+# Distinguish direct no-argument script from installed command. Explicit auto is a different report.
+ENTRY=command
+if [[ $# == 0 && ${BASH_SOURCE[0]##*/} != tcl ]]; then ENTRY=script; fi
+MODE=${1:-ai}; ACTION=${2:-}; GROUP=${3:-standard}
+if [[ $ENTRY == script ]]; then MODE=ai; ACTION=; fi
+ROOT="$HOME/.tcl-system"; SERIAL=127.0.0.1:5555
+REPORT_DIR="$ROOT/reports"; REMOTE_DIR=/sdcard/Download/TCL
+SELF=${BASH_SOURCE[0]}
+export ANDROID_SERIAL="$SERIAL"
+menu(){ cat <<'MENU'
+TCL Advanced System v0.7.7 — all-in-one terminal controller
+  run dev77                  Full local AI harness; dev77.txt
+  tcl ai                     Full agent-style workflow; dev77-ai.txt
+  tcl ai plan|status         Task graph or saved checkpoint
+  tcl ai diagnose            Read-only graph, no installation or repair
+  tcl ai recover             Revalidate after interruption or blocker
+  tcl ai idle|home|playback   Full workflow with declared workload benchmark
+  tcl core run               Focused core audit + targeted startup recovery
+  tcl core scan              Read-only core audit, no registration or repair
+  tcl core cpu|kernel|gpu|drivers|software   Individual read-only core modules
+  tcl core bench idle|home|playback           Five-second baseline, workload declared by operator
+  tcl core compare idle|home|playback         Compare last two matching workload labels
+  tcl core boot              Targeted startup recovery, no reboot
+  tcl family scan            Read-only TCL model/board/firmware discovery
+  tcl family catalog         Model/PCB research matrix
+  tcl family tools           Local and external tool registry
+  tcl family recovery        Model-safe recovery workflow
+  tcl auto                   Legacy 23-assignment convergence; dev77-auto.txt
+  tcl next                   Focused next-phase qualification; no installer or mega scan
+  tcl roadmap                Show all outstanding implementation gates
+  tcl release                Exact current release metrics, parent deltas and historical ledger
+  tcl release compare        Compare current release with latest two prior releases
+  tcl boot proof             Check actual boot-hook receipt against current kernel boot ID
+  tcl boot diagnose          Inspect boot delivery, scheduler, power and hook trace
+  tcl boot repair            Diagnose, resume Shizuku, refresh instrumented hook
+  tcl boot power             Explicitly allowlist only Termux and Termux:Boot for Doze
+  tcl boot power-restore     Undo only allowlist entries added by this controller
+  tcl av qualify             Read-only native audio/display control inventory
+  tcl app qualify            DevSwitch permissions and store inventory
+  tcl build check            Companion source and Android build-tool readiness
+  tcl memory apps            Bounded process memory summary; no app termination
+  tcl memory                 Read-only ZRAM / swap / pressure audit
+  tcl memory bench           Three-sample RAM and CPU benchmark
+  tcl memory plan 4          Plan 1/2/4/6 GiB expansion (no allocation)
+  tcl history                Historical checkpoint and remaining gates
+  tcl startup                Install missing boot add-on, register and test startup
+  tcl setup                  Dependencies + wireless audit + Shizuku + DevSwitch + sources + startup
+  tcl setup fast             Same without source downloads
+  tcl deps check             Check installed tools only
+  tcl deps install           Repair/install necessary Termux tools
+  tcl deps install analysis  Also install Python (optional)
+  tcl adb                    Wireless/DSU audit; no toggle
+  tcl shizuku                Start existing Shizuku using supported alternatives
+  tcl app                    Install pinned DevSwitch, or verify existing
+  tcl app grant              Verify installed APK, grant documented settings permission
+  tcl open                   Open installed DevSwitch (user grants Shizuku)
+  tcl sources                Fetch/reuse four development source repositories
+  tcl scan                   Compact hardware, RAM, app, audio/display summary
+  tcl sound [warm|sony|apple|samsung|night|hybrid]  Manual native sound guide
+  tcl display                Native picture guide
+  tcl av before|after        Compare accessible AV settings around manual change
+  tcl optimize               Read-only debloat screening; no automatic disable
+  tcl upgrade                Read-only boot/DSU qualification summary
+  tcl upgrade qualify        Focused Android 14/16 hardware and recovery preflight
+  tcl upgrade candidates     Candidate registry (no downloads)
+  tcl update                Register this revision without repeating setup
+  tcl report [command ...]  Read report for a command; no arguments: direct script report
+  tcl status                Read main automation report
+  Reports: dev77.txt for run dev77; dev77-auto.txt for tcl auto; other commands use distinct suffixes
+  tcl boot run               Resume only authorized ADB / Shizuku; no downloads
+  tcl boot enable            Install compatible Termux:Boot and register hook
+  tcl boot disable           Remove our startup hook only
+  tcl boot status            Show startup hook and boot state
+  tcl profile save           Capture existing working defaults (read-only)
+  tcl profile check          Compare current state with captured defaults
+  tcl menu                   This menu
+No system APK replacement, forced pairing, firmware flashing or unlock.
+MENU
+}
+# Canonical names are derived only from validated command tokens.
+# Same effective command appends; different commands/parameters never share output.
+VIEW=0
+case "$MODE" in
+ help|menu|--help|-h) menu; exit 0;;
+ status|report) VIEW=1; shift; ENTRY=command; if [[ $# == 0 ]]; then ENTRY=script; fi; MODE=${1:-ai}; ACTION=${2:-}; GROUP=${3:-standard};;
+esac
+if (( VIEW )) && [[ $# == 2 && $MODE == boot && $ACTION == event ]]; then
+  [[ -f "$ROOT/dev77-boot-event.txt" && ! -L "$ROOT/dev77-boot-event.txt" ]] || { echo 'No boot event report yet'; exit 1; }
+  cat -- "$ROOT/dev77-boot-event.txt"; exit $?
+fi
+(( $# <= 3 )) || { menu; exit 2; }
+case "$MODE:$ACTION" in
+ ai:|ai:plan|ai:status|ai:diagnose|ai:recover|ai:idle|ai:home|ai:playback|core:run|core:scan|core:cpu|core:kernel|core:gpu|core:drivers|core:software|core:boot|core:bench|core:compare|family:scan|family:catalog|family:tools|family:recovery|auto:|history:|roadmap:|release:|release:compare|next:|startup:|update:|setup:|setup:fast|deps:check|deps:install|deps:repair|adb:|shizuku:|app:|app:grant|app:qualify|build:check|open:|sources:|scan:|display:|optimize:|upgrade:|upgrade:qualify|upgrade:candidates|boot:run|boot:proof|boot:diagnose|boot:repair|boot:power|boot:power-restore|boot:enable|boot:disable|boot:status|profile:save|profile:check|av:before|av:after|av:qualify|memory:|memory:bench|memory:apps|memory:plan|sound:|sound:warm|sound:sony|sound:apple|sound:samsung|sound:night|sound:hybrid) ;;
+ *) menu; exit 2;;
+esac
+if [[ $MODE == core && ( $ACTION == bench || $ACTION == compare ) ]]; then
+ case "$GROUP" in idle|home|playback) ;; *) menu; exit 2;; esac
+elif [[ $MODE == memory && $ACTION == plan ]]; then
+ [[ $GROUP != standard ]] || GROUP=4
+ case "$GROUP" in 1|2|4|6) ;; *) menu; exit 2;; esac
+elif [[ $MODE == deps || $MODE == setup || $MODE == startup || $MODE == auto ]]; then
+ case "$GROUP" in standard|analysis) ;; *) menu; exit 2;; esac
+else
+ [[ $GROUP == standard ]] || { menu; exit 2; }
+fi
+[[ $MODE != sound || -n $ACTION ]] || ACTION=warm
+OP="$MODE${ACTION:+-$ACTION}"
+[[ $GROUP == standard ]] || OP="$OP-$GROUP"
+# The boot hook is a separate invocation, not the manual boot-run command.
+if [[ $MODE == boot && $ACTION == run && ${TCL_BOOT_EVENT:-0} == 1 ]]; then OP=boot-event; fi
+if [[ $ENTRY == script ]]; then NAME=dev77.txt; else NAME="dev77-$OP.txt"; fi
+REPORT="$ROOT/$NAME"; REMOTE="$REMOTE_DIR/$NAME"
+if (( VIEW )); then
+ [[ -f "$REPORT" && ! -L "$REPORT" ]] || { echo "No local report yet: $NAME"; exit 1; }
+ cat -- "$REPORT"; exit $?
+fi
+[[ ${PREFIX:-} == /data/data/com.termux/files/usr || ${PREFIX:-} == /data/user/0/com.termux/files/usr ]] || { echo 'Run in native Termux.'; exit 2; }
+mkdir -p "$ROOT" "$REPORT_DIR" || exit 1
+for old in "$ROOT/lock" "$ROOT/lock67" "$ROOT/lock68" "$ROOT/lock69" "$ROOT/lock70" "$ROOT/lock71" "$ROOT/lock72" "$ROOT/lock73" "$ROOT/lock74" "$ROOT/lock75" "$ROOT/lock76"; do
+ [[ ! -d "$old" ]] || { echo "Earlier controller lock present: $old; stop concurrent controller first."; exit 1; }
+done
+LOCK="$ROOT/lock77"
+# A boot event can arrive during another invocation. Wait briefly, never delete another run's lock.
+lock_ok=0
+for attempt in 1 2 3 4 5 6; do
+ if mkdir "$LOCK" 2>/dev/null; then lock_ok=1; break; fi
+ [[ ${TCL_BOOT_EVENT:-0} == 1 && $attempt != 6 ]] || break
+ echo "Boot controller lock busy ($attempt/6); retry in 5 seconds."
+ sleep 5
+done
+(( lock_ok )) || { echo "Controller lock exists: $LOCK. Check no run active before removing it."; [[ ! -f $LOCK/pid ]] || { printf 'Recorded PID: '; cat "$LOCK/pid"; }; exit 1; }
+printf '%s\n' "$$" > "$LOCK/pid"
+TMP=$(mktemp "$REPORT_DIR/.dev77.XXXXXX") || { rm -f "$LOCK/pid"; rmdir "$LOCK"; exit 1; }
+SIM=$(mktemp "$ROOT/.apt76.XXXXXX") || { rm -f "$LOCK/pid"; rmdir "$LOCK"; exit 1; }
+trap 'rm -f "$SIM" "$LOCK/pid"; rmdir "$LOCK" 2>/dev/null || :; [[ ! -f "$TMP" ]] || echo "Local unfinished report: $TMP"' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+RUN_ID="$(date +%Y%m%d-%H%M%S)-${TMP##*.}"
+
+SPECS=( 'bash:bash' 'coreutils:sha256sum,timeout,df' 'android-tools:adb,fastboot' 'curl:curl' 'wget:wget' 'git:git' 'jq:jq' 'binutils:elf-reader' 'file:file' 'tar:tar' 'gzip:gzip' 'xz-utils:xz' 'zstd:zstd' 'openssl-tool:openssl' 'nano:nano' )
+[[ "$GROUP" == analysis ]] && SPECS+=( 'python:python' )
+MISSING=()
+# Probe commands explicitly inside Termux; never accept an Android toybox fallback.
+# GNU binutils 2.47 in Termux installs greadelf, not readelf.
+# Probe a real ELF header; do not create global symlinks or install LLVM unnecessarily.
+elf_reader(){
+  local p out
+  for p in "$PREFIX/bin/greadelf" "$PREFIX/bin/readelf" "$PREFIX/bin/llvm-readelf" "$PREFIX/libexec/binutils/readelf"; do
+    [[ -x "$p" ]] || continue
+    out=$(LC_ALL=C "$p" -h "$PREFIX/bin/bash" 2>/dev/null) || continue
+    if grep -q 'ELF Header' <<< "$out" && grep -q 'Machine:' <<< "$out"; then
+      printf '%s\n' "$p"; return 0
+    fi
+  done
+  return 1
+}
+check_tool(){
+  local c=$1 p="$PREFIX/bin/$1"
+  if [[ "$c" == elf-reader ]]; then elf_reader >/dev/null; return $?; fi
+  [[ -x "$p" ]] || return 1
+  case "$c" in
+    adb) "$p" version >/dev/null 2>&1 ;;
+    fastboot) "$p" --version >/dev/null 2>&1 ;;
+    openssl) "$p" version >/dev/null 2>&1 ;;
+    *) "$p" --version >/dev/null 2>&1 ;;
+  esac
+}
+check_deps(){
+  local spec pkg cmds c ok ver
+  local -a cs
+  MISSING=()
+  for spec in "${SPECS[@]}"; do
+    pkg=${spec%%:*}; cmds=${spec#*:}; ok=1
+    IFS=, read -r -a cs <<< "$cmds"
+    for c in "${cs[@]}"; do
+      if ! check_tool "$c"; then printf '  unavailable: %s\n' "$c"; ok=0; fi
+    done
+    ver=$(dpkg-query -W -f='${Version}' "$pkg" 2>/dev/null || :)
+    if [[ "$pkg" == binutils && "$ok" == 1 ]]; then printf '  ELF reader: %s (header test passed)\n' "$(elf_reader)"; fi
+    if (( ok )); then printf '[OK] %-16s %s\n' "$pkg" "${ver:-version not recorded}";
+    else printf '[MISSING/BROKEN] %s %s\n' "$pkg" "$ver"; MISSING+=("$pkg"); fi
+  done
+  printf 'Dependency groups ready: %s/%s\n' "$((${#SPECS[@]}-${#MISSING[@]}))" "${#SPECS[@]}"
+}
+install_deps(){
+  local free
+  ((${#MISSING[@]})) || { echo 'All selected dependencies already functional; no downloads.'; return 0; }
+  command -v apt-get >/dev/null && command -v dpkg-query >/dev/null || { echo 'STOP: APT unavailable.'; return 1; }
+  free=$(df -Pk "$PREFIX" | awk 'END {print $4}')
+  if [[ ! "$free" =~ ^[0-9]+$ ]] || (( free < 2621440 )); then echo 'STOP: require at least 2.5 GiB available before installing.'; return 1; fi
+  echo 'Recording installed Termux package versions before changes.'
+  dpkg-query -W -f='${Package} ${Version}\n' > "$ROOT/packages-before-74-$RUN_ID.txt" || { echo 'STOP: could not record package inventory.'; return 1; }
+  echo 'Refreshing configured signed APT indexes; no repository changes.'
+  timeout 120 apt-get -o APT::Update::Error-Mode=any -o Acquire::Retries=2 update || { echo 'STOP: package index refresh failed. Check network/mirror; no forced repair.'; return 1; }
+  local -a opts=(--no-install-recommends --no-remove)
+  local -a fresh=() broken=()
+  local pkg
+  for pkg in "${MISSING[@]}"; do
+    if [[ $(dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null || :) == 'install ok installed' ]]; then
+      if [[ "$pkg" == binutils ]]; then
+        echo 'ELF reader unavailable despite installed binutils. Inspect package paths; no repeated reinstall.'
+        dpkg -L binutils 2>/dev/null | grep -E '/[^/]*readelf$' || :
+      else
+        broken+=("$pkg")
+      fi
+    else
+      fresh+=("$pkg")
+    fi
+  done
+  echo 'Simulating targeted dependency changes; required upgrades allowed, no removals.'
+  if ((${#fresh[@]})); then
+    if ! LC_ALL=C apt-get -s "${opts[@]}" install "${fresh[@]}" >"$SIM" 2>&1; then cat "$SIM"; return 1; fi
+    cat "$SIM"
+    if grep -Eq '^Remv ' "$SIM"; then echo 'STOP: removal proposed.'; return 1; fi
+    apt-get -o Acquire::Retries=2 -y "${opts[@]}" install "${fresh[@]}" || { echo 'INSTALL FAILED: inspect package state; no forced rollback.'; return 1; }
+  fi
+  if ((${#broken[@]})); then
+    echo 'Rechecking installed tools before targeted repair.'
+    check_deps
+    local -a repair=()
+    for pkg in "${broken[@]}"; do
+      local m
+      for m in "${MISSING[@]}"; do [[ "$m" != "$pkg" ]] || repair+=("$pkg"); done
+    done
+    if ((${#repair[@]})); then
+      if ! LC_ALL=C apt-get -s "${opts[@]}" --reinstall install "${repair[@]}" >"$SIM" 2>&1; then cat "$SIM"; return 1; fi
+      cat "$SIM"
+      if grep -Eq '^Remv ' "$SIM"; then echo 'STOP: removal proposed during repair.'; return 1; fi
+      apt-get -o Acquire::Retries=2 -y "${opts[@]}" --reinstall install "${repair[@]}" || { echo 'REPAIR FAILED: inspect package state.'; return 1; }
+    fi
+  fi
+  return 0
+}
+
+OK=0; PART=0; FAIL=0; SKIP=0; TV=0
+section(){ printf '\n--- %s ---\n' "$*"; }
+step(){ local label=$1 rc=0; shift; section "$label"; "$@" || rc=$?; case $rc in 0) OK=$((OK+1)); echo "PASS: $label";; 10) SKIP=$((SKIP+1)); echo "SKIP: $label";; 2) PART=$((PART+1)); echo "PARTIAL: $label";; *) FAIL=$((FAIL+1)); echo "FAILED: $label (exit=$rc)";; esac; return 0; }
+A(){ timeout 45 adb -s "$SERIAL" "$@"; }
+prop(){ A shell getprop "$1" | tr -d '\r'; }
+connect_tv(){
+ local n state board fw sdk
+ TV=0
+ command -v adb >/dev/null || { echo 'ADB client missing'; return 1; }
+ for n in 1 2 3; do
+   state=$(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || :)
+   [[ $state == device ]] && break
+   echo "Connection attempt $n/3"; timeout 12 adb connect "$SERIAL" || :; sleep 2
+ done
+ state=$(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || :)
+ [[ $state == device ]] || { echo 'Local authorized ADB not available; approve debugging if prompted. Offline modules continue.'; return 1; }
+ board=$(prop ro.product.device); fw=$(prop ro.build.version.incremental); sdk=$(prop ro.build.version.sdk)
+ echo "Device=$board firmware=$fw API=$sdk"
+ [[ $board == G05 && $fw == AR71 && $sdk == 30 && $(prop ro.product.board) == C05 && $(prop ro.board.platform) == mt5889 && $(prop ro.product.name) == G05_4K_US && $(prop ro.software.version_id) == V8-T615T02-LF1V305* ]] || { echo 'Reference software class mismatch; use family scan. No Android actions.'; return 1; }
+ TV=1; return 0
+}
+require_tv(){ (( TV )) || { echo 'TV operation skipped: validated local connection missing.'; return 10; }; }
+space(){ local k; k=$(df -Pk "$ROOT" | awk 'END{print $4}'); [[ $k =~ ^[0-9]+$ ]] && (( k >= 2621440 )); }
+deps(){ local rc=0; check_deps; if [[ $MODE != deps || $ACTION != check ]]; then install_deps || rc=1; check_deps; fi; ((${#MISSING[@]}==0 && rc==0)); }
+probe(){ local label=$1 rc=0; shift; printf '\n[%s]\n' "$label"; "$@" || rc=$?; (( rc == 0 )) || echo "Probe unavailable/partial (exit $rc)"; return "$rc"; }
+wireless(){
+ require_tv || return $?
+ local partial=0
+ probe 'Wireless native state' A shell 'echo wifi_supported; cmd adb is-wifi-supported; echo qr_supported; cmd adb is-wifi-qr-supported; printf "adb_wifi_enabled="; settings get global adb_wifi_enabled; for k in persist.adb.tls_server.enable service.adb.tls.port service.adb.tcp.port ro.adb.secure init.svc.adbd init.svc.mdnsd; do echo "$k=$(getprop "$k")"; done; cmd package resolve-activity --brief -n com.android.systemui/.wifi.WifiDebuggingActivity' || partial=1
+ local ui; ui=$(A shell cmd package resolve-activity --brief -a android.settings.WIRELESS_DEBUGGING_SETTINGS 2>&1) || partial=1; printf "\n[Settings intent resolver]\n%s\n" "$ui"; if [[ -z $ui || $ui == *"No activity found"* ]]; then echo "Standard intent did not resolve; native TV menu may differ. Use DevSwitch if compatible."; partial=1; fi
+ probe 'Pairing and native library names' A shell 'for d in /system/lib /system/lib64 /apex/com.android.adbd/lib /apex/com.android.adbd/lib64; do [ -d "$d" ] || continue; echo "$d"; ls "$d" | grep -iE "libadb|libssl|libcrypto" || :; done' || partial=1
+ probe 'Shell permission' A shell 'dumpsys package com.android.shell | grep MANAGE_DEBUGGING' || partial=1
+ if ! timeout 12 adb mdns check; then echo 'Client mDNS unavailable; use explicit IP:pairing-port and IP:TLS-port with a real pairing code. No automatic discovery required.'; fi
+ local tls; tls=$(prop service.adb.tls.port) || tls=''
+ [[ $tls =~ ^[0-9]+$ && $tls != 0 ]] || { echo 'TLS listener port not reported; pairing remains unqualified.'; partial=1; }
+ echo 'No TLS toggle or pairing attempted. Preserve legacy port; do not expose it to the internet.'
+ (( partial == 0 )) || return 2
+}
+shizuku_running(){ A shell 'ps -A -o NAME | grep -E "(^|/)shizuku_server$"' >/dev/null 2>&1 || A shell 'pidof shizuku_server' >/dev/null 2>&1; }
+shizuku(){
+ require_tv || return $?
+ A shell pm path moe.shizuku.privileged.api | grep -q '^package:' || { echo 'Shizuku not installed; use official release. No automatic replacement.'; return 2; }
+ A shell 'dumpsys package moe.shizuku.privileged.api | grep -m 1 versionName' || :
+ if shizuku_running; then echo 'Shizuku server process already present; app authorization still needs verification.'; return 0; fi
+ local starter rc
+ local -a starters=(native legacy init)
+ [[ ! ( $MODE == boot && $ACTION == run ) ]] || starters=(native legacy)
+ for starter in "${starters[@]}"; do
+   echo "Attempt: $starter"
+   case $starter in
+     native) A shell 'p=$(pm path moe.shizuku.privileged.api | sed -n "s/^package://p" | head -n 1); [ -n "$p" ] || exit 3; for f in "${p%/*}"/lib/arm/libshizuku.so "${p%/*}"/lib/arm64/libshizuku.so; do if [ -x "$f" ]; then echo "Native starter found"; exec "$f"; fi; done; exit 4' || :;;
+     legacy) A shell 'for f in /sdcard/Android/data/moe.shizuku.privileged.api/start.sh /sdcard/Android/data/moe.shizuku.privileged.api/files/start.sh; do if [ -r "$f" ]; then exec sh "$f"; fi; done; exit 4' || :;;
+     init) # Launch existing app only to allow initialization of version-specific starter.
+       A shell 'monkey -p moe.shizuku.privileged.api -c android.intent.category.LAUNCHER 1' || :; sleep 3
+       A shell 'p=$(pm path moe.shizuku.privileged.api | sed -n "s/^package://p" | head -n 1); [ -n "$p" ] || exit 3; for f in "${p%/*}"/lib/arm/libshizuku.so /sdcard/Android/data/moe.shizuku.privileged.api/start.sh /sdcard/Android/data/moe.shizuku.privileged.api/files/start.sh; do if [ -x "$f" ] && [ "${f##*/}" = libshizuku.so ]; then exec "$f"; elif [ -r "$f" ] && [ "${f##*/}" = start.sh ]; then exec sh "$f"; fi; done; exit 4' || :;;
+   esac
+   local poll
+   for poll in 1 2 3; do
+     sleep 2
+     if shizuku_running; then echo 'Shizuku server process detected. Verify permission in DevSwitch.'; return 0; fi
+   done
+   echo "Starter $starter did not produce a verified server process; trying next supported alternative."
+ done
+ echo 'Shizuku process not confirmed; no blind reinstall or force-stop. DevSwitch direct ADB grant is a separate alternative.'; return 2
+}
+APK_HASH=b5cd55286e3c106266ad2adc4971287e482734443d370cd4ee200375ab82c64b
+# F-Droid reproducibility report remote SHA-256 for version code 6, Dec 12 2026.
+# https://verification.f-droid.org/unsigned/unsigned/app.devswitch_6.apk.json
+apk_ok(){ [[ -f $1 ]] && [[ $(sha256sum "$1" | awk '{print $1}') == "$APK_HASH" ]]; }
+app(){
+ require_tv || return $?
+ local apk="$ROOT/devswitch-1.4.apk" temp="$ROOT/.devswitch67.part" url
+ if A shell pm path app.devswitch | grep -q '^package:'; then
+   echo 'DevSwitch already installed; no replacement.'; A shell 'dumpsys package app.devswitch | grep -m 1 versionName' || :
+   echo 'Existing APK provenance not independently checked; no automated permission grant.'; return 0
+ fi
+ space || { echo 'Storage below reserve'; return 2; }
+ if ! apk_ok "$apk"; then
+   for url in https://f-droid.org/repo/app.devswitch_6.apk https://cloudflare.f-droid.org/repo/app.devswitch_6.apk; do
+     rm -f "$temp"; echo "Download: $url"
+     if curl --fail --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 120 --retry 1 --max-filesize 15000000 -o "$temp" "$url" && apk_ok "$temp"; then mv -f "$temp" "$apk" || return 1; break; fi
+     echo 'Download or pinned hash failed; not installing this copy.'; rm -f "$temp"
+   done
+ fi
+ # Offline X-plore fallback, with the same pinned checksum.
+ if ! apk_ok "$apk"; then
+   A pull /sdcard/Download/app.devswitch_6.apk "$temp" || :
+   if apk_ok "$temp"; then mv -f "$temp" "$apk" || return 1; else rm -f "$temp"; fi
+ fi
+ apk_ok "$apk" || { echo 'No verified APK. Use official F-Droid app page and transfer app.devswitch_6.apk via X-plore.'; return 2; }
+ echo "APK SHA256 verified: $APK_HASH"
+ if ! A install "$apk"; then
+   # Stream-install failure may be transport-specific. Retry using ADB non-streaming only if absent.
+   if ! A shell pm path app.devswitch | grep -q '^package:'; then A install --no-streaming "$apk" || { echo 'APK rejected; not bypassing Android verification.'; return 1; }; fi
+ fi
+ A shell pm path app.devswitch | grep -q '^package:' || return 1
+ local ver; ver=$(A shell 'dumpsys package app.devswitch | grep -m 1 versionName' | tr -d '\r')
+ echo "$ver"; [[ $ver == *'versionName=1.4'* ]] || return 2
+ echo 'Install verified. Open app and approve Shizuku, or use its documented ADB grant if desired. No automatic global privilege grant.'
+}
+grant_app(){
+ require_tv || return $?
+ local paths path tmp
+ paths=$(A shell pm path app.devswitch | tr -d '\r') || return 1
+ [[ $(grep -c '^package:' <<< "$paths") == 1 ]] || { echo 'Expected a single official APK; not granting.'; return 2; }
+ path=${paths#package:}
+ [[ $path == /data/app/*/base.apk ]] || { echo 'Unexpected APK path; not granting.'; return 2; }
+ tmp=$(mktemp "$ROOT/.grant74.XXXXXX") || return 1
+ if ! A pull "$path" "$tmp" || ! apk_ok "$tmp"; then rm -f "$tmp"; echo 'Installed APK not independently matched to pinned F-Droid build; no grant.'; return 2; fi
+ rm -f "$tmp"
+ A shell pm grant app.devswitch android.permission.WRITE_SECURE_SETTINGS || return 1
+ A shell 'dumpsys package app.devswitch | grep "android.permission.WRITE_SECURE_SETTINGS: granted=true"' || return 2
+ echo 'Verified documented settings grant. Pairing still needs Shizuku or native privileged API authorization.'
+}
+open_app(){ require_tv || return $?; A shell 'monkey -p app.devswitch -c android.intent.category.LAUNCHER 1' || { echo 'Open DevSwitch via Koolest app list.'; return 2; }; }
+source_one(){
+ local n=$1 u=$2 b=$3 fallback=${4:-} p="$ROOT/sources/$1" tmp ref origin
+ if [[ -d "$p/.git" ]]; then
+   origin=$(git -C "$p" remote get-url origin 2>/dev/null || :)
+   [[ ${origin%.git} == "${u%.git}" ]] || { echo "Unexpected existing source origin for $n; keeping unchanged."; return 2; }
+   local commit; commit=$(git -C "$p" rev-parse HEAD) || return 2; echo "Reuse $n: $commit"; return 0
+ fi
+ [[ ! -e $p ]] || { echo "Existing non-checkout $p, not overwritten"; return 2; }
+ space || { echo 'Storage reserve reached'; return 2; }
+ for ref in "$b" "$fallback"; do
+   [[ -n $ref ]] || continue
+   tmp=$(mktemp -d "$ROOT/sources/.${n}.XXXXXX") || return 1
+   echo "Source $n / $ref (shallow, no tags)"
+   if timeout 240 git -c http.lowSpeedLimit=1024 -c http.lowSpeedTime=30 clone --depth 1 --single-branch --no-tags --branch "$ref" "$u" "$tmp"; then
+     if space && git -C "$tmp" rev-parse HEAD && mv -T "$tmp" "$p"; then return 0; fi
+   fi
+   rm -rf -- "$tmp"; echo 'Checkout failed or reserve reached; own incomplete checkout removed.'
+ done
+ return 2
+}
+sources(){
+ command -v git >/dev/null || { echo 'Git missing'; return 1; }
+ mkdir -p "$ROOT/sources" || return 1
+ local errors=0 branch
+ # Resolve default branch rather than assuming main/master; do not switch to untrusted mirrors.
+ if [[ ! -d "$ROOT/sources/DevSwitch/.git" ]]; then branch=$(timeout 25 git ls-remote --symref https://github.com/retransmit/DevSwitch.git HEAD 2>/dev/null | awk '/^ref:/{sub("refs/heads/","",$2);print $2;exit}'); else branch=main; fi
+ source_one DevSwitch https://github.com/retransmit/DevSwitch.git "${branch:-main}" master || errors=1
+ source_one TvSettings https://android.googlesource.com/platform/packages/apps/TvSettings android11-release android-11.0.0_r48 || errors=1
+ source_one Settings https://android.googlesource.com/platform/packages/apps/Settings android11-gsi android-11.0.0_r48 || errors=1
+ source_one Shizuku https://github.com/RikkaApps/Shizuku.git v13.6.0 || errors=1
+ echo 'Development references only; no automatic builds or system file replacement.'
+ ((errors==0)) || return 2
+}
+scan(){ require_tv || return $?; local partial=0
+ probe 'Device and display' A shell 'getprop ro.product.model; getprop ro.product.board; getprop ro.product.cpu.abilist; uname -a; wm size; wm density; df -h /data' || partial=1
+ probe 'Memory / CPU' A shell 'grep -E "^(MemTotal|MemAvailable|MemFree|SwapTotal|SwapFree):" /proc/meminfo; cat /proc/loadavg; cat /proc/stat | head -n 5; sleep 3; cat /proc/stat | head -n 5' || partial=1
+ probe 'Disabled apps and Home' A shell 'pm list packages -d --user 0; cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME' || partial=1
+ probe 'Native services' A shell 'service list | grep -iE "audio|hdmi|tcl|tvkit|dynamic_system"' || partial=1
+ probe 'Audio effects' A shell 'dumpsys media.audio_flinger | grep -iE "Equalizer|Bass Boost|Virtualizer|Dolby|soundfx" | head -n 60' || partial=1
+ ((partial==0)) || return 2
+}
+upgrade(){ require_tv || return $?; local rc=0; A shell 'for k in ro.boot.vbmeta.device_state ro.boot.verifiedbootstate ro.boot.slot_suffix ro.build.ab_update ro.boot.dynamic_partitions ro.vndk.version; do echo "$k=$(getprop "$k")"; done; service check dynamic_system; gsi_tool status; pm path com.android.dynsystem' || rc=2; echo 'Deployment HOLD: trusted image and independent recovery not qualified.'; return "$rc"; }
+optimize(){ require_tv || return $?; A shell 'pm list packages -U --user 0 | grep -E "com.google.android.katniss|com.google.android.tts|com.tcl.usercenter|com.tcl.dashboard|com.tcl.ocean.instructions|com.tcl.gallery|com.google.android.syncadapters.calendar|com.android.printspooler"' || return 2; echo 'Candidates only. Shared UID, voice/accessibility and TCL hardware dependencies need checks before disabling. No mutations.'; }
+sound(){ local eq; case ${ACTION:-warm} in warm) eq='0 +2 -1 -2 +1 +4 +3 +1 0';; sony) eq='0 +3 0 -1 +1 +2 +2 +1 0';; apple) eq='0 +1 0 0 +1 +2 +1 0 0';; samsung) eq='+1 +3 0 -1 +1 +3 +2 +2 +1';; hybrid) eq='+1 +3 0 -1 +1 +3 +2 +1 0';; night) eq='0 0 -1 -1 +1 +3 +1 0 0';; *) return 2;; esac
+ echo "Sound ${ACTION:-warm}: 63/125/250/500/1k/2k/4k/8k/16k Hz"; echo "Target dB: $eq"; echo 'Custom/Standard, moderate bass, dialogue high if present, native Dolby auto. Matching bands only, moderate volume. Not applied.'; }
+display(){ echo 'RTINGS Q750G SDR reference: Movie, brightness 28 (adjust room), contrast 96, black level 50, gamma 2.2, local contrast High, color 50, tint 50, Warm, sharpness 0. Preserve HDR/Dolby Vision and HDMI gaming modes. Manual targets only.'; }
+av_snapshot(){ require_tv || return $?; local out="$ROOT/av71-$ACTION.txt" ns tmp rc=0
+ tmp=$(mktemp "$ROOT/.av71.XXXXXX") || return 1
+ for ns in system global secure; do
+   echo "[$ns]" >> "$tmp"
+   A shell settings list "$ns" | tr -d '\r' | awk -F= 'tolower($1) ~ /(audio|sound|dolby|dts|bass|treble|equaliz|dialog|surround|loudness|volume|earc|hdmi|picture|backlight|brightness|contrast|gamma|color_temp|local_dimming|motion|hdr)/ && tolower($1) !~ /(url|token|secret|password|cert|key|account|device_id|address|serial|mac|ringtone|notification_sound)/' | sort >> "$tmp" || rc=1
+ done
+ if ((rc)); then echo 'Snapshot incomplete; keeping previous valid snapshot'; rm -f "$tmp"; return 2; fi
+ mv -f "$tmp" "$out" || return 1
+ if [[ $ACTION == after ]]; then [[ -f $ROOT/av71-before.txt ]] || { echo 'Baseline unavailable'; return 2; }; diff -u "$ROOT/av71-before.txt" "$out"; local d=$?; (( d<=1 )) || return 1; else echo 'Baseline captured; adjust manually, then tcl av after.'; fi
+ echo 'Private native controls may not appear in Settings database.'
+}
+register(){ local dest="$PREFIX/bin/tcl" tmp
+ if [[ -e $dest || -L $dest ]]; then [[ ! -L $dest ]] && grep -qx '# TCL_ADVANCED_SYSTEM_DEP_MANAGER' "$dest" || { echo 'Existing unrelated tcl command preserved'; return 2; }; fi
+ if [[ "$SELF" -ef "$dest" ]] || { [[ -f $dest ]] && cmp -s "$SELF" "$dest"; }; then echo 'Current controller already registered.'; return 0; fi
+ # Retain verified previous controller bytes once, for manual rollback; no duplicate backups.
+ if [[ -f $dest ]]; then
+   local oldhash backup
+   oldhash=$(sha256sum "$dest" | awk '{print $1}') || return 1
+   [[ $oldhash =~ ^[0-9a-f]{64}$ ]] || return 1
+   backup="$ROOT/controller-before-$oldhash.bak"
+   [[ ! -L $backup ]] || return 1
+   cp -n -- "$dest" "$backup" || return 1
+   [[ $(sha256sum "$backup" | awk '{print $1}') == "$oldhash" ]] || { echo 'Controller backup verification failed; no replacement.'; return 1; }
+   echo "Previous controller backup verified: ${backup##*/}"
+ fi
+ tmp=$(mktemp "$PREFIX/bin/.tcl76.XXXXXX") || return 1
+ if cat "$SELF" > "$tmp" && chmod 700 "$tmp" && bash -n "$tmp" && mv -f "$tmp" "$dest"; then echo 'Registered tcl v0.7.7 revision 1'; else rm -f "$tmp"; return 1; fi
+}
+
+BOOT_HOOK="$HOME/.termux/boot/90-tcl-advanced-system"
+PROFILE="$ROOT/default-profile.txt"
+boot_connect(){
+ local n state board fw sdk complete
+ TV=0
+ for n in 1 2 3 4 5 6 7 8; do
+   echo "Boot connection attempt $n/8"
+   state=$(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || :)
+   if [[ $state != device ]]; then
+     timeout 10 adb connect "$SERIAL" || :
+     state=$(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || :)
+   fi
+   if [[ $state == device ]]; then
+     board=$(timeout 8 adb -s "$SERIAL" shell getprop ro.product.device | tr -d '\r' || :)
+     fw=$(timeout 8 adb -s "$SERIAL" shell getprop ro.build.version.incremental | tr -d '\r' || :)
+     sdk=$(timeout 8 adb -s "$SERIAL" shell getprop ro.build.version.sdk | tr -d '\r' || :)
+     if [[ ( -n $board && $board != G05 ) || ( -n $fw && $fw != AR71 ) || ( -n $sdk && $sdk != 30 ) ]]; then
+       echo "STOP: unexpected device=$board firmware=$fw API=$sdk"; return 1
+     fi
+     complete=$(timeout 8 adb -s "$SERIAL" shell getprop sys.boot_completed | tr -d '\r' || :)
+     if [[ $board == G05 && $fw == AR71 && $sdk == 30 && $complete == 1 ]]; then
+       [[ $(prop ro.product.board) == C05 && $(prop ro.board.platform) == mt5889 && $(prop ro.product.name) == G05_4K_US && $(prop ro.software.version_id) == V8-T615T02-LF1V305* ]] || { echo "Reference software class mismatch; no automatic boot actions."; return 1; }
+       TV=1; echo "Device=$board firmware=$fw API=$sdk boot_completed=$complete"; return 0
+     fi
+     echo "Boot readiness pending: device=$board firmware=$fw API=$sdk boot_completed=$complete"
+   fi
+   [[ $n == 8 ]] || sleep 10
+ done
+ echo 'Boot incomplete or existing authorized ADB unavailable; no debugging settings changed.'
+ return 1
+}
+boot_uid(){
+ local pkg=$1
+ A shell pm list packages -U --user 0 "$pkg" | tr -d '\r' | awk -v p="package:$pkg" '$1==p && $2 ~ /^uid:[0-9]+$/ {sub(/^uid:/,"",$2);print $2;exit}'
+}
+boot_compatible(){
+ local t b
+ t=$(boot_uid com.termux) || return 1; b=$(boot_uid com.termux.boot) || return 1
+ [[ $t =~ ^[0-9]+$ && $b == "$t" ]] || { echo 'Termux:Boot shared UID not verified; no hook registered.'; return 1; }
+ echo 'Termux and Termux:Boot share Android UID; platform compatibility verified.'
+}
+boot_apk(){
+ require_tv || return $?
+ local fdhash=6f7cf9b94f539d3efd4af3544ff819947b49395275d8cfa7e5f80de14f3d9cf8
+ local ghhash=97e6d336f05b59f7cb25e8efa7173e0a6e665f3022b75c6d55a69b6399ecacc8
+ local source hint order shared variant expected apk tmp url result
+ local -a urls
+ if A shell pm path com.termux.boot | grep -q '^package:'; then
+   echo 'Existing Termux:Boot retained.'; boot_compatible || return 2
+   return 0
+ fi
+ space || { echo 'Storage below 2.5 GiB reserve'; return 2; }
+ shared=$(A shell dumpsys package com.termux | grep -E 'sharedUser(Id)?[=:].*com\.termux([/ }]|$)' | head -n 1 || :)
+ if [[ -z $shared ]]; then echo 'Cannot verify original Termux sharedUserId=com.termux; no plugin installation.'; return 2; fi
+ hint=${TERMUX_APK_RELEASE:-unknown}; echo "Termux release hint: $hint (not proof of signing key)"
+ case ${hint,,} in *github*) order='github fdroid';; *play*) echo 'Google Play build may use incompatible signing; preserve it. No automatic plugin installation.'; return 2;; *) order='fdroid github';; esac
+ for variant in $order; do
+   case $variant in
+    fdroid) expected=$fdhash; urls=(https://f-droid.org/repo/com.termux.boot_1000.apk https://cloudflare.f-droid.org/repo/com.termux.boot_1000.apk);;
+    github) expected=$ghhash; urls=('https://github.com/termux/termux-boot/releases/download/v0.8.1/termux-boot-app_v0.8.1+github.debug.apk');;
+   esac
+   apk="$ROOT/termux-boot-081-$variant.apk"
+   if [[ ! -f $apk || $(sha256sum "$apk" | awk '{print $1}') != "$expected" ]]; then
+     tmp=$(mktemp "$ROOT/.bootapk74.XXXXXX") || return 1
+     for url in "${urls[@]}"; do
+       echo "Fetch official $variant build: $url"
+       if curl --fail --location --proto '=https' --proto-redir '=https' --connect-timeout 12 --max-time 90 --retry 1 --max-filesize 2000000 -o "$tmp" "$url" && [[ $(sha256sum "$tmp" | awk '{print $1}') == "$expected" ]]; then
+         mv -f "$tmp" "$apk" || return 1; break
+       fi
+       echo 'Download failed or hash mismatch; not installing those bytes.'
+     done
+     if [[ -f $tmp ]]; then
+       A pull "/sdcard/Download/termux-boot-081-$variant.apk" "$tmp" || :
+       if [[ $(sha256sum "$tmp" | awk '{print $1}') == "$expected" ]]; then mv -f "$tmp" "$apk" || return 1; else rm -f "$tmp"; fi
+     fi
+   fi
+   [[ -f $apk && $(sha256sum "$apk" | awk '{print $1}') == "$expected" ]] || { echo "$variant verified APK unavailable"; continue; }
+   echo "Pinned APK hash verified: $expected"
+   result=$(A install "$apk" 2>&1); printf '%s\n' "$result"
+   if A shell pm path com.termux.boot | grep -q '^package:'; then boot_compatible || return 2; echo 'Termux:Boot installed and shared UID verified.'; return 0; fi
+   if [[ $result == *INSTALL_FAILED_SHARED_USER_INCOMPATIBLE* || $result == *INSTALL_FAILED_UPDATE_INCOMPATIBLE* ]]; then echo 'Android rejected signing compatibility; trying other pinned source if available.'; continue; fi
+   if [[ $result == *'failed to connect'* || $result == *'device offline'* || $result == *'not found'* ]]; then connect_tv || return 2; fi
+   echo 'Trying non-streaming installation once (no uninstall, downgrade or signature bypass).'
+   result=$(A install --no-streaming "$apk" 2>&1); printf '%s\n' "$result"
+   if A shell pm path com.termux.boot | grep -q '^package:'; then boot_compatible || return 2; echo 'Termux:Boot installed and shared UID verified.'; return 0; fi
+ done
+ echo 'No compatible verified Termux:Boot installed. Existing Termux unchanged.'; return 2
+}
+boot_initialize(){
+ require_tv || return $?
+ boot_compatible || return 2
+ local state result
+ state=$(A shell dumpsys package com.termux.boot | grep -m 1 'User 0:' || :)
+ echo "Initial boot add-on user state: $state"
+ if [[ $state != *'stopped=false'* || $state == *'notLaunched=true'* ]]; then
+   result=$(A shell am start -W -n com.termux.boot/.BootActivity 2>&1); printf '%s\n' "$result"
+   if [[ $result == *Error* || $result == *Exception* || $result == *'unable to resolve'* ]]; then
+     A shell monkey -p com.termux.boot -c android.intent.category.LAUNCHER 1 || return 2
+   fi
+   sleep 2
+   state=$(A shell dumpsys package com.termux.boot | grep -m 1 'User 0:' || :)
+   echo "After launch: $state"
+   A shell am start -n com.termux/.app.TermuxActivity >/dev/null 2>&1 || :
+ fi
+ [[ $state == *'stopped=false'* && $state != *'notLaunched=true'* ]] || { echo 'First launch not verified; hook not registered.'; return 2; }
+ echo 'Termux:Boot initialization state verified (actual boot broadcast still untested).'
+}
+
+boot_enable(){
+ require_tv || return $?
+ local temp
+ boot_apk || return $?
+ boot_initialize || return $?
+ if [[ $MODE == boot && $ACTION == repair ]]; then
+   A shell pm path moe.shizuku.privileged.api | grep -q '^package:' || { echo 'Shizuku package absent; cannot register recovery hook.'; return 2; }
+   shizuku_running || echo 'Current Shizuku recovery unverified; instrumented hook can still be registered for diagnosis.'
+ else
+   shizuku_running || shizuku || { echo 'Shizuku manual start unverified; no boot hook enabled.'; return 2; }
+ fi
+ register || return 1
+ mkdir -p "$HOME/.termux/boot" || return 1
+ if [[ -e "$BOOT_HOOK" || -L "$BOOT_HOOK" ]]; then
+   [[ ! -L "$BOOT_HOOK" ]] && grep -qx '# TCL_ADVANCED_SYSTEM_BOOT_HOOK' "$BOOT_HOOK" || { echo 'Unrelated hook preserved'; return 2; }
+ fi
+ temp=$(mktemp "$ROOT/.boot-hook.XXXXXX") || return 1
+ {
+   printf '#!%s/bin/bash\n' "$PREFIX"
+   printf '# TCL_ADVANCED_SYSTEM_BOOT_HOOK\n'
+   printf 'export PREFIX=%q HOME=%q\n' "$PREFIX" "$HOME"
+   printf 'export PATH="$PREFIX/bin:/system/bin"\n'
+   printf 'export TCL_BOOT_EVENT=1\n'
+   printf 'umask 077\n'
+   printf 'mkdir -p "$HOME/.tcl-system" || exit 1\n'
+   printf 'exec >>"$HOME/.tcl-system/boot77-launch.log" 2>&1\n'
+   printf 'echo "HOOK_ENTER $(date -Iseconds)"\n'
+   printf 'cat /proc/sys/kernel/random/boot_id 2>/dev/null || :\n'
+   printf '"$PREFIX/bin/bash" "$PREFIX/bin/tcl" boot run\n'
+   printf 'rc=$?; echo "HOOK_EXIT rc=$rc $(date -Iseconds)"; exit "$rc"\n' 
+ } >"$temp"
+ if [[ -f $BOOT_HOOK ]] && cmp -s "$temp" "$BOOT_HOOK" && [[ -x $BOOT_HOOK ]]; then rm -f "$temp"; echo 'Existing current boot hook retained.'; return 0; fi
+ if [[ -f "$BOOT_HOOK" ]]; then
+   cp -n -- "$BOOT_HOOK" "$ROOT/boot-hook-before-77-$RUN_ID.bak" || { rm -f "$temp"; return 1; }
+ fi
+ if bash -n "$temp" && chmod 700 "$temp" && mv -f "$temp" "$BOOT_HOOK"; then
+   echo 'Hook installed. Termux:Boot initialized. Check actual boot delivery with tcl boot proof.'
+ else rm -f "$temp"; return 1; fi
+}
+boot_disable(){
+ if [[ -e "$BOOT_HOOK" || -L "$BOOT_HOOK" ]]; then
+   [[ ! -L "$BOOT_HOOK" ]] && grep -qx '# TCL_ADVANCED_SYSTEM_BOOT_HOOK' "$BOOT_HOOK" || { echo 'Unrelated hook preserved'; return 2; }
+   rm -f "$BOOT_HOOK" || return 1
+ fi
+ echo 'Our boot hook disabled; installed applications and settings unchanged.'
+}
+boot_status(){
+ local rc=0 state
+ if [[ -f "$BOOT_HOOK" && ! -L "$BOOT_HOOK" ]] && grep -qx '# TCL_ADVANCED_SYSTEM_BOOT_HOOK' "$BOOT_HOOK"; then echo 'TCL boot hook registered'; else echo 'TCL boot hook not registered'; rc=2; fi
+ if (( TV )); then
+   boot_compatible || rc=2
+   state=$(A shell dumpsys package com.termux.boot | grep -m 1 'User 0:' || :)
+   echo "Boot add-on state: $state"
+   if [[ $state != *'stopped=false'* || $state == *'notLaunched=true'* ]]; then rc=2; fi
+   if ! A shell pm list packages -e --user 0 com.termux.boot | grep -qx 'package:com.termux.boot'; then echo 'Boot add-on not verified enabled'; rc=2; fi
+   echo "Boot completed=$(prop sys.boot_completed)"
+   if shizuku_running; then echo 'Shizuku server process detected'; else echo 'Shizuku server not detected'; rc=2; fi
+ else echo 'Live device status unavailable'; return 2; fi
+ echo 'Registration and live status only; use tcl boot proof to qualify actual boot delivery.'
+ return "$rc"
+}
+profile_capture(){
+ require_tv || return $?
+ local out=$1 ns tmp
+ tmp=$(mktemp "$ROOT/.profile-av.XXXXXX") || return 1
+ # Restrict values to numeric AV settings and exclude identifiers.
+ (
+  printf '[home]\n'
+  A shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME | tr -d '\r' | tail -n 1 || exit 1
+  printf '[display]\n'
+  A shell wm size || exit 1
+  A shell wm density || exit 1
+  printf '[disabled packages]\n'
+  A shell pm list packages -d --user 0 | tr -d '\r' | LC_ALL=C sort || exit 1
+  for ns in system global secure; do
+   printf '[%s AV settings]\n' "$ns"
+   A shell settings list "$ns" | tr -d '\r' | awk -F= 'tolower($1) ~ /(audio|sound|dolby|dts|bass|treble|equaliz|dialog|surround|loudness|volume|earc|hdmi|picture|backlight|brightness|contrast|gamma|color_temp|local_dimming|motion|hdr)/ && tolower($1) !~ /(url|token|secret|password|cert|key|account|device_id|address|serial|mac|ringtone|notification_sound)/ && $2 ~ /^-?[0-9]+([.][0-9]+)?$/ && NF==2' | LC_ALL=C sort || exit 1
+  done
+ ) >"$tmp" || { rm -f "$tmp"; return 1; }
+ mv -f "$tmp" "$out" || { rm -f "$tmp"; return 1; }
+}
+profile_save(){
+ require_tv || return $?
+ if [[ -f "$PROFILE" ]]; then cp -n -- "$PROFILE" "$ROOT/default-profile-before-74-$RUN_ID.txt" || return 1; fi
+ if (profile_capture "$PROFILE"); then echo 'Working profile recorded. Read-only; only visible settings captured, not proprietary TCL calibration data.'; else echo 'Profile capture failed; previous snapshot retained'; return 2; fi
+}
+profile_check(){
+ require_tv || return $?
+ [[ -f "$PROFILE" ]] || { echo 'No saved profile; run tcl profile save after setting preferred defaults.'; return 10; }
+ local current rc
+ current=$(mktemp "$ROOT/.profile-current.XXXXXX") || return 1
+ if ! (profile_capture "$current"); then rm -f "$current"; return 2; fi
+ echo 'Full visible difference (ordinary playback volume is not a fixed system default):'
+ diff -u "$PROFILE" "$current"; rc=$?
+ if (( rc > 1 )); then rm -f "$current"; return 1; fi
+ # Keep volume values in saved/raw evidence; exclude only volume_* from stable profile comparison.
+ diff -u <(grep -vE '^volume_[a-zA-Z0-9_]+=' "$PROFILE") <(grep -vE '^volume_[a-zA-Z0-9_]+=' "$current"); rc=$?
+ rm -f "$current"
+ case $rc in 0) echo 'Stable visible defaults match; routine volume differences are informational.';; 1) echo 'Stable configuration drift detected; no automatic overrides'; return 2;; *) return 1;; esac
+}
+
+# v0.7.6 memory and convergent automation modules.
+# No root escalation, swap mutations, or guessed vendor binder transactions.
+project_history(){
+ cat <<'HISTORY'
+PROJECT CHECKPOINT (historical evidence, not fresh live measurements)
+Device: TCL 75Q750G, project 9889, G05/C05, MT9615 / MT5889, North America.
+Original firmware V8-T615T02-LF1V305.000880 (AR71), Android 11/API30, VNDK30.
+ARM64 kernel 4.19.116+ with ARM32 userspace; Binder64 candidate not directly qualified.
+Factory 4K panel and native 120 Hz gaming; Android UI 1920x1080 density320, Koolest Home.
+Goals: preserve original firmware, menu dependencies, TV input, HDMI/CEC/eARC, HDR, Dolby/DTS, DRM, remote, calibration and recovery. No automatic firmware or partition changes.
+Historical: one.sh v0.5.0 35/42 collected, 7 partial; original driver archive restricted.
+setup64: 15/15 Termux dependencies. wifi65: native pairing libraries and shell MANAGE_DEBUGGING, SystemUI WifiDebuggingActivity found, phone Settings activity absent; client mDNS unsupported.
+dev66: four source repositories downloaded. dev68: 8 PASS, 1 PARTIAL, 0 FAIL; Shizuku process detected, DevSwitch 1.4 present, profile saved; 10 packages disabled, 14 GiB free, MemAvailable 942640 KiB, SwapTotal 917500 KiB. Wireless enabled flag 1 but TLS port blank. Actual reboot/startup and pairing not confirmed.
+Target: native Warm Crystal HD sound, RTINGS Q750G SDR reference, reversible optimization, lightweight APK store/manual updates, TV-friendly advanced settings companion. APK store and native companion not implemented in this controller. Sound/display guides are not automatic tuning.
+Android 14 a64 candidate only; original complete firmware, trusted image acceptance and independent recovery unresolved. Deployment HOLD.
+History: setup63 corrected GNU readelf naming; setup64 version report; wifi65 targeted audit; dev66 sources and APK; dev67 unified; dev68 boot/profile; dev69 Termux:Boot installation and reporting evolution; dev70 bounded convergence and memory qualification; dev71 invocation-specific reports and focused phase qualification; dev72 boot diagnosis and recovery; dev73 release accounting, startup retry hardening and version comparisons; dev74 multi-model read-only discovery and recovery research; dev75 focused core engineering; dev76 local AI harness and workflow recovery; dev77 Android upgrade preflight.
+dev71 physical reboot: uptime 4 min at 18:37, boot hook present, Shizuku absent, receipt missing; manual boot run previously 3/3. No evidence yet of where delivery failed. dev70 physical report: 15 PASS, 3 PARTIAL, 0 FAIL; all 15 dependencies, four sources, Shizuku process, DevSwitch 1.4, compatible Termux:Boot initialized and hook installed; actual reboot delivery untested. 18.741 GiB free data by df; physical RAM 2.659 GiB, swap 0.875 GiB, available RAM about 764 MiB under sampled workload; no swap counter increase in short benchmark. Kernel SWAP/ZRAM enabled, ZRAM_WRITEBACK disabled; shell CapEff/CapPrm zero. Storage swap is not activated. Profile difference speaker volume 19 to 5 (ordinary playback change); TLS flag 1 but port blank. Ten disabled packages unchanged. Gallery shared UID 1000 must be protected.
+HISTORY
+}
+mem_sample(){
+ require_tv || return $?
+ local m
+ m=$(A shell cat /proc/meminfo | tr -d '\r') || return 1
+ awk '/^(MemTotal|MemAvailable|MemFree|SwapTotal|SwapFree|SwapCached):/{print} /^MemTotal:/{t=$2} /^MemAvailable:/{a=$2} /^SwapTotal:/{s=$2} /^SwapFree:/{f=$2} END{if(t>0)printf "Physical: %.2f MiB | Available: %.2f MiB (%.1f%%) | Swap used: %.2f / %.2f MiB\n",t/1024,a/1024,a*100/t,(s-f)/1024,s/1024;else exit 1}' <<< "$m"
+}
+memory(){
+ require_tv || return $?
+ local partial=0 out
+ section 'Memory: live counters and configuration'
+ mem_sample || return 1
+ echo 'Swap inventory (fallback: MemTotal/SwapTotal/SwapFree above)'
+ if ! A shell cat /proc/swaps; then echo 'Restricted /proc/swaps; using meminfo, not retrying.'; partial=1; fi
+ echo 'ZRAM sysfs: only read existing files; denied and missing distinguished.'
+ A shell 'for d in /sys/block/zram*; do [ -d "$d" ] || continue; echo "$d"; for f in disksize comp_algorithm mm_stat orig_data_size compr_data_size mem_used_total mem_limit backing_dev bd_stat writeback_limit_enable writeback_limit; do if [ ! -e "$d/$f" ]; then echo "$f: not exposed"; else printf "%s: " "$f"; cat "$d/$f" 2>/dev/null || echo restricted; fi; done; done; for f in /proc/sys/vm/swappiness /proc/pressure/memory /proc/pressure/io; do echo "$f"; cat "$f" 2>/dev/null || echo unavailable; done; grep -E "^(pswpin|pswpout|pgmajfault|oom_kill|allocstall[^ ]*) " /proc/vmstat 2>/dev/null || echo "vmstat unavailable"' || partial=1
+ out=$(A shell 'if [ -r /proc/config.gz ]; then zcat /proc/config.gz 2>/dev/null | grep -E "^(CONFIG_(SWAP|ZRAM|ZRAM_WRITEBACK|ZSMALLOC|PSI|ANDROID_BINDER_IPC_32BIT)=|# CONFIG_(SWAP|ZRAM|ZRAM_WRITEBACK|ZSMALLOC|PSI|ANDROID_BINDER_IPC_32BIT) is not set)"; else echo "Kernel config unavailable"; fi' 2>&1) || partial=1
+ printf '%s\n' "$out"
+ A shell 'id; grep -E "^(CapEff|CapPrm):" /proc/self/status; df -Pk /data; getprop ro.lmk.use_psi; getprop ro.lmk.swap_free_low_percentage; getprop init.svc.lmkd' || partial=1
+ echo 'Storage-backed swap activation requires privileged kernel access and validated filesystem support; no file allocated, swapon, swapoff, sysfs write, root or LMK change performed.'
+ echo 'Memory expansion remains HOLD; even if CAP_SYS_ADMIN is shown, SELinux and vendor support must be qualified. Prefer no change if pressure is low.'
+ echo "Memory audit partial-probe flag: $partial; expansion qualification unresolved."
+ return 2
+}
+memory_plan(){
+ require_tv || return $?
+ local n=${GROUP:-standard} data total swap free
+ [[ $n == standard || $MODE == auto ]] && n=4
+ [[ $n == 1 || $n == 2 || $n == 4 || $n == 6 ]] || { echo 'Use tcl memory plan 1|2|4|6'; return 2; }
+ data=$(A shell cat /proc/meminfo | tr -d '\r') || return 1
+ read -r total swap < <(awk '/^MemTotal:/{t=$2}/^SwapTotal:/{s=$2}END{if(t>0)print t,s+0}' <<< "$data") || return 1
+ free=$(A shell df -Pk /data | tr -d '\r' | awk 'END{print $4}') || return 1
+ [[ $free =~ ^[0-9]+$ && $total =~ ^[0-9]+$ && $swap =~ ^[0-9]+$ ]] || return 2
+ awk -v t="$total" -v s="$swap" -v f="$free" -v n="$n" 'BEGIN{u=1048576; printf "Requested storage swap: %d GiB\nPhysical RAM: %.3f GiB\nExisting swap capacity: %.3f GiB\nNominal RAM + swap capacity: %.3f GiB (NOT physical RAM)\nRemaining free data estimate: %.3f GiB\n",n,t/u,s/u,(t+s)/u+n,f/u-n; if(f/u-n<2.5){print "Storage reserve FAIL";exit 2}else print "Storage reserve PASS (capacity only)"}' || return $?
+ echo 'Plan only: recommend 1 GiB initial experiment after qualification, benchmark before increasing. No flash write or allocation.'
+}
+memory_bench(){
+ require_tv || return $?
+ local i data cpu1 cpu2 vm1 vm2
+ cpu1=$(A shell 'head -n 1 /proc/stat' | tr -d '\r') || return 1
+ vm1=$(A shell 'grep -E "^(pswpin|pswpout|pgmajfault) " /proc/vmstat' | tr -d '\r') || vm1=''
+ for i in 1 2 3; do echo "Sample $i/3 (keep current workload unchanged)"; mem_sample || return 1; [[ $i == 3 ]] || sleep 3; done
+ cpu2=$(A shell 'head -n 1 /proc/stat' | tr -d '\r') || return 1
+ vm2=$(A shell 'grep -E "^(pswpin|pswpout|pgmajfault) " /proc/vmstat' | tr -d '\r') || vm2=''
+ printf '%s\n%s\n' "$cpu1" "$cpu2" | awk '$1=="cpu"{t=0;for(i=2;i<=9;i++)t+=$i;idle=$5+$6;if(NR==1){p=t;q=idle}else if(t>p)printf "CPU busy during sample interval: %.2f%%\n",100*(1-(idle-q)/(t-p))}'
+ if [[ -n $vm1 && -n $vm2 ]]; then printf 'VM counters before:\n%s\nVM counters after:\n%s\n' "$vm1" "$vm2"; else echo 'VM activity counters restricted'; fi
+ A shell 'dumpsys meminfo | grep -E "Total RAM:|Free RAM:|Used RAM:|ZRAM:"' || :
+ echo 'No artificial stress or flash-write benchmark; compare equivalent workloads.'
+}
+# Local checkpoint state is data, never sourced as shell. Each automation run
+# revalidates actual device state. Retry only on a changed relevant live fingerprint.
+STATE="$ROOT/automation77.state"
+declare -A JOB_RC=() JOB_SIG=() JOB_TRIES=()
+job_signature(){
+ local id=$1 v
+ case "$id" in
+ deps) for v in "${SPECS[@]}"; do local c; local -a cs; IFS=, read -r -a cs <<< "${v#*:}"; for c in "${cs[@]}"; do if check_tool "$c"; then echo "$c ready"; else echo "$c absent"; fi; done; done; dpkg-query -W -f='${Package} ${Version} ${Status}\n' 2>/dev/null | LC_ALL=C sort;;
+ register) [[ -f "$PREFIX/bin/tcl" ]] && sha256sum "$PREFIX/bin/tcl" || echo absent;;
+ connect) command -v adb || :; timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || echo offline;;
+ shizuku|app|bootapk|bootinit|hook|bootstatus|profile|wireless) 
+   if ((TV)); then
+     A shell 'pm path moe.shizuku.privileged.api; pm path app.devswitch; pm path com.termux.boot; pidof shizuku_server; settings get global adb_wifi_enabled; getprop service.adb.tls.port; getprop sys.boot_completed; dumpsys package com.termux.boot | grep -m 1 "User 0:"' 2>/dev/null || :
+     [[ ! -f $BOOT_HOOK ]] || sha256sum "$BOOT_HOOK"
+     [[ ! -f $PROFILE ]] || sha256sum "$PROFILE"
+   else echo no-device; fi;;
+ sources) command -v git || :; for v in DevSwitch TvSettings Settings Shizuku; do git -C "$ROOT/sources/$v" rev-parse HEAD 2>/dev/null || echo "$v missing"; done;;
+ *) printf "TV=%s\n" "$TV"; timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || echo offline;;
+ esac | sha256sum | awk '{print $1}'
+}
+job_record(){
+ local id=$1 rc=$2 sig=$3 tmp k
+ JOB_RC[$id]=$rc; JOB_SIG[$id]=$sig
+ tmp=$(mktemp "$ROOT/.automation77.XXXXXX") || return 1
+ { printf 'version\t%s\nrun\t%s\n' "$VERSION" "$RUN_ID"; for k in "${!JOB_RC[@]}"; do printf '%s\t%s\t%s\t%s\n' "$k" "${JOB_RC[$k]}" "${JOB_TRIES[$k]:-0}" "${JOB_SIG[$k]}"; done | LC_ALL=C sort; } > "$tmp" && mv -f "$tmp" "$STATE" || { rm -f "$tmp"; return 1; }
+}
+job(){
+ local id=$1 fn=$2 label=$3 rc=0 sig prev
+ shift 3
+ # Dependencies expressed as completed job IDs. Independent jobs continue.
+ local d
+ for d in "$@"; do
+   if [[ ${JOB_RC[$d]:-99} != 0 ]]; then
+     if [[ ${JOB_RC[$id]:-99} != 10 ]]; then echo "WAIT $id: requires $d"; job_record "$id" 10 waiting || :; fi
+     return 0
+   fi
+ done
+ prev=${JOB_RC[$id]:-99}
+ [[ $prev != 0 ]] || return 0
+ if ((${JOB_TRIES[$id]:-0}>=2)); then return 0; fi
+ sig=$(job_signature "$id")
+ if [[ $prev != 99 && $prev != 10 && ${JOB_SIG[$id]:-} == "$sig" ]]; then return 0; fi
+ JOB_TRIES[$id]=$(( ${JOB_TRIES[$id]:-0}+1 )); PROGRESS=$((PROGRESS+1))
+ section "TASK $id | $label | attempt ${JOB_TRIES[$id]}/2"
+ "$fn" || rc=$?
+ job_record "$id" "$rc" "$sig" || echo 'Checkpoint write failed; current report remains authoritative.'
+ printf 'TASK %s RESULT=%s\n' "$id" "$rc"
+}
+source_verified(){
+ local n u origin commit
+ for n in DevSwitch TvSettings Settings Shizuku; do
+   case $n in DevSwitch) u=https://github.com/retransmit/DevSwitch.git;; TvSettings) u=https://android.googlesource.com/platform/packages/apps/TvSettings;; Settings) u=https://android.googlesource.com/platform/packages/apps/Settings;; Shizuku) u=https://github.com/RikkaApps/Shizuku.git;; esac
+   origin=$(git -C "$ROOT/sources/$n" remote get-url origin 2>/dev/null) || return 1
+   [[ ${origin%.git} == "${u%.git}" ]] || return 1
+   commit=$(git -C "$ROOT/sources/$n" rev-parse HEAD 2>/dev/null) || return 1
+   git -C "$ROOT/sources/$n" cat-file -e "$commit^{commit}" || return 1
+   echo "Verified local source $n: $commit"
+ done
+}
+ensure_sources(){ source_verified || { sources || return $?; source_verified; }; }
+ensure_profile(){ if [[ -f $PROFILE ]]; then profile_check; else
+ local home size; home=$(A shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME | tr -d '\r' | tail -n 1) || return 2
+ size=$(A shell wm size | tr -d '\r') || return 2
+ [[ $home == dev.koolest/* && $size == *1920x1080* && $size != *"Override size:"* ]] || { echo "No baseline and preferred Home/display not confirmed; no default snapshot."; return 2; }
+ profile_save; fi; }
+ensure_wireless(){ wireless; local rc=$?; [[ $rc == 0 ]] || return "$rc"; }
+# Hook installation in inherited boot_enable is idempotent. It reuses verified add-on.
+BOOT_RECEIPT="$ROOT/boot77.receipt"
+boot_id(){
+ local id; id=$(A shell cat /proc/sys/kernel/random/boot_id | tr -d '\r') || return 1
+ [[ $id =~ ^[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}$ ]] || return 1
+ printf '%s\n' "$id"
+}
+boot_record(){
+ [[ ${TCL_BOOT_EVENT:-0} == 1 ]] || { echo 'Manual resume: no automatic boot receipt generated.'; return 0; }
+ require_tv || return $?
+ local id temp
+ [[ $(prop sys.boot_completed) == 1 ]] && shizuku_running || { echo 'Automatic resume not verified; no success receipt.'; return 2; }
+ id=$(boot_id) || { echo 'Kernel boot ID unavailable; cannot certify boot receipt.'; return 2; }
+ temp=$(mktemp "$ROOT/.boot77.XXXXXX") || return 1
+ printf 'boot_id=%s\nrun=%s\ntime=%s\nshizuku_process=present\n' "$id" "$RUN_ID" "$(date -Iseconds)" > "$temp" && mv -f "$temp" "$BOOT_RECEIPT" || { rm -f "$temp"; return 1; }
+ echo 'Automatic-hook receipt recorded for this kernel boot; app-level Shizuku authorization remains separate.'
+}
+boot_proof(){
+ require_tv || return $?
+ local id saved
+ [[ -f $BOOT_HOOK && ! -L $BOOT_HOOK ]] && grep -qx 'export TCL_BOOT_EVENT=1' "$BOOT_HOOK" || { echo 'Current boot hook is not receipt-enabled; run tcl boot enable.'; return 2; }
+ [[ -f $BOOT_RECEIPT && ! -L $BOOT_RECEIPT ]] || { echo 'No automatic boot receipt for this release. If already rebooted, inspect delivery with tcl boot diagnose before another reboot.'; return 2; }
+ id=$(boot_id) || { echo 'Current kernel boot ID unavailable'; return 2; }
+ saved=$(sed -n 's/^boot_id=//p' "$BOOT_RECEIPT")
+ [[ $id == "$saved" ]] && shizuku_running && [[ $(prop sys.boot_completed) == 1 ]] || { echo 'Receipt stale or service not running; automatic boot not verified.'; return 2; }
+ cat "$BOOT_RECEIPT"
+ echo 'Receipt matches current kernel boot and live Shizuku process. This is operational evidence, not tamper-proof attestation.'
+}
+# Boot repair is intentionally bounded and does not synthesize a boot event.
+boot_diagnose(){
+ require_tv || return $?
+ local rc=0 f old
+ section 'Boot delivery evidence (current Android boot)'
+ A shell 'uptime; getprop sys.boot_completed; cat /proc/sys/kernel/random/boot_id' || rc=2
+ for f in com.termux com.termux.boot; do
+   echo "[$f]"
+   A shell "dumpsys package $f | grep -E 'User 0:|RECEIVE_BOOT_COMPLETED|BootReceiver|BootJobService' | head -n 25" || :
+   A shell cmd appops get "$f" RUN_IN_BACKGROUND || :
+   A shell cmd appops get "$f" RUN_ANY_IN_BACKGROUND || :
+ done
+ echo '[Doze allowlist entries for Termux only]'
+ A shell 'dumpsys deviceidle whitelist | grep -E ",com\.termux(\.boot)?," || :' || :
+ echo '[Scheduled or historical jobs mentioning Termux:Boot, bounded]'
+ A shell 'dumpsys jobscheduler | grep -i -C 4 "com.termux.boot" | tail -n 100' || :
+ echo '[Current boot logcat, Termux-specific tags, bounded]'
+ A shell 'logcat -d -t 2500 -s termux:V TermuxService:V BootReceiver:V BootJobService:V TermuxBoot:V | tail -n 100' || :
+ echo '[Android background service / job messages mentioning Termux, bounded]'
+ A shell 'logcat -d -t 3000 -s ActivityManager:I JobScheduler:I JobServiceContext:I | grep -i termux | tail -n 60' || :
+ echo '[Registered hook]'
+ if [[ -f $BOOT_HOOK && ! -L $BOOT_HOOK ]]; then
+   ls -l "$BOOT_HOOK"; bash -n "$BOOT_HOOK" || rc=2
+   grep -qx '# TCL_ADVANCED_SYSTEM_BOOT_HOOK' "$BOOT_HOOK" || rc=2
+ else echo 'Hook absent'; rc=2; fi
+ for f in "$ROOT/boot77-launch.log" "$ROOT/dev77-boot-event.txt" "$ROOT/boot76-launch.log" "$ROOT/dev76-boot-event.txt" "$ROOT/boot75-launch.log" "$ROOT/dev75-boot-event.txt" "$ROOT/boot74-launch.log" "$ROOT/dev74-boot-event.txt" "$ROOT/boot73-launch.log" "$ROOT/dev73-boot-event.txt" "$ROOT/boot72-launch.log" "$ROOT/dev72-boot-event.txt" "$ROOT/dev71-boot-event.txt"; do
+   if [[ -f $f && ! -L $f ]]; then echo "[${f##*/} — recent entries]"; tail -n 35 "$f"; else echo "Not present: ${f##*/}"; fi
+ done
+ if shizuku_running; then echo 'Shizuku process present'; else echo 'Shizuku process absent'; rc=2; fi
+ family_vendor
+ echo '[Explicit TCL auto-start operation queries: unsupported/empty/deny are distinct observations]'
+ local pkg op result status
+ for pkg in com.termux com.termux.boot; do
+   for op in APP_AUTO_START AUTO_START; do
+     status=0; result=$(A shell cmd appops get "$pkg" "$op" 2>&1) || status=$?
+     printf '%s %s exit=%s\n%s\n' "$pkg" "$op" "$status" "$result"
+   done
+ done
+ echo 'If the vendor operation is denied, qualify the native Safety Guard permission screen first. No op code guessing, no global appops writes.'
+ boot_proof || rc=2
+ echo 'Missing log lines do not establish that Android never delivered the event. No fake broadcast, no force-run of private jobs.'
+ return "$rc"
+}
+boot_repair(){
+ require_tv || return $?
+ local rc=0
+ # Capture evidence before changes; a missing receipt is expected here.
+ boot_diagnose || :
+ register || return 1
+ shizuku || rc=2
+ boot_enable || rc=2
+ echo 'Instrumented hook uses explicit Termux interpreter and records entry/exit before controller starts. No simulated boot receipt.'
+ boot_status || rc=2
+ if [[ -f $PROFILE ]]; then profile_check || rc=2; fi
+ section 'Live device memory (separate from script size)'
+ mem_sample || rc=2
+ echo 'Actual startup remains unverified until a new boot event and current receipt are observed. No automatic reboot.'
+ return "$rc"
+}
+# User-invoked power exemption only; no appops overrides, no global Doze change.
+boot_power(){
+ require_tv || return $?
+ local p list rc=0 marker
+ boot_compatible || return 2
+ list=$(A shell dumpsys deviceidle whitelist | tr -d '\r') || return 2
+ [[ -n $list && $list == *,* ]] || { echo "Allowlist format not recognized; no changes"; return 2; }
+ for p in com.termux com.termux.boot; do
+   marker="$ROOT/power72-$p.added"
+   if grep -Eq ",${p//./\\.}," <<< "$list"; then echo "$p already allowlisted; preserving"; continue; fi
+   [[ ! -e $marker && ! -L $marker ]] || { echo "Existing rollback marker for $p; inspect before changing"; rc=2; continue; }
+   # Write pending marker before changing Android state, so rollback can recover interruptions.
+   printf '%s\n' "$p" > "$marker" || return 1
+   if A shell dumpsys deviceidle whitelist "+$p" && A shell dumpsys deviceidle whitelist | tr -d '\r' | grep -Eq ",${p//./\\.},"; then echo "$p added to Doze allowlist"; else echo "$p exemption not verified; rollback marker retained"; rc=2; fi
+ done
+ echo 'Only these two packages were targeted. A Doze exemption cannot guarantee TCL boot delivery.'
+ return "$rc"
+}
+boot_power_restore(){
+ require_tv || return $?
+ local p marker rc=0 list
+ for p in com.termux com.termux.boot; do
+   marker="$ROOT/power72-$p.added"
+   [[ -f $marker && ! -L $marker && $(cat "$marker") == "$p" ]] || continue
+   if A shell dumpsys deviceidle whitelist "-$p" && list=$(A shell dumpsys deviceidle whitelist | tr -d '\r') && [[ -n $list && $list == *,* ]] && ! grep -Eq ",${p//./\\.}," <<< "$list"; then rm -f "$marker"; echo "Removed our recorded exemption for $p"; else rc=2; fi
+ done
+ return "$rc"
+}
+app_qualify(){
+ require_tv || return $?
+ local p found=0
+ for p in app.devswitch moe.shizuku.privileged.api org.fdroid.fdroid org.fdroid.basic com.aurora.store com.android.vending; do
+  if A shell pm path "$p" | grep -q '^package:'; then echo "$p installed"; A shell "dumpsys package $p | grep -m 1 versionName" || :; case $p in org.fdroid.fdroid|org.fdroid.basic|com.aurora.store) found=1;; esac; else echo "$p not installed or not visible"; fi
+ done
+ A shell 'dumpsys package app.devswitch | grep -E "android.permission.WRITE_SECURE_SETTINGS|moe.shizuku.manager.permission.API_V23" | head -n 12' || :
+ echo 'Existing DevSwitch provenance and functional Shizuku consent require verification; no permission forced.'
+ if (( found )); then echo 'Third-party store candidate present; remote navigation, signer and background cost not qualified.'; else echo 'No candidate alternative store detected; choose and verify a signed APK before installation.'; fi
+ echo 'Official candidate references: https://f-droid.org/ and https://gitlab.com/AuroraOSS/AuroraStore'
+ return 2
+}
+av_qualify(){
+ require_tv || return $?
+ local ns
+ A shell 'service list | grep -iE "audio|hdmi|tcl_tv|tcl_mode|TVKit"' || return 2
+ A shell 'dumpsys media.audio_flinger | grep -iE "Equalizer|Bass Boost|Virtualizer|Dolby|soundfx" | head -n 40' || :
+ for ns in system global secure; do
+   echo "[$ns candidate key names only]"
+   A shell settings list "$ns" | tr -d '\r' | awk -F= 'tolower($1) ~ /(audio|sound|dolby|dts|bass|treble|equaliz|dialog|surround|loudness|earc|hdmi|picture|backlight|brightness|contrast|gamma|color_temp|local_dimming|motion|hdr)/ && tolower($1) !~ /(url|token|secret|password|cert|key|account|device_id|address|serial|mac)/ {print $1}' | LC_ALL=C sort -u || :
+ done
+ echo 'Native effect availability is not proof of control. Use tcl av before, change one native menu setting, then tcl av after. Preserve HDR/DRM, input and calibration. No blind vendor binder calls.'
+ return 2
+}
+build_check(){
+ local n p tool missing=0 sdk=${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}
+ for n in DevSwitch TvSettings Settings Shizuku; do
+   p="$ROOT/sources/$n"
+   if git -C "$p" rev-parse --verify HEAD 2>/dev/null; then
+     echo "Source $n build entry points (first 10):"
+     git -C "$p" ls-files | grep -E '(^|/)(gradlew|build\.gradle(\.kts)?|settings\.gradle(\.kts)?|Android\.bp|Android\.mk)$' | sed -n '1,10p' || :
+   else echo "$n checkout missing"; missing=1; fi
+ done
+ for tool in java javac gradle aapt2 apksigner; do
+   if command -v "$tool" >/dev/null; then echo "$tool available: $(command -v "$tool")"; else echo "$tool not on PATH"; missing=1; fi
+ done
+ if [[ -n $sdk && -f $sdk/platforms/android-30/android.jar ]]; then echo 'Android API30 platform present'; else echo 'Android API30 SDK not verified'; missing=1; fi
+ echo 'Build readiness only; no Gradle wrapper execution or unverified build-tool installation. Native Android ARM32 host-tool compatibility and signing remain to be qualified.'
+ if (( missing )); then return 2; fi
+ echo 'Tools present, actual build still unqualified'; return 2
+}
+memory_apps(){
+ require_tv || return $?
+ mem_sample || return 2
+ echo 'Largest visible process memory entries (read-only, bounded):'
+ A shell 'dumpsys meminfo | sed -n "/Total PSS by process:/,/Total PSS by OOM adjustment:/p" | sed -n "1,22p"' || return 2
+ A shell 'dumpsys meminfo | grep -E "Total RAM:|Free RAM:|Used RAM:|ZRAM:"' || :
+ echo 'Do not disable shared system UID 1000, core TCL, DRM, HDMI, remote, or accessibility dependencies. No kill or disable attempted.'
+}
+roadmap(){ cat <<'ROAD'
+PHASE 01 Core terminal and source dependencies — confirmed in dev70; revalidate live.
+PHASE 02 Startup and stable defaults — hook installed in dev70; boot receipt still required. Normal volume differences are informational.
+PHASE 03 Wireless debugging — legacy ADB retained; verify TLS listener, trusted network, actual pairing code, app consent and authenticated connection; no forced pairing.
+PHASE 04 Memory — native ZRAM working; kernel writeback disabled and shell capability zero in dev70. Storage swap HOLD, no allocation. Investigate safe process footprint first.
+PHASE 05 Native AV — preserve factory 4K/120Hz/HDR/Dolby/HDMI. Warm Crystal HD and SDR profile are targets, not applied. Map actual settings before writes.
+PHASE 06 App store and companion — select verified ARM32-compatible APK, test D-pad and background cost. Separate companion package, no system APK replacement. No compiled APK yet.
+PHASE 07 Debloat — ten confirmed disabled; qualify dependencies and reversibility for each additional candidate. Protect UID 1000 (TCL Gallery), voice and accessibility unless specifically qualified.
+PHASE 08 Firmware and recovery — DSU present but locked green AVB, original exact firmware and independent recovery missing. Android 14 candidate not qualified; no flash/unlock.
+PHASE 09 Final acceptance — controlled reboot, default profile comparison, remote/HDMI/eARC, playback/DRM/HDR, memory under same workload and rollback checks.
+Commands: tcl next (focused checks); tcl boot proof; tcl app qualify; tcl av qualify; tcl memory apps; tcl build check; tcl roadmap.
+ROAD
+}
+next_phases(){
+ roadmap
+ step 'Actual startup receipt' boot_proof
+ step 'Wireless qualification' wireless
+ step 'App/store and permission qualification' app_qualify
+ step 'Native AV control inventory' av_qualify
+ step 'Memory process footprint' memory_apps
+ step 'Companion build readiness' build_check
+ step 'Stable profile comparison' ensure_profile
+ echo 'Next phase blockers are explicit; no repeated source downloads, APK reinstall, or full baseline.'
+}
+converge(){
+ local pass id rc
+ project_history
+ echo 'Automation: bounded dependency graph, max 3 passes and 2 attempts per task; retry only if observed state changes. No background loop.'
+ [[ ! -f $STATE ]] || { echo 'Previous automation checkpoint (not trusted as live state):'; cat "$STATE"; }
+ for pass in 1 2 3; do
+   PROGRESS=0; echo "=== AUTOMATION PASS $pass/3 ==="
+   if (( TV )) && [[ $(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || :) != device ]]; then
+     echo "ADB transport changed; re-enter connection qualification."; TV=0; JOB_RC[connect]=10
+   fi
+   job deps deps 'Verify or repair standard Termux dependencies'
+   job register register 'Register persistent controller'
+   job connect connect_tv 'Reconnect and validate local G05 device'
+   job sources ensure_sources 'Reuse or fetch four verified reference sources'
+   job shizuku shizuku 'Resume Shizuku with supported alternatives' connect
+   job app app 'Reuse or install pinned DevSwitch' connect
+   job bootapk boot_apk 'Reuse or install compatible Termux:Boot' connect
+   job bootinit boot_initialize 'Initialize boot add-on' bootapk
+   job hook boot_enable 'Register startup hook after prerequisites' bootinit shizuku register
+   job bootstatus boot_status 'Verify startup configuration' hook
+   job profile ensure_profile 'Compare or capture visible working defaults' connect
+   job wireless ensure_wireless 'Qualify native wireless debugging' connect
+   job memory memory 'Qualify ZRAM and swap access' connect
+   job memplan memory_plan 'Plan storage-backed expansion (4 GiB; no allocation)' connect
+   job bench memory_bench 'Short live memory/CPU benchmark' connect
+   job scan scan 'Compact baseline' connect
+   job optimize optimize 'Read-only dependency screening' connect
+   job upgrade upgrade 'Read-only DSU/recovery gates' connect
+   job bootproof boot_proof 'Actual boot receipt qualification' hook
+   job appqual app_qualify 'App permission and store qualification' connect
+   job avqual av_qualify 'Native AV control inventory' connect
+   job memapps memory_apps 'Bounded process memory footprint' connect
+   job buildqual build_check 'Companion APK build readiness' sources
+   ((PROGRESS>0)) || { echo 'No changed state or eligible work; converged/stopped.'; break; }
+ done
+ echo '=== FINAL AUTOMATION STATE ==='
+ for id in deps register connect sources shizuku app bootapk bootinit hook bootstatus profile wireless memory memplan bench scan optimize upgrade bootproof appqual avqual memapps buildqual; do
+   rc=${JOB_RC[$id]:-10}
+   case $rc in 0) OK=$((OK+1)); echo "$id PASS";; 2) PART=$((PART+1)); echo "$id PARTIAL / qualification or permission blocker";; 10) SKIP=$((SKIP+1)); echo "$id WAIT / prerequisite blocked";; *) FAIL=$((FAIL+1)); echo "$id FAILED ($rc)";; esac
+ done
+ roadmap
+ echo 'Remaining manual/qualification gates: actual boot delivery, Shizuku app consent, TLS pairing, native AV application, APK-store selection, advanced debloat approval/validation, original firmware and independent recovery, storage swap privilege.'
+}
+
+# Historical release ledger measured from original available artifacts, not estimated.
+# Columns: version|filename|bytes|UTF-8 code points|C-locale whitespace words|newline count|SHA256
+release_ledger(){ cat <<'RELEASE_LEDGER'
+0.6.4|setup64.sh|11080|11078|1534|202|d2d8740a7e37b570bbc527766e71f57e4a46c970d2756616e356eb1728c61667
+0.6.5|wifi65.sh|3253|3251|437|39|ab99a2d8f10573887a7792e0dafcf90a425737a542be69517d82161f0e2517e2
+0.6.6|dev66.sh|5693|5693|844|81|2a595bf2dc67ff8ad204c1a09c67000ee98ad08d1ca87230cc05a1a4cfe395b4
+0.6.7|dev67.sh|25080|25076|3401|339|6b5b70fe3a149356b6d09b1ed2f871ad4e6e70a4a2b97a70bac2a8e1c17cc87c
+0.6.8|dev68.sh|30873|30869|4204|446|2217a2bf0acb938747e7bac934fec5982be834cd261d11a510aa167bd7f3f3b6
+0.6.9|dev69.sh|39472|39470|5364|575|c74dfd26e30767c92659c79c8e29375037a1d5620bc3d0106f360348bb0a3631
+0.7.0|dev70.sh|55056|55050|7454|781|2c6963afe7c149c015262a2318cf69fc5a32303053a006d5a7ad8a8dd3228f41
+0.7.1|dev71.sh|66578|66554|9012|913|18ba701b3485e989131275d6d8c1ac81d15585d3f6ebf74a37dfa3f4419c2561
+0.7.2|dev72.sh|72612|72588|9871|1007|0213410772df7b47fdf863eb4b27c09c0d57d7015fa09c106376a7c0fb378729
+0.7.3|dev73.sh|79324|79300|10727|1108|77356d56571d906b1e8ccfe241bff10f31a7560b5db877b48ce5a509c340765e
+0.7.4|dev74.sh|92893|92869|12210|1257|22c550d80e8eeb09de196eb3773c728d6e886116406d037c7e393b4419117680
+0.7.5|dev75.sh|107224|107200|13913|1399|41fb932fd26fd1cf54a2397360a51e2321cd1018b61b9b2a60f8d5baf32d612d
+0.7.6|dev76.sh|120612|120586|15620|1600|a40269e47d0ba5c600efcea8be3dade59cb078a333e8bd8917162e62768ff485
+RELEASE_LEDGER
+}
+file_metrics(){
+ local f=$1 bytes chars words lines digest
+ [[ -f $f && -r $f ]] || return 1
+ bytes=$(LC_ALL=C wc -c < "$f") || return 1
+ # All release scripts are valid UTF-8. Count non-continuation bytes, not display glyphs.
+ chars=$(LC_ALL=C tr -d '\200-\277' < "$f" | wc -c) || return 1
+ words=$(LC_ALL=C wc -w < "$f") || return 1
+ lines=$(LC_ALL=C wc -l < "$f") || return 1
+ digest=$(sha256sum "$f" | awk '{print $1}') || return 1
+ printf '%s|%s|%s|%s|%s\n' "$bytes" "$chars" "$words" "$lines" "$digest"
+}
+release_compare(){
+ local current cb cc cw cl ch v f b c w l h found p
+ current=$(file_metrics "$SELF") || { echo 'Cannot measure running controller'; return 2; }
+ IFS='|' read -r cb cc cw cl ch <<< "$current"
+ echo "RELEASE: v$VERSION | parent v0.7.6 | artifact dev77.sh"
+ echo "Current bytes=$cb characters=$cc words=$cw lines=$cl"
+ echo "Current SHA256=$ch"
+ awk -v n="$cb" 'BEGIN{printf "Current size: %.3f KB | %.3f KiB | %.6f MB | %.6f MiB\n",n/1000,n/1024,n/1000000,n/1048576}'
+ while IFS='|' read -r v f b c w l h; do
+   [[ $v == 0.7.6 || $v == 0.7.5 ]] || continue
+   printf 'Compared with v%s (%s): bytes %+d | characters %+d | words %+d | lines %+d\n' "$v" "$f" "$((cb-b))" "$((cc-c))" "$((cw-w))" "$((cl-l))"
+   awk -v n="$cb" -v b="$b" 'BEGIN{printf "Byte change: %+.2f%%\n",100*(n-b)/b}'
+   # If the previous artifact is still present, compare its actual hash. Embedded baseline is never silently replaced.
+   found=0
+   for p in "$HOME/$f" "$(dirname -- "$SELF")/$f"; do
+     [[ -f $p && -r $p ]] || continue
+     found=1
+     if [[ $(sha256sum "$p" | awk '{print $1}') == "$h" ]]; then echo "Local parent/reference verified: $f"; break; else echo "Local $f differs from recorded release; reference comparison retained."; fi
+   done
+   ((found)) || echo "Reference: embedded measured release manifest (local $f not available)."
+ done < <(release_ledger)
+ echo 'Metrics: UTF-8 code points include whitespace; words = LC_ALL=C wc -w; lines = newline count. File size is not runtime RAM.'
+}
+release_history(){
+ [[ $ACTION != compare ]] || return 0
+ echo 'Historical artifacts (latest retained revision of each, exact measured values):'
+ echo 'version|filename|bytes|characters|words|lines|SHA256'
+ release_ledger
+ printf '%s|dev77.sh|%s\n' "$VERSION" "$(file_metrics "$SELF")"
+ echo 'CHANGELOG v0.7.5: core engineering and workload benchmark modules.
+CHANGELOG v0.7.6: 34-task AI harness, deterministic agents, workflow dependencies, persistent before/after checkpoints, bounded repair retries, read-only diagnosis, identity safety stop, all legacy commands preserved.
+CHANGELOG v0.7.7: Android 14/16 candidate registry and read-only upgrade preflight; all previous tasks preserved; no deployment.'
+}
+
+FAMILY_TV=0
+# Multi-model research module. Classification is evidence, never flash authorization.
+family_catalog(){ cat <<'CATALOG'
+FAMILY RESEARCH | 2026-12-12 | candidates, not a firmware whitelist
+REFERENCE: 75Q750G / G05 / C05 / G05_4K_US / MT5889 / MT9615 / T615T02 / V305 / project 9889 (user menu).
+Q7 NA: 55Q750G, 65Q750G, 75Q750G, 85Q750G; CA variants 65/75Q750GCA require live identity.
+PCB 40-MT15H9-MAC2HG: assembly 30800-000879 (55/65/75 Q750G); 30800-001033 (85 Q750G).
+Alternate Q750G PCB 40-M653G6-MAA2HG / 30800-001017: separate platform candidate; never assume MT9615 from marketing name.
+R646 NA: 55/65/75R646; MT15H6-MAA2HG / 30800-000232; 75R646 MT15H6-MAB2HG / 30800-000398. Historical T615T02 G05_4K_US firmware; V305 reported by owner, not verified package.
+International candidates: 55C728, 55/65C735, C835, 65C935, original C745 and C845 X1; C825 candidate. T615T03 reported for several. T615T01 references conflict; verify actual build and region. C745/C845 X2 T653/Pentonic separate.
+No exact V305 factory recovery image or project whitelist verified. No donor firmware approved. Physical PCB, panel, project ID, factory firmware floor and region must be checked manually.
+Sources (public, not downloaded or executed):
+https://us.tcl.com/blogs/press-releases/tcl-launches-premium-2023-tv-models-that-build-on-its-leadership-in-high-performance-tvs
+https://www.shopjimmy.com/tcl-30800-000879-main-board-55q750g-65q750g/
+https://tvpartstoday.com/products/30800-000879-tcl-main-board-40-mt15h9-mac2hg-11602-500776-65q750g
+https://tvpartstoday.com/products/30800-001017-tcl-main-board-30801-001009-40-m653g6-maa2hg-11602-500867-75q750g-65q750g-55q750g
+https://tvpartstoday.com/products/30800-000232-tcl-main-board-40-mt15h6-maa2hg-mt9615-mt15h6-65r635-55r646-65r646-75r646
+https://forums.whirlpool.net.au/thread/348n1q63?p=36
+https://forums.whirlpool.net.au/archive/9z4y1plm-4
+https://github.com/Gathin23/cleanyourtv/blob/main/examples/tcl-65c735/debloat.txt
+https://github.com/Gathin23/cleanyourtv/blob/main/docs/TROUBLESHOOTING.md
+https://faserf.github.io/TCL-Discussion-Telegram/chipsets/ (community; conflicts with historical model mapping)
+CATALOG
+}
+family_tools(){
+ local x p
+ echo 'Local host tools (presence only; no installation or execution of untrusted binaries):'
+ for x in adb fastboot bash git curl wget jq python java javac gradle aapt2 apksigner unzip zip sha256sum file greadelf readelf openssl lpdump lpunpack simg2img avbtool payload-dumper-go dtc checkvintf unpack_bootimg; do
+   p=$(command -v "$x" 2>/dev/null || :); printf '%-20s %s\n' "$x" "${p:-NOT FOUND}"
+ done
+ cat <<'TOOLS'
+Tool/source registry and boundaries:
+Google Platform Tools (ADB / fastboot; host): https://developer.android.com/tools/releases/platform-tools/
+Termux: https://github.com/termux/termux-app ; Termux:Boot: https://github.com/termux/termux-boot
+Shizuku: https://github.com/RikkaApps/Shizuku ; DevSwitch: https://github.com/retransmit/DevSwitch
+CleanYourTV: https://github.com/Gathin23/cleanyourtv (read per-device notes; never blindly execute debloat lists)
+TCL firmware research: https://github.com/FaserF/TCL-Discussion-Telegram ; https://github.com/mojothemonkey2/TCL_Guide (community only)
+AOSP TvSettings: https://android.googlesource.com/platform/packages/apps/TvSettings/
+AOSP Settings: https://android.googlesource.com/platform/packages/apps/Settings/
+AOSP partition tools: https://android.googlesource.com/platform/system/extras/ (lpdump/lpunpack)
+AOSP AVB: https://android.googlesource.com/platform/external/avb/ (avbtool info_image; not a trust bypass)
+AOSP boot image: https://android.googlesource.com/platform/system/tools/mkbootimg/
+AOSP VINTF: https://android.googlesource.com/platform/system/libvintf/
+AOSP OTA: https://android.googlesource.com/platform/system/update_engine/
+AOSP sparse images: https://android.googlesource.com/platform/system/core/ (libsparse)
+OTA extractor: https://github.com/ssut/payload-dumper-go (offline payload formats only)
+TV container format research: https://github.com/theubusu/unixtract (experimental, format-dependent; do not assume TCL support)
+Android SDK/Gradle: use official host and compatible ABI; 32-bit Android TV host is not automatically supported.
+External computer needed for independent recovery; do not rely on Termux once Android is down.
+No verified public MT9615 service flash utility or matching factory programmer package was established. Generic phone flash tools are not qualified for TV boards.
+TOOLS
+}
+family_recovery(){ cat <<'RECOVERY'
+RECOVERY WORKFLOW (manual decision gates, no flash operations in this controller)
+R0: Capture retail model + rear label, physical assembly/PCB from authorized repair records, panel/project ID and firmware from Product Information. Never change service menu IDs.
+R1: Save current preferences and package states; copy non-sensitive reports to a separate host. Preserve accounts and DRM/calibration; no partition contents, keys or serials collected by this module.
+R2: Confirm authorized external ADB on trusted LAN while TV is healthy. Record recovery accessibility and official model-specific procedure. Local Termux stops when Android stops.
+R3: For normal boot: diagnose app/setting problem, use documented reversible undo, normal Restart; verify remote, input, video, sound, update, network.
+R4: For boot loop: official TCL recovery instructions; try Reboot system now if offered. Factory reset is destructive, last resort with explicit approval and credentials/backups ready.
+R5: Obtain exact model/project/region factory recovery package from TCL Support. Record source, version, hash, package format, signed metadata, rollback floor; require vendor confirmation of exact compatibility. A hash alone is not signature trust.
+R6: Inspect authorized package offline on external host (ZIP listing/metadata, payload/partition maps, AVB/VINTF). No arbitrary donor image, downgrade, modified signature or cross-region flash.
+R7: Manual TCL USB recovery only with vendor-supplied exact package and instructions; it may erase data. Stable power; do not interrupt. If unavailable, authorized repair rather than guessing flash tool.
+R8: After recovery, confirm exact firmware, panel image, remote, tuner, HDMI/CEC/eARC, HDR/Dolby/DRM playback, network, factory settings and memory. Reapply only qualified user-level modules.
+R9: DSU experiment remains HOLD until accepted trusted image, ABI/VINTF/vendor/kernel compatibility and independent recovery proven.
+Official support:
+https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode
+https://support.tcl.com/en_CA/how-to-perform-a-manual-update-on-tcl-google-tvs
+https://support.tcl.com/en_US/us-googletv-troubleshooting/perform-software-update-gtvs
+https://support.tcl.com/self-repair-options
+https://source.android.com/docs/core/ota/dynamic-system-updates
+RECOVERY
+}
+family_connect(){
+ local n brand maker state
+ FAMILY_TV=0
+ command -v adb >/dev/null || { echo 'ADB unavailable; offline reference modules continue.'; return 2; }
+ for n in 1 2 3; do
+  state=$(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null || :)
+  [[ $state != device ]] || break
+  timeout 10 adb connect "$SERIAL" || :; sleep 2
+ done
+ [[ $(timeout 8 adb -s "$SERIAL" get-state 2>/dev/null) == device ]] || return 2
+ brand=$(prop ro.product.brand) || return 2; maker=$(prop ro.product.manufacturer) || return 2
+ if [[ ${brand,,} != tcl && ${maker,,} != tcl ]]; then echo 'Not identified as TCL; no TV probes/export.'; return 2; fi
+ FAMILY_TV=1; return 0
+}
+family_class(){
+ local dev=$1 board=$2 chip=$3 firmware=$4 product=$5 sdk=$6
+ case "$firmware" in
+ *T615T02*) echo 'Firmware family T615T02 (NA candidate); exact model/project approval still required.';;
+ *T615T03*) echo 'Firmware family T615T03 (international/historical candidates); no cross-flash.';;
+ *T615T01*) echo 'Firmware family T615T01; community model associations conflict.';;
+ *T653*|*0012T*) echo 'Pentonic firmware family candidate; separate from MT9615 profile.';;
+ *) echo 'Firmware family unknown; classification HOLD.';;
+ esac
+ if [[ $dev == G05 && $board == C05 && ${chip,,} == mt5889 && $product == G05_4K_US && $sdk == 30 && $firmware == V8-T615T02-LF1V305* ]]; then
+  echo 'REFERENCE SOFTWARE CLASS MATCH (not physical PCB/project-ID match).'
+ elif [[ $dev == G05 && ${chip,,} == mt5889 ]]; then echo 'RELATED G05 / MT5889: discovery only; no model-specific mutations.'
+ else echo 'OTHER / UNKNOWN PLATFORM: discovery only.'; fi
+ echo 'Firmware/recovery deployment HOLD for every classification.'
+}
+family_vendor(){
+ local p
+ echo 'TCL vendor auto-launch research: read-only; no permission changes.'
+ for p in com.termux com.termux.boot com.tcl.guard moe.shizuku.privileged.api app.devswitch; do
+   echo "[$p]"; A shell pm path "$p" || :
+   A shell "cmd appops get $p | grep -iE 'auto.?start|auto.?launch|run_in_background|run_any_in_background' || :" || :
+   A shell "dumpsys package $p | grep -E 'User 0:|RECEIVE_BOOT_COMPLETED' | tail -n 8" || :
+ done
+ A shell 'logcat -d -t 5000 | grep -iE "TclAppBoot|OP_AUTO_START|APP_AUTO_START|AUTO_START" | grep -iE "termux|shizuku|devswitch" | tail -n 50' || :
+ echo 'Community G05 reference: Safety Guard > Permission Shield > Auto Launch Permission. Check actual vendor op and denial before any scoped change. Guard was previously disabled on reference TV; do not blindly enable/disable it or change global policy.'
+ echo 'Missing output is not proof of permission or denial. No fake boot broadcast or auto-start policy modification.'
+}
+family_scan(){
+ local dev board chip fw product sdk partial=0
+ (( FAMILY_TV )) || return 2
+ echo 'Read-only TCL identity; allowlisted properties only (no serial, MAC, account, key or raw partition data).'
+ local k
+ for k in ro.product.manufacturer ro.product.brand ro.product.model ro.product.device ro.product.board ro.product.name ro.board.platform ro.hardware.version_id ro.software.version_id persist.tcl.client_type persist.tv.client_sku ro.build.version.incremental ro.build.version.sdk ro.build.version.release ro.build.version.security_patch ro.product.cpu.abilist ro.zygote ro.vndk.version ro.treble.enabled ro.boot.vbmeta.device_state ro.boot.verifiedbootstate ro.boot.slot_suffix ro.build.ab_update ro.virtual_ab.enabled ro.boot.dynamic_partitions; do
+   printf '%s=%s\n' "$k" "$(prop "$k")"
+ done
+ dev=$(prop ro.product.device); board=$(prop ro.product.board); chip=$(prop ro.board.platform); fw=$(prop ro.software.version_id); product=$(prop ro.product.name); sdk=$(prop ro.build.version.sdk)
+ family_class "$dev" "$board" "$chip" "$fw" "$product" "$sdk"
+ A shell 'uname -m; uname -r; wm size; wm density; df -h /data; grep -E "^(MemTotal|MemAvailable|SwapTotal|SwapFree):" /proc/meminfo' || partial=1
+ A shell 'service check dynamic_system; gsi_tool status; command -v lpdump; command -v bootctl; ls -d /dev/block/by-name /dev/block/bootdevice/by-name 2>/dev/null' || partial=1
+ echo 'Partition names only (no contents):'
+ A shell 'for d in /dev/block/by-name /dev/block/bootdevice/by-name; do if [ -d "$d" ]; then ls "$d"; break; fi; done' || partial=1
+ echo 'Disabled packages, Home, and protected TV services:'
+ A shell 'pm list packages -d --user 0; cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME; service list | grep -iE "TVKit|tcl_tv|audio|hdmi|dynamic_system"' || partial=1
+ echo 'Project ID, panel ID and actual PCB/assembly are manual verification fields; do not infer them from marketing model.'
+ family_vendor
+ echo 'No install, disable, setting write, reboot, flash, root or pairing on this scan.'
+ ((partial==0)) || return 2
+}
+
+# Core engineering: read-only observations unless the explicitly named startup repair is selected.
+# All Android operations use the already-qualified local transport. No stress, sysfs writes or kill.
+core_cpu(){
+ require_tv || return $?
+ local raw states partial=0
+ section 'CPU identity and policy (stock limits, not proposed overclock)'
+ A shell 'grep -E "^(processor|CPU implementer|CPU architecture|CPU variant|CPU part|CPU revision|Hardware)[[:space:]]*:" /proc/cpuinfo; for d in /sys/devices/system/cpu/cpu[0-9]*; do [ -d "$d/cpufreq" ] || continue; echo "[$d]"; for f in scaling_cur_freq cpuinfo_cur_freq scaling_min_freq scaling_max_freq cpuinfo_max_freq scaling_governor scaling_available_governors scaling_available_frequencies affected_cpus; do printf "%s=" "$f"; cat "$d/cpufreq/$f" 2>/dev/null || echo unavailable; done; done' || partial=1
+ section 'Three-second per-core utilization (idle and iowait excluded from busy)'
+ raw=$(A shell 'cat /proc/stat; echo SAMPLE_BOUNDARY; sleep 3; cat /proc/stat' | tr -d '\r') || return 2
+ printf '%s\n' "$raw" | core_cpu_delta || partial=1
+ A shell 'cat /proc/loadavg; grep -E "^(procs_running|procs_blocked) " /proc/stat' || partial=1
+ section 'Thread state counts and most common visible D-state thread names'
+ states=$(A shell 'ps -A -T -o STAT,NAME' | tr -d '\r') || states=''
+ if [[ -n $states ]]; then
+   printf '%s\n' "$states" | awk 'NR>1 && $1~/^[RSDTtZXIW]/ {n[substr($1,1,1)]++; if($1~/^D/){$1="";sub(/^ +/,"");d[$0]++}} END{for(k in n)printf "STATE %d %s\n",n[k],k; for(k in d)printf "D_THREAD %d %s\n",d[k],k; if(!length(n))exit 2}' | sort -k1,1r -k2,2nr | sed -n '1,35p' || partial=1
+ else echo 'Thread-state visibility unavailable'; partial=1; fi
+ section 'Thermal snapshot (vendor labels are not necessarily independent sensors)'
+ A shell 'dumpsys thermalservice | grep -E "Thermal Status|ThermalHAL|mName=(cpu|gpu|skin|power_amplifier|npu)" | tail -n 35' || partial=1
+ echo 'Load average includes uninterruptible tasks; D-state may reflect normal vendor hardware waits. Do not kill hardware threads or change governors.'
+ ((partial==0)) || return 2
+}
+core_cpu_delta(){
+ awk '
+ /^SAMPLE_BOUNDARY$/{phase=1;next}
+ $1~/^cpu([0-9]+)?$/ && NF>=9 {t=0;for(i=2;i<=9;i++)t+=$i; idle=$5;wait=$6;irq=$7+$8;k=$1;
+ if(!phase){tot[k]=t;id[k]=idle;w[k]=wait;ir[k]=irq;next}
+ if(!(k in tot)||t<=tot[k]||idle<id[k]||wait<w[k]||irq<ir[k]){bad=1;next}
+ dt=t-tot[k];di=idle-id[k];dw=wait-w[k];dr=irq-ir[k];if(di+dw>dt||dr>dt){bad=1;next}
+ printf "%s busy=%.2f%% idle=%.2f%% iowait=%.2f%% irq+softirq=%.2f%% ticks=%d\n",k,100*(dt-di-dw)/dt,100*di/dt,100*dw/dt,100*dr/dt,dt;seen++;if(k=="cpu")aggregate=1}
+ END{if(bad||!aggregate||seen!=5)exit 2}'
+}
+core_kernel(){
+ require_tv || return $?
+ local partial=0
+ A shell 'uname -a; for k in ro.product.cpu.abilist ro.product.cpu.abilist32 ro.product.cpu.abilist64 ro.zygote ro.vndk.version ro.build.version.release ro.build.version.security_patch ro.boot.vbmeta.device_state ro.boot.verifiedbootstate ro.boot.slot_suffix; do echo "$k=$(getprop "$k")"; done; getenforce; grep -E "^(CapEff|CapPrm):" /proc/self/status' || partial=1
+ A shell 'if [ -r /proc/config.gz ]; then zcat /proc/config.gz | grep -E "^(CONFIG_(ARM64|64BIT|COMPAT|SMP|PREEMPT[^ =]*|CPU_FREQ[^ =]*|CPU_IDLE[^ =]*|HZ[^ =]*|SCHED[^ =]*|PSI|SWAP|ZRAM[^ =]*|ZSMALLOC|ANDROID_BINDER[^ =]*|IKCONFIG[^ =]*|MODULES|MODVERSIONS|THERMAL[^ =]*|DEVFREQ[^ =]*)=|# CONFIG_(ZRAM_WRITEBACK|ANDROID_BINDER_IPC_32BIT|MODVERSIONS) is not set)"; else echo "Kernel configuration restricted"; exit 2; fi' || partial=1
+ A shell 'echo "[Loaded module names, bounded]"; if [ -r /proc/modules ]; then cut -d " " -f 1 /proc/modules | sed -n "1,80p"; else echo restricted; fi; for d in /vendor/lib/modules /odm/lib/modules /system/lib/modules; do [ ! -d "$d" ] || { echo "$d"; ls "$d" | sed -n "1,50p"; }; done' || partial=1
+ echo 'Same kernel number is not KMI compatibility. Exact G05 corresponding kernel source remains unverified.'
+ ((partial==0)) || return 2
+}
+core_gpu(){
+ require_tv || return $?
+ local out partial=0
+ out=$(A shell 'dumpsys SurfaceFlinger | grep -iE "GLES:|EGL implementation|refresh-rate|RenderEngine supports protected context" | sed -n "1,20p"' | tr -d '\r') || out=''
+ printf '%s\n' "$out"; [[ $out == *GLES:* ]] || partial=1
+ A shell 'wm size; wm density; for d in /sys/class/devfreq/*; do [ -d "$d" ] || continue; echo "[devfreq $d]"; for f in name governor cur_freq min_freq max_freq available_frequencies; do printf "%s=" "$f"; cat "$d/$f" 2>/dev/null || echo unavailable; done; done; for d in /vendor/lib/egl /vendor/lib64/egl /vendor/lib/hw /vendor/lib64/hw; do [ ! -d "$d" ] || { echo "$d"; ls "$d" | grep -iE "egl|gles|mali|gralloc|composer|vulkan|memtrack" || :; }; done' || partial=1
+ A shell 'dumpsys gfxinfo dev.koolest | grep -E "Total frames rendered|Janky frames|50th percentile|90th percentile|95th percentile|99th percentile|Missed Vsync|Slow UI thread" | sed -n "1,18p"' || partial=1
+ echo 'UI framebuffer/refresh and cumulative launcher frames do not prove physical panel/HDMI mode or GPU utilization. No forced resolution, GPU clock or rendering property changes.'
+ ((partial==0)) || return 2
+}
+core_drivers(){
+ require_tv || return $?
+ local partial=0
+ A shell 'service list | grep -iE "TVKit|tcl_tv|audio|hdmi|display|media.codec|dynamic_system|tcl_mode|thermal" | sed -n "1,45p"' || partial=1
+ A shell 'for d in /vendor/bin/hw /odm/bin/hw /vendor/lib/hw /odm/lib/hw /vendor/lib64/hw; do [ ! -d "$d" ] || { echo "[$d]"; ls "$d" | grep -iE "audio|neural|codec|omx|composer|gralloc|hdmi|input|wifi|bluetooth|thermal|power|drm|memtrack|tv|mstar|mtk" | sed -n "1,60p"; }; done' || partial=1
+ A shell 'for f in /vendor/etc/vintf/manifest.xml /odm/etc/vintf/manifest.xml; do [ ! -r "$f" ] || { echo "[$f]"; grep -E "<name>|<version>|<transport>" "$f" | sed -n "1,100p"; }; done' || partial=1
+ A shell 'for f in /vendor/etc/media_codecs*.xml /odm/etc/media_codecs*.xml; do [ -r "$f" ] || continue; echo "[$f]"; grep -iE "<MediaCodec.*name=|<Include.*href=" "$f" | sed -n "1,30p"; done' || partial=1
+ A shell 'ps -A -o NAME | grep -iE "neuralnetworks|mtk-neuron|AIPQ|sitatv|audio|codec|widevine|hdcp|hdmi" | sed -n "1,55p"' || partial=1
+ echo 'Native names and codec declarations are evidence of presence, not successful acceleration, DRM playback, or compatibility with replacement drivers. No raw partition or key reads.'
+ ((partial==0)) || return 2
+}
+core_software(){
+ require_tv || return $?
+ local partial=0 out
+ memory_apps || partial=1
+ section 'Candidate package dependencies (screen only)'
+ A shell 'for p in com.tcl.guard com.google.android.katniss com.google.android.tts com.tcl.usercenter com.tcl.dashboard com.tcl.ocean.instructions com.tcl.gallery com.google.android.syncadapters.calendar com.android.printspooler; do echo "[$p]"; pm list packages -U --user 0 "$p"; dumpsys package "$p" | grep -E "userId=|sharedUser=|User 0:|usesLibraries|usesOptionalLibraries" | sed -n "1,12p"; done; echo "[Accessibility]"; settings --user 0 get secure enabled_accessibility_services; echo "[TTS]"; settings --user 0 get secure tts_default_synth; echo "[Home]"; cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME' || partial=1
+ echo 'Priority: distinguish active/cached apps and protect system UID 1000, voice, accessibility, remote, TVKit, DRM and proprietary services. No package disabled or force-stopped.'
+ ((partial==0)) || return 2
+}
+# Compact repeatable benchmark; label is declared by the operator, not inferred from activity.
+# Keep previous/current data in a single atomically replaced history file, no shell sourcing.
+core_bench(){
+ require_tv || return $?
+ local label=$GROUP raw cpu mem vm id temp hist row
+ [[ $label == idle || $label == home || $label == playback || $label == observed ]] || return 2
+ id=$(boot_id) || id=unknown
+ raw=$(A shell 'echo FIRST; grep -E "^cpu([0-9]+)? " /proc/stat; grep -E "^(pswpin|pswpout|pgmajfault|oom_kill) " /proc/vmstat; sleep 5; echo SAMPLE_BOUNDARY; grep -E "^cpu([0-9]+)? " /proc/stat; grep -E "^(pswpin|pswpout|pgmajfault|oom_kill) " /proc/vmstat; grep -E "^(MemAvailable|MemTotal|SwapTotal|SwapFree):" /proc/meminfo' | tr -d '\r') || return 2
+ cpu=$(printf '%s\n' "$raw" | core_cpu_delta) || { echo 'Invalid/missing CPU samples'; return 2; }; printf '%s\n' "$cpu"
+ mem=$(awk '/^MemTotal:/{t=$2}/^MemAvailable:/{a=$2}/^SwapTotal:/{s=$2}/^SwapFree:/{f=$2} END{if(t>0&&a>0&&s>=f&&f>=0)printf "%d %d %d",t,a,s-f;else exit 2}' <<< "$raw") || return 2
+ vm=$(awk '/^SAMPLE_BOUNDARY$/{p=1;next} /^(pswpin|pswpout|pgmajfault|oom_kill) /{if(!p)b[$1]=$2;else if($1 in b&&$2>=b[$1])d[$1]=$2-b[$1]} END{for(i=1;i<=4;i++){split("pswpin pswpout pgmajfault oom_kill",k," ");printf "%s%s",(i==1?"":" "),(k[i] in d?d[k[i]]:"NA")}}' <<< "$raw") || return 2
+ local total avail swap busy pin pout major oom
+ read -r total avail swap <<< "$mem"; read -r pin pout major oom <<< "$vm"
+ busy=$(awk '$1=="cpu"{sub(/^busy=/,"",$2);sub(/%$/,"",$2);print $2}' <<< "$cpu")
+ [[ $busy =~ ^[0-9]+\.[0-9]+$ ]] || return 2
+ echo "Workload label=$label (observed=unclassified, otherwise operator-declared); 5s interval; available_KiB=$avail swap_used_KiB=$swap; delta pswpin=$pin pswpout=$pout major_fault=$major oom_kill=$oom"
+ hist="$ROOT/core75-bench-$label.tsv"
+ [[ ! -L $hist && ( ! -e $hist || -f $hist ) ]] || return 1
+ row=$(printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s' "$RUN_ID" "$id" "$label" "$total" "$avail" "$swap" "$busy" "$pin" "$pout" "$major" "$oom")
+ temp=$(mktemp "$ROOT/.core75-bench.XXXXXX") || return 1
+ if { if [[ -f $hist ]]; then tail -n 19 "$hist" || exit 1; fi; printf '%s\n' "$row"; } > "$temp" && mv -f "$temp" "$hist"; then :; else rm -f "$temp"; return 1; fi
+ local rc=0
+ if [[ $label == observed ]]; then echo "Unclassified workload: no like-for-like comparison asserted."; else core_compare; rc=$?; fi
+  [[ $rc == 2 ]] && rc=0; [[ $pin != NA && $pout != NA && $major != NA && $oom != NA ]] || rc=2; return "$rc"
+}
+core_compare(){
+ local label=$GROUP hist
+ [[ $label == idle || $label == home || $label == playback || $label == observed ]] || return 2
+ hist="$ROOT/core75-bench-$label.tsv"
+ [[ -f $hist && ! -L $hist ]] || { echo 'No benchmark yet for this workload label.'; return 2; }
+ awk -F '\t' -v label="$label" '
+ NF==11&&$3==label&&$4~/^[0-9]+$/&&$5~/^[0-9]+$/&&$6~/^[0-9]+$/&&$7~/^[0-9]+\.[0-9]+$/ {n++;for(i=1;i<=11;i++){old[i]=last[i];last[i]=$i}}
+ END{if(!n){print "No valid benchmark records";exit 2} printf "Latest %s: available %.2f MiB, swap used %.2f MiB, CPU %.2f%%\n",last[1],last[5]/1024,last[6]/1024,last[7];if(n<2){print "First baseline; run again under the same workload for comparison.";exit 2} printf "Previous %s: available %.2f MiB, swap used %.2f MiB, CPU %.2f%%\n",old[1],old[5]/1024,old[6]/1024,old[7]; printf "Latest minus previous: available %+.2f MiB, swap used %+.2f MiB, CPU %+.2f percentage points\n",(last[5]-old[5])/1024,(last[6]-old[6])/1024,last[7]-old[7];if(last[2]!=old[2]||last[2]=="unknown")print "Boot changed or unknown; compare cautiously."; if(last[4]!=old[4])print "Physical memory total changed; comparison is not like-for-like.";print "Operator labels do not guarantee equivalent activity or temperature; no causal performance claim."}' "$hist"
+}
+core_startup(){
+ # Dynamic local scope permits the existing repair-specific fallback. No boot event is synthesized.
+ local MODE=boot ACTION=repair
+ boot_repair
+}
+core_run(){
+ local action=$ACTION
+ step 'CORE-001 CPU cores, IRQ and wait states' core_cpu
+ step 'CORE-002 Kernel and ABI' core_kernel
+ step 'CORE-003 GPU and UI' core_gpu
+ step 'CORE-004 Memory and swap qualification' memory
+ step 'CORE-005 Native hardware driver and codec inventory' core_drivers
+ step 'CORE-006 Software footprint and dependency screening' core_software
+ if [[ $action == run ]]; then
+   if boot_proof >/dev/null 2>&1; then echo 'Automatic boot already verified; preserve working hook.'; step 'Register controller revision' register
+   else step 'CORE-009 Targeted startup recovery (no reboot)' core_startup; fi
+ else step 'CORE-009 Vendor startup permissions (read-only)' family_vendor; fi
+ echo 'Next: benchmark a declared idle/home/playback workload, compare identical workloads, then qualify one reversible change at a time. No kernel/GPU tuning or debloat applied.'
+}
+
+# Local AI harness: deterministic agent roles, not a language model or remote service.
+# All executable task names are static, never read from checkpoints or external data.
+AI_STATE="$ROOT/ai77.state"
+AI_DIAG_STATE="$ROOT/ai77-diagnose.state"
+AI_IDS=(); declare -A AI_AGENT=() AI_FN=() AI_KIND=() AI_DEP=() AI_LABEL=() AI_RC=() AI_TRY=() AI_SIG=() AI_NOTE=()
+AI_PROGRESS=0; AI_BOOT=''; AI_ABORT=0
+ai_add(){ local id=$1; AI_IDS+=("$id"); AI_AGENT[$id]=$2; AI_KIND[$id]=$3; AI_FN[$id]=$4; AI_DEP[$id]=$5; AI_LABEL[$id]=$6; }
+ai_graph(){
+ AI_IDS=()
+ ai_add identify Architect read ai_identify '' 'Local authorized ADB, exact reference identity and boot baseline'
+ ai_add depscheck Dependencies read ai_check '' 'Read-only host tool availability'
+ ai_add deps Dependencies repair ai_deps 'identify' 'Verify or repair necessary Termux dependencies'
+ ai_add register CLI repair register 'identify deps' 'Register current controller with verified backup'
+ ai_add sources Dependencies repair ensure_sources 'identify deps' 'Reuse or fetch four verified-source references'
+ ai_add cpu Hardware read core_cpu 'identify' 'CPU cores, frequency, IRQ, blocked threads and thermal'
+ ai_add kernel Hardware read core_kernel 'identify' 'Kernel, ABI, security and configuration'
+ ai_add gpu Hardware read core_gpu 'identify' 'GPU driver, graphics and devfreq'
+ ai_add drivers Hardware read core_drivers 'identify' 'Native HAL, codecs, DSP and hardware acceleration inventory'
+ ai_add memory Performance read memory 'identify' 'RAM, ZRAM, swap and kernel permission gates'
+ ai_add memplan Performance read memory_plan 'identify' '4 GiB capacity calculation, not activation'
+ ai_add software Software read core_software 'identify' 'PSS and application dependencies; debloat screening'
+ ai_add baseline Performance read ai_bench 'identify' 'Five-second CPU and memory baseline'
+ ai_add bootdiag Recovery read boot_diagnose 'identify' 'Capture startup delivery evidence before repair'
+ ai_add shizuku Recovery repair shizuku 'identify deps' 'Recover existing Shizuku through supported starters'
+ ai_add app Software repair app 'identify deps' 'Reuse or install pinned DevSwitch'
+ ai_add bootapk Recovery repair boot_apk 'identify deps' 'Reuse or install compatible Termux:Boot'
+ ai_add bootinit Recovery repair boot_initialize 'identify bootapk' 'Verify initialization of boot add-on'
+ ai_add hook Recovery repair ai_hook 'identify register bootinit' 'Instrumented startup hook, preserve backups'
+ ai_add bootstatus Recovery final boot_status 'identify' 'Verify startup configuration and live process'
+ ai_add bootproof Recovery final boot_proof 'identify' 'Require real current-boot receipt, never fake success'
+ ai_add profile QA repair ensure_profile 'identify' 'Compare existing defaults or capture qualified baseline'
+ ai_add wireless Connectivity read ensure_wireless 'identify' 'TLS, pairing and authorized ADB qualification'
+ ai_add appqual Software read app_qualify 'identify' 'Store and permission qualification'
+ ai_add avqual Media read av_qualify 'identify' 'Native audio and display control qualification'
+ ai_add sound Media read ai_sound '' 'Warm Crystal HD manual target, not automatic tuning'
+ ai_add display Media read display '' 'SDR native picture guide, not automatic tuning'
+ ai_add upgrade Firmware read upgrade 'identify' 'Bootloader, dynamic partitions and DSU readiness'
+ ai_add upgradequal Firmware read upgrade_qualify 'identify' 'Android 14/16 preflight and candidate compatibility gates'
+ ai_add family Firmware read family_catalog '' 'Reference device and board family database'
+ ai_add tools Dependencies read family_tools '' 'Engineering tool registry and local inventory'
+ ai_add recovery Firmware read family_recovery '' 'Independent recovery qualification workflow'
+ ai_add buildqual Software read build_check '' 'Companion APK build readiness'
+ ai_add acceptance QA final ai_accept 'identify' 'Final live identity, startup and stable configuration checks'
+ ai_add gates Supervisor final ai_gates '' 'Explicit deployment and human-authorization blockers'
+}
+ai_identify(){
+ if ! command -v adb >/dev/null; then echo 'ADB absent: cannot identify device safely. Use tcl deps install, then tcl ai recover.'; return 2; fi
+ connect_tv || { echo 'Identity unavailable or mismatched; no reference-specific changes. Use family scan for other TCL TVs.'; return 2; }
+ AI_BOOT=$(boot_id) || AI_BOOT=unknown
+ echo "Workflow boot baseline=$AI_BOOT"
+}
+ai_check(){ check_deps; ((${#MISSING[@]}==0)) || return 2; }
+ai_deps(){ local MODE=deps ACTION=install; deps; }
+ai_hook(){ local MODE=boot ACTION=repair; boot_enable; }
+ai_sound(){ local ACTION=warm; sound; }
+ai_bench(){
+ local GROUP=observed
+ case "$ACTION" in idle|home|playback) GROUP=$ACTION;; esac
+ core_bench
+}
+ai_accept(){
+ local rc=0
+ ai_guard || return 2
+ echo 'Reference software identity still matches.'
+ boot_status || rc=2
+ if [[ -f $PROFILE ]]; then profile_check || rc=2; else echo 'No qualified stable profile'; rc=2; fi
+ boot_proof || rc=2
+ echo 'Functional playback, HDR, HDMI, remote, and native control acceptance require physical tests.'
+ return "$rc"
+}
+ai_gates(){
+ roadmap
+ echo 'HOLD: storage swap, CPU/GPU clock writes, additional debloat, vendor appops grants, Doze changes, TLS pairing, system APK replacement, bootloader unlock, firmware flashing, Android deployment and automatic reboot are not authorized by this master workflow.'
+ echo 'A missing compatible tool, signed image, exact model/revision, required privilege, or independent recovery cannot be solved by blind retries.'
+ return 2
+}
+ai_guard(){
+ local id
+ (( ! AI_ABORT )) || return 2
+ if ! connect_tv; then echo 'Safety stop: reference identity lost; remaining device work blocked.'; AI_ABORT=1; return 2; fi
+ id=$(boot_id) || id=unknown
+ if [[ $AI_BOOT != unknown && $id != "$AI_BOOT" ]]; then echo 'Safety stop: boot identity changed or became unreadable; rerun after checking the TV.'; AI_ABORT=1; return 2; fi
+}
+ai_plan(){
+ ai_graph
+ printf 'UAS AI HARNESS v%s — local deterministic orchestration; sequential resource-aware roles. No LLM, cloud credentials or autonomous remote agent.\n' "$VERSION"
+ printf 'Task count: %s | maximum 3 passes | maximum 2 attempts for repair tasks only\n' "${#AI_IDS[@]}"
+ local id
+ for id in "${AI_IDS[@]}"; do printf '%-13s %-13s %-7s %s | dependencies=%s\n' "$id" "${AI_AGENT[$id]}" "${AI_KIND[$id]}" "${AI_LABEL[$id]}" "${AI_DEP[$id]:-none}"; done
+ echo 'Read-only probes run once per invocation; failed repair retries require relevant observed state change. Final live checks run after repair convergence. No parallel ADB/package mutations.'
+}
+ai_checkpoint(){
+ local phase=$1 tmp id
+ [[ ! -L $AI_STATE && ( ! -e $AI_STATE || -f $AI_STATE ) ]] || return 1
+ tmp=$(mktemp "$ROOT/.ai77-state.XXXXXX") || return 1
+ { printf 'version\t%s\nrun\t%s\nphase\t%s\nmode\t%s\nboot\t%s\n' "$VERSION" "$RUN_ID" "$phase" "${ACTION:-full}" "${AI_BOOT:-unknown}"
+   printf 'task\tagent\tstatus\tattempts\tfingerprint\tnote\n'
+   for id in "${AI_IDS[@]}"; do printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$id" "${AI_AGENT[$id]}" "${AI_RC[$id]:-PENDING}" "${AI_TRY[$id]:-0}" "${AI_SIG[$id]:--}" "${AI_NOTE[$id]:--}"; done
+ } > "$tmp" && mv -f "$tmp" "$AI_STATE" || { rm -f "$tmp"; return 1; }
+}
+ai_status(){
+ local f
+ for f in "$AI_STATE" "$AI_DIAG_STATE"; do
+   if [[ -f $f && ! -L $f ]]; then echo "[${f##*/}]"; cat "$f"; else echo "No checkpoint: ${f##*/}"; fi
+ done
+ echo 'Saved state is historical evidence, not a live device check. RUNNING in an old checkpoint means outcome unknown; recover revalidates from scratch.'
+}
+ai_signature(){
+ local id=$1
+ case "$id" in
+ deps|register|sources|shizuku|app|bootapk|bootinit|hook|profile) job_signature "$id";;
+ *) printf '%s\n' fixed;;
+ esac
+}
+ai_troubleshoot(){
+ case "$1" in
+ identify) echo 'NEXT: verify local ADB authorization and actual board/firmware; use family scan on a different model.';;
+ deps) echo 'NEXT: inspect signed repository/network and package state; no forced package removal.';;
+ sources) echo 'NEXT: check source origin and storage; do not execute downloaded code.';;
+ shizuku|bootapk|bootinit|hook|bootstatus|bootproof|bootdiag) echo 'NEXT: inspect boot diagnostics, actual native auto-launch permission and real receipt; no fake broadcast or automatic reboot.';;
+ wireless) echo 'NEXT: native TLS listener and user-approved pairing required; keep port 5555 authorized.';;
+ memory|memplan) echo 'NEXT: memory pressure benchmark; storage swap needs kernel capability and filesystem qualification.';;
+ app|appqual) echo 'NEXT: signed APK provenance, remote navigation and permissions; no forced grant.';;
+ avqual) echo 'NEXT: compare a single manual native setting using tcl av before/after.';;
+ buildqual) echo 'NEXT: qualify SDK/JDK/host tools on appropriate architecture; no blind wrapper execution.';;
+ upgrade|upgradequal|gates|recovery) echo 'NEXT: exact trusted recovery image and independent recovery host before any deployment.';;
+ *) echo 'NEXT: inspect the task evidence and rerun only after conditions change.';;
+ esac
+}
+ai_task(){
+ local id=$1 d old sig rc=0 fn=${AI_FN[$1]} kind=${AI_KIND[$1]}
+ old=${AI_RC[$id]:-PENDING}
+ [[ $old != PASS ]] || return 0
+ if [[ $ACTION == diagnose && $kind == repair ]]; then AI_RC[$id]=HOLD; AI_NOTE[$id]='read-only diagnostic mode'; return 0; fi
+ for d in ${AI_DEP[$id]}; do
+   if [[ ${AI_RC[$d]:-PENDING} != PASS ]]; then AI_RC[$id]=WAIT; AI_NOTE[$id]="requires $d"; return 0; fi
+ done
+ if (( AI_ABORT )) && [[ " ${AI_DEP[$id]} " == *' identify '* ]]; then AI_RC[$id]=WAIT; AI_NOTE[$id]='device safety stop'; return 0; fi
+ if (( ${AI_TRY[$id]:-0} > 0 )); then
+   [[ $kind == repair && ${AI_TRY[$id]} -lt 2 ]] || return 0
+   sig=$(ai_signature "$id") || return 0
+   [[ -n $sig && $sig != "${AI_SIG[$id]:-}" ]] || return 0
+ else sig=$(ai_signature "$id") || sig=unavailable; fi
+ if [[ $kind == repair ]]; then
+   if ! ai_guard; then AI_RC[$id]=WAIT; AI_NOTE[$id]='identity or boot safety stop'; return 0; fi
+ fi
+ AI_TRY[$id]=$(( ${AI_TRY[$id]:-0}+1 )); AI_SIG[$id]=$sig; AI_RC[$id]=RUNNING; AI_NOTE[$id]='outcome not yet recorded'
+ ai_checkpoint active || { echo 'STOP: cannot persist pre-task checkpoint'; return 1; }
+ AI_PROGRESS=$((AI_PROGRESS+1))
+ section "AI TASK $id | agent=${AI_AGENT[$id]} | ${AI_LABEL[$id]} | attempt=${AI_TRY[$id]}"
+ "$fn" || rc=$?
+ case $rc in 0) AI_RC[$id]=PASS;; 2) AI_RC[$id]=PARTIAL;; 10) AI_RC[$id]=WAIT;; *) AI_RC[$id]=FAIL;; esac
+ [[ $id != gates ]] || AI_RC[$id]=HOLD
+ AI_NOTE[$id]="exit=$rc"
+ printf 'AI RESULT %s %s (%s)\n' "$id" "${AI_RC[$id]}" "$rc"
+ if [[ ${AI_RC[$id]} != PASS ]]; then ai_troubleshoot "$id"; fi
+ ai_checkpoint active || { echo 'STOP: cannot persist post-task checkpoint'; return 1; }
+}
+ai_run(){
+ local pass id stop=0
+ [[ $ACTION != diagnose ]] || AI_STATE=$AI_DIAG_STATE
+ ai_plan
+ if [[ -f $AI_STATE && ! -L $AI_STATE ]]; then
+   echo 'Previous checkpoint (not executed or trusted as live state):'; cat "$AI_STATE"
+   if grep -q $'^phase\tactive$' "$AI_STATE"; then echo 'Interrupted workflow detected. Revalidating all applicable tasks; no blind continuation.'; fi
+ fi
+ ai_checkpoint active || { echo 'Cannot initialize workflow checkpoint; no tasks started.'; FAIL=$((FAIL+1)); return 1; }
+ for pass in 1 2 3; do
+   AI_PROGRESS=0; echo "=== AI ORCHESTRATION PASS $pass/3 ==="
+   for id in "${AI_IDS[@]}"; do
+     [[ ${AI_KIND[$id]} != final ]] || continue
+     ai_task "$id" || { stop=1; break; }
+   done
+   (( ! stop )) || break
+   (( AI_PROGRESS )) || { echo 'Converged: no changed eligible repair state.'; break; }
+ done
+ if (( ! stop )); then
+   echo '=== FINAL LIVE VERIFICATION (after all eligible repairs) ==='
+   for id in "${AI_IDS[@]}"; do
+     [[ ${AI_KIND[$id]} == final ]] || continue
+     ai_task "$id" || { stop=1; break; }
+   done
+ fi
+ echo '=== AI WORKFLOW DISTRIBUTION / FINAL STATUS ===' 
+ for id in "${AI_IDS[@]}"; do
+   printf '%-13s %-13s %-8s attempts=%s | %s\n' "$id" "${AI_AGENT[$id]}" "${AI_RC[$id]:-WAIT}" "${AI_TRY[$id]:-0}" "${AI_NOTE[$id]:--}"
+   case ${AI_RC[$id]:-WAIT} in PASS) OK=$((OK+1));; PARTIAL|HOLD) PART=$((PART+1));; FAIL|RUNNING) FAIL=$((FAIL+1));; *) SKIP=$((SKIP+1));; esac
+ done
+ if (( stop )); then FAIL=$((FAIL+1)); ai_checkpoint interrupted || :; else ai_checkpoint complete || FAIL=$((FAIL+1)); fi
+ echo 'Completion means workflow processed, not that every hardware function is implemented or qualified.'
+ echo 'Use tcl ai status for state; tcl ai recover after addressing a blocker. Full report includes all task evidence.'
+}
+
+# Upgrade research: read-only evidence, not authorization to boot any candidate.
+upgrade_candidates(){ cat <<'UPGRADE_CATALOG'
+ANDROID UPGRADE CANDIDATES | research date 2026-12-13
+Reference: TCL 75Q750G G05/C05 MT5889 T615T02 V305 project 9889; stock Android 11 API30.
+Preferred: exact OEM-signed Android TV/Google TV upgrade for this board and project. None verified.
+Android 14/API34: Andy Yan LineageOS 21 TrebleDroid a64_bvN build dated 2025-06-21, newer pre-QPR2 a64 builds also published; select only after compatibility and provenance review.
+https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/
+https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-pre-qpr2-td/
+Android 16/API36: Lost-Entrepreneur439 unofficial LineageOS 23.2 QPR2 2026-06-20, advertised A64 A/B ARM32/Binder64, no bundled root.
+https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases
+These are generic mobile-system candidates, not certified TV builds. File bytes, publisher hash/signature, VINTF, AVB acceptance and native TV functionality remain unverified.
+Official Google Android 16 GSI ARM64 is not a direct ABI match for present ARM32 userspace; 64-bit kernel alone is not sufficient.
+https://developer.android.com/about/versions/16/gsi-release-notes
+https://source.android.com/docs/core/ota/dynamic-system-updates
+https://source.android.com/docs/core/architecture/vintf/match-rules
+https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode
+No image downloaded, installed, or activated. Do not use firmware for another board, region or project.
+UPGRADE_CATALOG
+}
+upgrade_qualify(){
+ require_tv || return $?
+ local free config
+ section 'UPG-001: device, ABI, launch version, Treble and verified boot'
+ A shell 'for k in ro.product.device ro.product.board ro.product.name ro.board.platform ro.software.version_id ro.build.version.release ro.build.version.sdk ro.product.first_api_level ro.board.first_api_level ro.vendor.build.version.sdk ro.vendor.build.security_patch ro.build.version.security_patch ro.product.cpu.abilist ro.product.cpu.abilist64 ro.zygote ro.treble.enabled ro.vndk.version ro.vendor.vndk.version ro.boot.slot_suffix ro.build.ab_update ro.virtual_ab.enabled ro.boot.dynamic_partitions ro.boot.vbmeta.device_state ro.boot.verifiedbootstate ro.boot.avb_version ro.boot.flash.locked ro.oem_unlock_supported; do echo "$k=$(getprop "$k")"; done; uname -m; uname -r; getenforce' || echo 'Identity detail probe incomplete.'
+ section 'UPG-002: Binder and kernel evidence'
+ config=$(A shell 'if [ -r /proc/config.gz ]; then zcat /proc/config.gz | grep -E "^(CONFIG_(ARM64|64BIT|COMPAT|ANDROID_BINDER[^= ]*|MODULES|MODVERSIONS|DM_VERITY|DM_SNAPSHOT|EROFS_FS|EXT4_FS|F2FS_FS)=|# CONFIG_ANDROID_BINDER_IPC_32BIT is not set)"; else echo "Kernel configuration not exposed"; fi' | tr -d '\r') || config='Kernel configuration probe unavailable'
+ printf '%s\n' "$config"
+ A shell 'ls -l /dev/binder /dev/hwbinder /dev/vndbinder /dev/binderfs 2>/dev/null; for f in /system/bin/linker /system/bin/linker64 /system/bin/app_process32 /system/bin/app_process64; do if [ -e "$f" ]; then echo "PRESENT $f"; else echo "ABSENT $f"; fi; done' || :
+ echo 'Binder64 requires confirmation of the kernel interface (e.g. BINDER_VERSION ioctl via a qualified native helper); configuration and device nodes alone are not final proof.'
+ section 'UPG-003: VINTF, SELinux and vendor dependencies'
+ A shell 'for d in /vendor/etc/vintf /odm/etc/vintf /system/etc/vintf /system_ext/etc/vintf /product/etc/vintf; do if [ -d "$d" ]; then echo "$d"; ls "$d"; fi; done; for f in /vendor/etc/vintf/manifest.xml /odm/etc/vintf/manifest.xml; do if [ -r "$f" ]; then echo "$f"; grep -E "<manifest|<kernel|<sepolicy|<version>|<name>" "$f" | head -n 100; fi; done; command -v checkvintf || :; for f in /vendor/etc/selinux/plat_sepolicy_vers.txt /vendor/etc/selinux/plat_sepolicy_version.txt; do if [ -r "$f" ]; then echo "$f"; cat "$f"; fi; done' || echo 'Vendor interface inventory partial.'
+ echo 'An offline cross-image checkvintf and required native TV HAL/framework compatibility test remain mandatory; a stock manifest alone cannot pass them.'
+ section 'UPG-004: dynamic partitions, DSU and data capacity'
+ A shell 'service check dynamic_system; gsi_tool status; pm path com.android.dynsystem; cmd package resolve-activity --brief -a android.settings.DYNAMIC_SYSTEM_UPDATE_SETTINGS; for k in persist.sys.fflag.override.settings_dynamic_system ro.gsid.image_running init.svc.gsid ro.debuggable; do echo "$k=$(getprop "$k")"; done; df -k /data; grep " /data " /proc/mounts; for d in /avb /first_stage_ramdisk/avb; do if [ -d "$d" ]; then echo "$d present (no key data read)"; else echo "$d not visible in running Android"; fi; done; if command -v lpdump >/dev/null; then lpdump; else echo "lpdump unavailable"; fi' || echo 'One or more storage/DSU probes unavailable.'
+ free=$(A shell 'df -k /data' | tr -d '\r' | awk 'END{print $4}') || free=''
+ if [[ $free =~ ^[0-9]+$ ]]; then awk -v n="$free" 'BEGIN{printf "Free /data %.3f GiB; after 8 GiB illustrative DSU userdata and 2.5 GiB reserve: %.3f GiB for all remaining image/staging overhead. Not an allocation or fit guarantee.\n",n/1048576,n/1048576-10.5}'; else echo 'Free space unknown'; fi
+ echo 'Locked-device DSU requires an image trusted by this OEM/device. Service availability and an empty/missing runtime key directory do not prove acceptance or rejection.'
+ section 'UPG-005: candidate selection and independent recovery'
+ upgrade_candidates
+ echo 'HOLD: exact signed stock recovery package for V305 or another OEM-authorized restoration route, separate host/physical recovery procedure, candidate file verification, Binder ABI, candidate VINTF/SELinux check, verified boot trust and native TV acceptance not established.'
+ echo 'Do not reboot into recovery using only on-TV Termux; it cannot function when Android is down. No DSU session created, no boot flag set, no unlock or flash.'
+ return 2
+}
+
+main(){
+ printf '\n========== RUN %s | %s ==========\nTCL Advanced System v%s | parent v0.7.6 | Android upgrade preflight revision 1 — invocation-specific reports\nDate: %s | mode=%s %s | parameter=%s\nREPORT TARGET: %s\n' "$RUN_ID" "$OP" "$VERSION" "$(date -Iseconds)" "$MODE" "$ACTION" "$GROUP" "$NAME"
+ df -h "$ROOT" || :
+ section 'Release identity and parent delta'
+ if [[ $MODE == release ]]; then step 'Release metrics and comparison' release_compare; else release_compare || echo 'Release metrics incomplete; operational results continue.'; fi
+ case $MODE in auto|startup|setup|update|next|boot|app|shizuku|open|profile|av|optimize|upgrade|adb|scan|memory|core)
+   if [[ ! ( $MODE == boot && $ACTION == run ) && ! ( $MODE == boot && $ACTION == disable ) && ! ( $MODE == upgrade && $ACTION == candidates ) ]]; then
+     if ! connect_tv; then echo 'Reference workflow blocked; use family scan for other TVs.'; echo 'SUMMARY: PASS=0 PARTIAL=1 FAILED=0 SKIPPED=0'; return 2; fi
+   fi;; esac
+ case $MODE in startup|setup|deps) step 'Terminal dependencies' deps;; esac
+ if [[ $MODE == family ]]; then
+   if [[ $ACTION == scan ]]; then step 'Read-only TCL connection' family_connect; fi
+ elif [[ $MODE == ai || $MODE == auto || $MODE == history || $MODE == roadmap || $MODE == build || ( $MODE == upgrade && $ACTION == candidates ) ]]; then :
+ elif [[ $MODE == boot && $ACTION == run ]]; then
+   step 'Bounded boot readiness / authorized local ADB' boot_connect
+ elif [[ $MODE != sound && $MODE != display && ! ( $MODE == boot && $ACTION == disable ) ]]; then
+   if (( TV )); then echo 'Reference ADB class verified.'; else step 'Local ADB reconnection / model guard' connect_tv; fi
+ fi
+ case $MODE in
+ ai) case $ACTION in plan) step "AI workflow plan" ai_plan;; status) step "AI checkpoint status" ai_status;; *) ai_run;; esac;;
+ core) case $ACTION in run|scan) core_run;; cpu) step 'CPU cores and wait states' core_cpu;; kernel) step 'Kernel and ABI' core_kernel;; gpu) step 'GPU and UI' core_gpu;; drivers) step 'Native driver inventory' core_drivers;; software) step 'Software footprint' core_software;; boot) step 'Targeted startup recovery' core_startup;; bench) step 'Workload benchmark' core_bench;; compare) step 'Workload comparison' core_compare;; esac;;
+ family) case $ACTION in scan) step 'Family hardware discovery' family_scan; step 'Model catalog' family_catalog; step 'Tool registry' family_tools; step 'Recovery workflow' family_recovery;; catalog) step 'Model catalog' family_catalog;; tools) step 'Tool registry' family_tools;; recovery) step 'Recovery workflow' family_recovery;; esac;;
+ auto) converge;; release) release_history;; build) step 'Companion build readiness' build_check;; next) next_phases;; roadmap) step 'Phase roadmap' roadmap;; update) step 'Register controller revision only' register;; history) step 'Historical checkpoint' project_history;; memory) case $ACTION in bench) step 'Memory benchmark' memory_bench;; apps) step 'Memory process footprint' memory_apps;; plan) step 'Memory expansion plan' memory_plan;; *) step 'Memory qualification' memory;; esac;;
+ startup) step 'Register controller' register; step 'Install missing boot APK / initialize / register hook' boot_enable; step 'Resume Shizuku' shizuku; step 'Boot status' boot_status; if [[ -f "$PROFILE" ]]; then step 'Compare saved defaults' profile_check; fi;;
+ setup) step 'Register controller' register; step 'Wireless audit' wireless; step 'Shizuku' shizuku; step 'DevSwitch' app; if [[ $ACTION != fast ]]; then step 'Four development sources' sources; fi; step 'Compact baseline' scan; step 'Upgrade gates' upgrade; step 'Install missing boot APK / initialize / register hook' boot_enable;;
+ boot) case $ACTION in run) step 'Resume Shizuku without opening apps' shizuku; if [[ -f "$PROFILE" ]]; then step 'Compare saved defaults' profile_check; fi; if [[ ${TCL_BOOT_EVENT:-0} == 1 ]]; then step 'Automatic boot receipt' boot_record; fi;; proof) step 'Actual boot receipt' boot_proof;; diagnose) step 'Boot delivery diagnostics' boot_diagnose;; repair) step 'Targeted startup repair' boot_repair;; power) step 'Termux-only Doze exemptions' boot_power;; power-restore) step 'Restore original Doze exemption policy' boot_power_restore;; enable) step 'Register boot hook' boot_enable;; disable) step 'Disable our boot hook' boot_disable;; status) step 'Boot status' boot_status;; esac;;
+ profile) if [[ $ACTION == save ]]; then step 'Capture working profile' profile_save; else step 'Compare working profile' profile_check; fi;;
+ deps) :;; adb) step 'Wireless audit' wireless;; shizuku) step 'Shizuku' shizuku;; app) if [[ $ACTION == qualify ]]; then step 'App/store qualification' app_qualify; else step 'DevSwitch' app; if [[ $ACTION == grant ]]; then step 'Verified direct settings grant' grant_app; fi; fi;; open) step 'Open DevSwitch' open_app;; sources) step 'Four development sources' sources;; scan) step 'Compact baseline' scan;; sound) step 'Sound profile' sound;; display) step 'Display profile' display;; av) if [[ $ACTION == qualify ]]; then step 'Native AV qualification' av_qualify; else step 'AV comparison' av_snapshot; fi;; optimize) step 'Debloat screening' optimize;; upgrade) case $ACTION in qualify) step 'Android 14/16 upgrade preflight' upgrade_qualify;; candidates) step 'Candidate registry' upgrade_candidates;; *) step 'Upgrade gates' upgrade;; esac;; esac
+ printf '\nSUMMARY: PASS=%s PARTIAL=%s FAILED=%s SKIPPED=%s\n' "$OK" "$PART" "$FAIL" "$SKIP"
+ echo 'No automatic wireless toggle, pairing, CPU/GPU clock changes, package disabling, swap activation, flash, unlock or reboot.'
+ (( PART+FAIL+SKIP==0 ))
+}
+main 2>&1 | tee "$TMP"
+psrc=("${PIPESTATUS[@]}"); rc=${psrc[0]}; (( psrc[1]==0 )) || { echo 'Logging failed'; exit 1; }
+# One append-only logical history per effective command, per release. Atomic local publish.
+# A remote copy may be ahead after a Termux restore; recover its prefix if safe.
+# Never overwrite an independently edited or divergent remote report.
+export_ready=0; remote_old=ABSENT; base="$REPORT"; remote_copy=''; remote_part=''
+if { [[ $MODE == family ]] && family_connect >/dev/null 2>&1; } || [[ $(prop ro.product.device 2>/dev/null) == G05 && $(prop ro.build.version.incremental 2>/dev/null) == AR71 && $(prop ro.build.version.sdk 2>/dev/null) == 30 && $(prop ro.product.board 2>/dev/null) == C05 && $(prop ro.board.platform 2>/dev/null) == mt5889 && $(prop ro.product.name 2>/dev/null) == G05_4K_US && $(prop ro.software.version_id 2>/dev/null) == V8-T615T02-LF1V305* ]]; then
+  remote_state=$(A shell "if [ -f '$REMOTE' ]; then echo PRESENT; elif [ ! -e '$REMOTE' ]; then echo ABSENT; else echo INVALID; fi" | tr -d '\r') || remote_state=UNKNOWN
+  case "$remote_state" in
+   ABSENT) export_ready=1;;
+   PRESENT)
+     remote_copy=$(mktemp "$ROOT/.dev77-remote.XXXXXX") || exit 1
+     if A pull "$REMOTE" "$remote_copy"; then
+       remote_old=$(sha256sum "$remote_copy" | awk '{print $1}')
+       if [[ ! -e "$REPORT" ]]; then
+         # Only restore a report that identifies itself as this controller.
+         if grep -m 1 -q 'TCL Advanced System v0\.7\.7' "$remote_copy"; then
+           if grep -Fxq "REPORT TARGET: $NAME" "$remote_copy"; then base="$remote_copy"; export_ready=1; fi
+         fi
+       elif [[ -f "$REPORT" && ! -L "$REPORT" ]]; then
+         local_n=$(wc -c < "$REPORT"); remote_n=$(wc -c < "$remote_copy")
+         if ((remote_n <= local_n)) && cmp -s -n "$remote_n" "$remote_copy" "$REPORT"; then export_ready=1
+         elif ((local_n < remote_n)) && cmp -s -n "$local_n" "$REPORT" "$remote_copy"; then base="$remote_copy"; export_ready=1
+         fi
+       fi
+     fi;;
+  esac
+fi
+[[ ! -L "$REPORT" && ( ! -e "$REPORT" || -f "$REPORT" ) ]] || { echo 'Invalid local report path; run log retained'; exit 1; }
+joined=$(mktemp "$ROOT/.dev77-joined.XXXXXX") || exit 1
+if ( if [[ -f "$base" ]]; then cat -- "$base" || exit 1; fi; cat -- "$TMP" ) > "$joined" && mv -f -- "$joined" "$REPORT"; then
+  rm -f -- "$TMP"; [[ -z "$remote_copy" ]] || rm -f -- "$remote_copy"
+else echo "Report append failed; run log retained: $TMP"; exit 1; fi
+bytes=$(wc -c < "$REPORT" | tr -d ' '); hash=$(sha256sum "$REPORT" | awk '{print $1}')
+printf 'REPORT: %s\nFILE SIZE: %s bytes\nSHA256: %s\n' "$NAME" "$bytes" "$hash"
+if report_metrics=$(file_metrics "$REPORT"); then
+ IFS='|' read -r rb rchars rwords rlines rhash <<< "$report_metrics"
+ printf 'REPORT CHARACTERS: %s | WORDS: %s | LINES: %s\n' "$rchars" "$rwords" "$rlines"
+fi
+awk -v n="$bytes" 'BEGIN{printf "SIZE: %.3f KB | %.3f KiB | %.6f MB | %.6f MiB\n",n/1000,n/1024,n/1000000,n/1048576}'
+if (( export_ready )); then
+  remote_part="$REMOTE_DIR/.dev77-$RUN_ID.part"
+  # Stage, verify, and check that the shared copy has not changed since inspection.
+  # Hash comparison uses a fresh read; do not embed shell substitutions in guard strings.
+  remote_unchanged(){
+    if [[ $remote_old == ABSENT ]]; then A shell "test ! -e '$REMOTE'"; else [[ $(A shell sha256sum "$REMOTE" | tr -d '\r' | awk '{print $1}') == "$remote_old" ]]; fi
+  }
+  if A shell mkdir -p "$REMOTE_DIR" && A shell "test ! -e '$remote_part'" && A push "$REPORT" "$remote_part" && [[ $(A shell sha256sum "$remote_part" | tr -d '\r' | awk '{print $1}') == "$hash" ]] && remote_unchanged && A shell "mv -f '$remote_part' '$REMOTE'" && [[ $(A shell sha256sum "$REMOTE" | tr -d '\r' | awk '{print $1}') == "$hash" ]]; then
+    echo "VERIFIED: $REMOTE (command-specific history)"
+  else echo "Export failed or shared report changed; local history retained: $REPORT"; rc=1; fi
+  A shell "rm -f '$remote_part'" >/dev/null 2>&1 || :
+else echo "ADB unavailable or report histories differ; shared report left intact. Local history: $REPORT"; rc=1; fi
+exit "$rc"
