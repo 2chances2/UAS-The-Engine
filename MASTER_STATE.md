@@ -1,12 +1,9 @@
-# UAS master checkpoint — 2026-12-13
-## Device and current release
-Reference TCL 75Q750G (Q7, North America), project 9889, TCL-NA-MT9615-S1, firmware V8-T615T02-LF1V305.000880, TV+ OS V5.2.0, Android 11/API 30. Preserve 1080p/60 UI and native 4K media, HDR, Dolby, HDMI, remote and DRM paths.
-Latest physical controller: v0.8.3, run 20261213-120339-sMYeT8, 12:03:39–12:05:05 local. SHA-256 58e77e3a43071bc350c5aa8ceded1eef6c81eb61e91c511b6d4258ab4b78aaf1. Previous physical checkpoint dev78, same kernel boot. dev79–82 merged into dev83, not independently device-tested.
-## State
-27 PASS / 37 PARTIAL / 1 HOLD, total 65; zero failures/skips. Local TCP ADB 5555 configured, daemon running and authorized shell observed. Wireless debugging enabled, but TLS listener not reported; client mDNS unsupported. Shizuku native starter recovered PID 18535 in dev78; live server detected in dev83. App-level functional authorization pending. Termux:Boot hook registered and both Termux packages allowed vendor auto-start; actual automatic boot delivery not proven. Do not claim persistence.
-## Next release
-dev84 proposed, not implemented or tested. First revalidate local ADB, Shizuku health, wireless TLS and real boot evidence. No forced pairing, automatic reboot, clock changes, swap activation, flash, unlock or system APK replacement.
+# UAS master checkpoint — 2026-12-13, 16:05:54 EST
+## Current release
+TCL 75Q750G, G05/AR71, MT9615 reference platform (kernel reports MT5889), project 9889, Android 11/API 30, firmware V8-T615T02-LF1V305.000880. Latest physically executed controller v0.8.4 (dev84). Source SHA-256 4e02d06327fd0173e1846d74234cf5614ded1a79619d9fa6d27fff06fe4612bc; 209999 bytes; 2548 lines. Device-reported hash agrees with delivered artifact. 69 tasks: 28 PASS, 40 PARTIAL, 1 HOLD, 0 FAIL/SKIP; 15/15 dependencies. All inherited task states unchanged. Prior dev83 retained.
+## Verified state
+Local ADB 127.0.0.1:5555, UID 2000, secure=1. TLS setting enabled, TLS listener not reported, client mDNS unsupported. Shizuku stable two samples PID 31225; client consent not established; absent at prior 15:58 boot-status check. Shizuku vendor APP_AUTO_START ignore with recent rejection. Termux/Boot allowed; hook registered; no genuine new boot receipt; same kernel boot as earlier dev83. Bootloader locked green AVB 1.1, enforcing, OEM unlock support/permission unknown; A/B dynamic partitions true; DSU present but deployment unqualified. No independent factory recovery/fastboot transport established. Memory expansion blocked by missing CAP_SYS_ADMIN and native activation interface; 4 GiB plan capacity-only, not allocation. Native functional regression pending.
+## Next
+Read history/2026-12-13-dev84.md for physical evidence. Focus on ADB external connection and actual TLS endpoint, Shizuku client and vendor launch policy, genuine automatic receipt after a separately approved reboot, exact OEM firmware/recovery and physical fastboot interface. dev85 proposed only. Keep 1080p60 UI and native 4K/HDR/HDMI/audio/DRM. No unqualified unlock, flash, relock, swap, or reboot.
 ## Commands
-On reference TV Termux: tcl ai status; tcl adb; tcl shizuku; tcl boot diagnose; tcl boot autostart; tcl boot repair; tcl boot status; tcl boot proof; tcl queue status; tcl factory status. Use the real kernel boot ID and automatic receipt after an operator-authorized reboot.
-## Continuation rule
-Read master state, changelog and release history first. Revalidate the reference model, dependencies and current device state. Keep existing releases immutable; record evidence, observed versus expected outcomes, blockers and rollback. Max 3 passes, 2 attempts for repair tasks, retry only when state changes. A production gate requires actual regression and recovery proof.
+tcl connectivity audit; tcl connectivity recover; tcl bootloader qualify; tcl bootloader plan; tcl boot diagnose; tcl boot status; tcl boot proof; tcl queue status; tcl ai status. Preserve evidence, rollback and exact release identity; no blind retries. Production gate HOLD.
