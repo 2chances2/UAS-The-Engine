@@ -6,6 +6,8 @@
   "asset": "dev120.sh",
   "bytes": 534057,
   "sha256": "93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e",
-  "github_release_published": false,
-  "stable": "HOLD"
+  "github_release_published": true,
+  "stable": "HOLD",
+  "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.0.120-full",
+  "release_verification": "GitHub Actions run 49220712526 completed successfully; release asset SHA-256 matched."
 }

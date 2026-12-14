@@ -26,7 +26,7 @@
 
 ![Light and Full source footprint](docs/dev120-editions.svg)
 
-Two separately packaged experimental editions: [Full](releases/dev120-full/) and [Light](releases/dev120-light/). Proposed release tags: `v0.0.120-full` and `v0.0.120-light`. GitHub Releases entries are not yet published.
+Two independently published experimental editions: [Full v0.0.120](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.0.120-full) and [Light v0.0.120](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.0.120-light). Release assets and SHA-256 checksums verified by GitHub Actions. [Source packages: Full](releases/dev120-full/) · [Light](releases/dev120-light/).
 
 **DEV120 unified candidate** · **DEV119 physical startup repair** · Stable v1.0.0 HOLD
 

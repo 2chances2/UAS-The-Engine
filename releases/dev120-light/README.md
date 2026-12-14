@@ -1,6 +1,6 @@
 # UAS — THE ENGINE DEV120 Light
 
-Proposed GitHub release tag: `v0.0.120-light` · Experimental pre-release · Stable v1.0.0 HOLD.
+GitHub release tag: `v0.0.120-light` · Experimental pre-release · Stable v1.0.0 HOLD.
 
 Dedicated Termux startup, authorized ADB readiness, bounded retries and existing Shizuku service continuity. Exact DEV119 lightweight source; manual startup and rollback tested. No full engineering modules.
 
@@ -14,4 +14,4 @@ bash dev120-light.sh status
 
 Reference TCL G05/C05, Android 11/API30, ARMv7 application environment; existing authorized Termux/ADB project configuration required. No flashable ROM, no automatic boot-mode transitions, no cold-boot certification. [Shared validation and history](../dev120/README.md).
 
-GitHub Releases entry: not yet published; this is the independently packaged repository edition.
+GitHub pre-release: [Download verified assets](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.0.120-light).

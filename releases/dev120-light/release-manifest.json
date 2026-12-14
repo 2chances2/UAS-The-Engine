@@ -6,6 +6,8 @@
   "asset": "dev120-light.sh",
   "bytes": 2872,
   "sha256": "f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5",
-  "github_release_published": false,
-  "stable": "HOLD"
+  "github_release_published": true,
+  "stable": "HOLD",
+  "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.0.120-light",
+  "release_verification": "GitHub Actions run 49220712526 completed successfully; release asset SHA-256 matched."
 }
