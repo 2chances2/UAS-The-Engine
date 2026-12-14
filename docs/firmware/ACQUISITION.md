@@ -20,3 +20,7 @@ Private mirror pipeline: source URL → authorized remote URL import → verify 
 ## Current acquisition gate
 
 [Global library](README.md) · [Searchable catalog](index.html) · [Current state](../CURRENT.md). V305 first; no verified transfer to a private destination yet. Supabase connected but metadata schema unverified. No bulk download or installation.
+
+## Consolidated source and hosting registry — latest checkpoint
+
+[35 role entries](SOURCE-REGISTRY.md) preserve the 19 original sources and add 16 hosting/processing candidates. V305 and V302 verified in private TV staging; V297 partial; V305 USB copy partial. No verified cloud mirror yet. See [current status](../current-status.json). Earlier status paragraphs above are historical.

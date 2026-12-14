@@ -13,7 +13,7 @@
   "firmware": {
     "entries": 13,
     "total_bytes": 22567839585,
-    "verified_local_binaries": 0,
+    "verified_local_binaries": 2,
     "verified_private_mirrors": 0,
     "priority": {
       "name": "V8-T615T02-LF1V305.zip",
@@ -22,11 +22,11 @@
       "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc",
       "modified": "2025-05-31T13:08:42+00:00",
       "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V305.zip",
-      "status": "PROVIDER_REPORTED_METADATA_ONLY",
-      "sha256_independently_verified": false,
-      "local_copy": false
+      "status": "STAGING_SHA256_VERIFIED_USB_PARTIAL",
+      "sha256_independently_verified": true,
+      "local_copy": true
     },
-    "provider_hashes_only": true,
+    "provider_hashes_only": false,
     "active_acquisition": {
       "versions": [
         "V305",
@@ -36,19 +36,34 @@
         "V291"
       ],
       "total_bytes": 9133305652,
-      "partial_v305_bytes": 661282816,
+      "partial_v305_bytes": 0,
       "download_pid": 4776,
       "usb_copy_pid": 5241,
       "state": "RUNNING_LAST_OBSERVED",
       "usb_mount": "77A1-120A",
-      "plan": "firmware/execution-loop-2026-12-14.json"
+      "plan": "firmware/execution-loop-2026-12-14.json",
+      "verified_staging_versions": [
+        "V305",
+        "V302"
+      ],
+      "staging_verified_bytes": 3643155636,
+      "partial_v297_bytes": 298684416,
+      "usb_v305_partial_bytes": 1147650048,
+      "verified_usb_binaries": 0,
+      "snapshot_local": "2026-12-14 11:00 ET"
+    },
+    "source_registry": {
+      "original_sources": 19,
+      "hosting_processing_candidates": 16,
+      "path": "firmware/source-directory.json",
+      "cloud_binary_uploads": 0
     }
   },
   "reference": {
     "model": "TCL 75Q750G",
     "family": "T615T02",
     "android": 11,
-    "status": "OFFLINE_LAST_CHECK"
+    "status": "ONLINE_LAST_OBSERVED"
   },
   "release": {
     "light": "v0.0.120-light",
@@ -81,5 +96,5 @@
     "water_ml": null,
     "internal_cost_usd": null
   },
-  "limits": "No new binary download, runtime test, firmware install, database schema success, paid resource or release promotion."
+  "limits": "Latest physical staging receipts verify V305 and V302; USB copying and remaining downloads active. No verified USB final or cloud binary mirror in this snapshot. No firmware installation or stable release promotion. Supabase schema not deployed."
 }

@@ -96,5 +96,169 @@
       "url": "https://oss.sony.net/Products/Linux/TV/category02.html",
       "evidence": "Related source; not TCL compatibility"
     }
+  ],
+  "schema": 2,
+  "policy": {
+    "preserve_original_sources": true,
+    "language_scope": "Worldwide, no language restriction",
+    "storage": "Private only unless distribution rights and platform policy confirmed",
+    "cost": "No paid service or uncontrolled billing",
+    "credentials": "Normal supported authorization only; no cookie or secret export",
+    "execution": "Verify original and USB before cloud; offline inventory and selective extraction last; no automatic flash",
+    "evidence": "Provider capacity claims from previous research are historical leads, not measured account allowance or current verified offer"
+  },
+  "source_count": 19,
+  "hosting_and_processing": [
+    {
+      "name": "Android File Host",
+      "url": "https://androidfilehost.com/",
+      "role": "android-distribution",
+      "evidence": "Android developer hosting; advertised unlimited storage/bandwidth in earlier research",
+      "state": "HOLD_UPLOAD_RIGHTS_PRIVACY",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "SourceForge",
+      "url": "https://sourceforge.net/",
+      "role": "open-source-distribution",
+      "evidence": "Open-source project distribution, not unrestricted private backup",
+      "state": "HOLD_LICENSE_PUBLICATION",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "DevDrive",
+      "url": "https://devdrive.cloud/",
+      "role": "android-distribution",
+      "evidence": "Earlier research: 10 GB free, 1 GB per file; individual ZIPs exceed reported limit",
+      "state": "HOLD_FILE_LIMIT",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "GitHub Releases",
+      "url": "https://github.com/2chances2/UAS-The-Engine/releases",
+      "role": "private-binary-release",
+      "evidence": "2 GiB per asset reported; each target ZIP fits; confirm rights and acceptable use",
+      "state": "CANDIDATE_NO_FIRMWARE_ASSETS",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "GitHub Actions",
+      "url": "https://github.com/2chances2/UAS-The-Engine/actions/workflows/firmware-cloud-lab.yml",
+      "role": "temporary-compute",
+      "evidence": "Existing manual workflow; verify included minutes and preservation gate; small evidence artifacts only",
+      "state": "CONFIGURED_NOT_EXECUTED",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "role": "research-dataset",
+      "evidence": "Earlier research: 100 GB private allowance; genuine dataset and policy eligibility required",
+      "state": "HOLD_POLICY_QUOTA_AUTH",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://www.terabox.com/",
+      "role": "private-binary-storage",
+      "evidence": "Earlier research: 1 TB advertised; separate from existing firmware share source; limits and transfer route unverified",
+      "state": "CANDIDATE_NO_AUTH_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "MEGA",
+      "url": "https://mega.nz/",
+      "role": "private-binary-storage",
+      "evidence": "Earlier research: 20 GB advertised; free quota and transfer quota unverified",
+      "state": "CANDIDATE_NO_AUTH_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "Google Drive",
+      "url": "https://drive.google.com/",
+      "role": "private-binary-storage",
+      "evidence": "Earlier research: 15 GB shared allowance; connector visible but no binary reference or remote import",
+      "state": "CONNECTED_NO_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "Cloudflare R2",
+      "url": "https://developers.cloudflare.com/r2/",
+      "role": "object-storage",
+      "evidence": "Earlier research: 10 GB-month free tier; check billing activation, operations and zero-cost controls",
+      "state": "HOLD_COST_AUTH",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "Backblaze B2",
+      "url": "https://www.backblaze.com/cloud-storage",
+      "role": "object-storage",
+      "evidence": "Earlier research: 10 GB free; check operations, egress, billing and quota",
+      "state": "HOLD_COST_AUTH",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "MediaFire",
+      "url": "https://www.mediafire.com/",
+      "role": "binary-storage",
+      "evidence": "Earlier research: 10 GB free; privacy and large-file limits not verified",
+      "state": "CANDIDATE_NO_AUTH_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "Oracle Cloud",
+      "url": "https://www.oracle.com/cloud/free/",
+      "role": "persistent-compute",
+      "evidence": "Earlier research: Always Free compute and 200 GB block volume allowance, capacity/eligibility unverified",
+      "state": "HOLD_PROVISION_QUOTA",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "pCloud",
+      "url": "https://www.pcloud.com/",
+      "role": "remote-url-import",
+      "evidence": "Prior research: up to 10 GB free; documented remote upload and OAuth MCP; no authenticated route",
+      "state": "CANDIDATE_NO_AUTH_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "MultCloud",
+      "url": "https://www.multcloud.com/",
+      "role": "cloud-transfer",
+      "evidence": "Prior research: free transfer allowance; verify remote-import coverage and monthly cap",
+      "state": "CANDIDATE_NO_AUTH_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    },
+    {
+      "name": "Dropbox",
+      "url": "https://www.dropbox.com/",
+      "role": "private-binary-storage",
+      "evidence": "Installed connector reported; no usable mount or binary transfer adapter verified",
+      "state": "CONNECTED_NO_TRANSFER",
+      "quota_verified_for_account": false,
+      "firmware_uploaded": false
+    }
+  ],
+  "hosting_and_processing_count": 16,
+  "related_registries": [
+    "infrastructure/registries/tool-sectors.json",
+    "docs/firmware/yandex-t615t02.json",
+    "docs/firmware/execution-loop-2026-12-14.json",
+    "infrastructure/production-lab-20261214/qualification.json"
   ]
 }
