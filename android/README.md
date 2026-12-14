@@ -8,7 +8,7 @@ JDK 17, Gradle 8.11.1, Android SDK Platform 35 and Build Tools 35.0.0. AGP pinne
 
     gradle :app:assembleLightDebug :app:assembleFullDebug
 
-Expected debug artifacts: app/build/outputs/apk/light/debug/app-light-debug.apk and app/build/outputs/apk/full/debug/app-full-debug.apk. These are expected paths, not existing APKs. Release signing keys must never be stored in Git. The isolated command-line build uses official SDK platform 35 and R8/D8 8.9.35 with local AAPT, Java, zipalign and apksigner. Gradle build remains separate. See qualification.json for actual build results.
+Expected debug artifacts: app/build/outputs/apk/light/debug/app-light-debug.apk and app/build/outputs/apk/full/debug/app-full-debug.apk. These are expected Gradle paths, not the separate command-line artifacts. Release signing keys must never be stored in Git. The isolated command-line build uses official SDK platform 35 and R8/D8 8.9.35 with local AAPT, Java, zipalign and apksigner. Gradle build remains separate. See qualification.json for actual build results.
 
 ## Qualification and migration
 
@@ -23,3 +23,7 @@ Expected debug artifacts: app/build/outputs/apk/light/debug/app-light-debug.apk 
 Sources: https://developer.android.com/training/tv/get-started/create ; https://developer.android.com/build/releases/agp-8-9-0-release-notes ; https://developer.android.com/training/package-visibility/declaring .
 
 Snapshot source revision: c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93493b7edc3b. Source metadata is a curated projection, not a live database or certification. Historical UAS TV scripts remain untouched.
+
+## Physical checkpoint — 0.1.0-alpha.2
+
+Two locally development-signed APKs compiled with Java/D8/AAPT, verified, installed and launched on the reference TCL. Both are 33,384 bytes. Full passed ten scoped D-pad/focus/page-heading checks. See [qualification](qualification.json) and [sanitized receipt](evidence/0.1.0-alpha.2.json). The initial resource package used a relative activity name; corrected packaging reused the identical compiled DEX with a fully qualified activity class and was independently signed and checked before installation. No APK or private signing material is uploaded. The existing controller remains active. Full feature parity, external AI, Gradle and release qualification remain pending.

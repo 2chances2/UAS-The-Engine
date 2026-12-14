@@ -1,13 +1,13 @@
 {
-  "status": "SOURCE_CANDIDATE",
+  "status": "DEVELOPMENT_APK_SCOPED_PHYSICAL_PASS",
   "version": "0.1.0-alpha.2",
   "flavors": [
     "light",
     "full"
   ],
-  "build": "PENDING_ISOLATED_COMMAND_LINE_BUILD",
-  "apk": "NOT_CREATED",
-  "physical": "NOT_RUN",
+  "build": "PASS_COMMAND_LINE",
+  "apk": "TWO_LOCAL_DEVELOPMENT_SIGNED_APKS",
+  "physical": "PASS_INSTALL_LAUNCH_BOTH; FULL_10_NAVIGATION_CHECKS",
   "permissions": [],
   "native_modules": [
     "public Android hardware declarations",
@@ -26,6 +26,9 @@
     "platform_sha256": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
     "r8": "8.9.35",
     "r8_sha256": "204b2fc2b0f4e888dc0ef748b58090def1bf4185068d36abbb94841dbc7107a8",
-    "note": "Official downloads independently verified against provider SHA-1; local SHA-256 recorded."
-  }
+    "note": "Official downloads independently verified against provider SHA-1; local SHA-256 recorded.",
+    "sdk_jar_sha256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b"
+  },
+  "gradle": "NOT_RUN",
+  "receipt": "evidence/0.1.0-alpha.2.json"
 }
