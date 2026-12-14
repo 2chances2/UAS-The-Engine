@@ -1,0 +1,44 @@
+{
+  "id": "android-tv-detox",
+  "repo": "Potowai/android-tv-detox",
+  "url": "https://github.com/Potowai/android-tv-detox",
+  "status": "RESEARCH_ONLY",
+  "source_execution": false,
+  "default_branch": "main",
+  "license": "MIT",
+  "archived": false,
+  "fork": false,
+  "commit": "6d3e486aa9738ad4007864cebc599e3a1eb8cc71",
+  "tree_truncated": false,
+  "file_count": 51,
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "77201ad9ec10c844a00c6d79b4ca8a8299c30b9860a5b7ebfd5263cc6be7fb54",
+      "bytes": 1164
+    },
+    {
+      "path": "README.fr.md",
+      "sha256": "e3cfe2b7210945186d8a3a7fff036d7917f84730b2c44c770c63c32dec16a91f",
+      "bytes": 7217
+    },
+    {
+      "path": "README.md",
+      "sha256": "de7a2e99f67eaf0b20f7f644b82c33d3c677ace8a6256b59d9ed8d1cc41e6ed5",
+      "bytes": 6695
+    }
+  ],
+  "branch": "intake/android-tv-detox",
+  "kind": "UAS isolated source-intake branch",
+  "state": "HOLD_RUNTIME",
+  "approved": false,
+  "required": [
+    "license and distribution review",
+    "publisher certificate",
+    "API/ABI and dependency check",
+    "fixture test",
+    "scoped physical acceptance",
+    "owner review"
+  ],
+  "note": "Based on UAS main, not upstream fork. Pinned source reference only; no third-party executable code merged."
+}
