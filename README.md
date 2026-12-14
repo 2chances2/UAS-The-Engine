@@ -4,7 +4,7 @@
 <p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Give existing hardware a second life. Modernize the software, preserve the device.</p>
 
 <p align="center">
-  🔵 DEV108 · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
+  🔵 DEV113 · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
 </p>
 
 <p align="center">
@@ -28,7 +28,11 @@
 
 ## 📊 Development progress
 
-**Latest checkpoint:** DEV108 experimental, physically executed December 13, 2026 at 22:29 EST. 20 assignments: 4 PASS, 11 PARTIAL, 5 HOLD, 0 FAIL. [Full release notes](releases/dev108/README.md) · [Source](releases/dev108/dev108.sh) · [Current JSON evidence](releases/dev108/dev108-state.json) · [Master state](MASTER_STATE.md).
+**Current experimental checkpoint: DEV113 v0.0.113.** [Integrated controller, source registry and evidence](releases/dev113/README.md). DEV108: 6 PASS / 10 PARTIAL / 4 HOLD. DEV109: 2 PASS / 11 PARTIAL / 7 HOLD. DEV113 orchestration: 11/11 PASS. [Current closure](releases/dev113/closure-r1.json) · [Master state](MASTER_STATE.md). Stable v1.0.0 HOLD. No flashable custom ROM; pending native UI 4K, firmware authentication and independent physical recovery.
+
+### Historical DEV108 checkpoint (superseded)
+
+**Historical checkpoint:** DEV108 experimental, physically executed December 13, 2026 at 22:29 EST. 20 assignments: 4 PASS, 11 PARTIAL, 5 HOLD, 0 FAIL. [Full release notes](releases/dev108/README.md) · [Source](releases/dev108/dev108.sh) · [Current JSON evidence](releases/dev108/dev108-state.json) · [Master state](MASTER_STATE.md).
 
 Native 4K system composition, genuine HDR playback and reboot recovery remain open qualification gates. The existing 1080p UI and three boot hooks are preserved.
 
@@ -76,7 +80,7 @@ Each additional model must qualify independently. Do not use a device image or t
 
 | Channel | Status | Reference |
 |---|---|---|
-| 🔵 Experimental | DEV108, physically executed, incomplete qualification | [Current release](releases/dev108/README.md) |
+| 🔵 Experimental | DEV113, orchestration verified, hardware qualification incomplete | [Current release](releases/dev113/README.md) |
 | 🟣 Archived | DEV99 latest archived cumulative source and merged master | [Source](releases/dev99.sh) |
 | 🟢 Stable | v1.0.0 on HOLD | No production release |
 
@@ -93,7 +97,7 @@ These are development channels, not additional Git branches or downloadable ROM 
 
 ## 📲 Installation & testing
 
-There is no flashable UAS ROM or OTA package. DEV108 runs experimentally in Termux on the reference television. Its exact cumulative source is archived in this repository. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
+There is no flashable UAS ROM or OTA package. DEV113 runs experimentally in Termux on the reference television. Its exact cumulative source is archived in this repository. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
 
 Keep the offline engine independent of cloud access. Approve critical changes separately. No automatic flashing, unlocking or security bypass.
 
@@ -104,13 +108,14 @@ Keep the offline engine independent of cloud access. Approve critical changes se
 - [Historical results and architecture](history/2026-12-13-dev85-99.md)
 - [Source lineage and checksums](history/dev99-source-manifest.tsv)
 - [Changelog](CHANGELOG.md)
-- [Latest experimental AIO source (DEV108)](releases/dev108/dev108.sh)
+- [Latest experimental AIO source (DEV113)](releases/dev113/dev113.sh)
+- [Historical DEV108 source](releases/dev108/dev108.sh)
 - [Historical DEV99 source](releases/dev99.sh)
 - [Full progress dashboard](docs/dev100-progress.svg)
 
 ## 🔐 Project controls
 
-Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. Future synchronization remains HOLD unless approved; the DEV108 source and JSON checkpoint publication is explicitly authorized. Stable v1.0.0 remains HOLD.
+Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. Future synchronization remains HOLD unless approved; the DEV113 source and evidence archive publication is explicitly authorized. Stable v1.0.0 remains HOLD.
 
 ## 🤝 Inspiration & credits
 
