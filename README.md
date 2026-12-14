@@ -1,26 +1,112 @@
-# UAS — The Engine
-Universal Device Intelligence & Autonomous Recovery Factory / Evolution TV.
+<p align="center"><img src="docs/uas-evolution-tv-banner.svg" alt="UAS — THE ENGINE | Evolution TV" width="960"></p>
 
-Private engineering repository focused on extending the useful life of existing devices. TCL 75Q750G is the reference platform; other devices require separate qualification.
+<h1 align="center">UAS — THE ENGINE</h1>
+<p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Give existing hardware a second life. Modernize the software, preserve the device.</p>
 
-## Latest checkpoint — DEV100
+<p align="center">
+  🔵 DEV100 · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
+</p>
+
+<p align="center">
+  <a href="#-highlights">Highlights</a> · <a href="#-development-progress">Progress</a> · <a href="#-reference-device">Device</a> · <a href="#-development-channels">Channels</a> · <a href="#-engineering-library">Documentation</a>
+</p>
+
+> [!IMPORTANT]
+> UAS is an independent modernization and recovery project, not an official Evolution X port or a flashable ROM. The current controller runs on stock Android. No custom firmware is ready to install.
+
+## ✨ Highlights
+
+| Module | Engineering direction |
+|---|---|
+| 🖥️ Evolution TV | Modern TV interface, launcher, multitasking and entertainment |
+| ⚙️ The Engine | Cumulative Bash controller, offline research and persistent jobs |
+| 🧠 Agent Lab | Optional AI tool orchestration, dependency checks and reviewed script drafts |
+| 🌐 Connectivity | Authorized local ADB, Shizuku, SSH/SFTP and LAN file-sync candidates |
+| 🛠️ Recovery Factory | Exact-device recovery qualification and compatible firmware research |
+| ♻️ Hardware preservation | Retain original media pipeline, audio, HDR, inputs and remote controls |
+| 📊 Evidence | Versioned reports, checksums, physical validation and engineering history |
+
+## 📊 Development progress
 
 ![DEV100 measured engineering progress](docs/dev100-progress.svg)
 
-- DEV100 v0.0.100 is the latest physically executed experimental controller; DEV99 remains the latest archived source/PDF checkpoint.
-- Two focused runs each: 5 PASS, 5 PARTIAL, 0 FAILED.
-- DEV100 research: 2/20 assignments investigated; 1 probe complete, 1 partial/hold, 18 unprocessed. Execution-loop termination requires diagnosis.
-- Bootloader locked; OEM eligibility, factory recovery and external service transport remain unresolved.
-- All controller selections are development requirements, not physical PASS. Stable v1.0.0 HOLD.
-- [Detailed progress and priorities](history/2026-12-13-dev100-progress.md)
-- [Full visual dashboard](docs/dev100-progress.svg)
+**Latest physical checkpoint:** December 13, 2026, 20:22 EST.
 
-## Master records
+| Capability | State |
+|---|---|
+| ✅ Controller registration | DEV100 physically registered; source digest reported correctly |
+| ✅ Local ADB | Authorized Android shell confirmed |
+| ✅ Shizuku | Server stable during sampling; vendor startup policy allowed |
+| ✅ Koolest | Resolves as HOME; full navigation not yet verified |
+| ✅ Report routing | Export to Download/TCL verified |
+| 🟡 Focused checks | Two runs, each 5 PASS, 5 PARTIAL, 0 FAILED |
+| 🟡 Research batch | 2/20 investigated: one complete probe, one partial; 18 unprocessed |
+| 🟡 Recovery readiness | 2/5 defined prerequisites confirmed |
+| 🧪 X-plore file sync | FTP server shown active on TV; external transfer not verified |
+| 🧪 Remote AI bridge | Desktop Commander Android/Termux is experimental; no connected device established |
+| ⏳ PiP, split-screen, casting | Actual functional playback and external client tests pending |
+| 🔒 Bootloader | Locked; OEM eligibility unknown, independent recovery not qualified |
+
+The chart measures defined checks and research coverage, not overall project completion or unlocking probability. Development selections are requirements, never physical PASS.
+
+[Detailed DEV100 findings and remaining priorities](history/2026-12-13-dev100-progress.md) · [Master checkpoint](MASTER_STATE.md)
+
+## 📺 Reference device
+
+| Property | Reference configuration |
+|---|---|
+| Model | TCL 75Q750G / Q7 North America |
+| Device / board | G05 / C05 |
+| Firmware | V8-T615T02-LF1V305 |
+| Android | Android 11 / API 30 |
+| Platform | mt5889 reported by Android |
+| ABI | ARM32 userspace on ARM64 kernel |
+| Development status | Experimental; reference device only |
+| Custom ROM | Not available |
+
+Each additional model must qualify independently. Do not use a device image or tool based only on a similar chipset name.
+
+## 🚀 Development channels
+
+| Channel | Status | Reference |
+|---|---|---|
+| 🔵 Experimental | DEV100, physically executed, incomplete research | [Progress record](history/2026-12-13-dev100-progress.md) |
+| 🟣 Archived | DEV99 latest archived cumulative source and merged master | [Source](releases/dev99.sh) |
+| 🟢 Stable | v1.0.0 on HOLD | No production release |
+
+These are development channels, not additional Git branches or downloadable ROM releases.
+
+## 🗺️ Roadmap
+
+- **P0 — Reliability:** diagnose DEV100 early termination and complete the remaining 18 research assignments.
+- **P0 — Device bring-up:** qualify exact-model recovery, supported external transport and OEM unlock eligibility.
+- **P1 — Entertainment:** compile and physically test the Window Lab companion, native PiP and multi-window compatibility.
+- **P1 — Universal connectivity:** verify phone/laptop access and checksum-based report synchronization.
+- **P2 — OS engineering:** qualify Android framework backports, vendor dependencies and native hardware preservation.
+- **Release gate:** independently verified recovery, regression tests, source integrity and explicit authorization.
+
+## 📲 Installation & testing
+
+There is no flashable UAS ROM or OTA package. DEV100 runs experimentally in Termux on the reference television. DEV99 remains the latest source archived in this repository. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
+
+Keep the offline engine independent of cloud access. Approve critical changes separately. No automatic flashing, unlocking or security bypass.
+
+## 📚 Engineering library
+
 - [Merged engineering master PDF (repository edition)](docs/UAS_The_Engine_Merged_Master_DEV99.pdf)
 - [Master checkpoint](MASTER_STATE.md)
 - [Historical results and architecture](history/2026-12-13-dev85-99.md)
 - [Source lineage and checksums](history/dev99-source-manifest.tsv)
 - [Changelog](CHANGELOG.md)
 - [Latest archived AIO source (DEV99)](releases/dev99.sh)
+- [Full progress dashboard](docs/dev100-progress.svg)
 
-Repository includes recovered versioned source, sanitized results and merged engineering master. The separate complete private PDF retains original raw reports, historical source attachments and photographs. Do not commit credentials, private keys, live pairing codes or unrelated personal records. Do not change repository visibility. Resume using the current master and actual evidence, not version numbers. DEV100 synchronization is progress documentation only. Future synchronization and stable deployment remain HOLD unless approved.
+## 🔐 Project controls
+
+Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. Future synchronization remains HOLD unless approved; this is a documentation/design update only. Stable v1.0.0 remains HOLD.
+
+## 🤝 Inspiration & credits
+
+Repository presentation and device-maintainer workflow inspired by [Evolution X](https://github.com/Evolution-X), with original UAS branding and independently qualified compatibility. No Evolution X code, branding assets or ROM images incorporated by this design update. Other upstream components require license and device compatibility review before reuse.
+
+<p align="center"><strong>🌱 Preserve the hardware. Evolve the experience.</strong></p>
