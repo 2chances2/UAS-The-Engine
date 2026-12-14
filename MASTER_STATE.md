@@ -1,3 +1,16 @@
+# UAS master checkpoint — DEV108 (2026-12-13, 22:29 EST)
+
+Latest experimental cumulative controller: [DEV108 v0.0.108](releases/dev108/dev108.sh). Full source read-back matched TV SHA-256 `a90fafc02b59d396c824f214bc6124b30db579dd3a51b6f6d0593d1838512a82`.
+
+- [Release notes and current process](releases/dev108/README.md)
+- [Actual 20-assignment execution JSON](releases/dev108/dev108-state.json): 4 PASS, 11 PARTIAL, 5 HOLD, 0 FAIL.
+- [Cinema Reference R1](releases/dev108/profiles/cinema-reference-r1.json)
+- [Ultra Cinema R1](releases/dev108/profiles/ultra-cinema-4k60-r1.json)
+
+Three recovery hooks intact. Internal 1080p framebuffer scales to 4K panel; native 4K compositor mode not established. Google account picker opened; protected setup-app enable denied by Android. No credential data published. Stable v1.0.0 HOLD. GitHub synchronization authorized for this experimental checkpoint only; subsequent sync remains HOLD.
+
+## Historical checkpoints (superseded status retained)
+
 # UAS master checkpoint — 2026-12-13, 20:22 EST
 ## Latest physical checkpoint — DEV100 v0.0.100
 DEV100 is the latest physically executed experimental controller. DEV99 remains the latest source/PDF archival checkpoint. DEV100 source is not uploaded in this progress-only synchronization.
