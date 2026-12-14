@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "version": "0.1.0-alpha.1",
+  "scope": "Curated historical research metadata; not live or universal device support.",
+  "source_revision": "c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93493b7edc3b",
+  "summary": {
+    "catalog_ids": 548,
+    "brand_records": 236,
+    "firmware_records": 13,
+    "stable_supported_devices": 0
+  },
+  "capabilities": [
+    {
+      "title": "CPU / architecture",
+      "group": "hardware",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Motherboard / PCB",
+      "group": "hardware",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Panel and calibration",
+      "group": "hardware",
+      "status": "HOLD"
+    },
+    {
+      "title": "GPU and graphics driver",
+      "group": "hardware",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Vulkan rendering",
+      "group": "hardware",
+      "status": "DECLARED_ONLY"
+    },
+    {
+      "title": "RAM / swap / storage",
+      "group": "hardware",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Thermal / performance",
+      "group": "hardware",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Power / resource efficiency",
+      "group": "hardware",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "1080p 60Hz Android UI",
+      "group": "display-media",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Native 4K media pipeline",
+      "group": "display-media",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Native 4K UI composition",
+      "group": "display-media",
+      "status": "HOLD"
+    },
+    {
+      "title": "HDR / Dolby Vision",
+      "group": "display-media",
+      "status": "DECLARED_ONLY"
+    },
+    {
+      "title": "Hardware video/audio codecs",
+      "group": "display-media",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "DRM / protected streaming",
+      "group": "display-media",
+      "status": "HOLD"
+    },
+    {
+      "title": "HDMI ARC/eARC",
+      "group": "display-media",
+      "status": "DECLARED_ONLY"
+    },
+    {
+      "title": "HDMI CEC / input switching",
+      "group": "display-media",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "VRR / gaming / dimming",
+      "group": "display-media",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "title": "Tuner / region-specific TV functions",
+      "group": "display-media",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Authorized local ADB",
+      "group": "connectivity",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Shizuku continuity",
+      "group": "connectivity",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "USB host / removable storage",
+      "group": "connectivity",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "USB peripheral / independent recovery",
+      "group": "connectivity",
+      "status": "HOLD"
+    },
+    {
+      "title": "Wi-Fi / local network",
+      "group": "connectivity",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Bluetooth / remote keys",
+      "group": "connectivity",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Android TV remote service",
+      "group": "connectivity",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Google Cast / AirPlay / DLNA",
+      "group": "connectivity",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "SSH / SFTP and external host",
+      "group": "connectivity",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "title": "Android 11 / API 30",
+      "group": "android",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Launcher / D-pad experience",
+      "group": "android",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Accessibility / remote navigation",
+      "group": "android",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "App-local dual-pane / overlay",
+      "group": "android",
+      "status": "RESEARCH_ONLY"
+    },
+    {
+      "title": "Native TV picture-in-picture",
+      "group": "android",
+      "status": "HOLD"
+    },
+    {
+      "title": "System split-screen",
+      "group": "android",
+      "status": "HOLD"
+    },
+    {
+      "title": "APK compatibility",
+      "group": "android",
+      "status": "FIXTURE_PASS"
+    },
+    {
+      "title": "Android version / framework modernization",
+      "group": "android",
+      "status": "HOLD"
+    },
+    {
+      "title": "Firmware catalog",
+      "group": "recovery",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Resumable acquisition / USB copy",
+      "group": "recovery",
+      "status": "SCOPED_OBSERVED"
+    },
+    {
+      "title": "Archive inspection / selective extraction",
+      "group": "recovery",
+      "status": "FIXTURE_PASS"
+    },
+    {
+      "title": "Kernel source / native dependency mapping",
+      "group": "recovery",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "OEM stock update",
+      "group": "recovery",
+      "status": "DOCUMENTED"
+    },
+    {
+      "title": "Supported rollback / downgrade",
+      "group": "recovery",
+      "status": "HOLD"
+    },
+    {
+      "title": "Manufacturer-supported unlock eligibility",
+      "group": "recovery",
+      "status": "HOLD"
+    },
+    {
+      "title": "Independent recovery rig",
+      "group": "recovery",
+      "status": "HOLD"
+    },
+    {
+      "title": "Security patch and vulnerability intelligence",
+      "group": "recovery",
+      "status": "PARTIAL"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Device and evidence registry",
+      "status": "ACTIVE_METADATA"
+    },
+    {
+      "title": "Hardware feature and dependency matrix",
+      "status": "DOCUMENTED"
+    },
+    {
+      "title": "Firmware sources and archive integrity",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "UAS read-only CLI",
+      "status": "FIXTURE_QUALIFIED"
+    },
+    {
+      "title": "Deterministic agent router / SQLite evidence",
+      "status": "FIXTURE_QUALIFIED"
+    },
+    {
+      "title": "Bounded work-order scheduler",
+      "status": "FIXTURE_QUALIFIED"
+    },
+    {
+      "title": "Knowledge graph / evidence memory",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Engineering rigs",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Resource accounting",
+      "status": "FIXTURE_QUALIFIED"
+    },
+    {
+      "title": "External tool and skill registry",
+      "status": "RESEARCH_REGISTRY"
+    },
+    {
+      "title": "Integration and adapter registry",
+      "status": "RESEARCH_REGISTRY"
+    },
+    {
+      "title": "Upstream credits",
+      "status": "DOCUMENTED"
+    },
+    {
+      "title": "Hermes Agent / Nous Research",
+      "status": "CANDIDATE"
+    },
+    {
+      "title": "AI orchestration / review loop",
+      "status": "PARTIAL"
+    },
+    {
+      "title": "Engineering lifecycle",
+      "status": "DOCUMENTED"
+    },
+    {
+      "title": "GitHub firmware lab",
+      "status": "HOLD"
+    },
+    {
+      "title": "Private Supabase metadata registry",
+      "status": "HISTORICAL_VERIFIED"
+    },
+    {
+      "title": "Manufacturer response tracker",
+      "status": "ACTIVE_METADATA"
+    },
+    {
+      "title": "Daily device discovery",
+      "status": "SCHEDULED"
+    },
+    {
+      "title": "Physical testing queue",
+      "status": "SCHEDULED"
+    },
+    {
+      "title": "Manufacturer inbound notification",
+      "status": "SCHEDULED"
+    },
+    {
+      "title": "Weekly update briefing",
+      "status": "SCHEDULED"
+    },
+    {
+      "title": "Publication privacy gate",
+      "status": "REQUIRED"
+    },
+    {
+      "title": "UAS TV Light and Full",
+      "status": "OFFLINE_CANDIDATE"
+    },
+    {
+      "title": "Preliminary privacy gate",
+      "status": "FIXTURE_QUALIFIED"
+    },
+    {
+      "title": "Update metadata",
+      "status": "OFFLINE_CANDIDATE"
+    }
+  ],
+  "updates": [
+    {
+      "name": "stable",
+      "published": false,
+      "version": null
+    },
+    {
+      "name": "beta",
+      "published": false,
+      "version": null
+    },
+    {
+      "name": "alpha",
+      "published": false,
+      "version": null
+    }
+  ],
+  "manufacturer_summary": {
+    "contacted": 7,
+    "sent": 13,
+    "replies": 0,
+    "snapshot": "2026-12-14T22:58:00Z"
+  },
+  "optional_apps": [
+    {
+      "name": "Termux",
+      "package": "com.termux",
+      "role": "External CLI, optional",
+      "source": "https://github.com/termux/termux-app"
+    },
+    {
+      "name": "Shizuku",
+      "package": "moe.shizuku.privileged.api",
+      "role": "Optional authorized service; no elevated adapter enabled",
+      "source": "https://github.com/RikkaApps/Shizuku"
+    },
+    {
+      "name": "Koolest",
+      "package": "dev.koolest",
+      "role": "Optional external launcher; no HOME change",
+      "source": "https://github.com/KoolestTVLauncher/Koolest-TV-Launcher"
+    },
+    {
+      "name": "SmartTube Beta",
+      "package": "org.smarttube.beta",
+      "role": "External media application; no settings or account access",
+      "source": "https://github.com/yuliskov/SmartTube"
+    }
+  ]
+}

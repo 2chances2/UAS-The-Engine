@@ -1,0 +1,25 @@
+# EvoXTV native TV application — 0.1.0-alpha.1 source candidate
+
+One Android project with **UAS TV Light** and **UAS TV Full** APK flavors. Both use the same native Java UI and curated, offline research metadata. Light exposes status, basic device declarations, a small external app catalog, updates and privacy. Full adds the hardware capability matrix, engineering resource register and manufacturer outreach snapshot. No Android permissions requested, no shell execution, no bundled third-party APKs, and no changes to the active TV controller.
+
+## Build requirements
+
+JDK 17, Gradle 8.11.1, Android SDK Platform 35 and Build Tools 35.0.0. AGP pinned to 8.9.0. This branch has no Gradle wrapper binary; use a verified local Gradle installation or generate/review the wrapper on a qualified workstation. Build from this directory:
+
+    gradle :app:assembleLightDebug :app:assembleFullDebug
+
+Expected debug artifacts: app/build/outputs/apk/light/debug/app-light-debug.apk and app/build/outputs/apk/full/debug/app-full-debug.apk. These are expected paths, not existing APKs. Release signing keys must never be stored in Git. No Android SDK/Gradle build was run in the current environment.
+
+## Qualification and migration
+
+1. Compile both variants, run lint, inspect manifest and final APK contents, record SHA-256 and size.
+2. Test on Android TV API 30 and additional API/ABI profiles; D-pad navigation, focus, Back, TV launcher banner, no touch, startup time and memory budget.
+3. Review local package launching; no package installation, removal, account access or privileged service calls.
+4. Migrate each eligible legacy feature into a typed Android adapter with explicit scope, exact device gates, permission review, independent fixtures and regression evidence. Never execute or embed all 74 shell files wholesale. Preserve their original paths and checksums.
+5. Keep firmware/AI orchestration on an authorized host, not the TV by default. Future signed channel updates and opt-in notifications require authentication, privacy, compatibility and user approval. No automatic installs.
+6. Optional third-party tools remain separate applications; verify licenses, publishers, signatures and dependencies before any redistribution. See ../CREDITS.md, ../NOTICE.md and ../docs/privacy.md.
+7. Run independent privacy, supply-chain, release and physical TV tests before promotion. The proposed app ID org.evoxtv.app and flavor suffixes are provisional pending ownership/name review.
+
+Sources: https://developer.android.com/training/tv/get-started/create ; https://developer.android.com/build/releases/agp-8-9-0-release-notes ; https://developer.android.com/training/package-visibility/declaring .
+
+Snapshot source revision: c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93493b7edc3b. Source metadata is a curated projection, not a live database or certification. Historical UAS TV scripts remain untouched.

@@ -1,0 +1,16 @@
+{
+  "status": "SOURCE_CANDIDATE",
+  "version": "0.1.0-alpha.1",
+  "flavors": [
+    "light",
+    "full"
+  ],
+  "build": "NOT_RUN",
+  "apk": "NOT_CREATED",
+  "physical": "NOT_RUN",
+  "permissions": [],
+  "runtime_dependencies": [],
+  "legacy_migration": "PENDING",
+  "publication": "HOLD",
+  "source_revision": "c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93493b7edc3b"
+}
