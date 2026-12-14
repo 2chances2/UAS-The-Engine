@@ -16,6 +16,10 @@
 
 ## Current engineering checkpoint
 
+![DEV120 current engineering progress](docs/dev120-progress.svg)
+
+![Light and Full source footprint](docs/dev120-editions.svg)
+
 Two separately packaged experimental editions: [Full](releases/dev120-full/) and [Light](releases/dev120-light/). Proposed release tags: `v0.0.120-full` and `v0.0.120-light`. GitHub Releases entries are not yet published.
 
 **DEV120 unified candidate** · **DEV119 physical startup repair** · Stable v1.0.0 HOLD
