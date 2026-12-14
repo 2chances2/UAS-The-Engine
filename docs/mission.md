@@ -1,10 +1,10 @@
-# EvoTVX · Mission & scope
+# EvoXTV · Mission & scope
 
 United States–based independent engineering project, designed for global Android TV and Google TV devices.
 
 **Preserve the hardware. Evolve the experience.**
 
-EvoTVX aims to extend useful device life through accessible diagnostics, reversible software modernization, exact-device recovery research, manufacturer collaboration and evidence-based compatibility testing. The UAS engine is the internal automation, evidence and recovery subsystem. EvoTVX is not a manufacturer, Google-certified product, official Evolution X port or released custom ROM.
+EvoXTV aims to extend useful device life through accessible diagnostics, reversible software modernization, exact-device recovery research, manufacturer collaboration and evidence-based compatibility testing. The UAS engine is the internal automation, evidence and recovery subsystem. EvoXTV is not a manufacturer, Google-certified product, official Evolution X port or released custom ROM.
 
 ## Objectives
 

@@ -1,4 +1,4 @@
-# EvoTVX · Consolidated engineering findings
+# EvoXTV · Consolidated engineering findings
 
 Snapshot: December 14, 2026. Consolidated summary, not a fresh device test.
 

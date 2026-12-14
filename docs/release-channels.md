@@ -1,4 +1,4 @@
-# EvoTVX · Release channels and naming
+# EvoXTV · Release channels and naming
 
 New public-facing naming uses Semantic Versioning (https://semver.org/). Existing immutable tags, file paths, evidence checksums and historical build aliases remain intact.
 
@@ -9,6 +9,6 @@ New public-facing naming uses Semantic Versioning (https://semver.org/). Existin
 | Beta | 0.x.y-beta.N | Future tested-device candidate |
 | Stable | 1.0.0 | HOLD pending release acceptance |
 
-Naming for future qualified deliverables: `EvoTVX-0.1.0-alpha.1-light.sh`, `EvoTVX-0.1.0-alpha.1-full.sh`, `EvoTVX-0.1.0-alpha.1-release-notes.md`, `EvoTVX-0.1.0-alpha.1-evidence.json`, `SHA256SUMS`. These are conventions, not created binaries. Internal work orders can retain existing IDs for audit.
+Naming for future qualified deliverables: `EvoXTV-0.1.0-alpha.1-light.sh`, `EvoXTV-0.1.0-alpha.1-full.sh`, `EvoXTV-0.1.0-alpha.1-release-notes.md`, `EvoXTV-0.1.0-alpha.1-evidence.json`, `SHA256SUMS`. These are conventions, not created binaries. Internal work orders can retain existing IDs for audit.
 
 Use human-readable issue and milestone names, reproducible SHA-256, hardware qualification matrix, installation and recovery instructions. Never rewrite existing release tags or claim untested compatibility.

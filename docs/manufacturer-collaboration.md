@@ -1,6 +1,6 @@
 # Manufacturer collaboration & response tracker
 
-Directory snapshot: **234 TV/streaming partner records** plus chipset and parts organizations. Based on [Google TV partners](https://tv.google/partners/) and [Android TV partners](https://www.android.com/tv/). These are discovery entries, not an exhaustive list of all retail brands, certification or EvoTVX support. Regional licensees, aliases and additional brands will be verified progressively.
+Directory snapshot: **234 TV/streaming partner records** plus chipset and parts organizations. Based on [Google TV partners](https://tv.google/partners/) and [Android TV partners](https://www.android.com/tv/). These are discovery entries, not an exhaustive list of all retail brands, certification or EvoXTV support. Regional licensees, aliases and additional brands will be verified progressively.
 
 ## Verified outreach
 

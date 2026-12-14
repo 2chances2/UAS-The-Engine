@@ -1,8 +1,8 @@
-# EvoTVX changelog
+# EvoXTV changelog
 
 ## Unreleased — professional project identity
 
-Original EvoTVX branding, consolidated evidence directory, manufacturer activity dashboard and proposed semantic release naming. No new binary or stable release. Existing historical version aliases remain below.
+Original EvoXTV branding, consolidated evidence directory, manufacturer activity dashboard and proposed semantic release naming. No new binary or stable release. Existing historical version aliases remain below.
 
 ---
 

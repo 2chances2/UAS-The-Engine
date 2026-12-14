@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "project": "EvoTVX",
+  "project": "EvoXTV",
   "snapshot_at": "2026-12-14T22:58:00Z",
   "observation": "Outbound status and timestamps checked in correspondence; inbound list empty at check. No claim of delivery/read or no response through other channels. Elapsed time computed as of snapshot.",
   "sources": [
