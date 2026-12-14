@@ -1,0 +1,1017 @@
+{
+  "schema": 1,
+  "version": "0.0.113",
+  "source_inputs": {
+    "registry": "c85868ab7fe503f1fa1373c1d1b5891ff5d66c471de72ca30d2ef1850506c02e",
+    "sources": "4969acec8b0e575a7bfe8beb9c1485884d830a3eeaae435d4529e1b61a6ab93f",
+    "research": "fbd6767ecbb1dceb396c1fbbe55e8404d74f6a264df1b91b9f44881fce518a9c",
+    "review": "256f005503812b8223113e98b98efa12cc876188f720bc294def30c69d956951"
+  },
+  "records": [
+    {
+      "canonical_url": "https://4pda.to/forum/index.php?showforum=315",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "4PDA",
+            "url": "https://4pda.to/forum/index.php?showforum=315",
+            "category": "community_research",
+            "review_status": "user_supplied",
+            "qualification": "other hardware"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://androidfilehost.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "AndroidFileHost",
+            "url": "https://androidfilehost.com/",
+            "category": "community_catalog",
+            "review_status": "previously_reviewed",
+            "qualification": "no exact TV recovery verified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://androidfilehost.com/?manufacturer=TCL&w=devices",
+      "observations": [
+        {
+          "input": "research",
+          "record": {
+            "url": "https://androidfilehost.com/?manufacturer=TCL&w=devices",
+            "finding": "TCL phones indexed; exact TV recovery image not identified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://calyxos.org/install",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "CalyxOS",
+            "url": "https://calyxos.org/install/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "supported devices only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://crdroid.net/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "crDroid",
+            "url": "https://crdroid.net/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "architecture reference only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://derpfest.org/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "DerpFest",
+            "url": "https://derpfest.org/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "architecture reference only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.android.com/tools/releases/platform-tools",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Android Platform Tools",
+            "url": "https://developer.android.com/tools/releases/platform-tools",
+            "category": "tool_reference",
+            "review_status": "previously_reviewed",
+            "qualification": "ADB and fastboot local tools; no verified bootloader transport"
+          }
+        },
+        {
+          "input": "sources",
+          "record": {
+            "name": "Android Platform Tools",
+            "url": "https://developer.android.com/tools/releases/platform-tools/",
+            "role": "official development tools"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developer.nvidia.com/shield-developer-os-images",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "NVIDIA SHIELD",
+            "url": "https://developer.nvidia.com/shield-developer-os-images",
+            "category": "oem_reference",
+            "review_status": "reviewed",
+            "qualification": "developer and recovery image model; not TCL"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developers.google.com/android/images",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Pixel factory images",
+            "url": "https://developers.google.com/android/images",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "Pixel only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://developers.google.com/android/ota",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Pixel full OTA",
+            "url": "https://developers.google.com/android/ota",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "Pixel only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://download.lineageos.org/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "LineageOS",
+            "url": "https://download.lineageos.org/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "requires supported exact device"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://e.foundation/e-os",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "/e/OS",
+            "url": "https://e.foundation/e-os/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "architecture reference only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://en-us.support.motorola.com/app/softwarefix",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Motorola Software Fix",
+            "url": "https://en-us.support.motorola.com/app/softwarefix",
+            "category": "oem_tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "Motorola only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://evolution-x.org/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Evolution X",
+            "url": "https://evolution-x.org/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "architecture reference only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "TCL",
+            "url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares/",
+            "category": "community_catalog",
+            "review_status": "reviewed",
+            "qualification": "T615T02 V073 listed; not V305 recovery"
+          }
+        },
+        {
+          "input": "review",
+          "record": {
+            "url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares/",
+            "status": "reviewed",
+            "catalog_updated": "2026-12-12T19:21:10.980008+00:00",
+            "candidate": {
+              "platform": "T615T02",
+              "version": "V073",
+              "package_type": "Full OTA ZIP",
+              "catalog_size": "1.89 GB",
+              "catalog_sha256": "f3c352d122d8bc55ed826239479dc3dfcc9523597cd11c370bba2c94b280e61c",
+              "catalog_release": "2024-04",
+              "catalog_build_date": "2026-08-07",
+              "catalog_incremental": "LF1V001",
+              "catalog_region": "EU",
+              "separate_recovery_image_listed": false
+            },
+            "disposition": "REFERENCE_ONLY",
+            "reason": "Older revision than recorded V305; internally inconsistent metadata; no manufacturer authentication or exact-project recovery qualification"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://filehunts.com/sources",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "FileHunts",
+            "url": "https://filehunts.com/sources/",
+            "category": "community_catalog",
+            "review_status": "previously_reviewed",
+            "qualification": "direct access previously failed"
+          }
+        },
+        {
+          "input": "research",
+          "record": {
+            "url": "https://filehunts.com/sources/",
+            "finding": "indexed source directory; direct page unavailable during review"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://flash.android.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Android Flash Tool",
+            "url": "https://flash.android.com/",
+            "category": "oem_tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "supported devices only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://forum.freaktab.com/forum/tv-player-support",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "FreakTab",
+            "url": "https://forum.freaktab.com/forum/tv-player-support",
+            "category": "community_research",
+            "review_status": "user_supplied",
+            "qualification": "other hardware"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/FaserF/TCL-Discussion-Telegram",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "TCL",
+            "url": "https://github.com/FaserF/TCL-Discussion-Telegram",
+            "category": "tracker",
+            "review_status": "reviewed",
+            "qualification": "docs/assets/firmwares.json index"
+          }
+        },
+        {
+          "input": "review",
+          "record": {
+            "url": "https://github.com/FaserF/TCL-Discussion-Telegram/tree/main",
+            "status": "reviewed_via_repository_root_and_published_documentation",
+            "resolved_url": "https://github.com/FaserF/TCL-Discussion-Telegram",
+            "license": "MIT repository code per GitHub",
+            "classification": "community tracker, not TCL-authorized recovery provider",
+            "use": "catalog metadata and dependency research only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/FaserF/TCL-Discussion-Telegram/blob/main/docs/firmwares.md",
+      "observations": [
+        {
+          "input": "research",
+          "record": {
+            "url": "https://github.com/FaserF/TCL-Discussion-Telegram/blob/main/docs/firmwares.md",
+            "finding": "T615T02 V073 catalog entry differs from V305; not deployment-qualified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/TrebleDroid/treble_experimentations/releases",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "TrebleDroid",
+            "url": "https://github.com/TrebleDroid/treble_experimentations/releases",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "requires exact ABI and vendor validation"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/althafvly/AmlogicKitchen",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Amlogic Kitchen",
+            "url": "https://github.com/althafvly/AmlogicKitchen",
+            "category": "offline_tool",
+            "review_status": "user_supplied",
+            "qualification": "format-specific; not established for T615T02"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/libxzr/FastbootEnhance/releases",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Fastboot Enhance",
+            "url": "https://github.com/libxzr/FastbootEnhance/releases",
+            "category": "tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "Windows; no target transport qualification"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ponces/treble_build_pe/releases",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "ponces",
+            "url": "https://github.com/ponces/treble_build_pe/releases",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "not qualified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/spike0en/nothing_archive",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Nothing archive",
+            "url": "https://github.com/spike0en/nothing_archive",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Nothing only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/spike0en/nothing_flasher",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Nothing Flasher",
+            "url": "https://github.com/spike0en/nothing_flasher",
+            "category": "oem_tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "Nothing only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/spike0en/oneplus_archive",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "OnePlus archive",
+            "url": "https://github.com/spike0en/oneplus_archive",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "OnePlus only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/ssut/payload-dumper-go",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "payload-dumper-go",
+            "url": "https://github.com/ssut/payload-dumper-go",
+            "category": "offline_tool",
+            "review_status": "reviewed",
+            "qualification": "Apache-2.0; payload.bin support; needs host qualification"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://github.com/zacharee/Bifrost",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Samsung Bifrost",
+            "url": "https://github.com/zacharee/Bifrost",
+            "category": "oem_tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "Samsung only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://gitlab.com/BenjaminDobell/Heimdall",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Heimdall",
+            "url": "https://gitlab.com/BenjaminDobell/Heimdall",
+            "category": "tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "Samsung only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://grapheneos.org/install/web",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "GrapheneOS",
+            "url": "https://grapheneos.org/install/web",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "supported Pixel only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://mifirm.net/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "MiFirm",
+            "url": "https://mifirm.net/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Xiaomi only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://mirrors.lolinet.com/firmware/lenomola",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Lolinet",
+            "url": "https://mirrors.lolinet.com/firmware/lenomola/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Motorola/Lenovo only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://orangefox.download/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "OrangeFox",
+            "url": "https://orangefox.download/",
+            "category": "recovery_reference",
+            "review_status": "user_supplied",
+            "qualification": "no exact TCL build verified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://oxygenupdater.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Oxygen Updater",
+            "url": "https://oxygenupdater.com/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "OnePlus only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://paranoidandroid.co/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Paranoid Android",
+            "url": "https://paranoidandroid.co/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "architecture reference only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pitchblackrecovery.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "PBRP",
+            "url": "https://pitchblackrecovery.com/",
+            "category": "recovery_reference",
+            "review_status": "user_supplied",
+            "qualification": "no exact TCL build verified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://pixelos.net/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "PixelOS",
+            "url": "https://pixelos.net/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "architecture reference only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://remurusama.github.io/OTA-Pulse",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "OTA Pulse",
+            "url": "https://remurusama.github.io/OTA-Pulse/",
+            "category": "architecture",
+            "review_status": "previously_reviewed",
+            "qualification": "other OEM OTA workflow"
+          }
+        },
+        {
+          "input": "research",
+          "record": {
+            "url": "https://remurusama.github.io/OTA-Pulse/",
+            "finding": "OnePlus Realme OPPO native OTA architecture; not a TCL client"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://samfrew.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "SamFrew",
+            "url": "https://samfrew.com/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Samsung only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://samfw.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "SamFW",
+            "url": "https://samfw.com/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Samsung only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://slimboxtv.ru/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "slimBOXtv",
+            "url": "https://slimboxtv.ru/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "Amlogic; not TCL"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://source.android.com/docs/core/architecture/bootloader/locking_unlocking",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "AOSP bootloader",
+            "url": "https://source.android.com/docs/core/architecture/bootloader/locking_unlocking",
+            "category": "architecture",
+            "review_status": "reviewed",
+            "qualification": "OEM support and physical confirmation required"
+          }
+        },
+        {
+          "input": "sources",
+          "record": {
+            "name": "Android bootloader documentation",
+            "url": "https://source.android.com/docs/core/architecture/bootloader/locking_unlocking",
+            "role": "supported unlock behavior, not device-specific proof"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://source.android.com/docs/core/tests/vts/gsi",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "AOSP GSI",
+            "url": "https://source.android.com/docs/core/tests/vts/gsi",
+            "category": "architecture",
+            "review_status": "reviewed",
+            "qualification": "Treble does not prove deployability"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://sourceforge.net/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "SourceForge",
+            "url": "https://sourceforge.net/",
+            "category": "community_catalog",
+            "review_status": "previously_reviewed",
+            "qualification": "tool discovery"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://sourceforge.net/projects/andyyan-gsi/files",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "AndyYan",
+            "url": "https://sourceforge.net/projects/andyyan-gsi/files/",
+            "category": "rom_reference",
+            "review_status": "user_supplied",
+            "qualification": "not qualified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://sourceforge.net/projects/payload-dumper-go.mirror",
+      "observations": [
+        {
+          "input": "sources",
+          "record": {
+            "name": "payload-dumper-go SourceForge mirror",
+            "url": "https://sourceforge.net/projects/payload-dumper-go.mirror/",
+            "role": "offline OTA analysis; not yet qualified or installed"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://sourceforge.net/projects/sevenzip",
+      "observations": [
+        {
+          "input": "sources",
+          "record": {
+            "name": "7-Zip SourceForge",
+            "url": "https://sourceforge.net/projects/sevenzip/",
+            "role": "offline archive analysis"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://spflashtool.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "SP Flash Tool",
+            "url": "https://spflashtool.com/",
+            "category": "tool_reference",
+            "review_status": "user_supplied",
+            "qualification": "phone chipset tool; no TV transport qualification"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.google.com/chromecast/answer/7124014",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Google TV",
+            "url": "https://support.google.com/chromecast/answer/7124014",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "not TCL"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.tcl.com/en_US/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+      "observations": [
+        {
+          "input": "sources",
+          "record": {
+            "name": "TCL exact-model recovery instructions",
+            "url": "https://support.tcl.com/en_US/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+            "role": "official recovery authority"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+      "observations": [
+        {
+          "input": "research",
+          "record": {
+            "url": "https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+            "finding": "manufacturer requires exact model USB software"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://support.tcl.com/us",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "TCL",
+            "url": "https://support.tcl.com/us",
+            "category": "oem_support",
+            "review_status": "reviewed",
+            "qualification": "exact model recovery authority"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://toengel.net/philipsblog/firmware-archiv",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Philips",
+            "url": "https://toengel.net/philipsblog/firmware-archiv/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "not TCL"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://twrp.me/Devices",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "TWRP",
+            "url": "https://twrp.me/Devices/",
+            "category": "recovery_reference",
+            "review_status": "user_supplied",
+            "qualification": "no exact TCL build verified"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2JXLC4L34GX73TE",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Amazon Fire Tablet",
+            "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2JXLC4L34GX73TE",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "Fire only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.asus.com/support",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "ASUS",
+            "url": "https://www.asus.com/support/",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "ASUS only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.avsforum.com/threads/tcl-2023-q7-series-owners-thread.3275429/page-9",
+      "observations": [
+        {
+          "input": "review",
+          "record": {
+            "url": "https://www.avsforum.com/threads/tcl-2023-q7-series-owners-thread.3275429/page-9",
+            "status": "access_unavailable",
+            "use": "potential owner reports, picture and sound calibration; no claims extracted"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.hisense-usa.com/support/firmware-download",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Hisense",
+            "url": "https://www.hisense-usa.com/support/firmware-download",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "not TCL"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.rtings.com/tv/reviews/tcl/q7-q750g-qled/settings",
+      "observations": [
+        {
+          "input": "review",
+          "record": {
+            "url": "https://www.rtings.com/tv/reviews/tcl/q7-q750g-qled/settings",
+            "status": "reviewed_search_result",
+            "use": "independent Q750G calibration reference, not firmware authority"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.sammobile.com/firmwares",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "SamMobile",
+            "url": "https://www.sammobile.com/firmwares/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Samsung only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://www.sony.com/electronics/support/televisions-projectors-lcd-tvs-android-/downloads",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "Sony",
+            "url": "https://www.sony.com/electronics/support/televisions-projectors-lcd-tvs-android-/downloads",
+            "category": "oem_reference",
+            "review_status": "user_supplied",
+            "qualification": "not TCL"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xdaforums.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "XDA",
+            "url": "https://xdaforums.com/",
+            "category": "community_research",
+            "review_status": "user_supplied",
+            "qualification": "device-specific research only"
+          }
+        }
+      ]
+    },
+    {
+      "canonical_url": "https://xmfirmwareupdater.com/",
+      "observations": [
+        {
+          "input": "registry",
+          "record": {
+            "name": "XM Firmware Updater",
+            "url": "https://xmfirmwareupdater.com/",
+            "category": "community_catalog",
+            "review_status": "user_supplied",
+            "qualification": "Xiaomi only"
+          }
+        }
+      ]
+    }
+  ],
+  "policy": "Reference metadata only. Conflicting observations retained; no automatic downloads, installations or deployment."
+}
