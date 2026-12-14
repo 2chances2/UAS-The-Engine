@@ -1,0 +1,448 @@
+{
+  "version": "DEV112-registry-r1",
+  "utc": "2026-12-14T04:13:10.635743+00:00",
+  "parent_sha256": "e6efadf2d3325c80b43b6794f22bb279910da1f4eac904c9ba11b0f86946692f",
+  "target": {
+    "model": "75Q750G",
+    "platform": "T615T02",
+    "device": "G05",
+    "board": "C05",
+    "project_id": "9889",
+    "recorded_firmware": "V8-T615T02-LF1V305.000880",
+    "live_abi": "armeabi-v7a,armeabi",
+    "live_sdk": "30"
+  },
+  "sources": [
+    {
+      "name": "TCL",
+      "url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares/",
+      "category": "community_catalog",
+      "review_status": "reviewed",
+      "qualification": "T615T02 V073 listed; not V305 recovery"
+    },
+    {
+      "name": "TCL",
+      "url": "https://github.com/FaserF/TCL-Discussion-Telegram",
+      "category": "tracker",
+      "review_status": "reviewed",
+      "qualification": "docs/assets/firmwares.json index"
+    },
+    {
+      "name": "TCL",
+      "url": "https://support.tcl.com/us",
+      "category": "oem_support",
+      "review_status": "reviewed",
+      "qualification": "exact model recovery authority"
+    },
+    {
+      "name": "Google TV",
+      "url": "https://support.google.com/chromecast/answer/7124014",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "not TCL"
+    },
+    {
+      "name": "NVIDIA SHIELD",
+      "url": "https://developer.nvidia.com/shield-developer-os-images",
+      "category": "oem_reference",
+      "review_status": "reviewed",
+      "qualification": "developer and recovery image model; not TCL"
+    },
+    {
+      "name": "Sony",
+      "url": "https://www.sony.com/electronics/support/televisions-projectors-lcd-tvs-android-/downloads",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "not TCL"
+    },
+    {
+      "name": "Philips",
+      "url": "https://toengel.net/philipsblog/firmware-archiv/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "not TCL"
+    },
+    {
+      "name": "Hisense",
+      "url": "https://www.hisense-usa.com/support/firmware-download",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "not TCL"
+    },
+    {
+      "name": "XDA",
+      "url": "https://xdaforums.com/",
+      "category": "community_research",
+      "review_status": "user_supplied",
+      "qualification": "device-specific research only"
+    },
+    {
+      "name": "4PDA",
+      "url": "https://4pda.to/forum/index.php?showforum=315",
+      "category": "community_research",
+      "review_status": "user_supplied",
+      "qualification": "other hardware"
+    },
+    {
+      "name": "FreakTab",
+      "url": "https://forum.freaktab.com/forum/tv-player-support",
+      "category": "community_research",
+      "review_status": "user_supplied",
+      "qualification": "other hardware"
+    },
+    {
+      "name": "LineageOS",
+      "url": "https://download.lineageos.org/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "requires supported exact device"
+    },
+    {
+      "name": "slimBOXtv",
+      "url": "https://slimboxtv.ru/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "Amlogic; not TCL"
+    },
+    {
+      "name": "Samsung Bifrost",
+      "url": "https://github.com/zacharee/Bifrost",
+      "category": "oem_tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "Samsung only"
+    },
+    {
+      "name": "SamFW",
+      "url": "https://samfw.com/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Samsung only"
+    },
+    {
+      "name": "SamFrew",
+      "url": "https://samfrew.com/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Samsung only"
+    },
+    {
+      "name": "SamMobile",
+      "url": "https://www.sammobile.com/firmwares/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Samsung only"
+    },
+    {
+      "name": "Pixel factory images",
+      "url": "https://developers.google.com/android/images",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "Pixel only"
+    },
+    {
+      "name": "Pixel full OTA",
+      "url": "https://developers.google.com/android/ota",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "Pixel only"
+    },
+    {
+      "name": "Android Flash Tool",
+      "url": "https://flash.android.com/",
+      "category": "oem_tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "supported devices only"
+    },
+    {
+      "name": "XM Firmware Updater",
+      "url": "https://xmfirmwareupdater.com/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Xiaomi only"
+    },
+    {
+      "name": "MiFirm",
+      "url": "https://mifirm.net/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Xiaomi only"
+    },
+    {
+      "name": "Oxygen Updater",
+      "url": "https://oxygenupdater.com/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "OnePlus only"
+    },
+    {
+      "name": "OnePlus archive",
+      "url": "https://github.com/spike0en/oneplus_archive",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "OnePlus only"
+    },
+    {
+      "name": "Nothing archive",
+      "url": "https://github.com/spike0en/nothing_archive",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Nothing only"
+    },
+    {
+      "name": "Nothing Flasher",
+      "url": "https://github.com/spike0en/nothing_flasher",
+      "category": "oem_tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "Nothing only"
+    },
+    {
+      "name": "Lolinet",
+      "url": "https://mirrors.lolinet.com/firmware/lenomola/",
+      "category": "community_catalog",
+      "review_status": "user_supplied",
+      "qualification": "Motorola/Lenovo only"
+    },
+    {
+      "name": "Motorola Software Fix",
+      "url": "https://en-us.support.motorola.com/app/softwarefix",
+      "category": "oem_tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "Motorola only"
+    },
+    {
+      "name": "ASUS",
+      "url": "https://www.asus.com/support/",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "ASUS only"
+    },
+    {
+      "name": "Amazon Fire Tablet",
+      "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2JXLC4L34GX73TE",
+      "category": "oem_reference",
+      "review_status": "user_supplied",
+      "qualification": "Fire only"
+    },
+    {
+      "name": "Evolution X",
+      "url": "https://evolution-x.org/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "architecture reference only"
+    },
+    {
+      "name": "crDroid",
+      "url": "https://crdroid.net/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "architecture reference only"
+    },
+    {
+      "name": "Paranoid Android",
+      "url": "https://paranoidandroid.co/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "architecture reference only"
+    },
+    {
+      "name": "PixelOS",
+      "url": "https://pixelos.net/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "architecture reference only"
+    },
+    {
+      "name": "DerpFest",
+      "url": "https://derpfest.org/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "architecture reference only"
+    },
+    {
+      "name": "/e/OS",
+      "url": "https://e.foundation/e-os/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "architecture reference only"
+    },
+    {
+      "name": "GrapheneOS",
+      "url": "https://grapheneos.org/install/web",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "supported Pixel only"
+    },
+    {
+      "name": "CalyxOS",
+      "url": "https://calyxos.org/install/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "supported devices only"
+    },
+    {
+      "name": "AOSP GSI",
+      "url": "https://source.android.com/docs/core/tests/vts/gsi",
+      "category": "architecture",
+      "review_status": "reviewed",
+      "qualification": "Treble does not prove deployability"
+    },
+    {
+      "name": "TrebleDroid",
+      "url": "https://github.com/TrebleDroid/treble_experimentations/releases",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "requires exact ABI and vendor validation"
+    },
+    {
+      "name": "AndyYan",
+      "url": "https://sourceforge.net/projects/andyyan-gsi/files/",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "not qualified"
+    },
+    {
+      "name": "ponces",
+      "url": "https://github.com/ponces/treble_build_pe/releases",
+      "category": "rom_reference",
+      "review_status": "user_supplied",
+      "qualification": "not qualified"
+    },
+    {
+      "name": "TWRP",
+      "url": "https://twrp.me/Devices/",
+      "category": "recovery_reference",
+      "review_status": "user_supplied",
+      "qualification": "no exact TCL build verified"
+    },
+    {
+      "name": "OrangeFox",
+      "url": "https://orangefox.download/",
+      "category": "recovery_reference",
+      "review_status": "user_supplied",
+      "qualification": "no exact TCL build verified"
+    },
+    {
+      "name": "PBRP",
+      "url": "https://pitchblackrecovery.com/",
+      "category": "recovery_reference",
+      "review_status": "user_supplied",
+      "qualification": "no exact TCL build verified"
+    },
+    {
+      "name": "Android Platform Tools",
+      "url": "https://developer.android.com/tools/releases/platform-tools",
+      "category": "tool_reference",
+      "review_status": "previously_reviewed",
+      "qualification": "ADB and fastboot local tools; no verified bootloader transport"
+    },
+    {
+      "name": "payload-dumper-go",
+      "url": "https://github.com/ssut/payload-dumper-go",
+      "category": "offline_tool",
+      "review_status": "reviewed",
+      "qualification": "Apache-2.0; payload.bin support; needs host qualification"
+    },
+    {
+      "name": "Fastboot Enhance",
+      "url": "https://github.com/libxzr/FastbootEnhance/releases",
+      "category": "tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "Windows; no target transport qualification"
+    },
+    {
+      "name": "Heimdall",
+      "url": "https://gitlab.com/BenjaminDobell/Heimdall",
+      "category": "tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "Samsung only"
+    },
+    {
+      "name": "Amlogic Kitchen",
+      "url": "https://github.com/althafvly/AmlogicKitchen",
+      "category": "offline_tool",
+      "review_status": "user_supplied",
+      "qualification": "format-specific; not established for T615T02"
+    },
+    {
+      "name": "SP Flash Tool",
+      "url": "https://spflashtool.com/",
+      "category": "tool_reference",
+      "review_status": "user_supplied",
+      "qualification": "phone chipset tool; no TV transport qualification"
+    },
+    {
+      "name": "SourceForge",
+      "url": "https://sourceforge.net/",
+      "category": "community_catalog",
+      "review_status": "previously_reviewed",
+      "qualification": "tool discovery"
+    },
+    {
+      "name": "AndroidFileHost",
+      "url": "https://androidfilehost.com/",
+      "category": "community_catalog",
+      "review_status": "previously_reviewed",
+      "qualification": "no exact TV recovery verified"
+    },
+    {
+      "name": "OTA Pulse",
+      "url": "https://remurusama.github.io/OTA-Pulse/",
+      "category": "architecture",
+      "review_status": "previously_reviewed",
+      "qualification": "other OEM OTA workflow"
+    },
+    {
+      "name": "FileHunts",
+      "url": "https://filehunts.com/sources/",
+      "category": "community_catalog",
+      "review_status": "previously_reviewed",
+      "qualification": "direct access previously failed"
+    },
+    {
+      "name": "AOSP bootloader",
+      "url": "https://source.android.com/docs/core/architecture/bootloader/locking_unlocking",
+      "category": "architecture",
+      "review_status": "reviewed",
+      "qualification": "OEM support and physical confirmation required"
+    }
+  ],
+  "counts": {
+    "total": 56,
+    "reviewed_this_turn": 7,
+    "previously_reviewed": 5,
+    "user_supplied_unverified": 44
+  },
+  "tool_presence_only": {
+    "adb": true,
+    "fastboot": true,
+    "python": true,
+    "git": true,
+    "curl": true,
+    "readelf": true,
+    "unzip": true,
+    "xz": true,
+    "go": false,
+    "payload-dumper-go": false,
+    "java": false,
+    "javac": false,
+    "aapt": false,
+    "d8": false,
+    "7z": false
+  },
+  "catalog_candidate": {
+    "platform": "T615T02",
+    "version": "V073",
+    "classification": "OLDER_FAMILY_MATCH_NOT_APPROVED",
+    "manufacturer_recovery_verified": false
+  },
+  "v305": "community corroboration, authenticated package unavailable",
+  "policy": "No foreign device image deployment. No execution of downloaded utilities. No automatic bootloader or firmware writes. Review status is not runtime qualification.",
+  "retained_DEV108_counts": {
+    "PASS": 5,
+    "PARTIAL": 11,
+    "HOLD": 4,
+    "FAIL": 0
+  },
+  "github": "HOLD",
+  "stable": "HOLD"
+}
