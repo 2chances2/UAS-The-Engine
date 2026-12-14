@@ -1,3 +1,11 @@
+# DEV113 — Latest engineering checkpoint
+
+[Current release archive](releases/dev113/README.md) · [Closure report](releases/dev113/closure-r1.json) · [Integrated source](releases/dev113/dev113.sh) · [Merged registry](releases/dev113/registry.json).
+
+DEV108: 6 PASS, 10 PARTIAL, 4 HOLD, 0 FAIL. DEV109: 2 PASS, 11 PARTIAL, 7 HOLD, 0 FAIL. DEV113: 11/11 orchestration jobs PASS. Fresh memory regression 19/19 checks; 42.62% lower peak process RSS in synthetic hash benchmark. Picture contrast attempt unverified, CPU statistics access denied. All three recovery hooks preserved; exact-model firmware unavailable. Stable v1.0.0 HOLD. This private archive explicitly authorized.
+
+## Preserved prior checkpoint
+
 # DEV109 — Latest engineering archive
 
 [Device inventory, architecture index, cumulative controller and firmware lab](releases/dev109/README.md). DEV109: 2 PASS, 11 PARTIAL, 7 HOLD, 0 FAIL. DEV108 closure retained: 5 PASS, 11 PARTIAL, 4 HOLD, 0 FAIL. 14 real firmware configuration files copied locally and checksum verified. No full firmware dump, ownership change or live flash. Stable v1.0.0 HOLD. This GitHub archive update explicitly authorized.
