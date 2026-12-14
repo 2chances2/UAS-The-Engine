@@ -4,7 +4,7 @@
 <p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Give existing hardware a second life. Modernize the software, preserve the device.</p>
 
 <p align="center">
-  🔵 DEV100 · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
+  🔵 DEV108 · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
 </p>
 
 <p align="center">
@@ -28,9 +28,15 @@
 
 ## 📊 Development progress
 
+**Latest checkpoint:** DEV108 experimental, physically executed December 13, 2026 at 22:29 EST. 20 assignments: 4 PASS, 11 PARTIAL, 5 HOLD, 0 FAIL. [Full release notes](releases/dev108/README.md) · [Source](releases/dev108/dev108.sh) · [Current JSON evidence](releases/dev108/dev108-state.json) · [Master state](MASTER_STATE.md).
+
+Native 4K system composition, genuine HDR playback and reboot recovery remain open qualification gates. The existing 1080p UI and three boot hooks are preserved.
+
+### Historical DEV100 dashboard (superseded)
+
 ![DEV100 measured engineering progress](docs/dev100-progress.svg)
 
-**Latest physical checkpoint:** December 13, 2026, 20:22 EST.
+**Historical physical checkpoint:** December 13, 2026, 20:22 EST.
 
 | Capability | State |
 |---|---|
@@ -70,7 +76,7 @@ Each additional model must qualify independently. Do not use a device image or t
 
 | Channel | Status | Reference |
 |---|---|---|
-| 🔵 Experimental | DEV100, physically executed, incomplete research | [Progress record](history/2026-12-13-dev100-progress.md) |
+| 🔵 Experimental | DEV108, physically executed, incomplete qualification | [Current release](releases/dev108/README.md) |
 | 🟣 Archived | DEV99 latest archived cumulative source and merged master | [Source](releases/dev99.sh) |
 | 🟢 Stable | v1.0.0 on HOLD | No production release |
 
@@ -78,7 +84,7 @@ These are development channels, not additional Git branches or downloadable ROM 
 
 ## 🗺️ Roadmap
 
-- **P0 — Reliability:** diagnose DEV100 early termination and complete the remaining 18 research assignments.
+- **P0 — Reliability:** DEV100 loop corrected; all 20 research probes processed. Qualify current recovery on a new boot and complete DEV108 outstanding hardware tests.
 - **P0 — Device bring-up:** qualify exact-model recovery, supported external transport and OEM unlock eligibility.
 - **P1 — Entertainment:** compile and physically test the Window Lab companion, native PiP and multi-window compatibility.
 - **P1 — Universal connectivity:** verify phone/laptop access and checksum-based report synchronization.
@@ -87,7 +93,7 @@ These are development channels, not additional Git branches or downloadable ROM 
 
 ## 📲 Installation & testing
 
-There is no flashable UAS ROM or OTA package. DEV100 runs experimentally in Termux on the reference television. DEV99 remains the latest source archived in this repository. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
+There is no flashable UAS ROM or OTA package. DEV108 runs experimentally in Termux on the reference television. Its exact cumulative source is archived in this repository. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
 
 Keep the offline engine independent of cloud access. Approve critical changes separately. No automatic flashing, unlocking or security bypass.
 
@@ -98,12 +104,13 @@ Keep the offline engine independent of cloud access. Approve critical changes se
 - [Historical results and architecture](history/2026-12-13-dev85-99.md)
 - [Source lineage and checksums](history/dev99-source-manifest.tsv)
 - [Changelog](CHANGELOG.md)
-- [Latest archived AIO source (DEV99)](releases/dev99.sh)
+- [Latest experimental AIO source (DEV108)](releases/dev108/dev108.sh)
+- [Historical DEV99 source](releases/dev99.sh)
 - [Full progress dashboard](docs/dev100-progress.svg)
 
 ## 🔐 Project controls
 
-Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. Future synchronization remains HOLD unless approved; this is a documentation/design update only. Stable v1.0.0 remains HOLD.
+Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. Future synchronization remains HOLD unless approved; the DEV108 source and JSON checkpoint publication is explicitly authorized. Stable v1.0.0 remains HOLD.
 
 ## 🤝 Inspiration & credits
 
