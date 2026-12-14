@@ -1,0 +1,163 @@
+{
+  "version": "0.0.102",
+  "utc": "2026-12-14T04:22:00.022477+00:00",
+  "candidate_sha256": "095b28b41d17aa49e75c2fb0217fc6245cc54c8be4f0e9c03accb8f042dbfcd0",
+  "parent_sha256": "aa07e3872e96d154983d148ae552f5945441083031453e50bc6d5bfe0d051a29",
+  "tests": [
+    {
+      "test": "DEV101 exact parent hash",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "reference TV and authorized ADB",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "legacy loop correction retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "inherited administration self-test",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "streaming SHA-256 equivalence",
+      "result": "PASS",
+      "detail": {
+        "sha256": "fbef5aa4c080b4197651e2316d4efbf55c85fa6e09cbd8d8425435c3703c865f",
+        "bytes": 16777216
+      }
+    },
+    {
+      "test": "exact byte accounting",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "compressed round-trip integrity",
+      "result": "PASS",
+      "detail": {
+        "compressed_bytes": 73271,
+        "original_bytes": 16777216
+      }
+    },
+    {
+      "test": "disk-backed index insert",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "duplicate suppression",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "index persists across reopen",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "symlink rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "directory rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "oversized input rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "path scope rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "bounded processing benchmark",
+      "result": "PASS",
+      "detail": [
+        {
+          "mode": "whole",
+          "sha256": "fbef5aa4c080b4197651e2316d4efbf55c85fa6e09cbd8d8425435c3703c865f",
+          "peak_rss_kib": 27996,
+          "seconds": 0.0512
+        },
+        {
+          "mode": "stream",
+          "sha256": "fbef5aa4c080b4197651e2316d4efbf55c85fa6e09cbd8d8425435c3703c865f",
+          "peak_rss_kib": 16064,
+          "seconds": 0.0626
+        }
+      ]
+    },
+    {
+      "test": "temporary test data cleaned",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "test": "post-run memory resource floor",
+      "result": "PASS",
+      "detail": {
+        "MemTotal": 2788640,
+        "MemAvailable": 1010120,
+        "SwapTotal": 917500,
+        "SwapFree": 562428
+      }
+    },
+    {
+      "test": "actual project report index",
+      "result": "PASS",
+      "detail": {
+        "processed": 2,
+        "total": 2
+      }
+    },
+    {
+      "test": "SQLite integrity check",
+      "result": "PASS",
+      "detail": null
+    }
+  ],
+  "pass": 19,
+  "fail": 0,
+  "before_kib": {
+    "MemTotal": 2788640,
+    "MemAvailable": 995384,
+    "SwapTotal": 917500,
+    "SwapFree": 567292
+  },
+  "after_kib": {
+    "MemTotal": 2788640,
+    "MemAvailable": 1010120,
+    "SwapTotal": 917500,
+    "SwapFree": 562428
+  },
+  "indexed": [
+    {
+      "sha256": "2e35a1f7b18c8a30dd2101e46250fbc266edfe8e7141bff8b918621e1045cd2c",
+      "bytes": 5963,
+      "inserted": false,
+      "name": "dev101-admin-20261214T015850Z-nldxdaqg.txt"
+    },
+    {
+      "sha256": "2c0de0ef25aece11b1bd9cf817d8f24f074bcf24964a3c70c289126c828b9b9d",
+      "bytes": 933,
+      "inserted": false,
+      "name": "dev101-stream-ln25ygs3.txt"
+    }
+  ],
+  "limitations": [
+    "No system swap activation, root, firmware modification, playback or reboot test.",
+    "Benchmark uses synthetic data; not a whole-system speed claim.",
+    "Index stores only digest, size and scoped filename."
+  ]
+}
