@@ -1,19 +1,21 @@
 # UAS — The Engine
-Universal Device Intelligence & Autonomous Recovery Factory
-Evolution TV.
+Universal Device Intelligence & Autonomous Recovery Factory / Evolution TV.
 
-Private engineering repository for device intelligence, diagnostics, repeatable recovery and version-controlled development. The TCL 75Q750G is the initial reference device; the architecture is intended to expand to other devices only after model-specific qualification.
+Private engineering repository focused on extending the useful life of existing devices. TCL 75Q750G is the reference platform; other devices require separate qualification.
 
-## Current checkpoint
-- Latest physically executed controller: v0.8.4 (dev84), 2026-12-13, 16:04–16:05 EST.
-- 69 assignments processed: 28 PASS, 40 PARTIAL, 1 HOLD, 0 FAIL/SKIP. Production acceptance remains HOLD.
-- Next development: qualify TLS, Shizuku client/auto-start, actual boot receipt, and independent recovery; dev85 not yet built.
-- The local orchestration is deterministic; no running cloud LLM or remote autonomous agent is claimed.
+## Latest checkpoint
+- DEV99 v0.0.99 is latest physically executed and archived cumulative controller.
+- Two focused device runs: 5 PASS, 5 PARTIAL, 0 failed each; no full DEV99 acceptance or live AI claim.
+- OEM unlocking switch absent; development settings enabled; oem_lock service not found; bootloader locked. Independent factory recovery and external service transport unqualified.
+- Every controller checkbox is a development requirement, never a physical PASS.
+- Stable v1.0.0 HOLD. No root, unlock, flash or reboot performed by archival sync.
 
-## Repository scope
-Maintain project description, development progress, release history, versioned controller source where recoverable, and sanitized historical execution logs. Large engineering PDFs, photographs, complete raw hardware dumps and other bulk assets remain in the separate engineering archive. No credentials, private keys, live pairing codes, or unrelated personal records in Git.
+## Master records
+- [Merged engineering master PDF (repository edition)](docs/UAS_The_Engine_Merged_Master_DEV99.pdf)
+- [Master checkpoint](MASTER_STATE.md)
+- [Historical results and architecture](history/2026-12-13-dev85-99.md)
+- [Source lineage and checksums](history/dev99-source-manifest.tsv)
+- [Changelog](CHANGELOG.md)
+- [Current AIO source](releases/dev99.sh)
 
-## Resume
-Read MASTER_STATE.md, CHANGELOG.md, and the release/history directories before changing code. Use actual physical logs to qualify a release; a source file alone is not device-test evidence. Preserve prior versions and verified defaults. Do not flash, unlock, force pairing, disable security, or reboot without explicit operator authorization.
-
-Repository is private. Never change visibility or share externally without owner approval.
+Repository includes recovered versioned source, sanitized results and merged engineering master. The separate complete private PDF retains original raw reports, historical source attachments and photographs. Do not commit credentials, private keys, live pairing codes or unrelated personal records. Do not change repository visibility. Resume using the current master and actual evidence, not version numbers. This synchronization is authorized for the present archive; future sync and stable deployment remain HOLD unless approved.
