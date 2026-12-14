@@ -1,0 +1,65 @@
+INITIAL
+    mResumedActivity: ActivityRecord{[redacted] com.termux/.app.TermuxActivity}
+Failed to write while dumping service activity: Broken pipe
+KOOLEST warm/resume latency, no forced stop
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.koolest/.MainActivity
+TotalTime: 85
+WaitTime: 90
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.termux/.app.TermuxActivity
+TotalTime: 176
+WaitTime: 29
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.koolest/.MainActivity
+TotalTime: 85
+WaitTime: 503
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.termux/.app.TermuxActivity
+TotalTime: 132
+WaitTime: 143
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.koolest/.MainActivity
+TotalTime: 85
+WaitTime: 33
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.termux/.app.TermuxActivity
+TotalTime: 132
+WaitTime: 444
+FINAL
+    mResumedActivity: ActivityRecord{[redacted] com.termux/.app.TermuxActivity}
+Failed to write while dumping service activity: Broken pipe
+REBOOTNYA_PERMISSION
+    requested permissions:
+      github.daisukikaffuchino.rebootnya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      moe.shizuku.manager.permission.API_V23
+    install permissions:
+      github.daisukikaffuchino.rebootnya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=679862 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+  queries via intent:
+    [unknown app id 10055]:
+5321
+APK_SIG
+tsuyu-0.5.0-standalone.apk: OK
+sha256sum: tsuyu.apk: No such file or directory
+tsuyu.apk: FAILED open or read
+sha256sum: tsuyu-0.5.0-store.apk: No such file or directory
+tsuyu-0.5.0-store.apk: FAILED open or read
+sha256sum: WARNING: 2 listed files could not be read

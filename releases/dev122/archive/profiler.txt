@@ -1,0 +1,162 @@
+PERFETTO_QUERY
+Not meant for machine consumption. Use --query-raw for scripts.
+producers: {
+  id: 1
+  name: "traced" 
+  uid: 0 
+}
+producers: {
+  id: 2
+  name: "perfetto.traced_probes" 
+  uid: 0 
+}
+producers: {
+  id: 3
+  name: "/system/bin/surfaceflinger" 
+  uid: 0 
+}
+producers: {
+  id: 4
+  name: "cronet-com.google.android.katniss-3628" 
+  uid: 0 
+}
+data_sources: {
+  producer_id: 1
+  descriptor: {
+    name: "android.heapprofd"
+  }
+}
+data_sources: {
+  producer_id: 1
+  descriptor: {
+    name: "android.java_hprof"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.log"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.packages_list"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.polled_state"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.power"
+  }
+}
+data_sources: {
+  producer_id: 3
+  descriptor: {
+    name: "android.surfaceflinger.frame"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "linux.ftrace"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "linux.inode_file_map"
+  }
+}
+data_sources: {
+  producer_id: 1
+  descriptor: {
+    name: "linux.perf"
+  }
+PERFETTO_CAPTURE
+[651.495] perfetto_cmd.cc:834     Failed to open /data/local/tmp/uas-dev122-trace.pftrace. If you get permission denied in /data/misc/perfetto-traces, the file might have been created by another user, try deleting it first. (errno: 13, Permission denied)
+CAPTURE_RC=1
+ls: /data/local/tmp/uas-dev122-trace.pftrace: No such file or directory
+sha256sum: /data/local/tmp/uas-dev122-trace.pftrace: No such file or directory
+SIMPLEPERF_SOFTWARE
+simpleperf E command.cpp:55] Unknown option for stat command: '--'. Try `simpleperf help stat`
+SOFTWARE_RC=1
+SIMPLEPERF_HARDWARE
+simpleperf E command.cpp:55] Unknown option for stat command: '--'. Try `simpleperf help stat`
+HARDWARE_RC=1
+RETRY_STDOUT
+TRACE_RC=0
+287 trace.pftrace
+ccefdc96c89ba00af54d31e8fb2efb6dd21d59c951195ed601b9d76654da8388  trace.pftrace
+SIMPLEPERF_HELP
+Usage: simpleperf stat [options] [command [command-args]]
+       Gather performance counter information of running [command].
+       And -a/-p/-t option can be used to change target of counter information.
+-a           Collect system-wide information.
+--app package_name    Profile the process of an Android application.
+                      On non-rooted devices, the app must be debuggable,
+                      because we use run-as to switch to the app's context.
+--cpu cpu_item1,cpu_item2,...
+                 Collect information only on the selected cpus. cpu_item can
+                 be a cpu number like 1, or a cpu range like 0-3.
+--csv            Write report in comma separate form.
+--duration time_in_sec  Monitor for time_in_sec seconds instead of running
+                        [command]. Here time_in_sec may be any positive
+                        floating point number.
+--interval time_in_ms   Print stat for every time_in_ms milliseconds.
+                        Here time_in_ms may be any positive floating point
+                        number. Simpleperf prints total values from the
+                        starting point. But this can be changed by
+                        --interval-only-values.
+--interval-only-values  Print numbers of events happened in each interval.
+-e event1[:modifier1],event2[:modifier2],...
+                 Select a list of events to count. An event can be:
+                   1) an event name listed in `simpleperf list`;
+                   2) a raw PMU event in rN format. N is a hex number.
+                      For example, r1b selects event number 0x1b.
+                 Modifiers can be added to define how the event should be
+                 monitored. Possible modifiers are:
+                   u - monitor user space events only
+                   k - monitor kernel space events only
+--group event1[:modifier],event2[:modifier2],...
+             Similar to -e option. But events specified in the same --group
+             option are monitored as a group, and scheduled in and out at the
+             same time.
+--no-inherit     Don't stat created child threads/processes.
+-o output_filename  Write report to output_filename instead of standard output.
+--per-core       Print counters for each cpu core.
+--per-thread     Print counters for each thread.
+-p pid1,pid2,... Stat events on existing processes. Mutually exclusive with -a.
+-t tid1,tid2,... Stat events on existing threads. Mutually exclusive with -a.
+--use-devfreq-counters    On devices with Qualcomm SOCs, some hardware counters may be used
+                          to monitor memory latency (in drivers/devfreq/arm-memlat-mon.c),
+                          making fewer counters available to users. This option asks devfreq
+                          to temporarily release counters by replacing memory-latency governor
+                          with performance governor. It affects memory latency during profiling,
+                          and may cause wedged power if simpleperf is killed in between.
+--verbose        Show result in verbose mode.
+
+SOFTWARE
+Performance counter statistics:
+
+#         count  event_name         # count / runtime,  runtime / enabled_time
+  10.735415(ms)  task-clock         # 0.010606 cpus used  (100%)
+              5  context-switches   # 465.748 /sec        (100%)
+
+Total test time: 1.012166 seconds.
+SOFTWARE_RC=0
+HARDWARE
+Performance counter statistics:
+
+#      count  event_name     # count / runtime,  runtime / enabled_time
+  15,138,487  cpu-cycles     # 1.293786 GHz                     (100%)
+  12,040,171  instructions   # 1.257332 cycles per instruction  (100%)
+
+Total test time: 1.015175 seconds.
+HARDWARE_RC=0

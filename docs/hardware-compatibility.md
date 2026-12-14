@@ -49,3 +49,8 @@ Pink / partial: actual cold boot, RebootNya app-level authorization, full D-pad 
 Dark / hold: independent USB/Fastboot, interactive stock recovery, authenticated exact factory firmware, other APK publisher pins, bootloader eligibility, protected firmware operations, stable v1.0.0.
 
 Provenance: UAS DEV99 master archive, pp. 3, 7–8, and DEV100 original family_catalog and upgrade_candidates (historical research, not new vendor confirmation); DEV120 live hardware readback. Catalog sources: https://us.tcl.com/blogs/press-releases/tcl-launches-premium-2023-tv-models-that-build-on-its-leadership-in-high-performance-tvs ; https://www.shopjimmy.com/tcl-30800-000879-main-board-55q750g-65q750g/ ; https://tvpartstoday.com/products/30800-001017-tcl-main-board-30801-001009-40-m653g6-maa2hg-11602-500867-75q750g-65q750g-55q750g ; https://tvpartstoday.com/products/30800-000232-tcl-main-board-40-mt15h6-maa2hg-mt9615-mt15h6-65r635-55r646-65r646-75r646 ; https://faserf.github.io/TCL-Discussion-Telegram/chipsets/ ; https://sourceforge.net/projects/andyyan-gsi/files/lineage-21-td/ ; https://github.com/Lost-Entrepreneur439/LineageOS-a64_gsi/releases ; https://source.android.com/docs/core/architecture/vintf/match-rules .
+
+
+## Physical PCB and service-interface evidence
+
+[Physical motherboard/controller photo intake](registry/pcb-evidence.md) · [USB/HDMI service research](registry/dev122-usb-service-research.md) · [Device-specific root and lock-state research](registry/dev122-root-unlock-research.md). Exact Q750G board revision remains unverified. Related C745 documentation and newer T653 community results are separate evidence, not a cross-board compatibility claim.

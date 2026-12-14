@@ -1,0 +1,573 @@
+DEV122 | 2026-12-14 | Native performance and Android TV companion
+130 selected assignments; wave 2 IDs 021–040, 20 evaluated. 8 PASS / 12 PARTIAL / 0 HOLD. Cumulative 16 PASS / 23 PARTIAL / 1 HOLD / 90 QUEUED. PASS limited to stated evidence or prototype deliverable, not complete runtime acceptance.
+21 PASS: Native Perfetto: 3s 4MB-bounded scheduler trace, documented directory, 1,330,969 bytes; device/local SHA256 match. Earlier stdout was diagnostic text, rejected. Raw trace retained privately; no root.
+22 PASS: Native Simpleperf v1.build.AR71 software task-clock/context-switches and hardware CPU cycles/instructions on own one-second sleep workload; both rc0.
+23 PASS: Read-only 2s /proc/stat samples, four CPU frequencies 1.3GHz, thermal HAL CPU64/GPU63/status0, 65 D-state threads, load 53.34/53.80/54.02. Scoped snapshot not sustained benchmark.
+24 PARTIAL: Mali-G52 OpenGL ES3.2 driver identified, Vulkan features declared and vulkan.mt5889.so present; no Vulkan workload test.
+25 PARTIAL: lshal and vendor/lib/hw inventory mapped audio6.0, composer2.1–2.4, graphics allocator4.0, C2/OMX, CEC, TIF, MediaTek-specific components. Full ELF transitive dependencies and ABI portability pending.
+26 PARTIAL: Data volume 22,891,696 KiB, available 17,357,016 KiB; mmcblk0 and zram0, mounted private/emulated volumes, no external disk listed. Physical capacity/type and external throughput unqualified.
+27 PARTIAL: MemAvailable 1,250,052 KiB of 2,788,640; swap 181,504 KiB used of 917,500; PSI and /proc/swaps access denied. No swap change.
+28 PASS: Koolest three HOT task resumes, Android TotalTime 85/85/85ms, WaitTime 90/503/33ms; Termux restored. Not cold-launch or rendered frame timing.
+29 PASS: Manual read-only scheduler candidate with exact device guard, single lock, bounded timeout, thermal/memory/storage admission; 7/7 isolated fixtures, real READY. Not installed or autonomous.
+30 PARTIAL: Reference performance/driver matrix built, other 548 source model IDs remain untested; cross-device physical comparison pending.
+31 PARTIAL: Koolest 2.7.0 current HOME and three hot resumes. FLauncher and Projectivy upstream references reviewed; not installed, no launcher changes.
+32 PASS: Evolution TV architecture documented as companion with overview/recovery/apps tabs, explicit native adapter contracts and no mutation controls. Design scope only; no APK compiled.
+33 PASS: Interactive blue/pink HTML prototype created, three section/tab IDs checked via HTMLParser. D-pad-style keyboard handler authored; native browser execution untested.
+34 PARTIAL: TVPilot, OmniShizuku and Tsuyu staged APK bytes match DEV118 pinned hashes; apksigner API30 certificate digests match. Independent publisher pins and actual execution pending. Prior SHA256SUMS file contained unrelated missing aliases, exact hashes checked independently.
+35 PARTIAL: RebootNya requests Shizuku API_V23, runtime grant not shown; Shizuku PID5321 alive; standard LAUNCHER resolution for Shizuku UI returned no activity. No grant or activation. Earlier DEV120 nonactivating D-pad evidence retained.
+36 PARTIAL: PiP/freeform feature declarations not present; AOSP TV guidance confirms platform/version-specific gates. No forced window mode or active media test.
+37 PARTIAL: 1080p/60Hz display baseline; HDR capabilities 1–4 reported (Dolby Vision/HDR10/HLG/HDR10+); no verified actual HDR or Dolby playback. Prior 4K media evidence preserved.
+38 PARTIAL: Audio HAL, speaker routes, HDMI4 ARC, eARC supported and ARC reported; CEC disabled; global Dolby/DTS setting 0 vs baseline 2. No override, no external receiver playback.
+39 PARTIAL: SmartTube beta32.97 and VLC3.7.2 installed, Leanback resolve; Kodi/Jellyfin not listed. No playback, casting or interoperability claim.
+40 PASS: Read-only modular app discovery/settings companion designed with per-source/version/signature/ABI/permissions/dependency gates, upstream OpenShelf GPL3 reference. Prototype structure verified; no APK install or store runtime certification.
+No install, reboot, root, permission override, default HOME change, firmware modification, service stop or unreviewed system change. Published DEV120 sources and DEV119 hook unchanged.
+
+===== profiler.txt =====
+PERFETTO_QUERY
+Not meant for machine consumption. Use --query-raw for scripts.
+producers: {
+  id: 1
+  name: "traced" 
+  uid: 0 
+}
+producers: {
+  id: 2
+  name: "perfetto.traced_probes" 
+  uid: 0 
+}
+producers: {
+  id: 3
+  name: "/system/bin/surfaceflinger" 
+  uid: 0 
+}
+producers: {
+  id: 4
+  name: "cronet-com.google.android.katniss-3628" 
+  uid: 0 
+}
+data_sources: {
+  producer_id: 1
+  descriptor: {
+    name: "android.heapprofd"
+  }
+}
+data_sources: {
+  producer_id: 1
+  descriptor: {
+    name: "android.java_hprof"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.log"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.packages_list"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.polled_state"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "android.power"
+  }
+}
+data_sources: {
+  producer_id: 3
+  descriptor: {
+    name: "android.surfaceflinger.frame"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "linux.ftrace"
+  }
+}
+data_sources: {
+  producer_id: 2
+  descriptor: {
+    name: "linux.inode_file_map"
+  }
+}
+data_sources: {
+  producer_id: 1
+  descriptor: {
+    name: "linux.perf"
+  }
+PERFETTO_CAPTURE
+[651.495] perfetto_cmd.cc:834     Failed to open /data/local/tmp/uas-dev122-trace.pftrace. If you get permission denied in /data/misc/perfetto-traces, the file might have been created by another user, try deleting it first. (errno: 13, Permission denied)
+CAPTURE_RC=1
+ls: /data/local/tmp/uas-dev122-trace.pftrace: No such file or directory
+sha256sum: /data/local/tmp/uas-dev122-trace.pftrace: No such file or directory
+SIMPLEPERF_SOFTWARE
+simpleperf E command.cpp:55] Unknown option for stat command: '--'. Try `simpleperf help stat`
+SOFTWARE_RC=1
+SIMPLEPERF_HARDWARE
+simpleperf E command.cpp:55] Unknown option for stat command: '--'. Try `simpleperf help stat`
+HARDWARE_RC=1
+RETRY_STDOUT
+TRACE_RC=0
+287 trace.pftrace
+ccefdc96c89ba00af54d31e8fb2efb6dd21d59c951195ed601b9d76654da8388  trace.pftrace
+SIMPLEPERF_HELP
+Usage: simpleperf stat [options] [command [command-args]]
+       Gather performance counter information of running [command].
+       And -a/-p/-t option can be used to change target of counter information.
+-a           Collect system-wide information.
+--app package_name    Profile the process of an Android application.
+                      On non-rooted devices, the app must be debuggable,
+                      because we use run-as to switch to the app's context.
+--cpu cpu_item1,cpu_item2,...
+                 Collect information only on the selected cpus. cpu_item can
+                 be a cpu number like 1, or a cpu range like 0-3.
+--csv            Write report in comma separate form.
+--duration time_in_sec  Monitor for time_in_sec seconds instead of running
+                        [command]. Here time_in_sec may be any positive
+                        floating point number.
+--interval time_in_ms   Print stat for every time_in_ms milliseconds.
+                        Here time_in_ms may be any positive floating point
+                        number. Simpleperf prints total values from the
+                        starting point. But this can be changed by
+                        --interval-only-values.
+--interval-only-values  Print numbers of events happened in each interval.
+-e event1[:modifier1],event2[:modifier2],...
+                 Select a list of events to count. An event can be:
+                   1) an event name listed in `simpleperf list`;
+                   2) a raw PMU event in rN format. N is a hex number.
+                      For example, r1b selects event number 0x1b.
+                 Modifiers can be added to define how the event should be
+                 monitored. Possible modifiers are:
+                   u - monitor user space events only
+                   k - monitor kernel space events only
+--group event1[:modifier],event2[:modifier2],...
+             Similar to -e option. But events specified in the same --group
+             option are monitored as a group, and scheduled in and out at the
+             same time.
+--no-inherit     Don't stat created child threads/processes.
+-o output_filename  Write report to output_filename instead of standard output.
+--per-core       Print counters for each cpu core.
+--per-thread     Print counters for each thread.
+-p pid1,pid2,... Stat events on existing processes. Mutually exclusive with -a.
+-t tid1,tid2,... Stat events on existing threads. Mutually exclusive with -a.
+--use-devfreq-counters    On devices with Qualcomm SOCs, some hardware counters may be used
+                          to monitor memory latency (in drivers/devfreq/arm-memlat-mon.c),
+                          making fewer counters available to users. This option asks devfreq
+                          to temporarily release counters by replacing memory-latency governor
+                          with performance governor. It affects memory latency during profiling,
+                          and may cause wedged power if simpleperf is killed in between.
+--verbose        Show result in verbose mode.
+
+SOFTWARE
+Performance counter statistics:
+
+#         count  event_name         # count / runtime,  runtime / enabled_time
+  10.735415(ms)  task-clock         # 0.010606 cpus used  (100%)
+              5  context-switches   # 465.748 /sec        (100%)
+
+Total test time: 1.012166 seconds.
+SOFTWARE_RC=0
+HARDWARE
+Performance counter statistics:
+
+#      count  event_name     # count / runtime,  runtime / enabled_time
+  15,138,487  cpu-cycles     # 1.293786 GHz                     (100%)
+  12,040,171  instructions   # 1.257332 cycles per instruction  (100%)
+
+Total test time: 1.015175 seconds.
+HARDWARE_RC=0
+
+===== native-evidence.txt =====
+TRACE_HEADER
+ 1b 5b 39 30 6d 5b 36 36 39 2e 37 38 36 5d 20 70
+ 65 72 66 65 74 74 6f 5f 63 6d 64 2e 63 63 3a 37
+ 30 39 20 20 20 20 1b 5b 30 6d 20 1b 5b 33 39 6d
+ 43 6f 6e 6e 65 63 74 65 64 20 74 6f 20 74 68 65
+ 20 50 65 72 66 65 74 74 6f 20 74 72 61 63 65 64
+ 20 73 65 72 76 69 63 65 2c 20 54 54 4c 3a 20 33
+[90m[669.786] perfetto_cmd.cc:709    
+[0m 
+[39mConnected to the Perfetto traced service, TTL: 3s
+[90m[669.787] perfetto_cmd.cc:807    
+[0m 
+[39mTrace written into the output file
+[90m[669.787] perfetto_cmd.cc:738    
+[0m 
+[39mDisconnected from the Perfetto traced service
+CPU
+cpu  495866 46616 808313 9511277 4167 0 4774 0 0 0
+cpu0 103314 18071 370488 2220514 708 0 4020 0 0 0
+cpu1 140488 23100 172128 2382928 1242 0 376 0 0 0
+cpu2 129264 3246 146489 2433738 1114 0 340 0 0 0
+cpu3 122800 2199 119206 2474095 1103 0 37 0 0 0
+intr 168210733 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 88612086 0 609 19 0 0 0 386723 1 0 0 0 0 30 0 0 0 0 0 0 0 0 3321966 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 2764566 0 0 0 0 0 95 0 0 1879924 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3321959 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6644425 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cpu  495876 46618 808356 9512032 4167 0 4776 0 0 0
+cpu0 103316 18071 370514 2220690 708 0 4021 0 0 0
+cpu1 140490 23100 172136 2383118 1242 0 376 0 0 0
+cpu2 129267 3246 146495 2433934 1114 0 341 0 0 0
+cpu3 122803 2199 119210 2474288 1103 0 37 0 0 0
+intr 168218660 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 88617427 0 609 19 0 0 0 386732 1 0 0 0 0 30 0 0 0 0 0 0 0 0 3322209 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 2764566 0 0 0 0 0 95 0 0 1880077 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3322202 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6644911 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+53.34 53.80 54.02 5/2045 12560
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq 1300000
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_cur_freq 1300000
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_cur_freq 1300000
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_cur_freq 1300000
+/sys/class/thermal/thermal_zone*/temp cat: /sys/class/thermal/thermal_zone*/temp: No such file or directory
+GPU_DISPLAY
+GLES: ARM, Mali-G52, OpenGL ES 3.2 v1.r25p1-01bet0.Bifrost-20220511.19d6039
+feature:android.hardware.opengles.aep
+feature:android.hardware.vulkan.compute
+feature:android.hardware.vulkan.level=1
+feature:android.hardware.vulkan.version=4198400
+feature:android.software.leanback
+feature:android.software.leanback_only
+feature:android.software.vulkan.deqp.level=132383489
+Physical size: 1920x1080
+  DisplayDeviceInfo{"Built-in Screen": uniqueId="local:0", 1920 x 1080, modeId 1, defaultModeId 1, supportedModes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], colorMode 0, supportedColorModes [0], HdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported true, gameContentTypeSupported false, density 320, 34.0 x 34.0 dpi, appVsyncOff 1000000, presDeadline 16666666, touch INTERNAL, rotation 0, type INTERNAL, address {port=0}, deviceProductInfo null, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+    mBaseDisplayInfo=DisplayInfo{"Built-in Screen", displayId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 1000000, presDeadline 16666666, mode 1, defaultMode 1, modes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, minimalPostProcessingSupported true, rotation 0, state ON, type INTERNAL, uniqueId "local:0", app 1920 x 1080, density 320 (34.0 x 34.0) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=0}, deviceProductInfo null, removeMode 0}
+    mOverrideDisplayInfo=DisplayInfo{"Built-in Screen", displayId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 1080, largest app 1920 x 1920, smallest app 1080 x 1080, appVsyncOff 1000000, presDeadline 16666666, mode 1, defaultMode 1, modes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, minimalPostProcessingSupported true, rotation 0, state ON, type INTERNAL, uniqueId "local:0", app 1920 x 1080, density 320 (34.0 x 34.0) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=0}, deviceProductInfo null, removeMode 0}
+HAL
+DM,FC ? android.hardware.audio.effect@6.0::IEffectsFactory/default                    N/A        N/A    
+DM,FC ? android.hardware.audio@6.0::IDevicesFactory/default                           N/A        N/A    
+DM,FC ? android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory/default N/A        N/A    
+DM,FC Y android.hardware.graphics.allocator@4.0::IAllocator/default                   N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.1::IComposer/default                     N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.2::IComposer/default                     N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.3::IComposer/default                     N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.4::IComposer/default                     N/A        N/A    
+DM,FC Y android.hardware.media.c2@1.0::IComponentStore/default                        N/A        N/A    
+FM    Y android.hardware.media.c2@1.0::IComponentStore/software                       N/A        N/A    
+FM    Y android.hardware.media.c2@1.1::IComponentStore/software                       N/A        N/A    
+DM,FC Y android.hardware.media.omx@1.0::IOmx/default                                  N/A        N/A    
+DM,FC Y android.hardware.media.omx@1.0::IOmxStore/default                             N/A        N/A    
+DM    ? android.hardware.thermal@1.0::IThermal/default                                N/A        N/A    
+DM,FC ? android.hardware.thermal@2.0::IThermal/default                                N/A        N/A    
+DM,FC ? android.hardware.tv.cec@1.0::IHdmiCec/default                                 N/A        N/A    
+DM,FC ? android.hardware.tv.input@1.0::ITvInput/default                               N/A        N/A    
+DM,FC ? vendor.mediatek.camera.provider@2.4::IMtkCameraProvider/external/0            N/A        N/A    
+DM,FC Y vendor.mediatek.graphics.externalbuffer@1.0::IExternalbuffer/default          N/A        N/A    
+DM,FC ? vendor.mediatek.hardware.tv.networkproxy@1.0::INetworkProxy/default           N/A        N/A    
+DM,FC ? vendor.mediatek.hardware.wifi.supplicant@1.0::IMtkSupplicantP2pIface/default  N/A        N/A    
+DM,FC ? vendor.mediatek.tv.Mm.Mm.mtktvfapicustom@1.0::IMtkTvFApiCustom/default        N/A        N/A    
+DM,FC ? vendor.mediatek.tv.cmpb@1.0::IHCmpb/default                                   N/A        N/A    
+DM,FC ? vendor.mediatek.tv.mtkdmservice@1.0::IMtkDmCommon/default                     N/A        N/A    
+DM,FC ? vendor.mediatek.tv.mtkmtalservice@1.0::IMtkMediaPluginService/default         N/A        N/A    
+android.hardware.audio.effect@6.0-impl.so
+android.hardware.audio@6.0-impl.so
+android.hardware.bluetooth.audio@2.0-impl.so
+android.hardware.bluetooth@1.0-impl.so
+android.hardware.boot@1.0-impl-1.1.so
+android.hardware.camera.provider@2.4-impl.so
+android.hardware.gatekeeper@1.0-impl.so
+android.hardware.graphics.allocator@4.0-impl-arm.so
+android.hardware.graphics.mapper@4.0-impl-arm.so
+android.hardware.health@2.0-impl-2.1-mediatek.so
+android.hardware.memtrack@1.0-impl.so
+android.hardware.tv.cec@1.0-impl.so
+android.hardware.tv.input@1.0-impl-mediatek.so
+assistantled.mt5889.so
+audio.bluetooth.default.so
+audio.mvs.default.so
+audio.primary.default.so
+audio.primary.mt5889.so
+audio.r_submix.default.so
+audio.stub.default.so
+audio.usb.default.so
+gatekeeper.mt5889.so
+gralloc.default.so
+hdmi_cec.default.so
+hwcomposer.mt5889.so
+local_time.default.so
+memtrack.mt5889.so
+sensors.default.so
+synchronizer.mt5889.so
+tv_input.default.so
+vendor.mediatek.camera.provider@2.4-impl.so
+vendor.mediatek.graphics.externalbuffer@1.0-impl.so
+vulkan.mt5889.so
+STORAGE
+Filesystem       1K-blocks    Used Available Use% Mounted on
+/dev/block/dm-12  22891696 5387224  17357016  24% /data/user/0
+/dev/fuse         22891696 5387224  17357016  24% /storage/emulated
+private mounted null
+emulated;0 mounted null
+mmcblk0
+mmcblk0boot0
+mmcblk0boot1
+zram0
+MEMORY
+MemTotal:        2788640 kB
+MemAvailable:    1250052 kB
+SwapTotal:        917500 kB
+SwapFree:         735996 kB
+cat: /proc/swaps: Permission denied
+cat: /proc/pressure/memory: Permission denied
+MEDIA
+Can't find service: media.codec
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 7, 400 (hdmi): 7, 40000000 (default): 7
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 3, 80 (bt_a2dp): 11, 400 (hdmi): 4, 40000000 (default): 4
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Devices: speaker
+Failed to write while dumping service audio: Broken pipe
+null
+  mHdmiControlEnabled: false
+  mMhlInputChangeEnabled: true
+  mHdmiCecVolumeControlEnabled true
+  port_id: 1, type: HDMI_IN, address: 0x1000, cec: true, arc: false, mhl: false
+  port_id: 2, type: HDMI_IN, address: 0x2000, cec: true, arc: false, mhl: false
+  port_id: 3, type: HDMI_IN, address: 0x3000, cec: true, arc: false, mhl: false
+  port_id: 4, type: HDMI_IN, address: 0x4000, cec: true, arc: true, mhl: false
+mCecController: 
+  CEC message history:
+EARC Status:
+  mSupportEarc: true
+  mEarcStatus: ARC
+WINDOW
+      mResizeMode=RESIZE_MODE_RESIZEABLE mSupportsPictureInPicture=false isResizeable=true
+      mResizeMode=RESIZE_MODE_UNRESIZEABLE mSupportsPictureInPicture=false isResizeable=true
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+dev.koolest/.MainActivity
+dev.koolest
+    versionCode=17 minSdk=26 targetSdk=36
+    versionName=2.7.0
+Failed to write while dumping service package: Broken pipe
+org.smarttube.beta
+    versionCode=2487 minSdk=17 targetSdk=34
+    versionName=32.97
+org.videolan.vlc
+    versionCode=13070209 minSdk=30 targetSdk=36
+    versionName=3.7.2
+github.daisukikaffuchino.rebootnya
+    versionCode=260820 minSdk=28 targetSdk=37
+    versionName=1.9.0
+
+===== targeted.txt =====
+PERFETTO_DOCUMENTED_PATH
+[722.275] perfetto_cmd.cc:709     Connected to the Perfetto traced service, TTL: 3s
+[725.594] perfetto_cmd.cc:807     Trace written into the output file
+CAPTURE_RC=0
+-rw------- 1 shell shell 1330969 2026-12-14 07:40 /data/misc/perfetto-traces/uas-dev122-sched.pftrace
+23dfc9c0684b7f5279c3c40aae6cae91818ebc93338c6697d930eed31e3b9d98  /data/misc/perfetto-traces/uas-dev122-sched.pftrace
+THERMAL
+IsStatusOverride: false
+ThermalEventListeners:
+	callbacks: 1
+	killed: false
+	broadcasts count: -1
+ThermalStatusListeners:
+	callbacks: 2
+	killed: false
+	broadcasts count: -1
+Thermal Status: 0
+Cached temperatures:
+	Temperature{mValue=63.0, mType=6, mName=bcl_voltage, mStatus=0}
+	Temperature{mValue=64.0, mType=7, mName=bcl_current, mStatus=0}
+	Temperature{mValue=64.0, mType=4, mName=usb_port, mStatus=0}
+	Temperature{mValue=64.0, mType=2, mName=battery, mStatus=0}
+	Temperature{mValue=63.0, mType=8, mName=bcl_percentage, mStatus=0}
+	Temperature{mValue=64.0, mType=0, mName=cpu, mStatus=0}
+	Temperature{mValue=66.0, mType=1, mName=gpu, mStatus=0}
+	Temperature{mValue=63.0, mType=9, mName=npu, mStatus=0}
+	Temperature{mValue=64.0, mType=3, mName=skin, mStatus=0}
+	Temperature{mValue=64.0, mType=5, mName=power_amplifier, mStatus=0}
+HAL Ready: true
+HAL connection:
+	ThermalHAL 2.0 connected: yes
+Current temperatures from HAL:
+	Temperature{mValue=64.0, mType=0, mName=cpu, mStatus=0}
+	Temperature{mValue=63.0, mType=1, mName=gpu, mStatus=0}
+	Temperature{mValue=63.0, mType=2, mName=battery, mStatus=0}
+	Temperature{mValue=63.0, mType=3, mName=skin, mStatus=0}
+	Temperature{mValue=62.0, mType=4, mName=usb_port, mStatus=0}
+	Temperature{mValue=63.0, mType=5, mName=power_amplifier, mStatus=0}
+	Temperature{mValue=63.0, mType=6, mName=bcl_voltage, mStatus=0}
+	Temperature{mValue=63.0, mType=7, mName=bcl_current, mStatus=0}
+	Temperature{mValue=62.0, mType=8, mName=bcl_percentage, mStatus=0}
+	Temperature{mValue=63.0, mType=9, mName=npu, mStatus=0}
+Current cooling devices from HAL:
+	CoolingDevice{mValue=0, mType=0, mName=fan}
+	CoolingDevice{mValue=0, mType=1, mName=battery}
+	CoolingDevice{mValue=0, mType=2, mName=cpu}
+	CoolingDevice{mValue=0, mType=3, mName=gpu}
+	CoolingDevice{mValue=0, mType=4, mName=modem}
+	CoolingDevice{mValue=0, mType=5, mName=npu}
+65
+WINDOW_FEATURES
+AUDIO_SETTINGS
+system
+null
+secure
+null
+global
+0
+PACKAGE_RESOLUTION
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+dev.koolest/.MainActivity
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+org.smarttube.beta/com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=false
+org.videolan.vlc/.StartActivity
+1330969 sched-capture.pftrace
+23dfc9c0684b7f5279c3c40aae6cae91818ebc93338c6697d930eed31e3b9d98  sched-capture.pftrace
+ 0a 72 40 d3 df d5 c3 e9 a6 06 32 e0 80 80 00 10
+ 06 0a 8a 80 80 00 08 06 10 d3 df d5 c3 e9 a6 06
+
+===== apps.txt =====
+INITIAL
+    mResumedActivity: ActivityRecord{[redacted] com.termux/.app.TermuxActivity}
+Failed to write while dumping service activity: Broken pipe
+KOOLEST warm/resume latency, no forced stop
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.koolest/.MainActivity
+TotalTime: 85
+WaitTime: 90
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.termux/.app.TermuxActivity
+TotalTime: 176
+WaitTime: 29
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.koolest/.MainActivity
+TotalTime: 85
+WaitTime: 503
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.termux/.app.TermuxActivity
+TotalTime: 132
+WaitTime: 143
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: dev.koolest/.MainActivity
+TotalTime: 85
+WaitTime: 33
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: HOT
+Activity: com.termux/.app.TermuxActivity
+TotalTime: 132
+WaitTime: 444
+FINAL
+    mResumedActivity: ActivityRecord{[redacted] com.termux/.app.TermuxActivity}
+Failed to write while dumping service activity: Broken pipe
+REBOOTNYA_PERMISSION
+    requested permissions:
+      github.daisukikaffuchino.rebootnya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      moe.shizuku.manager.permission.API_V23
+    install permissions:
+      github.daisukikaffuchino.rebootnya.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=679862 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+  queries via intent:
+    [unknown app id 10055]:
+5321
+APK_SIG
+tsuyu-0.5.0-standalone.apk: OK
+sha256sum: tsuyu.apk: No such file or directory
+tsuyu.apk: FAILED open or read
+sha256sum: tsuyu-0.5.0-store.apk: No such file or directory
+tsuyu-0.5.0-store.apk: FAILED open or read
+sha256sum: WARNING: 2 listed files could not be read
+
+===== apk-check.txt =====
+EXACT STAGED APK CHECKS
+TVPilot-v1.0.0.apk: OK
+omnishizuku-latest.apk: OK
+tsuyu-0.5.0-standalone.apk: OK
+TVPilot-v1.0.0.apk
+V2 Signer: certificate SHA-256 digest: 9c6826f594f2fcda080aaa4b894a1b24c944dbb03842d87cb4369db1282ff78c
+omnishizuku-latest.apk
+V3.0 Signer: certificate SHA-256 digest: be20cb9d5dc7da0dcaba66b6db0cc1f76674aca6dece3c25d18e831ba32855c9
+tsuyu-0.5.0-standalone.apk
+V2 Signer: certificate SHA-256 digest: 9ada7d03eb3e157365750b1dde28a953e81b9505b25419f8a5145617019d3526
+ACTIVE PACKAGE
+package:/data/app/[redacted]/moe.shizuku.privileged.api/base.apk
+package:/data/app/[redacted]/github.daisukikaffuchino.rebootnya/base.apk
+5321
+
+===== consent-inspection.txt =====
+RESOLVE No activity found
+RETURN 5321
+
+===== scheduler-results.txt =====
+{"fixtures": "7/7", "scope": "policy + lock; no external jobs"}
+{"status": "READY", "mem_available_kib": 1281176, "free_bytes": 17771053056, "thermal_status": 0, "max_concurrency": 1, "job_timeout_seconds": 8, "scope": "manual status only, no boot installation"}
+
+===== dev122-performance-matrix.md =====
+# DEV122 reference performance and driver matrix
+
+| Layer | Observed | Qualification boundary |
+|---|---|---|
+| SoC | MT9615 / mt5889, four cores at 1.3GHz | Reference only |
+| CPU load | 57/812 sampled non-idle ticks = 7.02%; load 53.34; 65 D-state threads | Short interval, not sustained |
+| Thermal | CPU 64°C, GPU 63°C, HAL status 0 | Reported snapshot |
+| RAM | 2,788,640 KiB total; 1,250,052 KiB available | PSI denied |
+| Swap | 917,500 KiB total; 181,504 KiB used | No changes |
+| Data volume | 22,891,696 KiB total; 17,357,016 available | Exact physical capacity/type unverified |
+| GPU | Mali-G52 GLES3.2, r25p1; Vulkan feature declared | Vulkan workloads untested |
+| HAL | audio6, allocator4, composer2.1–2.4, C2/OMX, CEC/TIF | Dependency graph incomplete |
+| UI | 1920x1080 60Hz; 50Hz declared | 4K media separate |
+| HDR | Declared types 1–4 | Playback not proven |
+| HDMI audio | HDMI4 ARC; eARC support, ARC status | External soundbar test pending |
+| Perfetto | 3s trace, 1,330,969 B, SHA256 23dfc9c0684b7f5279c3c40aae6cae91818ebc93338c6697d930eed31e3b9d98 | Raw private trace; not uploaded |
+| Simpleperf | Native software and hardware counters measured | Own short workload only |
+| Koolest | HOT TotalTime 85ms ×3, WaitTime 90/503/33ms | Not cold launch |
+| Other models | 548 source IDs from DEV121 | No physical acceptance |
+
+Architecture: native adapters use exact fingerprint, read-only commands and consent boundaries. UI companion is separate from default HOME. Registry adapters are on-demand, no automatic install or third-party source execution. Store candidate requires upstream license, pinned release, SHA256, independent signing identity, API/ABI and permission review, explicit approval and rollback. MCP and remote adapters remain independently qualified; no new MCP runtime deployed in this wave.
+
+Sources: https://developer.android.com/tools/perfetto ; https://developer.android.com/training/tv/get-started/multitasking ; https://developer.android.com/reference/android/view/Display.HdrCapabilities ; https://github.com/KoolestTVLauncher/Koolest-TV-Launcher ; https://gitlab.com/flauncher/flauncher ; https://github.com/spocky/miproja1 ; https://github.com/wingedpanther/openshelf .
+
+===== FINAL CHECK =====
+dev100-original.sh: OK
+90-tcl-advanced-system.original: OK
+95-uas-remote-recovery.original: OK
+96-uas-startup-check.original: OK
+dev119-startup.sh: OK
+dev119-boot90.candidate: OK
+dev120.sh: OK
+dev120-light.sh: OK
+dev120-validation.txt: OK
+[boot-id preserved locally]
+5321
+1

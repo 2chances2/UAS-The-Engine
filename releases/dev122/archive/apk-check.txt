@@ -1,0 +1,14 @@
+EXACT STAGED APK CHECKS
+TVPilot-v1.0.0.apk: OK
+omnishizuku-latest.apk: OK
+tsuyu-0.5.0-standalone.apk: OK
+TVPilot-v1.0.0.apk
+V2 Signer: certificate SHA-256 digest: 9c6826f594f2fcda080aaa4b894a1b24c944dbb03842d87cb4369db1282ff78c
+omnishizuku-latest.apk
+V3.0 Signer: certificate SHA-256 digest: be20cb9d5dc7da0dcaba66b6db0cc1f76674aca6dece3c25d18e831ba32855c9
+tsuyu-0.5.0-standalone.apk
+V2 Signer: certificate SHA-256 digest: 9ada7d03eb3e157365750b1dde28a953e81b9505b25419f8a5145617019d3526
+ACTIVE PACKAGE
+package:/data/app/[redacted]/moe.shizuku.privileged.api/base.apk
+package:/data/app/[redacted]/github.daisukikaffuchino.rebootnya/base.apk
+5321

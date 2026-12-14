@@ -36,6 +36,16 @@ Reference hardware: four CPU cores; ARMv7 application userspace; Mali-G52/OpenGL
 
 DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regression checks passed. Published Light and Full source remain unchanged; true cold boot, full regression, external Fastboot, stock recovery and exact OEM firmware remain open.
 
+## DEV121–122 consolidated engineering archive
+
+**40 / 130 assignments evaluated** · 16 PASS · 23 PARTIAL · 1 HOLD · 90 QUEUED.
+
+[Complete source, database and evidence archive](history/dev121-122/dev121-122-consolidated.tar.gz) (303,771 bytes) · [Archive manifest](history/dev121-122/ARCHIVE-MANIFEST.json) · [DEV122 detailed evidence](releases/dev122/archive/dev122-engineering-report.txt) · [Root and bootloader research](docs/registry/dev122-root-unlock-research.md) · [USB/service-interface research](docs/registry/dev122-usb-service-research.md) · [Hardware photo intake](docs/registry/pcb-evidence.md).
+
+The 43-file archive includes source metadata, licenses, SQLite catalog, queue snapshots, original development scripts, diagnostic logs, and community/OEM references. Four logs redact transient device-specific identifiers; original logs and raw Perfetto capture remain on the reference television. Archive SHA-256: `50b3f8e2b23e76cd098a608d76bd392742dd067278200ead2b1a1d2a35b6963a`.
+
+TCL T653 root/unlock reports and related MT15/C745 service documentation are research evidence, not Q750G qualification. Exact physical PCB identity, documented service interface, independent transport and exact factory recovery remain open. Published DEV120 Light/Full releases unchanged; no new wave executed.
+
 ## DEV122 — Native performance and Evolution TV companion
 
 **40 of 130 assignments evaluated** · cumulative 16 PASS / 23 PARTIAL / 1 HOLD / 90 queued. Wave 2: 8 scoped PASS, 12 PARTIAL, no new HOLD. No new runtime installation.

@@ -1,0 +1,161 @@
+PERFETTO
+perfetto: unrecognized option `--version'
+[637.213] perfetto_cmd.cc:187     
+Usage: perfetto
+  --background     -d      : Exits immediately and continues tracing in
+                             background
+  --config         -c      : /path/to/trace/config/file or - for stdin
+  --out            -o      : /path/to/out/trace/file or - for stdout
+  --upload                 : Upload field trace (Android only)
+  --dropbox        TAG     : DEPRECATED: Use --upload instead
+                             TAG should always be set to 'perfetto'
+  --no-guardrails          : Ignore guardrails triggered when using --dropbox
+                             (for testing).
+  --txt                    : Parse config as pbtxt. Not for production use.
+                             Not a stable API.
+  --reset-guardrails       : Resets the state of the guardails and exits
+                             (for testing).
+  --query                  : Queries the service state and prints it as
+                             human-readable text.
+  --query-raw              : Like --query, but prints raw proto-encoded bytes
+                             of tracing_service_state.proto.
+  --help           -h
+
+
+light configuration flags: (only when NOT using -c/--config)
+  --time           -t      : Trace duration N[s,m,h] (default: 10s)
+  --buffer         -b      : Ring buffer size N[mb,gb] (default: 32mb)
+  --size           -s      : Max file size N[mb,gb] (default: in-memory ring-buffer only)
+  ATRACE_CAT               : Record ATRACE_CAT (e.g. wm)
+  FTRACE_GROUP/FTRACE_NAME : Record ftrace event (e.g. sched/sched_switch)
+  FTRACE_GROUP/*           : Record all events in group (e.g. sched/*)
+
+
+statsd-specific flags:
+  --alert-id           : ID of the alert that triggered this trace.
+  --config-id          : ID of the triggering config.
+  --config-uid         : UID of app which registered the config.
+  --subscription-id    : ID of the subscription that triggered this trace.
+
+Detach mode. DISCOURAGED, read https://docs.perfetto.dev/#/detached-mode :
+  --detach=key          : Detach from the tracing session with the given key.
+  --attach=key [--stop] : Re-attach to the session (optionally stop tracing once reattached).
+  --is_detached=key     : Check if the session can be re-attached (0:Yes, 2:No, 1:Error).
+
+[637.224] perfetto_cmd.cc:187     
+Usage: perfetto
+  --background     -d      : Exits immediately and continues tracing in
+                             background
+  --config         -c      : /path/to/trace/config/file or - for stdin
+  --out            -o      : /path/to/out/trace/file or - for stdout
+  --upload                 : Upload field trace (Android only)
+  --dropbox        TAG     : DEPRECATED: Use --upload instead
+                             TAG should always be set to 'perfetto'
+  --no-guardrails          : Ignore guardrails triggered when using --dropbox
+                             (for testing).
+  --txt                    : Parse config as pbtxt. Not for production use.
+                             Not a stable API.
+  --reset-guardrails       : Resets the state of the guardails and exits
+                             (for testing).
+  --query                  : Queries the service state and prints it as
+                             human-readable text.
+  --query-raw              : Like --query, but prints raw proto-encoded bytes
+                             of tracing_service_state.proto.
+  --help           -h
+
+
+light configuration flags: (only when NOT using -c/--config)
+  --time           -t      : Trace duration N[s,m,h] (default: 10s)
+  --buffer         -b      : Ring buffer size N[mb,gb] (default: 32mb)
+  --size           -s      : Max file size N[mb,gb] (default: in-memory ring-buffer only)
+  ATRACE_CAT               : Record ATRACE_CAT (e.g. wm)
+  FTRACE_GROUP/FTRACE_NAME : Record ftrace event (e.g. sched/sched_switch)
+  FTRACE_GROUP/*           : Record all events in group (e.g. sched/*)
+
+
+statsd-specific flags:
+  --alert-id           : ID of the alert that triggered this trace.
+  --config-id          : ID of the triggering config.
+  --config-uid         : UID of app which registered the config.
+  --subscription-id    : ID of the subscription that triggered this trace.
+
+Detach mode. DISCOURAGED, read https://docs.perfetto.dev/#/detached-mode :
+  --detach=key          : Detach from the tracing session with the given key.
+  --attach=key [--stop] : Re-attach to the session (optionally stop tracing once reattached).
+  --is_detached=key     : Check if the session can be re-attached (0:Yes, 2:No, 1:Error).
+
+SIMPLEPERF
+simpleperf I command.cpp:164] Simpleperf version 1.build.AR71
+List of hw-cache events:
+  # More cache events are available in `simpleperf list raw`.
+  branch-load-misses
+  branch-loads
+  branch-store-misses
+  branch-stores
+  dTLB-load-misses
+  iTLB-load-misses
+  L1-dcache-load-misses
+  L1-dcache-loads
+  L1-dcache-store-misses
+  L1-dcache-stores
+  L1-icache-load-misses
+  L1-icache-loads
+
+List of coresight etm events:
+
+List of hardware events:
+  branch-instructions
+  branch-misses
+  bus-cycles
+  cache-misses
+  cache-references
+  cpu-cycles
+  instructions
+
+List of pmu events:
+
+List of raw events provided by cpu pmu:
+  # Please refer to "PMU common architectural and microarchitectural event numbers"
+  # and "ARM recommendations for IMPLEMENTATION DEFINED event numbers" listed in
+  # ARMv8 manual for details.
+  # A possible link is https://developer.arm.com/docs/ddi0487/latest/arm-architecture-reference-manual-armv8-for-armv8-a-architecture-profile.
+  raw-ase-spec		# Operation speculatively executed, Advanced SIMD instruction
+  raw-br-immed-retired		# Instruction architecturally executed, immediate branch
+  raw-br-immed-spec (may not supported)		# Branch speculatively executed, immediate branch
+  raw-br-indirect-spec		# Branch speculatively executed, indirect branch
+  raw-br-mis-pred		# Mispredicted or not predicted branch Speculatively executed
+  raw-br-mis-pred-retired (may not supported)		# Instruction architecturally executed, mispredicted branch
+  raw-br-pred		# Predictable branch Speculatively executed
+  raw-br-retired (may not supported)		# Instruction architecturally executed, branch
+  raw-br-return-retired		# Instruction architecturally executed, Condition code check pass, procedure return
+  raw-br-return-spec (may not supported)		# Branch speculatively executed, procedure return
+  raw-bus-access		# Bus access
+  raw-bus-access-normal		# Bus access, normal
+  raw-bus-access-not-shared		# Bus access, not Normal, Cacheable, Shareable
+  raw-bus-access-periph		# Bus access, peripheral
+  raw-bus-access-rd (may not supported)		# Bus access, read
+  raw-bus-access-shared		# Bus access, Normal, Cacheable, Shareable
+  raw-bus-access-wr (may not supported)		# Bus access, write
+  raw-bus-cycles		# Bus cycle
+  raw-chain (may not supported)		# For odd-numbered counters, increments the count by one for each overflow of the preceding even-numbered counter. For even-numbered counters, there is no increment.
+  raw-cid-write-retired (may not supported)		# Instruction architecturally executed, Condition code check pass, write to CONTEXTIDR
+  raw-cnt-cycles		# Constant frequency cycles
+  raw-cpu-cycles		# Cycle
+  raw-crypto-spec		# Operation speculatively executed, Cryptographic instruction
+  raw-dmb-spec		# Barrier speculatively executed, DMB
+  raw-dp-spec		# Operation speculatively executed, integer data processing
+  raw-dsb-spec		# Barrier speculatively executed, DSB
+  raw-dtlb-walk (may not supported)		# Attributable data or unified TLB access with at least one translation table walk
+  raw-exc-dabort (may not supported)		# Exception taken, Data Abort and SError
+  raw-exc-fiq (may not supported)		# Exception taken, FIQ
+  raw-exc-hvc (may not supported)		# Exception taken, Hypervisor Call
+  raw-exc-irq (may not supported)		# Exception taken, IRQ
+  raw-exc-pabort (may not supported)		# Exception taken, Instruction Abort
+FOREGROUND
+    mResumedActivity: ActivityRecord{[redacted] com.termux/.app.TermuxActivity}
+APPS
+package:org.smarttube.beta
+package:moe.shizuku.privileged.api
+package:github.daisukikaffuchino.rebootnya
+package:org.videolan.vlc
+package:dev.koolest

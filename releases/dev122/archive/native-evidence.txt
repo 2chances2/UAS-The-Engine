@@ -1,0 +1,183 @@
+TRACE_HEADER
+ 1b 5b 39 30 6d 5b 36 36 39 2e 37 38 36 5d 20 70
+ 65 72 66 65 74 74 6f 5f 63 6d 64 2e 63 63 3a 37
+ 30 39 20 20 20 20 1b 5b 30 6d 20 1b 5b 33 39 6d
+ 43 6f 6e 6e 65 63 74 65 64 20 74 6f 20 74 68 65
+ 20 50 65 72 66 65 74 74 6f 20 74 72 61 63 65 64
+ 20 73 65 72 76 69 63 65 2c 20 54 54 4c 3a 20 33
+[90m[669.786] perfetto_cmd.cc:709    
+[0m 
+[39mConnected to the Perfetto traced service, TTL: 3s
+[90m[669.787] perfetto_cmd.cc:807    
+[0m 
+[39mTrace written into the output file
+[90m[669.787] perfetto_cmd.cc:738    
+[0m 
+[39mDisconnected from the Perfetto traced service
+CPU
+cpu  495866 46616 808313 9511277 4167 0 4774 0 0 0
+cpu0 103314 18071 370488 2220514 708 0 4020 0 0 0
+cpu1 140488 23100 172128 2382928 1242 0 376 0 0 0
+cpu2 129264 3246 146489 2433738 1114 0 340 0 0 0
+cpu3 122800 2199 119206 2474095 1103 0 37 0 0 0
+intr 168210733 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 88612086 0 609 19 0 0 0 386723 1 0 0 0 0 30 0 0 0 0 0 0 0 0 3321966 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 2764566 0 0 0 0 0 95 0 0 1879924 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3321959 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6644425 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cpu  495876 46618 808356 9512032 4167 0 4776 0 0 0
+cpu0 103316 18071 370514 2220690 708 0 4021 0 0 0
+cpu1 140490 23100 172136 2383118 1242 0 376 0 0 0
+cpu2 129267 3246 146495 2433934 1114 0 341 0 0 0
+cpu3 122803 2199 119210 2474288 1103 0 37 0 0 0
+intr 168218660 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 88617427 0 609 19 0 0 0 386732 1 0 0 0 0 30 0 0 0 0 0 0 0 0 3322209 0 2 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 0 0 2764566 0 0 0 0 0 95 0 0 1880077 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 333 0 0 0 72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3322202 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6644911 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+53.34 53.80 54.02 5/2045 12560
+/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq 1300000
+/sys/devices/system/cpu/cpu1/cpufreq/scaling_cur_freq 1300000
+/sys/devices/system/cpu/cpu2/cpufreq/scaling_cur_freq 1300000
+/sys/devices/system/cpu/cpu3/cpufreq/scaling_cur_freq 1300000
+/sys/class/thermal/thermal_zone*/temp cat: /sys/class/thermal/thermal_zone*/temp: No such file or directory
+GPU_DISPLAY
+GLES: ARM, Mali-G52, OpenGL ES 3.2 v1.r25p1-01bet0.Bifrost-20220511.19d6039
+feature:android.hardware.opengles.aep
+feature:android.hardware.vulkan.compute
+feature:android.hardware.vulkan.level=1
+feature:android.hardware.vulkan.version=4198400
+feature:android.software.leanback
+feature:android.software.leanback_only
+feature:android.software.vulkan.deqp.level=132383489
+Physical size: 1920x1080
+  DisplayDeviceInfo{"Built-in Screen": uniqueId="local:0", 1920 x 1080, modeId 1, defaultModeId 1, supportedModes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], colorMode 0, supportedColorModes [0], HdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported true, gameContentTypeSupported false, density 320, 34.0 x 34.0 dpi, appVsyncOff 1000000, presDeadline 16666666, touch INTERNAL, rotation 0, type INTERNAL, address {port=0}, deviceProductInfo null, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
+    mBaseDisplayInfo=DisplayInfo{"Built-in Screen", displayId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 1080, largest app 1920 x 1080, smallest app 1920 x 1080, appVsyncOff 1000000, presDeadline 16666666, mode 1, defaultMode 1, modes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, minimalPostProcessingSupported true, rotation 0, state ON, type INTERNAL, uniqueId "local:0", app 1920 x 1080, density 320 (34.0 x 34.0) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=0}, deviceProductInfo null, removeMode 0}
+    mOverrideDisplayInfo=DisplayInfo{"Built-in Screen", displayId 0, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, real 1920 x 1080, largest app 1920 x 1920, smallest app 1080 x 1080, appVsyncOff 1000000, presDeadline 16666666, mode 1, defaultMode 1, modes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, minimalPostProcessingSupported true, rotation 0, state ON, type INTERNAL, uniqueId "local:0", app 1920 x 1080, density 320 (34.0 x 34.0) dpi, layerStack 0, colorMode 0, supportedColorModes [0], address {port=0}, deviceProductInfo null, removeMode 0}
+HAL
+DM,FC ? android.hardware.audio.effect@6.0::IEffectsFactory/default                    N/A        N/A    
+DM,FC ? android.hardware.audio@6.0::IDevicesFactory/default                           N/A        N/A    
+DM,FC ? android.hardware.bluetooth.audio@2.0::IBluetoothAudioProvidersFactory/default N/A        N/A    
+DM,FC Y android.hardware.graphics.allocator@4.0::IAllocator/default                   N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.1::IComposer/default                     N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.2::IComposer/default                     N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.3::IComposer/default                     N/A        N/A    
+DM,FC ? android.hardware.graphics.composer@2.4::IComposer/default                     N/A        N/A    
+DM,FC Y android.hardware.media.c2@1.0::IComponentStore/default                        N/A        N/A    
+FM    Y android.hardware.media.c2@1.0::IComponentStore/software                       N/A        N/A    
+FM    Y android.hardware.media.c2@1.1::IComponentStore/software                       N/A        N/A    
+DM,FC Y android.hardware.media.omx@1.0::IOmx/default                                  N/A        N/A    
+DM,FC Y android.hardware.media.omx@1.0::IOmxStore/default                             N/A        N/A    
+DM    ? android.hardware.thermal@1.0::IThermal/default                                N/A        N/A    
+DM,FC ? android.hardware.thermal@2.0::IThermal/default                                N/A        N/A    
+DM,FC ? android.hardware.tv.cec@1.0::IHdmiCec/default                                 N/A        N/A    
+DM,FC ? android.hardware.tv.input@1.0::ITvInput/default                               N/A        N/A    
+DM,FC ? vendor.mediatek.camera.provider@2.4::IMtkCameraProvider/external/0            N/A        N/A    
+DM,FC Y vendor.mediatek.graphics.externalbuffer@1.0::IExternalbuffer/default          N/A        N/A    
+DM,FC ? vendor.mediatek.hardware.tv.networkproxy@1.0::INetworkProxy/default           N/A        N/A    
+DM,FC ? vendor.mediatek.hardware.wifi.supplicant@1.0::IMtkSupplicantP2pIface/default  N/A        N/A    
+DM,FC ? vendor.mediatek.tv.Mm.Mm.mtktvfapicustom@1.0::IMtkTvFApiCustom/default        N/A        N/A    
+DM,FC ? vendor.mediatek.tv.cmpb@1.0::IHCmpb/default                                   N/A        N/A    
+DM,FC ? vendor.mediatek.tv.mtkdmservice@1.0::IMtkDmCommon/default                     N/A        N/A    
+DM,FC ? vendor.mediatek.tv.mtkmtalservice@1.0::IMtkMediaPluginService/default         N/A        N/A    
+android.hardware.audio.effect@6.0-impl.so
+android.hardware.audio@6.0-impl.so
+android.hardware.bluetooth.audio@2.0-impl.so
+android.hardware.bluetooth@1.0-impl.so
+android.hardware.boot@1.0-impl-1.1.so
+android.hardware.camera.provider@2.4-impl.so
+android.hardware.gatekeeper@1.0-impl.so
+android.hardware.graphics.allocator@4.0-impl-arm.so
+android.hardware.graphics.mapper@4.0-impl-arm.so
+android.hardware.health@2.0-impl-2.1-mediatek.so
+android.hardware.memtrack@1.0-impl.so
+android.hardware.tv.cec@1.0-impl.so
+android.hardware.tv.input@1.0-impl-mediatek.so
+assistantled.mt5889.so
+audio.bluetooth.default.so
+audio.mvs.default.so
+audio.primary.default.so
+audio.primary.mt5889.so
+audio.r_submix.default.so
+audio.stub.default.so
+audio.usb.default.so
+gatekeeper.mt5889.so
+gralloc.default.so
+hdmi_cec.default.so
+hwcomposer.mt5889.so
+local_time.default.so
+memtrack.mt5889.so
+sensors.default.so
+synchronizer.mt5889.so
+tv_input.default.so
+vendor.mediatek.camera.provider@2.4-impl.so
+vendor.mediatek.graphics.externalbuffer@1.0-impl.so
+vulkan.mt5889.so
+STORAGE
+Filesystem       1K-blocks    Used Available Use% Mounted on
+/dev/block/dm-12  22891696 5387224  17357016  24% /data/user/0
+/dev/fuse         22891696 5387224  17357016  24% /storage/emulated
+private mounted null
+emulated;0 mounted null
+mmcblk0
+mmcblk0boot0
+mmcblk0boot1
+zram0
+MEMORY
+MemTotal:        2788640 kB
+MemAvailable:    1250052 kB
+SwapTotal:        917500 kB
+SwapFree:         735996 kB
+cat: /proc/swaps: Permission denied
+cat: /proc/pressure/memory: Permission denied
+MEDIA
+Can't find service: media.codec
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 7, 400 (hdmi): 7, 40000000 (default): 7
+   Devices: speaker
+   Current: 2 (speaker): 1, 80 (bt_a2dp): 5, 400 (hdmi): 2, 40000000 (default): 2
+   Devices: speaker
+   Current: 2 (speaker): 3, 80 (bt_a2dp): 11, 400 (hdmi): 4, 40000000 (default): 4
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Current: 2 (speaker): 17, 80 (bt_a2dp): 73, 400 (hdmi): 25, 40000000 (default): 25
+   Devices: speaker
+   Devices: speaker
+Failed to write while dumping service audio: Broken pipe
+null
+  mHdmiControlEnabled: false
+  mMhlInputChangeEnabled: true
+  mHdmiCecVolumeControlEnabled true
+  port_id: 1, type: HDMI_IN, address: 0x1000, cec: true, arc: false, mhl: false
+  port_id: 2, type: HDMI_IN, address: 0x2000, cec: true, arc: false, mhl: false
+  port_id: 3, type: HDMI_IN, address: 0x3000, cec: true, arc: false, mhl: false
+  port_id: 4, type: HDMI_IN, address: 0x4000, cec: true, arc: true, mhl: false
+mCecController: 
+  CEC message history:
+EARC Status:
+  mSupportEarc: true
+  mEarcStatus: ARC
+WINDOW
+      mResizeMode=RESIZE_MODE_RESIZEABLE mSupportsPictureInPicture=false isResizeable=true
+      mResizeMode=RESIZE_MODE_UNRESIZEABLE mSupportsPictureInPicture=false isResizeable=true
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+dev.koolest/.MainActivity
+dev.koolest
+    versionCode=17 minSdk=26 targetSdk=36
+    versionName=2.7.0
+Failed to write while dumping service package: Broken pipe
+org.smarttube.beta
+    versionCode=2487 minSdk=17 targetSdk=34
+    versionName=32.97
+org.videolan.vlc
+    versionCode=13070209 minSdk=30 targetSdk=36
+    versionName=3.7.2
+github.daisukikaffuchino.rebootnya
+    versionCode=260820 minSdk=28 targetSdk=37
+    versionName=1.9.0

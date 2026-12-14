@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "scope": "DEV121-122 consolidated research archive; original DEV100-120 retained in prior project archives",
+  "files": [
+    {
+      "path": "dev121/build-catalog.py",
+      "bytes": 2805,
+      "sha256": "394bd20440d325aaa3d7aa97f253c107e2dce0bef756c721bcf5ce20c62681c3",
+      "original_sha256": "394bd20440d325aaa3d7aa97f253c107e2dce0bef756c721bcf5ce20c62681c3",
+      "redacted": false
+    },
+    {
+      "path": "dev121/catalog-import.py",
+      "bytes": 2147,
+      "sha256": "c8be7970172bfdc9831c6a0ae453c8bb632fea0a461f3b5a39242ce634a5f7d9",
+      "original_sha256": "c8be7970172bfdc9831c6a0ae453c8bb632fea0a461f3b5a39242ce634a5f7d9",
+      "redacted": false
+    },
+    {
+      "path": "dev121/catalog-summary.json",
+      "bytes": 1977,
+      "sha256": "1d74743eb397795dee40aa4dc9914a599f79bbffa453d3b2729cdf536d5eb28b",
+      "original_sha256": "1d74743eb397795dee40aa4dc9914a599f79bbffa453d3b2729cdf536d5eb28b",
+      "redacted": false
+    },
+    {
+      "path": "dev121/cleanyourtv-LICENSE.txt",
+      "bytes": 1259,
+      "sha256": "e0941eca3b403700368b495fd9a91af4e15242fabb992ed27af95c0d4cdc6f83",
+      "original_sha256": "e0941eca3b403700368b495fd9a91af4e15242fabb992ed27af95c0d4cdc6f83",
+      "redacted": false
+    },
+    {
+      "path": "dev121/dev121-engineering-report.txt",
+      "bytes": 10054,
+      "sha256": "7db71f670d5940b2b49b10f332b3e1fc721c59d4d4e9c4285ae1ed6fdafadb8f",
+      "original_sha256": "7db71f670d5940b2b49b10f332b3e1fc721c59d4d4e9c4285ae1ed6fdafadb8f",
+      "redacted": false
+    },
+    {
+      "path": "dev121/dev121-manifest.sha256",
+      "bytes": 984,
+      "sha256": "fce2195169b4b55874450c3244bed1a2e44d9ed92a32f98bfa0e3e6078bfead7",
+      "original_sha256": "fce2195169b4b55874450c3244bed1a2e44d9ed92a32f98bfa0e3e6078bfead7",
+      "redacted": false
+    },
+    {
+      "path": "dev121/dev121-queue.json",
+      "bytes": 37116,
+      "sha256": "012ada613aa6ddd952568feb6f54c6efab70cfc58a705eae475ea02e048b2630",
+      "original_sha256": "012ada613aa6ddd952568feb6f54c6efab70cfc58a705eae475ea02e048b2630",
+      "redacted": false
+    },
+    {
+      "path": "dev121/dev121-xda-manifest.sha256",
+      "bytes": 180,
+      "sha256": "b3d296021c3a7261a81f439d389f528bbfa90697a00bcdaee721199d45a3e6c4",
+      "original_sha256": "b3d296021c3a7261a81f439d389f528bbfa90697a00bcdaee721199d45a3e6c4",
+      "redacted": false
+    },
+    {
+      "path": "dev121/dev121-xda-research.json",
+      "bytes": 7891,
+      "sha256": "c0a94125c43f73bed3cd561c6d16f219fccca3ff9088e433d092309eab224cbb",
+      "original_sha256": "c0a94125c43f73bed3cd561c6d16f219fccca3ff9088e433d092309eab224cbb",
+      "redacted": false
+    },
+    {
+      "path": "dev121/dev121-xda-research.md",
+      "bytes": 5022,
+      "sha256": "3883401a4d1269f16c7477ec2b415e333d53a2d8323198e09c8ff213232cfa4f",
+      "original_sha256": "3883401a4d1269f16c7477ec2b415e333d53a2d8323198e09c8ff213232cfa4f",
+      "redacted": false
+    },
+    {
+      "path": "dev121/hardware-research.sqlite3",
+      "bytes": 327680,
+      "sha256": "adaf55fb9e10e4ecfefc6dc24cfadf6f3c0e3ac4bd40cf04d2ac0b675fb96fce",
+      "original_sha256": "adaf55fb9e10e4ecfefc6dc24cfadf6f3c0e3ac4bd40cf04d2ac0b675fb96fce",
+      "redacted": false
+    },
+    {
+      "path": "dev121/integration-registry.json",
+      "bytes": 40445,
+      "sha256": "d9ebf57f22f6af53ba1598185afafc90219309edd27fb8a9b0ffda7e8f5df0db",
+      "original_sha256": "d9ebf57f22f6af53ba1598185afafc90219309edd27fb8a9b0ffda7e8f5df0db",
+      "redacted": false
+    },
+    {
+      "path": "dev121/model-discovery-index.json",
+      "bytes": 54547,
+      "sha256": "448d4a23b1ee2caf46bf17141d9dd260636eb1814987b72529f6fe78b387b7cc",
+      "original_sha256": "448d4a23b1ee2caf46bf17141d9dd260636eb1814987b72529f6fe78b387b7cc",
+      "redacted": false
+    },
+    {
+      "path": "dev121/model-index.json",
+      "bytes": 172354,
+      "sha256": "1429d92b9e96cfc488c372acdeb48331bc07bc5e179384201ed3ef440fc75e1a",
+      "original_sha256": "1429d92b9e96cfc488c372acdeb48331bc07bc5e179384201ed3ef440fc75e1a",
+      "redacted": false
+    },
+    {
+      "path": "dev121/native-inventory.txt",
+      "bytes": 2761,
+      "sha256": "a204683ec518c86c734c450e37890dba4b3e318af3d4175a9b97f42ffd3d7803",
+      "original_sha256": "a204683ec518c86c734c450e37890dba4b3e318af3d4175a9b97f42ffd3d7803",
+      "redacted": false
+    },
+    {
+      "path": "dev121/platform-gates.md",
+      "bytes": 1936,
+      "sha256": "aff966ef0c59051553a8d7bc4c070900b2bece1f88a36c77355631b173fd18b3",
+      "original_sha256": "aff966ef0c59051553a8d7bc4c070900b2bece1f88a36c77355631b173fd18b3",
+      "redacted": false
+    },
+    {
+      "path": "dev121/queue-original.json",
+      "bytes": 33406,
+      "sha256": "2e3273331feb4d25c95cd64de37552adca8843874540ed5886ab35ef941af127",
+      "original_sha256": "2e3273331feb4d25c95cd64de37552adca8843874540ed5886ab35ef941af127",
+      "redacted": false
+    },
+    {
+      "path": "dev121/tellyscope-devices-LICENSE.txt",
+      "bytes": 1079,
+      "sha256": "b5fc5c168224fa2b272f6b4c66d197b5a0e9d773a33ac6d6cc69e470f6575c50",
+      "original_sha256": "b5fc5c168224fa2b272f6b4c66d197b5a0e9d773a33ac6d6cc69e470f6575c50",
+      "redacted": false
+    },
+    {
+      "path": "dev121/tellyscope-upstream-manifest.json",
+      "bytes": 152855,
+      "sha256": "c78365fd16fb20c0ae99ae104069817591f7ac0272f89671f110ac268445572d",
+      "original_sha256": "c78365fd16fb20c0ae99ae104069817591f7ac0272f89671f110ac268445572d",
+      "redacted": false
+    },
+    {
+      "path": "dev121/upstream-catalogs.json",
+      "bytes": 417057,
+      "sha256": "107a1f74a7056d3aa36d1d5805d8dd4e1d355f6926ed756e5170a59fcb9fde23",
+      "original_sha256": "107a1f74a7056d3aa36d1d5805d8dd4e1d355f6926ed756e5170a59fcb9fde23",
+      "redacted": false
+    },
+    {
+      "path": "dev121/wave1-results.json",
+      "bytes": 2926,
+      "sha256": "5ad6ef87a06ff2991cb16e73edef8ef1a599ef67f9ad16ae4e6023e9cf0ab140",
+      "original_sha256": "5ad6ef87a06ff2991cb16e73edef8ef1a599ef67f9ad16ae4e6023e9cf0ab140",
+      "redacted": false
+    },
+    {
+      "path": "dev122/apk-check.txt",
+      "bytes": 646,
+      "sha256": "c8a9270a4be1e4a027743d02ad891b07d4ff3df61d9d2ee0000a33361fad7a5d",
+      "original_sha256": "e0cd2143e3b53bd2fdc6a9387784908393db23e93106e3fb5c451155945fd4f8",
+      "redacted": true
+    },
+    {
+      "path": "dev122/apps.txt",
+      "bytes": 2257,
+      "sha256": "b8b62b4f9f8cf28d6679f2f04efa8427d2dfbb13fdc2631db00982ca68bc8771",
+      "original_sha256": "6ead47df8d28e077cefff2ff371ad3edafa61ac7f467574842caba085032fcd9",
+      "redacted": true
+    },
+    {
+      "path": "dev122/consent-inspection.txt",
+      "bytes": 38,
+      "sha256": "7a19fcd747291514899e2e7c70c574dc9735ac1a824fb0824a2a133bcdabd10f",
+      "original_sha256": "7a19fcd747291514899e2e7c70c574dc9735ac1a824fb0824a2a133bcdabd10f",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-engineering-report.txt",
+      "bytes": 31260,
+      "sha256": "ffed19a372ce7734a0914277f68dea89096ce3b1317099a834978326c0ec61ba",
+      "original_sha256": "0a55cfcea50d86a8968b890fa1e8d3432251de02112a0dea546ccd3d400d92b3",
+      "redacted": true
+    },
+    {
+      "path": "dev122/dev122-evolution-interface.html",
+      "bytes": 4113,
+      "sha256": "db7b90f35fab0d09ebf8629f962e61da81ac690fd152bcd1377abede4acd2989",
+      "original_sha256": "db7b90f35fab0d09ebf8629f962e61da81ac690fd152bcd1377abede4acd2989",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-findings.txt",
+      "bytes": 4192,
+      "sha256": "181810d93189205cfdfb44a7b41ce474e6087b5f0b1a4ff99c1cce8d68be7ddc",
+      "original_sha256": "181810d93189205cfdfb44a7b41ce474e6087b5f0b1a4ff99c1cce8d68be7ddc",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-integration-registry.json",
+      "bytes": 41200,
+      "sha256": "040700b695b663e888f1927eae0e823e92d1bd3ce8270786db11e3a5bfb4ba1e",
+      "original_sha256": "040700b695b663e888f1927eae0e823e92d1bd3ce8270786db11e3a5bfb4ba1e",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-manifest.sha256",
+      "bytes": 732,
+      "sha256": "6a2b8c5396e09b277fa869d2e006fd86cede4a712663532af2c70e8df723f1d3",
+      "original_sha256": "6a2b8c5396e09b277fa869d2e006fd86cede4a712663532af2c70e8df723f1d3",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-performance-matrix.md",
+      "bytes": 2227,
+      "sha256": "116f05da3e329091e82980b0e9a1eab55373b540ccc960e1870c1cac6b42658a",
+      "original_sha256": "116f05da3e329091e82980b0e9a1eab55373b540ccc960e1870c1cac6b42658a",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-queue.json",
+      "bytes": 41520,
+      "sha256": "ef7e73af319a8566d7b8db5c5c72c6460025c11b5618e7a6e44b7a398a0f6696",
+      "original_sha256": "ef7e73af319a8566d7b8db5c5c72c6460025c11b5618e7a6e44b7a398a0f6696",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-root-unlock-research.md",
+      "bytes": 3544,
+      "sha256": "156ec8e7b9f519c2fcb9e4343e0b0107f14d0a961518ebe379ff9f097cf07ccd",
+      "original_sha256": "156ec8e7b9f519c2fcb9e4343e0b0107f14d0a961518ebe379ff9f097cf07ccd",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-root-unlock-research.sha256",
+      "bytes": 97,
+      "sha256": "4276af96d0f303a64fed17072ebdad7652b47598b707e96a744dca77168824fd",
+      "original_sha256": "4276af96d0f303a64fed17072ebdad7652b47598b707e96a744dca77168824fd",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-scheduler.py",
+      "bytes": 3195,
+      "sha256": "ee13bb7407b26565cfa41a1ce91c99e99a6dd653f8470011678102f635bed4fa",
+      "original_sha256": "ee13bb7407b26565cfa41a1ce91c99e99a6dd653f8470011678102f635bed4fa",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-usb-service-research.md",
+      "bytes": 2223,
+      "sha256": "cddd449a8b5882a8c6a265835cde1ec8c59cef902ba8d92ecdca74159ba89747",
+      "original_sha256": "cddd449a8b5882a8c6a265835cde1ec8c59cef902ba8d92ecdca74159ba89747",
+      "redacted": false
+    },
+    {
+      "path": "dev122/dev122-usb-service-research.sha256",
+      "bytes": 97,
+      "sha256": "368a6d94d72e7b96d61355e88dbece87b18340538662f0364045e74e4f9d1579",
+      "original_sha256": "368a6d94d72e7b96d61355e88dbece87b18340538662f0364045e74e4f9d1579",
+      "redacted": false
+    },
+    {
+      "path": "dev122/native-evidence.txt",
+      "bytes": 12438,
+      "sha256": "5090300bd3daf6620ddc51c30a2ba05864bcd16b995f2e22e10de05d94b86514",
+      "original_sha256": "5090300bd3daf6620ddc51c30a2ba05864bcd16b995f2e22e10de05d94b86514",
+      "redacted": false
+    },
+    {
+      "path": "dev122/preflight.txt",
+      "bytes": 8196,
+      "sha256": "ea642200f090f6a6ee5476174ca3c58c5afb7a27f4c9bf3840c253c437666b6b",
+      "original_sha256": "5e6460503afda30d69f29ffc070e1554eee51e3444f869725c0f8363819fe650",
+      "redacted": true
+    },
+    {
+      "path": "dev122/profiler.txt",
+      "bytes": 5717,
+      "sha256": "c4e1d17432ec8bfbb22da879c63ccb2f5424673d7b71cbf27f81544d48459bbf",
+      "original_sha256": "c4e1d17432ec8bfbb22da879c63ccb2f5424673d7b71cbf27f81544d48459bbf",
+      "redacted": false
+    },
+    {
+      "path": "dev122/scheduler-results.txt",
+      "bytes": 263,
+      "sha256": "331c32c18dde4e9f382a046812e8deb3e3fcebefb0bd0bd28f4a3ed8d616b84a",
+      "original_sha256": "331c32c18dde4e9f382a046812e8deb3e3fcebefb0bd0bd28f4a3ed8d616b84a",
+      "redacted": false
+    },
+    {
+      "path": "dev122/targeted.txt",
+      "bytes": 2936,
+      "sha256": "84d12a2cd6b38a14a6a62a1a9e0d3bee6d40fbe39063b686164d06e1dd0ea573",
+      "original_sha256": "84d12a2cd6b38a14a6a62a1a9e0d3bee6d40fbe39063b686164d06e1dd0ea573",
+      "redacted": false
+    },
+    {
+      "path": "dev122/trace-stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redacted": false
+    },
+    {
+      "path": "dev122/wave2-results.json",
+      "bytes": 3745,
+      "sha256": "e54bb7e350c4d293beefd3e66086f86c693ce41dfebc1530c341df1021ceaa1c",
+      "original_sha256": "e54bb7e350c4d293beefd3e66086f86c693ce41dfebc1530c341df1021ceaa1c",
+      "redacted": false
+    }
+  ],
+  "local_only": [
+    {
+      "name": "sched-capture.pftrace",
+      "bytes": 1330969,
+      "sha256": "23dfc9c0684b7f5279c3c40aae6cae91818ebc93338c6697d930eed31e3b9d98",
+      "reason": "raw process-level trace; private device evidence"
+    },
+    {
+      "name": "trace.pftrace",
+      "reason": "287-byte rejected stdout diagnostics, not valid trace; retained locally"
+    }
+  ],
+  "omitted": "temporary transport packs, locks, APK binaries, original unredacted logs; source manifests record original hashes, archive manifest records exported hashes",
+  "queue_counts": {
+    "PARTIAL": 23,
+    "PASS": 16,
+    "HOLD": 1,
+    "QUEUED": 90
+  }
+}

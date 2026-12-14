@@ -40,3 +40,5 @@ Historical chronology is reconstructed from available source files and reports, 
 - DEV121 wave 1: 130 assignments registered; 8 PASS, 11 PARTIAL, 1 HOLD, 110 queued. Pinned upstream model indexes, strict fingerprint fixtures, unified integration registry, and live native inventory. No new runtime install or change to released source.
 
 - DEV122: Native Perfetto/Simpleperf, live inventory, Koolest HOT resume, isolated scheduler and interactive Evolution companion prototype. 20 evaluated (8 PASS, 12 PARTIAL); 90 queued. No runtime installation or protected changes.
+
+- DEV121–122 consolidated archive: 43 files; source and license metadata, SQLite database, development scripts, redacted diagnostic evidence, XDA/OEM research, root/unlock and service-interface research. Queue and release bytes unchanged.
