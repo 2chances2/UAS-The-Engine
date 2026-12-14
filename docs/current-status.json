@@ -39,7 +39,7 @@
       "partial_v305_bytes": 0,
       "download_pid": 4358,
       "usb_copy_pid": 4494,
-      "state": "HISTORICAL_LAST_OBSERVED; NEW_DEVICE_REQUEST_PENDING",
+      "state": "LAST_OBSERVED_HISTORICAL; REMOTE_REQUEST_TIMED_OUT",
       "usb_mount": "77A1-120A",
       "plan": "firmware/execution-loop-2026-12-14.json",
       "verified_staging_versions": [
@@ -78,7 +78,7 @@
     "model": "TCL 75Q750G",
     "family": "T615T02",
     "android": 11,
-    "status": "ONLINE_LAST_OBSERVED"
+    "status": "REMOTE_TIMEOUT_CURRENT_STATE_UNKNOWN"
   },
   "release": {
     "light": "v0.0.120-light",
@@ -89,7 +89,7 @@
   "integration": {
     "supabase": "PRIVATE_SCHEMA_DEPLOYED; 150 ASSIGNMENT RECORDS READ BACK (DEV123 130, DEV124 20)",
     "opera": "DISCONNECTED",
-    "desktop_commander": "ONLINE_LAST_OBSERVED",
+    "desktop_commander": "LISTED_ONLINE_LAST_SEEN_STALE; TERMINAL_NO_RESPONSE",
     "dropbox": "CONNECTION_REPORTED; NO_TRANSFER_ADAPTER_VERIFIED",
     "google_drive": "MOUNT_VISIBLE; NO_BINARY_REFERENCE",
     "intake_branches": 8,
@@ -111,7 +111,7 @@
     "water_ml": null,
     "internal_cost_usd": null
   },
-  "limits": "DEV124 continuation 02; live device call pending; last verified staging count 3. No cloud upload, real extraction, reboot, flash, unlock or stable promotion.",
+  "limits": "DEV124 continuation 02 closed; device query timed out. Last verified staging count 3, no new physical receipts. No cloud upload, extraction, reboot, flash, unlock or stable promotion.",
   "latest_selected_batch": {
     "name": "DEV124",
     "count": 20,

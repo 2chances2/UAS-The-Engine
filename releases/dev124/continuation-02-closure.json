@@ -1,0 +1,14 @@
+{
+  "checkpoint": "DEV124",
+  "revision": "continuation-02",
+  "related_commit": "715abc943ea21fe8fcd1befd22d16001554a8cc1b492a1fb36305e41a8508628",
+  "remote_result": "TIMEOUT_NO_RESPONSE_FROM_DEVICE",
+  "call_id": "fca0fcb5-dce1-4c45-ba60-06f47f0e3276",
+  "fresh_physical_receipts": 0,
+  "action": "No retry or duplicate worker launch; existing authorized supervisor and prior receipts unchanged. No new transfer progress asserted.",
+  "counts": {
+    "PASS": 3,
+    "PARTIAL": 12,
+    "HOLD": 5
+  }
+}
