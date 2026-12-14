@@ -231,3 +231,8 @@ Private repository. Keep credentials, private keys, live pairing codes and raw p
 Repository presentation and device-maintainer workflow inspired by [Evolution X](https://github.com/Evolution-X), with original UAS branding and independently qualified compatibility. No Evolution X code, branding assets or ROM images incorporated by this design update. Other upstream components require license and device compatibility review before reuse.
 
 <p align="center"><strong>🌱 Preserve the hardware. Evolve the experience.</strong></p>
+
+
+### Portable infrastructure archive
+
+[Download the complete 25-file infrastructure snapshot](history/dev123-infrastructure/dev123-infrastructure.tar.gz) · [SHA-256 manifest](history/dev123-infrastructure/SHA256SUMS). This archive preserves the tested pre-branch-index workspace; current branch metadata is maintained separately in [intake branches](infrastructure/registries/intake-branches.md). DEV123 queue and published DEV120 editions remain unchanged.
