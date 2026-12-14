@@ -1,0 +1,10 @@
+{
+  "brand_id": "nokia",
+  "device_ids": [
+    "nokia-atv-r2",
+    "nokia-r4",
+    "nokia-streaming-box-8000",
+    "nokia-streaming-box-8010"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

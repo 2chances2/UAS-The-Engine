@@ -1,0 +1,15 @@
+{
+  "brand_id": "haier",
+  "device_ids": [
+    "haier-android-tv-dvb2k",
+    "haier-h32s80efx",
+    "haier-h75s5ug",
+    "haier-hr9216eu",
+    "haier-hra962x2",
+    "haier-l55f5",
+    "haier-matrixtv-be",
+    "haier-matrixtv-de",
+    "haier-oled-tv-ae"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

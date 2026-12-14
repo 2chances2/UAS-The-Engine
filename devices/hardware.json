@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "reference_devices": [
+    {
+      "id": "tcl-75q750g-na-reference",
+      "brand_id": "tcl",
+      "model": "75Q750G",
+      "region": "North America",
+      "device_codename": "G05",
+      "board_codename": "C05",
+      "pcb_part_number": null,
+      "panel_id": null,
+      "project_id_historical": "9889",
+      "chipset": "MediaTek MT9615",
+      "platform": "mt5889",
+      "kernel": "4.19.116+",
+      "android_version": "11",
+      "sdk": 30,
+      "abi": [
+        "armeabi-v7a",
+        "armeabi"
+      ],
+      "security_patch": "2025-03-05",
+      "firmware_family": "T615T02",
+      "firmware_observed": "V8-T615T02-LF1V305",
+      "suffix_historical": "000880",
+      "gpu": "Mali-G52",
+      "qualification": "SCOPED_PHYSICAL_REFERENCE",
+      "source": "docs/hardware-compatibility.md",
+      "evidence": "releases/dev124/physical-evidence.json",
+      "limits": "Historical receipt, not fresh device access. Exact physical PCB, panel, supported recovery and stable device compatibility not established."
+    }
+  ],
+  "boards": [
+    {
+      "id": "tcl-c05-reference",
+      "codename": "C05",
+      "pcb": null,
+      "source": "docs/hardware-compatibility.md"
+    },
+    {
+      "id": "tcl-30800-000879",
+      "pcb": "40-MT15H9-MAC2HG",
+      "qualification": "PARTS_CATALOG_CANDIDATE",
+      "source": "docs/hardware-compatibility.md"
+    },
+    {
+      "id": "tcl-30800-001017",
+      "pcb": "40-M653G6-MAA2HG",
+      "qualification": "PARTS_CATALOG_CANDIDATE",
+      "source": "docs/hardware-compatibility.md"
+    }
+  ],
+  "chipsets": [
+    {
+      "id": "mediatek-mt9615",
+      "name": "MT9615",
+      "manufacturer": "MediaTek",
+      "reported_platform": "mt5889",
+      "source": "docs/hardware-compatibility.md"
+    }
+  ],
+  "kernels": [
+    {
+      "device_id": "tcl-75q750g-na-reference",
+      "version": "4.19.116+",
+      "sdk": 30,
+      "source": "docs/hardware-compatibility.md"
+    }
+  ],
+  "panels": [],
+  "drivers": [
+    {
+      "device_id": "tcl-75q750g-na-reference",
+      "component": "GPU",
+      "name": "Mali-G52",
+      "reported_version": "r25p1",
+      "source": "docs/hardware-compatibility.md"
+    }
+  ],
+  "firmware": [
+    {
+      "filename": "V8-T615T02-LF1V097.zip",
+      "family": "T615T02",
+      "version": "V097",
+      "bytes": 1504894873,
+      "sha256_reported": "8eb23ea6a281e9136ceb1134a0023291c3534379f759361d699d7d8f1dd12e44",
+      "archive_modified": "2024-02-22T16:20:57+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V097.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V126.zip",
+      "family": "T615T02",
+      "version": "V126",
+      "bytes": 1670968485,
+      "sha256_reported": "7da67c767368547ff643c5f577af29a5f354c2459ed9739b59b8795a8432bc0d",
+      "archive_modified": "2024-02-22T16:20:00+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V126.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V139.zip",
+      "family": "T615T02",
+      "version": "V139",
+      "bytes": 1693746998,
+      "sha256_reported": "077aca2142838d94b3bf60a6d01d6bcf6f9904cb528d010dfb4d64e8d746a8f2",
+      "archive_modified": "2024-02-22T16:31:18+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V139.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V159.zip",
+      "family": "T615T02",
+      "version": "V159",
+      "bytes": 1667474745,
+      "sha256_reported": "a7b4cb41410318e28c7fd683bdabefb9b58b11fc8b68775098d5ef4629cb6b3b",
+      "archive_modified": "2024-02-22T16:34:55+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V159.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V256.zip",
+      "family": "T615T02",
+      "version": "V256",
+      "bytes": 1636273379,
+      "sha256_reported": "9c19b3cadcc4588c6412e40a653ad1b4b9a0dc0f0a9e0292e1abdfa162cc748e",
+      "archive_modified": "2024-02-22T16:31:38+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V256.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V258.zip",
+      "family": "T615T02",
+      "version": "V258",
+      "bytes": 1636354925,
+      "sha256_reported": "f2a4d53b28a98acea57609fde29e52d7dd0c2e89cb6c1451a20707f4d12c867e",
+      "archive_modified": "2024-02-22T16:34:18+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V258.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V276.zip",
+      "family": "T615T02",
+      "version": "V276",
+      "bytes": 1808055754,
+      "sha256_reported": "90814a50f8a0b865e8d91f3adead83c404c84d258bf28d7fd6d863849a61b521",
+      "archive_modified": "2024-02-22T16:39:05+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V276.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V283.zip",
+      "family": "T615T02",
+      "version": "V283",
+      "bytes": 1816764774,
+      "sha256_reported": "abdba22fc7d98f2d5173bf061687e0df49c0892eda0d03598993bcf9b76678d7",
+      "archive_modified": "2024-02-22T16:42:28+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V283.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V291.zip",
+      "family": "T615T02",
+      "version": "V291",
+      "bytes": 1829348850,
+      "sha256_reported": "d676ebb305caf800e701dfb312f700ab6c11d4cf373f764a964a4f47bf10a3da",
+      "archive_modified": "2024-02-22T16:51:33+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V291.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V295.zip",
+      "family": "T615T02",
+      "version": "V295",
+      "bytes": 1830465196,
+      "sha256_reported": "9c40014be091b74307ef7315874850030585d6daeafffa75f71264625e29301a",
+      "archive_modified": "2024-11-08T17:48:30+00:00",
+      "release_date": null,
+      "verified_archive": false,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V295.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V297.zip",
+      "family": "T615T02",
+      "version": "V297",
+      "bytes": 1830335970,
+      "sha256_reported": "97852a17cd702e3e39794f483721136acb4d4e17b5c4d7a2cebaa738c90319a1",
+      "archive_modified": "2024-11-08T17:50:41+00:00",
+      "release_date": null,
+      "verified_archive": true,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V297.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V302.zip",
+      "family": "T615T02",
+      "version": "V302",
+      "bytes": 1830666429,
+      "sha256_reported": "6840fbf5c859cd1dbe4e9e1f9640b20b1b966a9f04338fc7c8da955731f27c82",
+      "archive_modified": "2025-01-09T14:41:05+00:00",
+      "release_date": null,
+      "verified_archive": true,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V302.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V305.zip",
+      "family": "T615T02",
+      "version": "V305",
+      "bytes": 1812489207,
+      "sha256_reported": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc",
+      "archive_modified": "2025-05-31T13:08:42+00:00",
+      "release_date": null,
+      "verified_archive": true,
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V305.zip",
+      "device_compatibility": "UNQUALIFIED",
+      "kernel": null,
+      "android_version": null,
+      "security_patch": null
+    }
+  ],
+  "policy": "Do not infer compatibility by shared chipset or marketing name. Board candidates remain distinct."
+}

@@ -1,0 +1,10 @@
+{
+  "brand_id": "nvidia",
+  "device_ids": [
+    "nvidia-shield-tv-2015",
+    "nvidia-shield-tv-2017",
+    "nvidia-shield-tv-2019",
+    "nvidia-shield-tv-pro-2019"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

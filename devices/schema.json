@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "entities": {
+    "organizations": [
+      "id",
+      "name",
+      "role",
+      "country",
+      "official_url",
+      "parent_organization",
+      "regional_licensees",
+      "source_refs"
+    ],
+    "brands": [
+      "id",
+      "organization_id",
+      "aliases",
+      "region",
+      "support_url",
+      "source_refs"
+    ],
+    "devices": [
+      "id",
+      "brand_id",
+      "exact_model",
+      "marketing_name",
+      "region",
+      "year",
+      "device_type",
+      "certification",
+      "variant_ids"
+    ],
+    "variants": [
+      "id",
+      "device_id",
+      "board_id",
+      "panel_id",
+      "chipset_id",
+      "project_id",
+      "ram_bytes",
+      "storage_bytes",
+      "display",
+      "ports",
+      "source_refs"
+    ],
+    "boards": [
+      "id",
+      "pcb_part_number",
+      "assembly_part_number",
+      "revision",
+      "chipset_id",
+      "service_docs"
+    ],
+    "chipsets": [
+      "id",
+      "manufacturer",
+      "commercial_name",
+      "platform_aliases",
+      "cpu",
+      "gpu",
+      "architecture"
+    ],
+    "firmware": [
+      "id",
+      "variant_id",
+      "version",
+      "build",
+      "release_at",
+      "archive_modified_at",
+      "size_bytes",
+      "sha256_reported",
+      "sha256_measured",
+      "authenticity",
+      "distribution_rights",
+      "source_refs"
+    ],
+    "kernels": [
+      "id",
+      "version",
+      "architecture",
+      "build",
+      "config_reference",
+      "source_url",
+      "license",
+      "firmware_ids"
+    ],
+    "android_builds": [
+      "id",
+      "firmware_id",
+      "android_release",
+      "api",
+      "abi",
+      "security_patch",
+      "vndk",
+      "build_fingerprint"
+    ],
+    "drivers": [
+      "id",
+      "component",
+      "version",
+      "hal",
+      "firmware_id",
+      "dependency_ids",
+      "license"
+    ],
+    "logs": [
+      "id",
+      "device_variant_id",
+      "test_id",
+      "observed_at",
+      "sha256",
+      "redacted_summary",
+      "private_reference",
+      "classification"
+    ],
+    "issues": [
+      "id",
+      "variant_id",
+      "firmware_id",
+      "symptoms",
+      "reproducibility",
+      "evidence_ids",
+      "manufacturer_status",
+      "first_sent_at",
+      "first_reply_at",
+      "resolved_at"
+    ],
+    "evidence": [
+      "id",
+      "source_url",
+      "source_revision",
+      "observed_at",
+      "retrieved_at",
+      "sha256",
+      "confidence",
+      "scope",
+      "privacy",
+      "supersedes"
+    ]
+  },
+  "states": [
+    "DISCOVERED",
+    "SOURCE_REPORTED",
+    "CONFLICT",
+    "SCOPED_PHYSICAL_REFERENCE",
+    "QUALIFIED",
+    "HOLD",
+    "RETIRED"
+  ],
+  "rules": [
+    "Null means unknown",
+    "Keep variants and conflicts distinct",
+    "No automatic flashing, unlocking, installation or publication",
+    "Preserve source revisions, copyright and existing historical records",
+    "Private raw logs; only sanitized summaries may be exported"
+  ]
+}

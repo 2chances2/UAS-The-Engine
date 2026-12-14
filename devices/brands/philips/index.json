@@ -1,0 +1,33 @@
+{
+  "brand_id": "philips",
+  "device_ids": [
+    "philips-24na-4k",
+    "philips-32pfs6402",
+    "philips-49pus6561",
+    "philips-50pud7406",
+    "philips-50puf7099-t3",
+    "philips-50pus8517",
+    "philips-55oled707",
+    "philips-55oled708",
+    "philips-55oled820",
+    "philips-55pos9002",
+    "philips-55pus7503",
+    "philips-65oled706",
+    "philips-65oled807",
+    "philips-65oled907",
+    "philips-65oled908",
+    "philips-65pml9506",
+    "philips-65pqt8169",
+    "philips-65pus8102",
+    "philips-65pus9435",
+    "philips-75pus8303",
+    "philips-75pus8505",
+    "philips-77oled810",
+    "philips-google-tv-ta1",
+    "philips-google-tv-ta7",
+    "philips-r8g-google-tv",
+    "philips-smart-4k-google-tv",
+    "philips-tpm191e"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

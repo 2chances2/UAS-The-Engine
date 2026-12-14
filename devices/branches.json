@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "plan": [
+    {
+      "brand_id": "tcl",
+      "branch": "brands/tcl",
+      "path": "devices/brands/tcl",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    },
+    {
+      "brand_id": "sony",
+      "branch": "brands/sony",
+      "path": "devices/brands/sony",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    },
+    {
+      "brand_id": "hisense",
+      "branch": "brands/hisense",
+      "path": "devices/brands/hisense",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    },
+    {
+      "brand_id": "philips",
+      "branch": "brands/philips",
+      "path": "devices/brands/philips",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    },
+    {
+      "brand_id": "xiaomi",
+      "branch": "brands/xiaomi",
+      "path": "devices/brands/xiaomi",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    },
+    {
+      "brand_id": "sharp",
+      "branch": "brands/sharp",
+      "path": "devices/brands/sharp",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    },
+    {
+      "brand_id": "skyworth",
+      "branch": "brands/skyworth",
+      "path": "devices/brands/skyworth",
+      "policy": "Isolated brand intake; main is canonical; use review for merging"
+    }
+  ],
+  "status": "PROVISIONING_PENDING"
+}

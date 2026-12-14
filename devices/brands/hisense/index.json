@@ -1,0 +1,27 @@
+{
+  "brand_id": "hisense",
+  "device_ids": [
+    "hisense-40a4h",
+    "hisense-40e2f",
+    "hisense-55d3kh",
+    "hisense-65d62qh",
+    "hisense-65e5h",
+    "hisense-65u8h",
+    "hisense-85e7q",
+    "hisense-amlogict963-android9",
+    "hisense-e5q-pro",
+    "hisense-fire-tv-55qd6qf",
+    "hisense-fire-tv-aftcibfbd1",
+    "hisense-hg9",
+    "hisense-hismart-2k-atv4-hamamatsucho",
+    "hisense-hismarttv-a4-android11",
+    "hisense-hismarttv-a4",
+    "hisense-smarttv-4k-ffm-android11",
+    "hisense-smarttv-4k-ffm-lushan",
+    "hisense-smarttv-4k-ffm",
+    "hisense-u7-wutaishan",
+    "hisense-u75-hengshan-android14",
+    "hisense-u75-hengshan"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

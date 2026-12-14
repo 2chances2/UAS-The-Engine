@@ -1,0 +1,10 @@
+{
+  "brand_id": "rocktek",
+  "device_ids": [
+    "rocktek-g2-next",
+    "rocktek-g2",
+    "rocktek-gb1",
+    "rocktek-gx1"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

@@ -1,0 +1,8 @@
+{
+  "brand_id": "homatics",
+  "device_ids": [
+    "homatics-box-4k-v2",
+    "homatics-box-r-4k-plus"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}

@@ -1,0 +1,9 @@
+{
+  "brand_id": "google-devices",
+  "device_ids": [
+    "google-chromecast-gtv-4k",
+    "google-chromecast-gtv-hd",
+    "google-tv-streamer-4k-kirkwood"
+  ],
+  "qualification": "CATALOG_ONLY_PROVISIONAL"
+}
