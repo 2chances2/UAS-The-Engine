@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "checkpoint": "DEV124",
+  "parent": "DEV123",
+  "parent_queue_sha": "79e0c1692bd2253b6f6ee265be21a3bf47418e370815b8a0d9fed25bd893c6aa",
+  "selection_count": 20,
+  "cap": 20,
+  "counts": {
+    "PASS": 3,
+    "PARTIAL": 12,
+    "HOLD": 5
+  },
+  "tasks": [
+    {
+      "id": "DEV124-01",
+      "name": "Resume interrupted downloads",
+      "status": "PASS",
+      "evidence": "V297 resumed from 638898176 bytes; full expected byte count reached, staging verification separate.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Acquisition and persistence"
+    },
+    {
+      "id": "DEV124-02",
+      "name": "Recover USB copying worker",
+      "status": "PASS",
+      "evidence": "New worker running; 1119268864-byte prefix matched source SHA-256, append started. Completion remains separate.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Acquisition and persistence"
+    },
+    {
+      "id": "DEV124-03",
+      "name": "Persistent worker supervision",
+      "status": "PARTIAL",
+      "evidence": "6/6 decision fixtures, detached supervisor running, new boot hook installed. Bounded two-hour window; physical next boot not tested.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Acquisition and persistence"
+    },
+    {
+      "id": "DEV124-04",
+      "name": "Automatic checkpoint restoration",
+      "status": "PARTIAL",
+      "evidence": "Prior remote agent automatic boot launch observed. Firmware checkpoint preserved and manually resumed; new automatic firmware boot hook not yet physically tested.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Acquisition and persistence"
+    },
+    {
+      "id": "DEV124-05",
+      "name": "Qualify permanent binary hosting",
+      "status": "PARTIAL",
+      "evidence": "16 hosting and processing candidate roles consolidated; authenticated private upload route and zero-cost quota not verified.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Cloud infrastructure",
+      "continuation_evidence": "Reviewed enabled private cloud workflow and current billing guidance; actual account allowance and authorized storage route unverified."
+    },
+    {
+      "id": "DEV124-06",
+      "name": "Activate GitHub cloud laboratory",
+      "status": "HOLD",
+      "evidence": "Workflow prepared; approved preservation and Actions allowance gate not met.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Cloud infrastructure",
+      "continuation_evidence": "Workflow ID 453803562 verified active; no dispatch because backup and free allowance gates not met."
+    },
+    {
+      "id": "DEV124-07",
+      "name": "Deploy private Supabase metadata registry",
+      "status": "PASS",
+      "evidence": "Four private tables, RLS enabled; 13 firmware rows and 130 historical assignments independently read back. Client roles denied SELECT.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Cloud infrastructure"
+    },
+    {
+      "id": "DEV124-08",
+      "name": "Verify cloud backup integrity",
+      "status": "HOLD",
+      "evidence": "No private cloud binary mirror acquired.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Cloud infrastructure"
+    },
+    {
+      "id": "DEV124-09",
+      "name": "Compile all 13 version histories",
+      "status": "PARTIAL",
+      "evidence": "13 filenames, provider timestamps, size and hashes available; timestamps are archive modification times, not release dates.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Historical firmware intelligence",
+      "continuation_evidence": "13 historical archive rows linked to source-specific evidence with unknown release dates/changelogs retained; no dates inferred."
+    },
+    {
+      "id": "DEV124-10",
+      "name": "Research V011 and V273 factory images",
+      "status": "PARTIAL",
+      "evidence": "Community reports preserved as leads; no authenticated exact-board factory image.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Historical firmware intelligence",
+      "continuation_evidence": "55Q750G owner report distinguishes V273 rollback from V011 abnormal colors; no authenticated exact-board factory image."
+    },
+    {
+      "id": "DEV124-11",
+      "name": "Consolidate bug and regression reports",
+      "status": "PARTIAL",
+      "evidence": "Historical owner reports not independent exact-hardware reproductions.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Historical firmware intelligence",
+      "continuation_evidence": "Consolidated Q750G VRR, V291 discussion, Q7 local dimming and cross-model R646 ARC observations with provenance; not physical reproduction."
+    },
+    {
+      "id": "DEV124-12",
+      "name": "Map security patches and advisories",
+      "status": "PARTIAL",
+      "evidence": "Android 11, 2025-03-05 system/vendor patch labels physically read; per-version applicability remains unverified.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Historical firmware intelligence",
+      "continuation_evidence": "Mapped last measured March 2025 patch label to official Android bulletin; no per-version vulnerability applicability claim."
+    },
+    {
+      "id": "DEV124-13",
+      "name": "Inventory all five archives",
+      "status": "HOLD",
+      "evidence": "Preservation gate not met; no real extraction.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Offline firmware laboratory"
+    },
+    {
+      "id": "DEV124-14",
+      "name": "Compare individual file hashes",
+      "status": "HOLD",
+      "evidence": "Depends on inventory and preservation.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Offline firmware laboratory"
+    },
+    {
+      "id": "DEV124-15",
+      "name": "Map APK and native library dependencies",
+      "status": "HOLD",
+      "evidence": "Depends on offline inspection.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Offline firmware laboratory"
+    },
+    {
+      "id": "DEV124-16",
+      "name": "Qualify selective extraction",
+      "status": "PARTIAL",
+      "evidence": "Prior synthetic ZIP safety fixtures 15/15; actual firmware deferred.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Offline firmware laboratory"
+    },
+    {
+      "id": "DEV124-17",
+      "name": "Verify exact board and panel identity",
+      "status": "PARTIAL",
+      "evidence": "G05, MT9615, client type and V305 family observed; PCB, panel and exact project identity not established.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Recovery and modernization"
+    },
+    {
+      "id": "DEV124-18",
+      "name": "Research manufacturer-supported downgrade",
+      "status": "PARTIAL",
+      "evidence": "Official stock-update path documented; exact rollback eligibility unresolved.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Recovery and modernization",
+      "continuation_evidence": "Official TCL recovery documentation requires software supplied for exact model; downgrade authorization unresolved."
+    },
+    {
+      "id": "DEV124-19",
+      "name": "Qualify documented recovery transport",
+      "status": "PARTIAL",
+      "evidence": "Independent service/fastboot transport unqualified.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Recovery and modernization",
+      "continuation_evidence": "Official USB recovery interface documented; no independent physical recovery transport test, no reboot during acquisition."
+    },
+    {
+      "id": "DEV124-20",
+      "name": "Evaluate Android feature backport compatibility",
+      "status": "PARTIAL",
+      "evidence": "Offline dependency and compatibility inspection required.",
+      "selected": true,
+      "evaluated": true,
+      "sector": "Recovery and modernization",
+      "continuation_evidence": "Static public-API/ABI/feature compatibility screen implemented; 11/11 synthetic cases passed. Native TV PiP API34 path incompatible with API30 baseline absent OEM support. No APK installed."
+    }
+  ],
+  "policy": "Separate user-selected overlay; original 130 assignment queue unchanged; not a release promotion.",
+  "revision": "continuation-02",
+  "previous_assignment_blob": "b1b75ca461f6d45ebaf06712f5f11f0503cbeca1f00a48eb45531a3bf5252084"
+}

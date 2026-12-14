@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "scope": "Public documentation and reported behavior only; no exploitation, no recovery image download or flashing.",
+  "sources": [
+    {
+      "id": "OEM-USB",
+      "url": "https://support.tcl.com/en_CA/how-to-perform-a-manual-update-on-tcl-google-tvs",
+      "type": "manufacturer",
+      "finding": "Model-specific software supplied by TCL; manual update path documented."
+    },
+    {
+      "id": "OEM-RECOVERY",
+      "url": "https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+      "type": "manufacturer",
+      "finding": "Use USB update only with software supplied for exact model. Recovery guidance is not proof of working independent transport or downgrade authorization."
+    },
+    {
+      "id": "ASB-202503",
+      "url": "https://source.android.com/docs/security/bulletin/2025-03-01",
+      "type": "official-platform",
+      "finding": "March 2025 Android bulletin associated with last physically observed patch label. Label is not binary-level verification."
+    },
+    {
+      "id": "Q750G-OWNER",
+      "url": "https://www.reddit.com/r/tcltvs/comments/1mg2ib8",
+      "type": "single-owner-report",
+      "finding": "55Q750G owner reports VRR ghosting from V273 through V305, V273 rollback, abnormal colors with V011. Different screen size; no exact-board compatibility."
+    },
+    {
+      "id": "V291-OWNER",
+      "url": "https://www.reddit.com/r/tcltvs/comments/1ajw0a0/v291_firmware_update_q7_qm8_north_america_models/",
+      "type": "community",
+      "finding": "V291 discussion and individual preference for V283; model-specific behavior not independently reproduced."
+    },
+    {
+      "id": "Q7-OWNER",
+      "url": "https://www.reddit.com/r/tcltvs/comments/1bh3xwg",
+      "type": "community",
+      "finding": "Game-mode local dimming behavior discussed; no official version-level changelog verified."
+    },
+    {
+      "id": "R646-OWNER",
+      "url": "https://www.reddit.com/r/tcltvs/comments/1eu51zz",
+      "type": "different-model-community",
+      "finding": "R646 ARC issues associated with V295/V297; do not generalize to 75Q750G."
+    },
+    {
+      "id": "RTINGS",
+      "url": "https://www.rtings.com/tv/reviews/tcl/q7-q750g-qled",
+      "type": "independent-review",
+      "finding": "Q750G hardware/gaming baseline; not a complete per-firmware regression test."
+    },
+    {
+      "id": "TV-PIP",
+      "url": "https://developer.android.com/training/tv/get-started/multitasking",
+      "type": "official-platform",
+      "finding": "Documented TV PiP implementation targets Android 14/API 34 or above; API 30 cannot be assumed to support it."
+    },
+    {
+      "id": "MINSDK",
+      "url": "https://developer.android.com/guide/topics/manifest/uses-sdk-element",
+      "type": "official-platform",
+      "finding": "App minSdk must be compatible with target platform; app-level support is not a framework backport."
+    },
+    {
+      "id": "ACTIONS",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+      "type": "provider",
+      "finding": "Private runner usage draws on included allowance, may be billable beyond it. No account quota confirmation."
+    }
+  ],
+  "historical": {
+    "V011": {
+      "state": "HOLD",
+      "source": "Q750G-OWNER",
+      "issue": "Reported display abnormality; no acquisition or exact-board validation"
+    },
+    "V273": {
+      "state": "LEAD",
+      "source": "Q750G-OWNER",
+      "issue": "Reported rollback on 55-inch model; no authenticated image"
+    }
+  },
+  "mapping": [
+    {
+      "version": "V097",
+      "archive_modified": "2024-02-22T16:20:57+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V126",
+      "archive_modified": "2024-02-22T16:20:00+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V139",
+      "archive_modified": "2024-02-22T16:31:18+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V159",
+      "archive_modified": "2024-02-22T16:34:55+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V256",
+      "archive_modified": "2024-02-22T16:31:38+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V258",
+      "archive_modified": "2024-02-22T16:34:18+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V276",
+      "archive_modified": "2024-02-22T16:39:05+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": []
+    },
+    {
+      "version": "V283",
+      "archive_modified": "2024-02-22T16:42:28+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": [
+        "V291-OWNER"
+      ]
+    },
+    {
+      "version": "V291",
+      "archive_modified": "2024-02-22T16:51:33+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": [
+        "V291-OWNER"
+      ]
+    },
+    {
+      "version": "V295",
+      "archive_modified": "2024-11-08T17:48:30+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": false,
+      "source_refs": [
+        "R646-OWNER",
+        "Q7-OWNER"
+      ]
+    },
+    {
+      "version": "V297",
+      "archive_modified": "2024-11-08T17:50:41+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": true,
+      "source_refs": [
+        "R646-OWNER"
+      ]
+    },
+    {
+      "version": "V302",
+      "archive_modified": "2025-01-09T14:41:05+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": true,
+      "source_refs": []
+    },
+    {
+      "version": "V305",
+      "archive_modified": "2025-05-31T13:08:42+00:00",
+      "release_date": null,
+      "release_notes": null,
+      "security_patch": null,
+      "physical_receipt": true,
+      "source_refs": [
+        "Q750G-OWNER",
+        "ASB-202503"
+      ]
+    }
+  ],
+  "compatibility": {
+    "target_fixture": {
+      "api": 30,
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "features": [
+        "android.software.leanback"
+      ]
+    },
+    "target_fixture_note": "Historical API30/ARMv7 baseline, not fresh physical feature enumeration. Real manifest, ABI, runtime and DRM checks needed.",
+    "fixtures": [
+      {
+        "name": "ordinary app",
+        "expected": "CANDIDATE_DEVICE_TEST",
+        "actual": "CANDIDATE_DEVICE_TEST"
+      },
+      {
+        "name": "API 31",
+        "expected": "HOLD_API",
+        "actual": "HOLD_API"
+      },
+      {
+        "name": "API 34 TV PiP",
+        "expected": "HOLD_API",
+        "actual": "HOLD_API"
+      },
+      {
+        "name": "arm64 only",
+        "expected": "HOLD_ABI",
+        "actual": "HOLD_ABI"
+      },
+      {
+        "name": "ARMv7",
+        "expected": "CANDIDATE_DEVICE_TEST",
+        "actual": "CANDIDATE_DEVICE_TEST"
+      },
+      {
+        "name": "unconfirmed native PiP feature",
+        "expected": "HOLD_FEATURE",
+        "actual": "HOLD_FEATURE"
+      },
+      {
+        "name": "privileged service",
+        "expected": "HOLD_PRIVILEGED",
+        "actual": "HOLD_PRIVILEGED"
+      },
+      {
+        "name": "protected changes",
+        "expected": "HOLD_PRIVILEGED",
+        "actual": "HOLD_PRIVILEGED"
+      },
+      {
+        "name": "DRM-dependent player",
+        "expected": "HOLD_DRM",
+        "actual": "HOLD_DRM"
+      },
+      {
+        "name": "unknown SDK",
+        "expected": "UNKNOWN_METADATA",
+        "actual": "UNKNOWN_METADATA"
+      },
+      {
+        "name": "TV launcher",
+        "expected": "CANDIDATE_DEVICE_TEST",
+        "actual": "CANDIDATE_DEVICE_TEST"
+      }
+    ],
+    "features": [
+      [
+        "Launcher/UI",
+        "CANDIDATE",
+        "Public app API30, D-pad, TV launcher tests"
+      ],
+      [
+        "In-app dual-pane UI",
+        "CANDIDATE",
+        "Normal app-local layout; not system split-screen"
+      ],
+      [
+        "In-app video overlay",
+        "CANDIDATE",
+        "Within app; no privileged or global overlay assumed"
+      ],
+      [
+        "Native TV PiP",
+        "HOLD",
+        "Documented API34 path, API30 device feature not established"
+      ],
+      [
+        "System split-screen",
+        "HOLD",
+        "System capability and OEM support not established"
+      ],
+      [
+        "New native library",
+        "HOLD",
+        "Inspect ABI, min API, dependencies, rights and sandbox"
+      ],
+      [
+        "DRM pipeline",
+        "HOLD",
+        "Preserve OEM components and verify playback, no security changes"
+      ],
+      [
+        "Full framework upgrade",
+        "HOLD",
+        "Manufacturer-supported installation and recovery not qualified"
+      ]
+    ]
+  },
+  "cloud": {
+    "workflow_id": 453803562,
+    "enabled": true,
+    "dispatched": false,
+    "gate": "all five preserved and independent cloud mirror or explicit deferral; account allowance unknown"
+  },
+  "limits": [
+    "No current TV receipt: remote call pending; prior physical state retained as historical.",
+    "No new verified archive, extraction, cloud transfer, OEM factory image or board ID claimed.",
+    "No new numbered assignment."
+  ]
+}

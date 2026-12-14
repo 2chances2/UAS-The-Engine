@@ -39,18 +39,19 @@
       "partial_v305_bytes": 0,
       "download_pid": 4358,
       "usb_copy_pid": 4494,
-      "state": "RUNNING_LAST_OBSERVED",
+      "state": "HISTORICAL_LAST_OBSERVED; NEW_DEVICE_REQUEST_PENDING",
       "usb_mount": "77A1-120A",
       "plan": "firmware/execution-loop-2026-12-14.json",
       "verified_staging_versions": [
         "V305",
-        "V302"
+        "V302",
+        "V297"
       ],
-      "staging_verified_bytes": 3643155636,
+      "staging_verified_bytes": 5473491606,
       "partial_v297_bytes": 298684416,
       "usb_v305_partial_bytes": 1147650048,
       "verified_usb_binaries": 0,
-      "snapshot_local": "2026-12-14 11:00 ET",
+      "snapshot_local": "2026-12-14 11:19 ET (prior persisted receipt, not refreshed)",
       "supervisor_pid": 4562,
       "boot_id": "4dd87d10-5ba2-49b0-8cd0-eee765e44d9a",
       "staging_snapshot": {
@@ -86,7 +87,7 @@
     "stable": "HOLD"
   },
   "integration": {
-    "supabase": "PRIVATE_SCHEMA_DEPLOYED; 4 RLS TABLES; 13 FIRMWARE AND 130 HISTORICAL ASSIGNMENTS VERIFIED",
+    "supabase": "PRIVATE_SCHEMA_DEPLOYED; 150 ASSIGNMENT RECORDS READ BACK (DEV123 130, DEV124 20)",
     "opera": "DISCONNECTED",
     "desktop_commander": "ONLINE_LAST_OBSERVED",
     "dropbox": "CONNECTION_REPORTED; NO_TRANSFER_ADAPTER_VERIFIED",
@@ -110,16 +111,18 @@
     "water_ml": null,
     "internal_cost_usd": null
   },
-  "limits": "DEV124 selected overlay preserved; firmware worker recovery active; no cloud binary upload or release promotion; no intentional reboot, flash or unlock.",
+  "limits": "DEV124 continuation 02; live device call pending; last verified staging count 3. No cloud upload, real extraction, reboot, flash, unlock or stable promotion.",
   "latest_selected_batch": {
     "name": "DEV124",
     "count": 20,
     "counts": {
       "PASS": 3,
-      "PARTIAL": 10,
-      "HOLD": 7
+      "PARTIAL": 12,
+      "HOLD": 5
     },
     "path": "../releases/dev124/assignments.json",
-    "parent_queue_unchanged": true
+    "parent_queue_unchanged": true,
+    "latest_revision": "../releases/dev124/continuation-02.json",
+    "prior_overlay_unchanged": true
   }
 }
