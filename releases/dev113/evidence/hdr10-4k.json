@@ -1,0 +1,71 @@
+{
+  "test": "Jellyfin 4K HEVC HDR10 40 Mbps",
+  "source": "Jellyfin test videos CC BY-SA Gnattu",
+  "utc": "2026-12-14T03:41:55.928076+00:00",
+  "sample_sha256": "da108da499153ae4816b6cd50296a6dc56996ae3d30a08c7a14a1108b25a4221",
+  "samples": [
+    {
+      "foreground": [
+        "org.videolan.vlc"
+      ],
+      "playback_states": [
+        "3",
+        "7"
+      ],
+      "compositor_lines": [
+        "isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=BT2020_ITU_PQ (298188800) hdr metadata types=0 colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]]",
+        "forceClientComposition=false clearClientTarget=false displayFrame=[0 0 1920 1080] sourceCrop=[0.000000 0.000000 3840.000000 2160.000000] bufferTransform=0 (0) dataspace=BT2020_ITU_PQ (298188800) z-index=0",
+        "Mi window 0: Mi window[0xf5462610] ,acquireFenceFd = -1,releaseFenceFd = 71,blending = 2 planeAlpha = 255 layerindex=-1 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001,window rect[0,0,192",
+        "0xf0087780: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0087b40: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0088180: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089440: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089580: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089bc0: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089d00: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089e40: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089f80: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638295, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638294, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638293, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638292, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638290, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638288, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638291, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638289, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false"
+      ]
+    },
+    {
+      "foreground": [
+        "org.videolan.vlc"
+      ],
+      "playback_states": [
+        "3",
+        "7"
+      ],
+      "compositor_lines": [
+        "isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=BT2020_ITU_PQ (298188800) hdr metadata types=0 colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]]",
+        "forceClientComposition=false clearClientTarget=false displayFrame=[0 0 1920 1080] sourceCrop=[0.000000 0.000000 3840.000000 2160.000000] bufferTransform=0 (0) dataspace=BT2020_ITU_PQ (298188800) z-index=0",
+        "Mi window 0: Mi window[0xf5462610] ,acquireFenceFd = -1,releaseFenceFd = 71,blending = 2 planeAlpha = 255 layerindex=-1 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001,window rect[0,0,192",
+        "0xf0087780: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0087b40: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0088180: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089440: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089580: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089bc0: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089d00: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089e40: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089f80: unknown     | 3840 (3840) x 2160 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638295, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638294, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638293, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638292, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638290, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638288, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638291, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638289, size:1.8KiB, w/h:3840x2160, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false"
+      ]
+    }
+  ],
+  "recent_decoder_names": []
+}
