@@ -1,0 +1,69 @@
+{
+  "reference": {
+    "brand": "TCL",
+    "model": "75Q750G",
+    "device": "G05",
+    "board": "C05",
+    "platform": "mt5889",
+    "hardware": "MT9615",
+    "firmware": "V8-T615T02-LF1V305",
+    "incremental": "AR71",
+    "sdk": 30,
+    "abi": "armeabi-v7a,armeabi"
+  },
+  "sources": [
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "default_branch": "main",
+      "license": "NOASSERTION",
+      "archived": false,
+      "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
+      "tree_truncated": false,
+      "license_file_sha256": "e0941eca3b403700368b495fd9a91af4e15242fabb992ed27af95c0d4cdc6f83",
+      "license_heading": [
+        "MIT License",
+        "",
+        "Copyright (c) 2026 Gathin",
+        ""
+      ],
+      "entries": 548
+    },
+    {
+      "repo": "man15h/tellyscope-devices",
+      "url": "https://github.com/man15h/tellyscope-devices",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "commit": "c6db6a22f3c8cf5e4a9df877b57804192a2e92e1",
+      "tree_truncated": false,
+      "manifest_candidates": [
+        "index.json"
+      ],
+      "manifest_sha256": "c78365fd16fb20c0ae99ae104069817591f7ac0272f89671f110ac268445572d",
+      "manifest_path": "index.json",
+      "license_file_sha256": "b5fc5c168224fa2b272f6b4c66d197b5a0e9d773a33ac6d6cc69e470f6575c50",
+      "license_heading": [
+        "MIT License",
+        "",
+        "Copyright (c) 2026 Tellyscope contributors",
+        "Permission is hereby granted, free of charge, to any person obtaining a copy"
+      ],
+      "entries": 548
+    }
+  ],
+  "counts": [
+    [
+      "Gathin23/cleanyourtv",
+      548
+    ],
+    [
+      "man15h/tellyscope-devices",
+      548
+    ]
+  ],
+  "unique_ids": 548,
+  "fingerprint_tests": "4/4 exact match and negative fixtures",
+  "database_integrity": "ok",
+  "note": "Imported index metadata only. No debloat lists executed, no cross-brand runtime acceptance."
+}

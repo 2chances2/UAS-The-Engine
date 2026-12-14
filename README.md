@@ -36,6 +36,24 @@ Reference hardware: four CPU cores; ARMv7 application userspace; Mali-G52/OpenGL
 
 DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regression checks passed. Published Light and Full source remain unchanged; true cold boot, full regression, external Fastboot, stock recovery and exact OEM firmware remain open.
 
+## DEV121 — Universal expansion
+
+**130 selected assignments · 20 evaluated · 110 not started.** First wave: 8 PASS, 11 PARTIAL, 1 HOLD. Published DEV120 Light and Full release bytes unchanged.
+
+| Unified research registry | Entries |
+|---|---:|
+| Android TV tools | 34 |
+| MCP and skills | 19 |
+| Native Android interfaces | 28 |
+| Remote control and transport | 21 |
+| Total discovery entries | 102 |
+
+[All 130 assignments](releases/dev121/queue.json) · [Integration registry](docs/registry/integrations.json) · [548 upstream model IDs](docs/registry/models.json) · [Catalog provenance](docs/registry/catalog-summary.json) · [Android platform gates](docs/registry/platform-gates.md) · [Wave 1 report](releases/dev121/engineering-report.txt)
+
+The model index imports pinned CleanYourTV and Tellyscope Devices metadata. Both sources have 548 entries with overlapping IDs, not 1,096 unique supported devices. The 102 integrations are discovery candidates, not an exhaustive global list or a blanket installation. Local authorized ADB and native services were inventoried. Optional software is subject to independent license, publisher, version, permissions, ABI and dependency checks before use. Stable v1.0.0 HOLD.
+
+![DEV121 blue/pink expansion progress](docs/dev121-progress.svg)
+
 ## Current engineering checkpoint
 
 ![DEV120 current engineering progress](docs/dev120-progress.svg)

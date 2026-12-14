@@ -1,0 +1,232 @@
+DEV121 — Universal Engineering Expansion | wave 1 / 20
+Registered 130 selected requirements; 100 core + 30 optional. 20 evaluated, 110 not started. Results: 8 PASS, 11 PARTIAL, 1 HOLD (scope-specific). No new runtime installation. 102 discovery registry entries across TV tools, MCP/skills, native Android and remote/transport; not a claim of exhaustive global ecosystem coverage or compatibility.
+001 PARTIAL: Prior DEV119/120 manifests verified; historical queue preserved, unresolved hardware gates remain.
+002 PARTIAL: 548 CleanYourTV example folder IDs imported at pinned commit; root MIT license file hashed; full per-device package instructions not imported or executed.
+003 PASS: Tellyscope Devices pinned index.json retrieved, 548 entries with SDK/match/file/hash metadata, MIT license recorded. Index import only.
+004 PASS: Existing TCL Q750G/R646/C-series PCB and region registry retained and linked to imported catalog; exact model board support not inferred.
+005 PARTIAL: Sony/Hisense source-index model IDs imported; no physical devices qualified; VIDAA separate.
+006 PARTIAL: Xiaomi/Philips/Sharp and other source-index IDs imported; no model-level physical qualification.
+007 PARTIAL: NVIDIA SHIELD official Android 11 specs and Amazon Fire TV OS-specific device catalog recorded; Vega OS is separate; boxes need per-model identification.
+008 PASS: SQLite catalog built with composite source/id key, reference fingerprint, integrity_check ok; 1,096 source rows, 548 unique IDs.
+009 PARTIAL: MediaTek reference observed and official Pentonic family reference linked. Amlogic/Rockchip/Qualcomm/Broadcom retained as separate research platforms, no board qualification.
+010 PASS: Exact reference fingerprint matched and rejected mismatched board, ABI and SDK (4/4 synthetic fixtures); this is strict local reference matcher, not universal runtime compatibility.
+011 PASS: Android API-level matrix 9–16 prepared, Android 11/API30 observed only; future OS claims explicitly excluded.
+012 PARTIAL: AOSP/Google TV/Fire OS distinction recorded; Amazon Fire TV includes non-Android Vega OS devices; detailed device-specific runtime compatibility pending.
+013 PASS: Official Android TV, AOSP VINTF and GSI/DSU reference documentation registered; no build performed.
+014 HOLD: Android 14/16 candidate image binaries, publisher provenance, VINTF and independent recovery not qualified; no image downloaded or installed.
+015 PARTIAL: Live Treble true, VNDK30 and zygote32 observed; Binder/VINTF complete compatibility not established.
+016 PARTIAL: Dynamic system service and installer APK observed, AVB green and locked; DSU/GSI acceptance not demonstrated.
+017 PASS: A/B slot _a, dynamic partitions and named boot/recovery/vbmeta/super partitions observed via read-only inventory; no partition contents read/written.
+018 PARTIAL: Exact OEM firmware registry seeded with known family V305 and historical full suffix; authentic exact factory image remains missing.
+019 PARTIAL: Native Android framework capability references cataloged; actual backport development and native dependencies pending.
+020 PASS: Per-board upgrade gate policy recorded: exact model/board/panel/region, verified image, ABI/VINTF, AVB acceptance, independent recovery, functional regression and explicit approval; no deploy.
+
+=== CATALOG SUMMARY ===
+{
+  "reference": {
+    "brand": "TCL",
+    "model": "75Q750G",
+    "device": "G05",
+    "board": "C05",
+    "platform": "mt5889",
+    "hardware": "MT9615",
+    "firmware": "V8-T615T02-LF1V305",
+    "incremental": "AR71",
+    "sdk": 30,
+    "abi": "armeabi-v7a,armeabi"
+  },
+  "sources": [
+    {
+      "repo": "Gathin23/cleanyourtv",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "default_branch": "main",
+      "license": "NOASSERTION",
+      "archived": false,
+      "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
+      "tree_truncated": false,
+      "license_file_sha256": "e0941eca3b403700368b495fd9a91af4e15242fabb992ed27af95c0d4cdc6f83",
+      "license_heading": [
+        "MIT License",
+        "",
+        "Copyright (c) 2026 Gathin",
+        ""
+      ],
+      "entries": 548
+    },
+    {
+      "repo": "man15h/tellyscope-devices",
+      "url": "https://github.com/man15h/tellyscope-devices",
+      "default_branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "commit": "c6db6a22f3c8cf5e4a9df877b57804192a2e92e1",
+      "tree_truncated": false,
+      "manifest_candidates": [
+        "index.json"
+      ],
+      "manifest_sha256": "c78365fd16fb20c0ae99ae104069817591f7ac0272f89671f110ac268445572d",
+      "manifest_path": "index.json",
+      "license_file_sha256": "b5fc5c168224fa2b272f6b4c66d197b5a0e9d773a33ac6d6cc69e470f6575c50",
+      "license_heading": [
+        "MIT License",
+        "",
+        "Copyright (c) 2026 Tellyscope contributors",
+        "Permission is hereby granted, free of charge, to any person obtaining a copy"
+      ],
+      "entries": 548
+    }
+  ],
+  "counts": [
+    [
+      "Gathin23/cleanyourtv",
+      548
+    ],
+    [
+      "man15h/tellyscope-devices",
+      548
+    ]
+  ],
+  "unique_ids": 548,
+  "fingerprint_tests": "4/4 exact match and negative fixtures",
+  "database_integrity": "ok",
+  "note": "Imported index metadata only. No debloat lists executed, no cross-brand runtime acceptance."
+}
+
+=== NATIVE INVENTORY ===
+ro.product.brand=TCL
+ro.product.manufacturer=TCL
+ro.product.model=Smart TV Pro
+ro.product.device=G05
+ro.product.board=C05
+ro.board.platform=mt5889
+ro.hardware.version_id=MT9615
+ro.software.version_id=V8-T615T02-LF1V305
+ro.build.version.incremental=AR71
+ro.product.cpu.abilist=armeabi-v7a,armeabi
+ro.build.version.release=11
+ro.build.version.sdk=30
+ro.vndk.version=30
+ro.zygote=zygote32
+ro.treble.enabled=true
+ro.boot.slot_suffix=_a
+ro.build.ab_update=true
+ro.boot.dynamic_partitions=true
+ro.boot.verifiedbootstate=green
+ro.boot.vbmeta.device_state=locked
+DSU
+Service dynamic_system: found
+package:/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk
+FEATURES
+feature:android.hardware.bluetooth
+feature:android.hardware.bluetooth_le
+feature:android.hardware.type.television
+feature:android.hardware.usb.host
+feature:android.hardware.vulkan.compute
+feature:android.hardware.vulkan.level=1
+feature:android.hardware.vulkan.version=4198400
+feature:android.hardware.wifi
+feature:android.hardware.wifi.direct
+feature:android.hardware.wifi.passpoint
+feature:android.software.leanback
+feature:android.software.leanback_only
+feature:android.software.vulkan.deqp.level=132383489
+SYSTEM_SERVICES
+5	activity: [android.app.ITclActivityManagerEx]
+20	audio: [android.media.ITclAudioServiceEx]
+31	bluetooth_manager: [android.bluetooth.IBluetoothManager]
+35	color_display: [android.hardware.display.IColorDisplayManager]
+38	connectivity: [android.net.IConnectivityManager]
+53	display: [android.hardware.display.IDisplayManager]
+58	dynamic_system: [android.os.image.IDynamicSystemService]
+68	hdmi_control: [android.hardware.hdmi.ITclHdmiControlServiceEx]
+73	input: [android.hardware.input.IInputManager]
+86	media.aaudio: [IAAudioService]
+97	media_session: [android.media.session.ISessionManager]
+112	package: [android.content.pm.IPackageManager]
+119	power: [android.os.IPowerManager]
+122	recovery: [android.os.IRecoverySystem]
+164	tv_input: [android.media.tv.ITvInputManager]
+180	window: [android.view.IWindowManager]
+STORAGE
+Filesystem       1K-blocks    Used Available Use% Mounted on
+/dev/block/dm-12  22891696 5365956  17378284  24% /data/user/0
+TOOLS
+/system/bin/perfetto
+/system/bin/simpleperf
+/system/bin/dumpsys
+/system/bin/cmd
+/system/bin/am
+/system/bin/pm
+/system/bin/input
+RECOVERY
+Service recovery: found
+3rd_a_a
+3rd_a_b
+MBOOT
+MBOOTBAK
+MBOOT_b
+MPOOL
+RTPM_a
+RTPM_b
+armfw
+boot_a
+boot_b
+cache
+demura
+dtbo_a
+dtbo_b
+eeprom_a
+frc_a
+frc_b
+impdata
+linux_rootfs_a_a
+linux_rootfs_a_b
+metadata
+misc
+mmcblk0
+mmcblk0boot0
+mmcblk0boot1
+oem_a
+oem_b
+optee
+persist
+recovery_a
+recovery_b
+reserve
+super
+tclconfig_a
+tclconfig_b
+tcluserdata
+tvcertificate
+tvconfig
+tvservice_a
+tvservice_b
+upgrade
+userdata
+vbmeta_a
+vbmeta_b
+vbmeta_system_a
+vbmeta_system_b
+
+=== PLATFORM GATES ===
+# DEV121 platform and upgrade qualification gates
+
+## API matrix
+| Android | API | Status |
+|---|---|---|
+| 9 | 28 | Research |
+| 10 | 29 | Research |
+| 11 | 30 | Physical reference |
+| 12 / 12L | 31 / 32 | Research |
+| 13 | 33 | Research |
+| 14 | 34 | Offline candidate only |
+| 15 | 35 | Research |
+| 16 | 36 | Offline candidate only |
+
+Android TV is Android with TV interfaces; Google TV builds on Android TV OS with Google experience and services. Fire OS devices require separate Amazon API/service/ABI checks; Amazon also lists Vega OS devices with no Android API level. Samsung Tizen, LG webOS, Roku and VIDAA are separate non-Android tracks. NVIDIA SHIELD TV official specs list Android 11, not UAS runtime support.
+
+Reference: TCL 75Q750G, G05/C05, MT9615/mt5889, stock V305; historical exact suffix .000880 remains unconfirmed in current live sample. Exact signed factory image not acquired. Android 14/16 generic image research from DEV120 remains HOLD. No flash or boot-mode transition.
+
+Upgrade gate sequence: exact device board, physical panel/project and region → authentic OEM package or verified approved candidate → hashes/signatures → userspace ABI, VNDK/VINTF and vendor HAL → supported AVB acceptance → independent documented recovery → physical native feature regression → explicit deployment approval. A service or feature declaration is not proof of operation. No generic firmware reuse.
+
+Sources: https://developer.android.com/training/tv ; https://developer.android.com/topic/generic-system-image ; https://source.android.com/docs/core/ota/dynamic-system-updates ; https://source.android.com/docs/core/architecture/vintf ; https://developer.amazon.com/docs/device-specs/identify-fire-tv-devices ; https://developer.amazon.com/docs/fire-tv/differences-from-android-tv-development ; https://www.nvidia.com/en-us/shield/shield-tv/ ; https://www.mediatek.com/products/smart-home/pentonic-smart-tvs .

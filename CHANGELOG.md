@@ -36,3 +36,5 @@ Historical chronology is reconstructed from available source files and reports, 
 
 
 - DEV120 qualification: 13/13 isolated tests, independent ledger and profile audit, verified receipt export, non-activating recovery menu navigation, blue/pink graphical inventory and complete historical model-family registry. No new boot transition or change to released source.
+
+- DEV121 wave 1: 130 assignments registered; 8 PASS, 11 PARTIAL, 1 HOLD, 110 queued. Pinned upstream model indexes, strict fingerprint fixtures, unified integration registry, and live native inventory. No new runtime install or change to released source.
