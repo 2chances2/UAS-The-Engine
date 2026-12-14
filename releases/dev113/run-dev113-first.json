@@ -1,0 +1,175 @@
+{
+  "version": "0.0.113",
+  "utc": "2026-12-14T04:19:05.874063+00:00",
+  "key": "dev113-first",
+  "source_sha256": "095b28b41d17aa49e75c2fb0217fc6245cc54c8be4f0e9c03accb8f042dbfcd0",
+  "parent_sha256": "e6efadf2d3325c80b43b6794f22bb279910da1f4eac904c9ba11b0f86946692f",
+  "jobs": [
+    {
+      "id": "01",
+      "agent": "coordinator",
+      "job": "input_integrity",
+      "state": "PASS",
+      "evidence": {
+        "inputs_verified": 9,
+        "parent_verified": true
+      },
+      "attempts": 1,
+      "elapsed_ms": 18
+    },
+    {
+      "id": "02",
+      "agent": "research",
+      "job": "merge_sources",
+      "state": "PASS",
+      "evidence": {
+        "unique_sources": 64,
+        "observations": 70,
+        "registry_sha256": "f687992418c67562d6e88db422dbb34e4c0eeeddb69e34ae12e9da0c5c5c8497"
+      },
+      "attempts": 1,
+      "elapsed_ms": 24
+    },
+    {
+      "id": "03",
+      "agent": "architect",
+      "job": "dependency_graph",
+      "state": "PASS",
+      "evidence": {
+        "files": 18,
+        "references": 7,
+        "unresolved": 0,
+        "graph_digest": "0e5726a729b79496524c528bb3eb2a932da87a633e9e8038e197d5b8bf68128c"
+      },
+      "attempts": 1,
+      "elapsed_ms": 51
+    },
+    {
+      "id": "04",
+      "agent": "planner",
+      "job": "preserve_queues",
+      "state": "PASS",
+      "evidence": {
+        "historical_assignments": 40,
+        "counts": {
+          "PASS": 7,
+          "PARTIAL": 22,
+          "HOLD": 11,
+          "FAIL": 0
+        },
+        "queue_sha256": "d0ce944f9868c561da693519e75b1670851ceecc2b51211d4455e983237a1c55"
+      },
+      "attempts": 1,
+      "elapsed_ms": 9
+    },
+    {
+      "id": "05",
+      "agent": "platform",
+      "job": "device_identity",
+      "state": "PASS",
+      "evidence": {
+        "device": "G05",
+        "uid": "2000",
+        "sdk": "30"
+      },
+      "attempts": 1,
+      "elapsed_ms": 181
+    },
+    {
+      "id": "06",
+      "agent": "recovery",
+      "job": "recovery_integrity",
+      "state": "PASS",
+      "evidence": {
+        "verified_hooks": 3,
+        "new_boot_tested": false
+      },
+      "attempts": 1,
+      "elapsed_ms": 1
+    },
+    {
+      "id": "07",
+      "agent": "media",
+      "job": "media_receipts",
+      "state": "PASS",
+      "evidence": {
+        "prior_receipts_verified": 3,
+        "4k_hdr_video_prior_evidence": true,
+        "native_4k_ui_not_proven": true,
+        "new_playback_test": false
+      },
+      "attempts": 1,
+      "elapsed_ms": 2
+    },
+    {
+      "id": "08",
+      "agent": "scheduler",
+      "job": "resource_gate",
+      "state": "PASS",
+      "evidence": {
+        "memory_floor_kib": 524288,
+        "disk_floor_bytes": 1073741824,
+        "admitted": true
+      },
+      "attempts": 1,
+      "elapsed_ms": 1
+    },
+    {
+      "id": "09",
+      "agent": "quality",
+      "job": "parser_fixture",
+      "state": "PASS",
+      "evidence": {
+        "fixture_validated": true,
+        "real_firmware_authenticated": false
+      },
+      "attempts": 1,
+      "elapsed_ms": 507
+    },
+    {
+      "id": "10",
+      "agent": "quality",
+      "job": "loop_selftests",
+      "state": "PASS",
+      "evidence": {
+        "transient_recovery": true,
+        "unchanged_failure_stop": true,
+        "permanent_failure_no_retry": true,
+        "journal_tamper_detected": true,
+        "max_assignments": 20
+      },
+      "attempts": 1,
+      "elapsed_ms": 203
+    },
+    {
+      "id": "11",
+      "agent": "reviewer",
+      "job": "regression",
+      "state": "PASS",
+      "evidence": {
+        "syntax": true,
+        "parent": true,
+        "hooks": true,
+        "ui": "Physical size: 1920x1080\nPhysical density: 320",
+        "harness_only": true
+      },
+      "attempts": 1,
+      "elapsed_ms": 226
+    }
+  ],
+  "attempts_total": 11,
+  "max_assignments": 20,
+  "max_cycles_requested": 3,
+  "cycles_executed": 1,
+  "stop": "STOP_CONVERGED",
+  "journal": {
+    "events": 13,
+    "head": "db08e9f8bcc1bd5b1dd06828bbd3117e0c5c7a12b3bcec107e5caa058bb8f6bf"
+  },
+  "ui_unchanged": true,
+  "historical_queues_preserved": true,
+  "historical_physical_pass_inferred": false,
+  "ai_mode": "deterministic local role workers; no LLM or external API",
+  "github": "HOLD",
+  "stable": "HOLD"
+}
