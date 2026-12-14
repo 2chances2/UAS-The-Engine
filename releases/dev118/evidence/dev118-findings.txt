@@ -1,0 +1,25 @@
+UAS DEV118 | Application qualification and deployment | 2026-12-14
+Parent DEV117 manifest all 3 files verified. Parent boot 72fb73cf-5e08-45c1-b6ab-85e4eeea82bf unchanged; Shizuku server PID 5321 verified after testing.
+20 assignments total; 15 PASS, 4 PARTIAL, 1 HOLD. PASS is scoped, not whole-device certification.
+01 PARTIAL: DEV117 evidence verified; 6 prior holds reviewed. APK signature gate recovered; candidate sandbox partially recovered; independent USB host/fastboot, stock recovery and exact firmware still HOLD.
+02 PASS: official RebootNya 1.9.0 APK downloaded and API digest matched.
+03 PASS: official TVPilot v1.0.0 APK downloaded and API digest matched.
+04 PASS: official OmniShizuku rolling latest APK downloaded; manifest v2.0.0 code522; digest matched.
+05 PASS: official Tsuyu 0.5.0 standalone APK and SHA256SUMS downloaded; both API digest and publisher checksum matched.
+06 PASS: Termux apksigner (package 37.0.0, CLI reports 0.9), aapt 16.0.0.4-4 and OpenJDK21 installed from configured signed package repository with dependencies. No system partition changes.
+07 PARTIAL: all 4 signer SHA256 and DNs extracted; RebootNya additionally matched independent IzzyOnDroid artifact byte-for-byte and public SHA1 certificate reference; other 3 independent publisher pins not established. Self-declared DN is not identity proof.
+08 PASS: four APK hashes and sizes match official GitHub API; Tsuyu publisher checksum independently matches; RebootNya exact independent artifact match.
+09 PASS: binary manifest, badging and permissions extracted for all 4.
+10 PASS: RebootNya/TVPilot no bundled lib/*.so; OmniShizuku and Tsuyu contain armeabi-v7a. Device advertises armeabi-v7a,armeabi.
+11 PASS static API eligibility: actual minSdk 28/24/26/28 <=30. Only RebootNya runtime launch verified.
+12 PASS declared permission analysis: RebootNya narrowly scoped Shizuku API; TVPilot usage stats/query packages; OmniShizuku broad sensitive/system permissions; Tsuyu boot/network/foreground service. No new permission manually granted.
+13 PASS static launcher qualification: TVPilot, OmniShizuku and Tsuyu declare leanback; RebootNya only conventional launcher.
+14 PARTIAL: RebootNya directional RIGHT injected without activation; focus remained listview; full D-pad navigation not confirmed.
+15 PASS scoped: verified RebootNya only installed successfully via ordinary ADB install, version1.9.0 code260820; other 3 staged private, not installed.
+16 PARTIAL: existing Shizuku server PID5321 remains running; RebootNya declares API permission, but authorized binder handshake/action not verified. No Shizuku grant or action performed.
+17 PASS scoped dry-run: RebootNya main activity launched, UI hierarchy shows Recovery, Bootloader, Close, Confirm. No selection or confirmation executed; app force-stopped afterward; Termux restored. No actual stock recovery tested.
+18 PASS diagnosis: 3 hooks present and shell syntax valid. boot100-launch.log current boot shows hook invoked, DEV100 main segfault at line4921, hook exit1; no current startup receipt found. Diagnosis only, no hook patch.
+19 HOLD: only TV host connected remotely, USB connected/configured/host_connected false, local fastboot empty; independent workstation not qualified.
+20 PASS: consolidated report with raw evidence generated; export verification performed separately.
+No reboot, unlock, factory reset, flashing, protected writes or security policy bypass. No production/GitHub promotion. APK files retained in private ~/dev118-stage. Other three apps remain staged pending independent signing identity and scoped runtime review. 
+Sources: official GitHub API releases/latest for four named repositories; https://apt.izzysoft.de/fdroid/index/apk/github.daisukikaffuchino.rebootnya ; https://www.androidfreeware.net/download-rebootnya-apk.html ; https://developer.android.com/tools/apksigner .

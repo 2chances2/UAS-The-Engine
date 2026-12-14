@@ -1,0 +1,25 @@
+DEV119 mode=status boot=72fb73cf-5e08-45c1-b6ab-85e4eeea82bf
+ATTEMPT=1/3
+PASS shell service PID=5321
+PASS readiness; no boot-mode action
+UAS Recovery Console | read-only
+BOOT
+72fb73cf-5e08-45c1-b6ab-85e4eeea82bf
+SHIZUKU
+5321
+APPS
+github.daisukikaffuchino.rebootnya
+package:/data/app/~~qva__o-nuIloenqG4mZo5A==/github.daisukikaffuchino.rebootnya-ofdyHWT-MDgHGrEB4ph_3w==/base.apk
+com.alpware.tvpilot
+com.krishna.omnishizuku
+fr.sygix.tsuyu
+RECOVERY
+Service recovery: found
+External transport and stock recovery unverified. No boot transition available.
+Unsupported mode
+HOLD: operation not exposed by DEV119
+HOLD: legacy boot is manual only
+dev114-r1.sh 522493 6838 015e76c028ecf642ef97b7b9b1e6d94a2a25e4d3b78f03de378716b5fd45fbb4 literal_secret_pattern_hits=0
+dev115.sh 529505 6942 a57ee2934f43c1b1d1b24a6c562ba4199154d500e65782acbea3476ba0985d34 literal_secret_pattern_hits=0
+dev120.sh 534057 7030 93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e literal_secret_pattern_hits=0
+PASS: exact DEV115 body, syntax, live status routes, 3 unsupported routes rejected; no deployment.

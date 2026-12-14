@@ -1,0 +1,216 @@
+{
+  "version": "0.0.114",
+  "utc": "2026-12-14T04:36:23.754040+00:00",
+  "source_sha256": "810ee626865332f672fca1599e866d21cf69ea3065edd4117c1fa4a59d0d07ec",
+  "fingerprint": "af22957f39b4116a7be3cf56aa32106237904757d24415be0c5473cced2744e6",
+  "payload": {
+    "decision": "KEEP_PARALLEL",
+    "selected_lanes": 2,
+    "target_throughput": 1.5,
+    "measured_single_comparison_speedup": 1.3398,
+    "target_met": false,
+    "same_results": true,
+    "baseline": {
+      "rows": {
+        "firmware": {
+          "job": "firmware",
+          "state": "PASS",
+          "evidence": {
+            "local_files_verified": 18,
+            "live_files_verified": 2,
+            "full_firmware": false
+          },
+          "digest": "501dd1982a6acf51d12770b73524d48a64a6121ef67ef2eb418f36eeb8b459cc",
+          "elapsed_ms": 140.72
+        },
+        "media": {
+          "job": "media",
+          "state": "PASS",
+          "evidence": {
+            "prior_receipts": 3,
+            "new_playback_test": false
+          },
+          "digest": "43f685ae9a226f8b379028b5d3fdc445e5fed81a4890c7587b7cfba8292013e3",
+          "elapsed_ms": 1.67
+        },
+        "queue": {
+          "job": "queue",
+          "state": "PASS",
+          "evidence": {
+            "dev108": {
+              "PASS": 6,
+              "PARTIAL": 10,
+              "HOLD": 4,
+              "FAIL": 0
+            },
+            "dev109": {
+              "PASS": 2,
+              "PARTIAL": 11,
+              "HOLD": 7,
+              "FAIL": 0
+            }
+          },
+          "digest": "1dd203349c468b012a96b9da3b50988e1f4cb496889581f1e1975fea1f373825",
+          "elapsed_ms": 2.05
+        },
+        "recovery": {
+          "job": "recovery",
+          "state": "PASS",
+          "evidence": {
+            "hooks": 3,
+            "recovery_process": "ALREADY_RUNNING",
+            "new_boot_tested": false
+          },
+          "digest": "e8de15dd662178674f2377ade7501009dcc5aade354f2cfac389977c5d3fab5d",
+          "elapsed_ms": 329.85
+        },
+        "registry": {
+          "job": "registry",
+          "state": "PASS",
+          "evidence": {
+            "sources": 64,
+            "observations": 70
+          },
+          "digest": "350a623370651e806b95f2b5de195003015d5e0b8e9b7754593a3b608db9e66a",
+          "elapsed_ms": 2.58
+        }
+      },
+      "elapsed_s": 0.481474,
+      "lanes": 1
+    },
+    "candidate": {
+      "rows": {
+        "media": {
+          "job": "media",
+          "state": "PASS",
+          "evidence": {
+            "prior_receipts": 3,
+            "new_playback_test": false
+          },
+          "digest": "43f685ae9a226f8b379028b5d3fdc445e5fed81a4890c7587b7cfba8292013e3",
+          "elapsed_ms": 5.96
+        },
+        "queue": {
+          "job": "queue",
+          "state": "PASS",
+          "evidence": {
+            "dev108": {
+              "PASS": 6,
+              "PARTIAL": 10,
+              "HOLD": 4,
+              "FAIL": 0
+            },
+            "dev109": {
+              "PASS": 2,
+              "PARTIAL": 11,
+              "HOLD": 7,
+              "FAIL": 0
+            }
+          },
+          "digest": "1dd203349c468b012a96b9da3b50988e1f4cb496889581f1e1975fea1f373825",
+          "elapsed_ms": 1.95
+        },
+        "firmware": {
+          "job": "firmware",
+          "state": "PASS",
+          "evidence": {
+            "local_files_verified": 18,
+            "live_files_verified": 2,
+            "full_firmware": false
+          },
+          "digest": "501dd1982a6acf51d12770b73524d48a64a6121ef67ef2eb418f36eeb8b459cc",
+          "elapsed_ms": 163.85
+        },
+        "registry": {
+          "job": "registry",
+          "state": "PASS",
+          "evidence": {
+            "sources": 64,
+            "observations": 70
+          },
+          "digest": "350a623370651e806b95f2b5de195003015d5e0b8e9b7754593a3b608db9e66a",
+          "elapsed_ms": 2.51
+        },
+        "recovery": {
+          "job": "recovery",
+          "state": "PASS",
+          "evidence": {
+            "hooks": 3,
+            "recovery_process": "ALREADY_RUNNING",
+            "new_boot_tested": false
+          },
+          "digest": "e8de15dd662178674f2377ade7501009dcc5aade354f2cfac389977c5d3fab5d",
+          "elapsed_ms": 347.42
+        }
+      },
+      "elapsed_s": 0.35937,
+      "lanes": 2
+    },
+    "executions": 11,
+    "max_assignments": 20,
+    "graph": {
+      "firmware": [],
+      "queue": [],
+      "registry": [],
+      "recovery": [],
+      "media": [],
+      "review": [
+        "firmware",
+        "queue",
+        "registry",
+        "recovery",
+        "media"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Autoresearch",
+        "url": "https://github.com/karpathy/autoresearch",
+        "principle": "fixed comparison, keep/discard",
+        "package_installed": false
+      },
+      {
+        "name": "OpenAI Evals",
+        "url": "https://github.com/openai/evals",
+        "principle": "explicit acceptance criteria",
+        "package_installed": false
+      },
+      {
+        "name": "Agent Skills",
+        "url": "https://github.com/addyosmani/agent-skills",
+        "principle": "role-specific work contracts",
+        "package_installed": false
+      },
+      {
+        "name": "Context Mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "principle": "local compact evidence queries",
+        "package_installed": false
+      },
+      {
+        "name": "Graphify",
+        "url": "https://github.com/Graphify-Labs/graphify",
+        "principle": "dependency-aware scheduling",
+        "package_installed": false
+      }
+    ],
+    "historical_queue": {
+      "dev108": {
+        "PASS": 6,
+        "PARTIAL": 10,
+        "HOLD": 4,
+        "FAIL": 0
+      },
+      "dev109": {
+        "PASS": 2,
+        "PARTIAL": 11,
+        "HOLD": 7,
+        "FAIL": 0
+      }
+    },
+    "stable": "HOLD",
+    "github": "HOLD",
+    "hardware_pass_inferred": false
+  },
+  "digest": "6874598943790a70f72f5fd3a58ebb118df1718dcdf3b22d3c2f49b6d7b96c84"
+}

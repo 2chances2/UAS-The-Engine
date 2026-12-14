@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-14T04:49:27.182011+00:00",
+  "device": "G05",
+  "boot_id_before": "066dd121-35af-4e00-9b50-ac5510207b4e",
+  "action": "adb reboot recovery",
+  "state": "PREPARED_NOT_CONFIRMED",
+  "authorization": "user explicitly requested remote execution",
+  "hooks_verified": 3,
+  "controller_sha256": "a57ee2934f43c1b1d1b24a6c562ba4199154d500e65782acbea3476ba0985d34",
+  "factory_reset": false,
+  "firmware_flash": false,
+  "fastboot_test": "deferred until recovery result"
+}

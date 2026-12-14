@@ -1,0 +1,81 @@
+{
+  "version": "0.0.115",
+  "utc": "2026-12-14T04:39:52.830382+00:00",
+  "source_sha256": "a57ee2934f43c1b1d1b24a6c562ba4199154d500e65782acbea3476ba0985d34",
+  "parent_sha256": "015e76c028ecf642ef97b7b9b1e6d94a2a25e4d3b78f03de378716b5fd45fbb4",
+  "project_memory": {
+    "write_preference": "Use actual authorized read/write operations when they serve an engineering objective; validate and roll back; distinguish diagnostic checks from changes.",
+    "scope": "Project-owned memory, files and supported device settings. Protected boot and firmware operations require a qualified manufacturer-supported path and independent recovery.",
+    "speed_target": 1.5,
+    "max_assignments": 20
+  },
+  "checks": [
+    {
+      "test": "Persistent read/write project memory",
+      "state": "PASS",
+      "evidence": {
+        "records": 4,
+        "reopened": true
+      }
+    },
+    {
+      "test": "Database rollback and integrity",
+      "state": "PASS",
+      "evidence": {
+        "restored": true
+      }
+    },
+    {
+      "test": "Writable memory map",
+      "state": "PASS",
+      "evidence": {
+        "mapped_bytes": 16777216,
+        "modified_bytes": 4096,
+        "verified_after_close": true
+      }
+    },
+    {
+      "test": "Interrupted write detection",
+      "state": "PASS",
+      "evidence": {
+        "simulated_process_exit": 17,
+        "pending_marker": true
+      }
+    },
+    {
+      "test": "Independent fixture rollback",
+      "state": "PASS",
+      "evidence": {
+        "byte_exact": true,
+        "sha256": "9e0ed4951ef19e1b52f8a3741a0e9a8dfc82c869589fcaaad9044d687de67af1"
+      }
+    },
+    {
+      "test": "Recovery hook backup",
+      "state": "PASS",
+      "evidence": {
+        "verified_copies": 3,
+        "active_hooks_unchanged": true
+      }
+    }
+  ],
+  "fastboot": {
+    "client_version": "fastboot version 37.0.1-android-tools",
+    "client_rc": 0,
+    "enumeration_rc": 0,
+    "endpoints_detected": 0,
+    "physical_bootloader_test": false
+  },
+  "boot_properties": {
+    "ro.boot.verifiedbootstate": "green",
+    "ro.boot.vbmeta.device_state": "locked",
+    "ro.boot.slot_suffix": "_a",
+    "ro.boot.dynamic_partitions": "true"
+  },
+  "independent_host": "not connected per Desktop Commander inventory",
+  "stock_recovery_tested": false,
+  "reboot_performed": false,
+  "protected_writes": false,
+  "stable": "HOLD",
+  "github": "HOLD"
+}

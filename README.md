@@ -4,15 +4,35 @@
 <p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Give existing hardware a second life. Modernize the software, preserve the device.</p>
 
 <p align="center">
-  🔵 DEV113 · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
+  🔵 DEV120 candidate · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
 </p>
 
 <p align="center">
-  <a href="#-highlights">Highlights</a> · <a href="#-development-progress">Progress</a> · <a href="#-reference-device">Device</a> · <a href="#-development-channels">Channels</a> · <a href="#-engineering-library">Documentation</a>
+  <a href="#current-engineering-checkpoint">Current checkpoint</a> · <a href="#-highlights">Highlights</a> · <a href="#-development-progress">Progress</a> · <a href="#-reference-device">Device</a> · <a href="#-development-channels">Channels</a> · <a href="#-engineering-library">Documentation</a>
 </p>
 
 > [!IMPORTANT]
 > UAS is an independent modernization and recovery project, not an official Evolution X port or a flashable ROM. The current controller runs on stock Android. No custom firmware is ready to install.
+
+## Current engineering checkpoint
+
+**DEV120 unified candidate** · **DEV119 physical startup repair** · Stable v1.0.0 HOLD
+
+| Full cumulative controller | Lightweight startup |
+|---|---|
+| [DEV120 AIO](releases/dev120/dev120.sh) | [DEV120 lightweight](releases/dev120/dev120-light.sh) |
+| 534,057 bytes; exact DEV115 body retained with early dispatch | 2,872 bytes; DEV119 tested startup path |
+| Syntax and live status tested | Manual startup hook and rollback tested |
+
+[Release notes](releases/dev120/README.md) · [Engineering dashboard (HTML source)](docs/index.html) · [DEV114–120 findings](history/2026-12-14-dev114-120.md) · [Master state](MASTER_STATE.md)
+
+| Assignment batch | PASS | PARTIAL | HOLD |
+|---|---:|---:|---:|
+| DEV117 | 6 | 8 | 6 |
+| DEV118 | 15 | 4 | 1 |
+| DEV119 | 7 | 11 | 2 |
+
+RebootNya is installed; three other APKs remain staged. Native Bash SIGSEGV was isolated to the monolithic startup path; the exact trigger remains unproven. DEV119 lightweight startup hook is active, with verified original backup and rollback rehearsal. The DEV120 merged candidate is **not** installed as the active full controller. Actual stock recovery, independent Fastboot, cold boot and full legacy regression remain open. Counts measure individual assignments, not product completion.
 
 ## ✨ Highlights
 
@@ -28,7 +48,7 @@
 
 ## 📊 Development progress
 
-**Current experimental checkpoint: DEV113 v0.0.113.** [Integrated controller, source registry and evidence](releases/dev113/README.md). DEV108: 6 PASS / 10 PARTIAL / 4 HOLD. DEV109: 2 PASS / 11 PARTIAL / 7 HOLD. DEV113 orchestration: 11/11 PASS. [Current closure](releases/dev113/closure-r1.json) · [Master state](MASTER_STATE.md). Stable v1.0.0 HOLD. No flashable custom ROM; pending native UI 4K, firmware authentication and independent physical recovery.
+**Historical DEV113 checkpoint: DEV113 v0.0.113.** [Integrated controller, source registry and evidence](releases/dev113/README.md). DEV108: 6 PASS / 10 PARTIAL / 4 HOLD. DEV109: 2 PASS / 11 PARTIAL / 7 HOLD. DEV113 orchestration: 11/11 PASS. [Current closure](releases/dev113/closure-r1.json) · [Master state](MASTER_STATE.md). Stable v1.0.0 HOLD. No flashable custom ROM; pending native UI 4K, firmware authentication and independent physical recovery.
 
 ### Historical DEV108 checkpoint (superseded)
 
@@ -80,8 +100,8 @@ Each additional model must qualify independently. Do not use a device image or t
 
 | Channel | Status | Reference |
 |---|---|---|
-| 🔵 Experimental | DEV113, orchestration verified, hardware qualification incomplete | [Current release](releases/dev113/README.md) |
-| 🟣 Archived | DEV99 latest archived cumulative source and merged master | [Source](releases/dev99.sh) |
+| 🔵 Experimental | DEV120 candidate; DEV119 physical startup repair | [Current release](releases/dev120/README.md) |
+| 🟣 Archived | DEV99 historical cumulative source and merged master | [Source](releases/dev99.sh) |
 | 🟢 Stable | v1.0.0 on HOLD | No production release |
 
 These are development channels, not additional Git branches or downloadable ROM releases.
@@ -97,7 +117,7 @@ These are development channels, not additional Git branches or downloadable ROM 
 
 ## 📲 Installation & testing
 
-There is no flashable UAS ROM or OTA package. DEV113 runs experimentally in Termux on the reference television. Its exact cumulative source is archived in this repository. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
+There is no flashable UAS ROM or OTA package. DEV119 is the active lightweight repair on the reference television; DEV120 is a unified candidate tested in status mode, not installed as the active full command. Use only the verified controller intended for your device and follow the existing engineering checkpoint; do not flash unrelated ROMs.
 
 Keep the offline engine independent of cloud access. Approve critical changes separately. No automatic flashing, unlocking or security bypass.
 
@@ -108,14 +128,14 @@ Keep the offline engine independent of cloud access. Approve critical changes se
 - [Historical results and architecture](history/2026-12-13-dev85-99.md)
 - [Source lineage and checksums](history/dev99-source-manifest.tsv)
 - [Changelog](CHANGELOG.md)
-- [Latest experimental AIO source (DEV113)](releases/dev113/dev113.sh)
+- [Latest experimental AIO candidate (DEV120)](releases/dev120/dev120.sh)
 - [Historical DEV108 source](releases/dev108/dev108.sh)
 - [Historical DEV99 source](releases/dev99.sh)
 - [Full progress dashboard](docs/dev100-progress.svg)
 
 ## 🔐 Project controls
 
-Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. Future synchronization remains HOLD unless approved; the DEV113 source and evidence archive publication is explicitly authorized. Stable v1.0.0 remains HOLD.
+Private repository. Keep credentials, private keys, live pairing codes and raw personal data out of Git. Reports belong in Download/TCL; private originals are retained. Maximum 20 assignments per development batch. This DEV120 source and findings synchronization is explicitly authorized; subsequent synchronization requires authorization. Stable v1.0.0 remains HOLD.
 
 ## 🤝 Inspiration & credits
 

@@ -25,3 +25,11 @@ Historical chronology is reconstructed from available source files and reports, 
 - DEV94–96: detached execution, fleet registry, dependency/resource checks, offline queue. Sources retained.
 - DEV97–98: optional OpenAI API bridge and typed tool integration; live API unverified.
 - DEV99: adaptive evidence/reuse engineering. Two physically executed focused runs with 5 PASS, 5 PARTIAL, no failed each; offline research executed, OEM service absent and bootloader locked. Full scan, external recovery, live AI and actual window improvements remain unverified. Archival sync only, v1.0.0 HOLD. See current MASTER_STATE.md; historical statements describe their own checkpoints.
+
+- DEV114/R1: 1.3398× measured two-lane benchmark; target 1.5× not met; resumed jobs and retained queues.
+- DEV115: six scoped writable memory and rollback checks PASS.
+- DEV116: recovery and bootloader requests; Android return verified, actual modes unverified.
+- DEV117: 6 PASS / 8 PARTIAL / 6 HOLD; Shizuku restored.
+- DEV118: 15 PASS / 4 PARTIAL / 1 HOLD; four APKs checked, RebootNya installed.
+- DEV119: 7 PASS / 11 PARTIAL / 2 HOLD; startup path isolated, lightweight hook and rollback manually tested.
+- DEV120 candidate: complete DEV115 body plus embedded lightweight/recovery paths; standalone lightweight source, evidence and front page. Stable HOLD; full active deployment not performed.

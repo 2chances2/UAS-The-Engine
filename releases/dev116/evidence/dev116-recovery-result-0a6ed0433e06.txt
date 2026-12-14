@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-14T04:51:57.551184+00:00",
+  "attempt_sha256": "113391c41eba573aad1645b28f22547fe8ee1ed9fe234f1b1ca17526a8cdd408",
+  "boot_before": "066dd121-35af-4e00-9b50-ac5510207b4e",
+  "boot_after": "85652a60-0411-419d-ae76-c60ac838ece3",
+  "properties": {
+    "sys.boot_completed": "1",
+    "ro.boot.bootreason": "reboot",
+    "sys.boot.reason": "recovery",
+    "ro.boot.vbmeta.device_state": "locked"
+  },
+  "user_observation": "TV X icons and reboot; no interactive recovery menu observed; returned to terminal",
+  "startup_receipt": "/sdcard/Download/TCL/dev104-startup-85652a60-0411-419d-ae76-c60ac838ece3-5878d871d3fb.txt",
+  "startup_receipt_sha256": "5878d871d3fb1a5e48880e7fb1d977e2757d12892c1f5f93d58556f927bda6bb",
+  "remote_process": {
+    "utc": "2026-12-14T04:51:57.797191+00:00",
+    "boot_id": "85652a60-0411-419d-ae76-c60ac838ece3",
+    "status": "ALREADY_RUNNING",
+    "pids": [
+      4385
+    ],
+    "mode": "status"
+  },
+  "recovery_log_access": {
+    "/cache/recovery/last_log": "not readable or absent",
+    "/cache/recovery/last_kmsg": "not readable or absent",
+    "/data/misc/recovery/last_log": "not readable or absent"
+  },
+  "recovery_reboot": "PASS_REQUEST_AND_NORMAL_RETURN",
+  "interactive_recovery": "UNVERIFIED",
+  "fastboot": "NOT_TESTED",
+  "power_loss": "NOT_TESTED",
+  "no_new_reboot": true
+}

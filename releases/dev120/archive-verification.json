@@ -1,0 +1,101 @@
+{
+  "checkpoint": "DEV120 candidate",
+  "full_source_sha256": "93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e",
+  "parent_sha256": "a57ee2934f43c1b1d1b24a6c562ba4199154d500e65782acbea3476ba0985d34",
+  "verified_files": [
+    {
+      "path": "releases/dev114/evidence/dev114-dev114-first-814209b60d36.txt",
+      "sha256": "814209b60d3674a7921449918c88fe45f3c3e4f680eb0979cfba356bd0a9ea1c",
+      "bytes": 6025
+    },
+    {
+      "path": "releases/dev114/evidence/dev114-r1-resume-proof-39af4238f0b1.txt",
+      "sha256": "39af4238f0b1b185f728efb78c89c8449cbd2d426a9a89333e9bd0b9cc789ffc",
+      "bytes": 2034
+    },
+    {
+      "path": "releases/dev115/evidence/dev115-rw-1080790b8fc0.txt",
+      "sha256": "1080790b8fc0cec9a00c6f46e1c7248bf5bfcaecf1c9f25406b794001f0fbca6",
+      "bytes": 2378
+    },
+    {
+      "path": "releases/dev116/evidence/dev116-closure-addendum.txt",
+      "sha256": "e2b556e974a997bf1c2881582f01bba57102e550c8f07b9fd43e862d364fb14b",
+      "bytes": 2060
+    },
+    {
+      "path": "releases/dev116/evidence/dev116-fastboot-attempt-f5cf198d63d0.txt",
+      "sha256": "f5cf198d63d0eb62d8c319aa4be6a15ac580d272f87e96d424ef5fbe11766c71",
+      "bytes": 515
+    },
+    {
+      "path": "releases/dev116/evidence/dev116-recovery-apps-e15c9ba27a19.txt",
+      "sha256": "e15c9ba27a19363f88a2b499a5f7ec6bff4671383cdb42694ad866ea55544511",
+      "bytes": 2179
+    },
+    {
+      "path": "releases/dev116/evidence/dev116-recovery-attempt-113391c41eba.txt",
+      "sha256": "113391c41eba573aad1645b28f22547fe8ee1ed9fe234f1b1ca17526a8cdd408",
+      "bytes": 484
+    },
+    {
+      "path": "releases/dev116/evidence/dev116-recovery-research-20261214-000521.txt",
+      "sha256": "41659464c8aae289725ddbce2ec275f6b5e4473a2597005b50a0f01909c5fa40",
+      "bytes": 4124
+    },
+    {
+      "path": "releases/dev116/evidence/dev116-recovery-result-0a6ed0433e06.txt",
+      "sha256": "0a6ed0433e060060673027e8d541e3a25cbd7118087e73f11ff6835622beb864",
+      "bytes": 1339
+    },
+    {
+      "path": "releases/dev117/evidence/dev117-engineering-report.txt",
+      "sha256": "b0f6bd49739ab23e108f1a88fa13362fc72fc09124662d7d38aaf5126d5a2d43",
+      "bytes": 3586
+    },
+    {
+      "path": "releases/dev117/dev117-independent-observer.sh",
+      "sha256": "26263ed1505ac1fbcafbb26209ee3d8b9cebdd912a967589069009e9735ac7e3",
+      "bytes": 793
+    },
+    {
+      "path": "releases/dev118/evidence/dev118-findings.txt",
+      "sha256": "afb383bddd1e46e60802c2e69b62f217495af98fbc205fc63d07c774f3057523",
+      "bytes": 3865
+    },
+    {
+      "path": "releases/dev119/evidence/dev119-findings.txt",
+      "sha256": "61fa2e0c084507bbfb30e89419e4fabd8614969c8b70180b23e54234fbcb2d73",
+      "bytes": 3856
+    },
+    {
+      "path": "releases/dev116/dev116-recovery-research.sh",
+      "sha256": "d9450e5593adefd7b0de0e7793d2f90c29253301aea95fe98f39b251bdfdddc4",
+      "bytes": 2397
+    },
+    {
+      "path": "releases/dev120/dev120-light.sh",
+      "sha256": "f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5",
+      "bytes": 2872
+    },
+    {
+      "path": "releases/dev119/dev119-recovery-console.sh",
+      "sha256": "d7c75b73b2dc42f4d4ec348eef1d4ffed4be7cb4341b3642066bbc4919edfec3",
+      "bytes": 647
+    },
+    {
+      "path": "releases/dev119/dev119-rollback.sh",
+      "sha256": "f7e1d19ba3e911ca92d21448ddeb6cd8249be23c15c744b9246c7d3ca796a416",
+      "bytes": 426
+    },
+    {
+      "path": "releases/dev120/validation.txt",
+      "sha256": "f7e607c67d3a2bf08cdb5fc8deb4b8f05a313a7656f92e2ed364d41f52cec988",
+      "bytes": 1092
+    }
+  ],
+  "raw_DEV118_DEV119": "Full originals retained on TV; findings excerpts archived",
+  "cold_boot": false,
+  "active_full_install": false,
+  "stable": "HOLD"
+}

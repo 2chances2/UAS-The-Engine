@@ -1,0 +1,78 @@
+{
+  "version": "0.0.114-r1",
+  "key": "resume-proof",
+  "fingerprint": "fe3316fd63feb9078111ed42de1a6d58e73528332fd7e82d2e6b062f8d5eb19c",
+  "source_sha256": "015e76c028ecf642ef97b7b9b1e6d94a2a25e4d3b78f03de378716b5fd45fbb4",
+  "jobs": {
+    "queue": {
+      "job": "queue",
+      "state": "PASS",
+      "evidence": {
+        "dev108": {
+          "PASS": 6,
+          "PARTIAL": 10,
+          "HOLD": 4,
+          "FAIL": 0
+        },
+        "dev109": {
+          "PASS": 2,
+          "PARTIAL": 11,
+          "HOLD": 7,
+          "FAIL": 0
+        }
+      },
+      "digest": "1dd203349c468b012a96b9da3b50988e1f4cb496889581f1e1975fea1f373825",
+      "elapsed_ms": 2.32
+    },
+    "registry": {
+      "job": "registry",
+      "state": "PASS",
+      "evidence": {
+        "sources": 64,
+        "observations": 70
+      },
+      "digest": "350a623370651e806b95f2b5de195003015d5e0b8e9b7754593a3b608db9e66a",
+      "elapsed_ms": 2.98
+    },
+    "firmware": {
+      "job": "firmware",
+      "state": "PASS",
+      "evidence": {
+        "local_files_verified": 18,
+        "live_files_verified": 2,
+        "full_firmware": false
+      },
+      "digest": "501dd1982a6acf51d12770b73524d48a64a6121ef67ef2eb418f36eeb8b459cc",
+      "elapsed_ms": 162.54
+    },
+    "media": {
+      "job": "media",
+      "state": "PASS",
+      "evidence": {
+        "prior_receipts": 3,
+        "new_playback_test": false
+      },
+      "digest": "43f685ae9a226f8b379028b5d3fdc445e5fed81a4890c7587b7cfba8292013e3",
+      "elapsed_ms": 1.91
+    },
+    "recovery": {
+      "job": "recovery",
+      "state": "PASS",
+      "evidence": {
+        "hooks": 3,
+        "recovery_process": "ALREADY_RUNNING",
+        "new_boot_tested": false
+      },
+      "digest": "e8de15dd662178674f2377ade7501009dcc5aade354f2cfac389977c5d3fab5d",
+      "elapsed_ms": 353.04
+    }
+  },
+  "attempts_total": 6,
+  "reused_jobs": 2,
+  "review": "PASS",
+  "lanes": 2,
+  "hardware_pass_inferred": false,
+  "elapsed_final_invocation_s": 0.377813,
+  "stable": "HOLD",
+  "github": "HOLD"
+}

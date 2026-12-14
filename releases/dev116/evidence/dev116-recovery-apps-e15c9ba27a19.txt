@@ -1,0 +1,59 @@
+{
+  "utc": "2026-12-14T05:01:22.174369+00:00",
+  "device": "G05",
+  "attempt_sha256": "f5cf198d63d0eb62d8c319aa4be6a15ac580d272f87e96d424ef5fbe11766c71",
+  "boot_before": "85652a60-0411-419d-ae76-c60ac838ece3",
+  "boot_after": "72fb73cf-5e08-45c1-b6ab-85e4eeea82bf",
+  "observation": "black screen after bootloader request; physical recovery button menu did not appear; Android now online",
+  "fastboot_transport": "UNVERIFIED",
+  "normal_android_return": true,
+  "adb_reconnect": "PASS",
+  "bootloader": "locked",
+  "usb_properties": {
+    "sys.usb.config": "adb",
+    "sys.usb.state": "adb",
+    "persist.sys.usb.config": "adb"
+  },
+  "installed_relevant_packages": [
+    "com.google.android.apps.mediashell",
+    "com.tcl.externaldevice.update",
+    "com.termux",
+    "com.termux.boot",
+    "dev.vodik7.tvquickactions",
+    "moe.shizuku.privileged.api"
+  ],
+  "research": [
+    {
+      "name": "Bugjaeger",
+      "url": "https://sisik.eu/bugjaeger_faq",
+      "scope": "external Android USB host ADB and Fastboot; target USB transport required"
+    },
+    {
+      "name": "aShell You",
+      "url": "https://github.com/DP-Hridayan/aShellYou",
+      "scope": "external OTG ADB and Fastboot; local Android shell not independent recovery"
+    },
+    {
+      "name": "Google platform-tools",
+      "url": "https://developer.android.com/tools/releases/platform-tools",
+      "scope": "preferred external computer"
+    },
+    {
+      "name": "Shizuku",
+      "url": "https://shizuku.rikka.app/guide/setup/",
+      "scope": "Android runtime only"
+    },
+    {
+      "name": "TCL recovery",
+      "url": "https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+      "scope": "official general recovery; exact firmware support required"
+    },
+    {
+      "name": "FaserF TCL catalog",
+      "url": "https://github.com/FaserF/TCL-Discussion-Telegram",
+      "scope": "community metadata; no image authenticated"
+    }
+  ],
+  "recommendation": "Do not repeat boot-mode changes until independent compatible transport is qualified. No USB host-to-host cable. No recovery APK or firmware installed.",
+  "protected_writes": false
+}

@@ -1,0 +1,24 @@
+UAS DEV119 | Startup repair and recovery integration | 2026-12-14
+20 assignments total: 7 PASS, 11 PARTIAL, 2 HOLD. PASS scope only; no new boot or release promotion.
+01 PARTIAL: DEV117/118 manifests verified, unresolved queues retained; no external host/actual recovery/firmware qualification.
+02 PASS: original DEV100 396535 bytes hash c93dcaee7891bc7de783603df669b4277db7bc16480ad041593c9dbf13f77512; backup byte comparison, all 3 hooks backed up.
+03 PARTIAL: native crash confirmed SIGSEGV code128 in Bash sigsetjmp, previous line4921 main pipeline, before boot readiness. Root trigger not proven.
+04 PARTIAL: main dispatch and boot_connect inspected; no duplicate definitions found by simple anchored scan. Recursion and exact crash trigger not proven. New path uses independent script and nonblocking flock.
+05 PARTIAL: local current boot receipt found, ADB unavailable early, MemAvailable 1403128kB at boot, later 1258956kB. No proof of OOM or causal memory pressure.
+06 PASS scoped: failing monolithic startup path isolated by replacing only hook90; original full CLI unchanged. Exact internal component remains unproven.
+07 PASS: lightweight startup controller syntax and manual test passed. Hook90 deployed with backup; manual invocation PASS.
+08 PARTIAL: identity/key continuity -> authorized local ADB -> Android complete -> shell service check; manual ordering validated, cold boot untested.
+09 PASS implementation: 3 bounded readiness attempts, existing-authorized reconnect only in boot mode, individual timeouts, lock, fail closed on identity/auth; live first attempt PASS, delayed/retry failure not physically induced.
+10 PARTIAL: existing server PID5321 detected in boot mode; conditional installed native starter only if absent, previously tested DEV117. No deliberate server stop or new cold boot.
+11 PARTIAL: RebootNya launches and declares Shizuku API; app-specific authorization not verified/granted. No action executed.
+12 PARTIAL: directional DOWN moved selected item Lock Screen -> Reboot in UI hierarchy; no confirmation or click. Full navigation not qualified. Termux restored.
+13 PARTIAL: TVPilot signature API30 verifies, signer SHA256 9c6826f594f2fcda080aaa4b894a1b24c944dbb03842d87cb4369db1282ff78c; independent publisher pin not found.
+14 PARTIAL: OmniShizuku signature verifies, signer SHA256 be20cb9d5dc7da0dcaba66b6db0cc1f76674aca6dece3c25d18e831ba32855c9; independent publisher pin not found.
+15 PARTIAL: Tsuyu signature verifies, signer SHA256 9ada7d03eb3e157365750b1dde28a953e81b9505b25419f8a5145617019d3526; independent publisher pin not found.
+16 HOLD: TVPilot installation not performed due unresolved publisher pin.
+17 PASS scoped: unified read-only recovery console built and local status test; no graphical interface or boot action dispatcher.
+18 PASS scoped: unsupported modes rejected, no boot operations exposed; startup script rejects unsupported modes. Original hook rollback rehearsed (restored and cmp verified), candidate then reactivated. Full cold boot interlock untested.
+19 HOLD: USB disconnected, fastboot empty, no independent external host available.
+20 PASS: consolidated evidence report and controller artifacts exported with destination SHA256 checks.
+Current boot ID 72fb73cf-5e08-45c1-b6ab-85e4eeea82bf; no additional reboot, flash, unlock, reset, grant, APK install or protected changes.
+Only persistent change: hook90 now invokes lightweight DEV119 startup. Manual DEV100 CLI and hooks95/96 unchanged. Original automatic profile comparison and full engineering metrics no longer run through hook90; retained manual DEV100 functionality, profile parity not verified. Existing recovery104 receipts retained. Rollback script restores original hook only if candidate unchanged. Cold boot required for true automatic startup qualification; do not trigger until independent transport qualified.

@@ -1,0 +1,25 @@
+UAS DEV117 | Recovery integration | 2026-12-14
+PARENT DEV116: SHA256 41659464c8aae289725ddbce2ec275f6b5e4473a2597005b50a0f01909c5fa40 verified; closure checksum OK.
+20 assignments total. PASS means the explicitly stated scope is satisfied; source PASS is not physical APK certification.
+01 PASS research: RebootNya official repository Apache-2.0 https://github.com/daisukiKaffuChino/RebootNya ; source/license documented, release not verified.
+02 PARTIAL: OmniShizuku GPL-3.0, upstream TV support and minSdk21 documented, actual APK not verified https://github.com/krishna3163/OmniShizuku
+03 PARTIAL: TVPilot Apache-2.0, remote-first, minSdk24, upstream hardware tests pending https://github.com/mahmutaunal/TVPilot
+04 PASS research: Tsuyu AGPL-3.0-or-later; README minimum API28, local ADB and consent; Android14 TCL tested; older device behavior not certified. AGENTS target API34 differs from README, release manifest required. https://github.com/Sygix/Tsuyu
+05 PASS physical: installed Shizuku 13.6.0 native starter through authorized ADB shell; pid 5321, verified shell process on separate call; no new boot. Standard external start.sh absent. No root granted.
+06 HOLD: no candidate APKs in TCL folder; apksigner/aapt absent; no signer identity validated. https://developer.android.com/tools/apksigner
+07 PARTIAL: device Android 11 API30, source minimums Omni21 TVPilot24 Tsuyu28; exact releases unverified, RebootNya minimum unverified.
+08 PASS device architecture: armeabi-v7a,armeabi; installed Shizuku primaryCpuAbi=armeabi-v7a. Reject arm64-only APK; candidate native code not yet inspected.
+09 PARTIAL: Leanback and television features verified; actual candidate D-pad navigation untested.
+10 HOLD: USB host feature present, USB connected=false configured=false host_connected=false; no independent host qualified.
+11 PASS research: Bugjaeger external Android USB OTG ADB/Fastboot capability, target transport required https://sisik.eu/bugjaeger_faq
+12 HOLD: only TCL remote device online; local fastboot tools installed, no device enumerated; independent workstation required https://developer.android.com/tools/releases/platform-tools
+13 HOLD: previous recovery boot request and return recorded, visual recovery menu absent/unverified; no new reboot.
+14 PARTIAL: official TCL procedure located; exact physical control/behavior unverified. https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode
+15 HOLD: MT9615/V8-T615T02-LF1V305 corroborated; no authenticated matching firmware artifact, no flash.
+16 PARTIAL: recovery service found; /cache/recovery/last_log, last_kmsg, /data/misc/recovery/last_log unavailable to shell; no access policy change.
+17 HOLD: no signed candidate release available locally; no APK installed or launched; actual app sandbox test pending.
+18 PARTIAL: external read-only observer controller prepared; status-only mode allowlist tested locally; not independently run on external workstation.
+19 PARTIAL: same boot ID 72fb73cf-5e08-45c1-b6ab-85e4eeea82bf, sys.boot_completed=1, display ON, ADB online, Shizuku restored; previous recovery startup receipt verified by reading, no receipt for current boot found, automatic service startup not certified.
+20 PASS: consolidated engineering report generated and exported; checksums verified in destination after export.
+Counts: 6 PASS, 8 PARTIAL, 6 HOLD (20).
+No new reboot, factory reset, unlock, flash, APK installation, protected partition change, or policy bypass. Only runtime Shizuku restoration and project files written. Stable/GitHub HOLD.

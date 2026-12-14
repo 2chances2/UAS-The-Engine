@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-14T04:52:55.654597+00:00",
+  "device": "G05",
+  "boot_id_before": "85652a60-0411-419d-ae76-c60ac838ece3",
+  "previous_recovery_result_sha256": "0a6ed0433e060060673027e8d541e3a25cbd7118087e73f11ff6835622beb864",
+  "action": "adb reboot bootloader",
+  "state": "PREPARED_NOT_CONFIRMED",
+  "authorization": "user explicitly approved next Fastboot test",
+  "external_host_connected": false,
+  "flash": false,
+  "unlock": false,
+  "erase": false,
+  "fastbootd": "deferred until bootloader outcome"
+}

@@ -1,0 +1,127 @@
+UAS DEV116 | read-only qualification | no reboot, install or partition writes
+2026-12-14T00:05:21-05:00
+
+--- 1. prior evidence files ---
+exit=0
+
+--- 2. local boot ID ---
+72fb73cf-5e08-45c1-b6ab-85e4eeea82bf
+exit=0
+
+--- 3. ADB version ---
+Android Debug Bridge version 1.0.41
+Version 37.0.1-android-tools
+Installed as /data/data/com.termux/files/usr/bin/adb
+Running on Linux 4.19.116+ (armv8l)
+exit=0
+
+--- 4. ADB transport ---
+List of devices attached
+127.0.0.1:5555         device product:G05_4K_US model:Smart_TV_Pro device:G05 transport_id:2
+emulator-5554          device product:G05_4K_US model:Smart_TV_Pro device:G05 transport_id:1
+
+exit=0
+
+--- 5. fastboot version ---
+fastboot version 37.0.1-android-tools
+Installed as /data/data/com.termux/files/usr/bin/fastboot
+exit=0
+
+--- 6. fastboot transport ---
+exit=0
+
+--- 7. shell identity ---
+uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:shell:s0
+exit=0
+
+--- 8. hardware and firmware ---
+ro.product.model=Smart TV Pro
+ro.product.device=G05
+ro.product.board=C05
+ro.board.platform=mt5889
+ro.build.fingerprint=TCL/G05_4K_US/G05:11/AR2101/AR71:user/release-keys
+ro.build.display.id=AR2101
+ro.build.version.release=11
+ro.build.version.sdk=30
+ro.boot.hardware=mt5889
+exit=0
+
+--- 9. boot reason and state ---
+sys.boot.reason=bootloader
+ro.boot.bootreason=reboot
+sys.boot_completed=1
+ro.bootmode=123456789
+ro.boot.verifiedbootstate=green
+ro.boot.flash.locked=
+ro.boot.vbmeta.device_state=locked
+exit=0
+
+--- 10. ADB boot ID ---
+72fb73cf-5e08-45c1-b6ab-85e4eeea82bf
+exit=0
+
+--- 11. uptime ---
+ 00:05:22 up 7 min,  0 users,  load average: 53.55, 41.19, 20.12
+exit=0
+
+--- 12. Shizuku process ---
+u0_a127        3304    300 1252560  91188 0                   0 S moe.shizuku.privileged.api
+exit=0
+
+--- 13. recovery related packages ---
+package:com.termux.boot
+package:moe.shizuku.privileged.api
+package:com.tcl.externaldevice.update
+package:com.termux
+exit=0
+
+--- 14. available power interface ---
+Control the power manager
+
+usage: svc power stayon [true|false|usb|ac|wireless]
+         Set the 'keep awake while plugged in' setting.
+       svc power reboot [reason]
+         Perform a runtime shutdown and reboot device with specified reason.
+       svc power shutdown
+         Perform a runtime shutdown and power off the device.
+       svc power forcesuspend [t]
+         Force the system into suspend, ignoring all wakelocks.
+         t - Number of milliseconds to wait before issuing force-suspend.
+             Helps with devices that can't suspend while plugged in.
+             Defaults to 0.
+             When using a delay, you must use the nohup shell modifier:
+             'adb shell nohup svc power forcesuspend [time]'
+         Use caution; this is dangerous. It puts the device to sleep
+         immediately without giving apps or the system an opportunity to
+         save their state.
+
+exit=0
+
+--- 15. recovery service names ---
+10	android.hardware.power.IPower/default: []
+11	android.os.UpdateEngineService: []
+107	network_time_update_service: []
+119	power: [android.os.IPowerManager]
+122	recovery: [android.os.IRecoverySystem]
+150	system_update: [android.os.ISystemUpdateManager]
+166	updatelock: [android.os.IUpdateLock]
+175	webviewupdate: [android.webkit.IWebViewUpdateService]
+exit=0
+
+--- 16. Termux boot hooks ---
+total 24
+-rwx------. 1 u0_a133 u0_a133 554 Dec 13 20:15 90-tcl-advanced-system
+-rwx------. 1 u0_a133 u0_a133 312 Dec 13 21:24 95-uas-remote-recovery
+-rwx------. 1 u0_a133 u0_a133 226 Dec 13 21:44 96-uas-startup-check
+exit=0
+
+--- 17. display state ---
+  mWakefulness=Awake
+Display Power: state=ON
+exit=0
+
+--- 18. foreground activity ---
+    mResumedActivity: ActivityRecord{55dd603 u0 com.termux/.app.TermuxActivity t12120}
+exit=0
+19. source research candidates: RebootNya (Shizuku), OmniShizuku (TV), TVPilot (TV), Tsuyu (alternative service); not installed or certified.
+20. disposition: stock recovery visual proof pending; external transport not established; no automatic reboot.

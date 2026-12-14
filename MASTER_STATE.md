@@ -1,3 +1,11 @@
+# DEV120 — Unified candidate / DEV119 physical checkpoint
+
+[Full AIO](releases/dev120/dev120.sh) · [Lightweight](releases/dev120/dev120-light.sh) · [Release notes](releases/dev120/README.md) · [Findings](history/2026-12-14-dev114-120.md).
+
+DEV119: 7 PASS / 11 PARTIAL / 2 HOLD. Lightweight hook90 deployed and manually tested; rollback rehearsed. Original DEV100 CLI and other hooks unchanged. DEV120 merges exact DEV115 body with early lightweight and recovery routes; syntax, live status and rejected-operation tests verified. Not the active full installed controller. DEV118: 15/4/1, RebootNya installed. DEV117: 6/8/6. DEV114 benchmark 1.3398×, 1.5× target unmet; DEV115 six scoped tests passed. Stock recovery, external Fastboot, cold boot, exact firmware, app authorization and full regression remain open. Stable v1.0.0 HOLD. All previous evidence and queues preserved. No automatic flash, reset, unlock or reboot.
+
+## Historical checkpoints (preserved)
+
 # DEV113 — Latest engineering checkpoint
 
 [Current release archive](releases/dev113/README.md) · [Closure report](releases/dev113/closure-r1.json) · [Integrated source](releases/dev113/dev113.sh) · [Merged registry](releases/dev113/registry.json).

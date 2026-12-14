@@ -1,0 +1,10 @@
+UAS DEV116 | Closure addendum | 2026-12-14
+PHYSICAL IDENTITY: G05/C05/mt5889/AR2101 are Android internal identifiers; ro.hardware.version_id=MT9615; persist.tcl.client_type=TCL-NA-MT9615-S1; ro.software.version_id=V8-T615T02-LF1V305. Platform family corroborated; exact full suffix and project ID not independently re-read this run.
+RECOVERY: prior receipt dev116-recovery-result-0a6ed0433e06.txt documents boot 066dd121-35af-4e00-9b50-ac5510207b4e -> 85652a60-0411-419d-ae76-c60ac838ece3; sys.boot.reason=recovery; normal Android return PASS; graphical recovery HOLD.
+BOOTLOADER: prior attempt dev116-fastboot-attempt-f5cf198d63d0.txt and follow-up dev116-recovery-apps-e15c9ba27a19.txt document boot -> 72fb73cf-5e08-45c1-b6ab-85e4eeea82bf; black screen; normal Android return; no independent fastboot proof. Current local ADB shell UID 2000; locked/green; no fastboot devices. No repeated reboot.
+SHIZUKU: app process present, privileged server unconfirmed. Existing Termux boot hooks 3/3 present.
+CANDIDATES: RebootNya https://github.com/daisukiKaffuChino/RebootNya ; OmniShizuku https://github.com/krishna3163/OmniShizuku ; TVPilot https://github.com/mahmutaunal/TVPilot ; Tsuyu https://github.com/Sygix/Tsuyu ; Shizuku Next TV https://github.com/MagicDippyEgg/Shizuku-Next-Android-TV . Research only; no APK installed, release signature or TV functionality certified. Root-only Recovery Reboot not qualified.
+OFFICIAL: https://support.tcl.com/en_US/factory-reset-googletv ; https://developer.android.com/reference/android/os/PowerManager ; https://android.googlesource.com/platform/packages/modules/adb/+/refs/heads/main/docs/user/adb.1.md .
+GATES: external compatible USB transport, visual stock recovery, app release provenance, actual Shizuku service and exact recovery firmware remain unverified. Do not repeat boot-mode transitions until independent recovery path qualified.
+REPORT SHA256: 41659464c8aae289725ddbce2ec275f6b5e4473a2597005b50a0f01909c5fa40
+No firmware, protected partition, package or boot configuration changes in this continuation.
