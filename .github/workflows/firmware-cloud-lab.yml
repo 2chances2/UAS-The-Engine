@@ -1,0 +1,50 @@
+name: UAS temporary firmware laboratory
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "One firmware version"
+        type: choice
+        options: [V305, V302, V297, V295, V291]
+        default: V305
+        required: true
+      mode:
+        description: "Inventory or streaming member hashes"
+        type: choice
+        options: [inventory, member-hashes]
+        default: inventory
+        required: true
+      approved:
+        description: "Verified preservation gate and sufficient free Actions allowance confirmed"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: uas-firmware-cloud-lab
+  cancel-in-progress: false
+jobs:
+  inspect:
+    if: ${{ inputs.approved && github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout pinned action
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify and inventory one archive
+        env:
+          VERSION: ${{ inputs.version }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          python3 infrastructure/production-lab-20261214/zip_inventory_candidate.py
+          python3 infrastructure/production-lab-20261214/cloud_firmware_lab.py --version "$VERSION" --mode "$MODE" --catalog docs/firmware/yandex-t615t02.json --report cloud-report/inventory.json
+      - name: Preserve small report only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: firmware-${{ inputs.version }}-${{ inputs.mode }}
+          path: cloud-report/inventory.json
+          retention-days: 1
+          if-no-files-found: error
