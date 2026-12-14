@@ -1,0 +1,45 @@
+{
+  "profile": "UAS Ultra Cinema 4K60 HDR",
+  "revision": 1,
+  "timestamp": "2026-12-14T03:06:05.681627+00:00",
+  "parent_sha256": "eb239175ccafa34585505d6430bd0e235c6abe41f3f4dc102fb53d6f73233132",
+  "ui": {
+    "actual": "Physical size: 1920x1080\nPhysical density: 320",
+    "policy": "preserve 1080p 60Hz framework"
+  },
+  "video_target": {
+    "resolution": "3840x2160",
+    "max_fps": 60,
+    "hdr": "prefer native Dolby Vision or HDR10+ when available, HDR10 fallback, SDR retained for SDR sources",
+    "hdmi_chroma": "12-bit 4:2:2 or 4:4:4 only after negotiation qualification",
+    "system_override": false
+  },
+  "applications": {
+    "org.videolan.vlc": {
+      "installed": true,
+      "hardware_acceleration": "Full acceleration",
+      "previous": "Automatic",
+      "state": "APPLIED_UI_VERIFIED",
+      "playback_test": "pending; revert to Automatic on artifacts or dropped frames"
+    },
+    "org.smarttube.beta": {
+      "installed": true,
+      "target": "highest available 2160p60 HDR, supported hardware codec, prefer native HDR",
+      "state": "BLOCKED_MASTER_PASSWORD; no changes"
+    },
+    "prime_video": {
+      "installed_package_detected": false,
+      "target": "Best/Auto UHD as available",
+      "state": "NOT_DETECTED; no changes"
+    },
+    "other_streaming_apps": {
+      "target": "highest legitimate supported quality; native HDR; adaptive fallback",
+      "state": "POLICY_ONLY"
+    }
+  },
+  "limitations": [
+    "Profile is saved configuration and verification record, not a global codec override.",
+    "No forced SDR-to-HDR conversion, DRM modifications, display mode writes, or app password bypass.",
+    "No active 4K/HDR playback test."
+  ]
+}
