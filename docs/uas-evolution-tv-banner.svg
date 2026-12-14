@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="t d">
+<title id="t">UAS — THE ENGINE | Evolution TV</title><desc id="d">Repair, reuse, evolve. Independent device engineering project.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10152c"/><stop offset="1" stop-color="#14364a"/></linearGradient><linearGradient id="accent"><stop stop-color="#79b5ff"/><stop offset="1" stop-color="#67e2bc"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b4d9ff" opacity=".07"/></pattern></defs>
+<rect width="960" height="280" rx="22" fill="url(#bg)"/><rect width="960" height="280" rx="22" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="45" y="48" font-size="15" letter-spacing="3" font-weight="700" fill="#8ac8f8">UNIVERSAL DEVICE INTELLIGENCE</text>
+<text x="42" y="108" font-size="54" font-weight="800" fill="#f5f8ff">UAS / THE ENGINE</text>
+<text x="45" y="146" font-size="22" font-weight="700" fill="url(#accent)">EVOLUTION TV · REPAIR. REUSE. EVOLVE.</text>
+<text x="45" y="178" font-size="16" fill="#c6d5e6">Autonomous Recovery Factory · Android modernization</text>
+<g font-size="13" font-weight="700"><rect x="45" y="210" width="150" height="32" rx="16" fill="#283d61"/><text x="120" y="231" text-anchor="middle" fill="#bcd8ff">DEV100</text><rect x="205" y="210" width="160" height="32" rx="16" fill="#293a4a"/><text x="285" y="231" text-anchor="middle" fill="#f7c875">EXPERIMENTAL</text><rect x="375" y="210" width="152" height="32" rx="16" fill="#1c443e"/><text x="451" y="231" text-anchor="middle" fill="#88e7c9">PRIVATE LAB</text></g></g>
+<g transform="translate(775 139)" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="90" stroke="#77c7f8" stroke-opacity=".2" stroke-width="2"/><circle r="72" stroke="#77c7f8" stroke-opacity=".25" stroke-dasharray="5 10" stroke-width="2"/><rect x="-65" y="-48" width="130" height="82" rx="10" stroke="url(#accent)" stroke-width="5"/><path d="M-22 58H22M0 34V58M-35 -6L-14 14 23 -23" stroke="url(#accent)" stroke-width="6"/><path d="M-94 0H-75M75 0H94M0 -94V-75" stroke="#9acaff" stroke-width="2"/></g>
+</svg>
