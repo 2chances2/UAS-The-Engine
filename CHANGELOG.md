@@ -17,3 +17,11 @@ Historical chronology is reconstructed from available source files and reports, 
 - dev79–82: source revisions, integrated research, native hardware, persistent evidence and capability work; no independent physical validation established.
 - dev83: stage-gated engineering factory, 65-task run physically verified on Dec 13, 2026; registered controller with backup, 27 PASS, 37 PARTIAL, 1 HOLD.
 - dev84: implemented four focused qualification tasks and physically executed Dec 13, 2026 at 16:04–16:05 EST; 28 PASS, 40 PARTIAL, 1 HOLD, 0 FAIL/SKIP. Source and physical history archived. TLS, Shizuku authorization/persistence, OEM unlocking and independent recovery remain unqualified. dev85 not built.
+- DEV85: media/cast and tools; physical 31 PASS, 47 PARTIAL (including separately classified hold), 1 failed.
+- DEV86: scoped Shizuku vendor policy correction; physical 32 PASS, 51 PARTIAL, no failed.
+- DEV87: authorization continuity; physical 33 PASS, 50 PARTIAL, no failed.
+- DEV88–90: background execution, phone/TV recovery and unified entry. Sources retained; independent physical execution not established.
+- DEV91–93: SSH/PiP workspace, startup continuity, persistent tmux attachment. Sources retained; physical acceptance not established.
+- DEV94–96: detached execution, fleet registry, dependency/resource checks, offline queue. Sources retained.
+- DEV97–98: optional OpenAI API bridge and typed tool integration; live API unverified.
+- DEV99: adaptive evidence/reuse engineering. Two physically executed focused runs with 5 PASS, 5 PARTIAL, no failed each; offline research executed, OEM service absent and bootloader locked. Full scan, external recovery, live AI and actual window improvements remain unverified. Archival sync only, v1.0.0 HOLD. See current MASTER_STATE.md; historical statements describe their own checkpoints.
