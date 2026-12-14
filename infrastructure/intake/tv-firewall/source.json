@@ -1,0 +1,34 @@
+{
+  "id": "tv-firewall",
+  "repo": "FirstMistborn/tv-firewall-releases",
+  "url": "https://github.com/FirstMistborn/tv-firewall-releases",
+  "status": "RESEARCH_ONLY",
+  "source_execution": false,
+  "default_branch": "main",
+  "license": null,
+  "archived": false,
+  "fork": false,
+  "commit": "c2f12414b0b70252153f91fd5d162bc32ed6959a",
+  "tree_truncated": false,
+  "file_count": 6,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "1099fccb57a01fe24939a713490697557203e790147bcc01ff09e4e23b008318",
+      "bytes": 6755
+    }
+  ],
+  "branch": "intake/tv-firewall",
+  "kind": "UAS isolated source-intake branch",
+  "state": "HOLD_RUNTIME",
+  "approved": false,
+  "required": [
+    "license and distribution review",
+    "publisher certificate",
+    "API/ABI and dependency check",
+    "fixture test",
+    "scoped physical acceptance",
+    "owner review"
+  ],
+  "note": "Based on UAS main, not upstream fork. Pinned source reference only; no third-party executable code merged."
+}
