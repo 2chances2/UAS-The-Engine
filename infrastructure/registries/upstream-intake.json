@@ -1,0 +1,283 @@
+[
+  {
+    "id": "fugueti-tv",
+    "repo": "fugueti/tv",
+    "url": "https://github.com/fugueti/tv",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "commit": "a6e1bf74452d950b8939e495b52308b467643cdd",
+    "tree_truncated": false,
+    "file_count": 135,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052",
+        "bytes": 35150
+      },
+      {
+        "path": "LICENSE-FONT-OFL.txt",
+        "sha256": "fc13d69f63e36d284b6e383d4d1463d8ad404f0aa065e57cf961252d51063137",
+        "bytes": 4488
+      },
+      {
+        "path": "README.md",
+        "sha256": "f925c8e1f665c2b1b85e0e4e328bb347f13b6f953b5cea4360ed50037009fae6",
+        "bytes": 7177
+      },
+      {
+        "path": "build.gradle.kts",
+        "sha256": "e5531f277ccc9d892e70e9a6ff7c49b951d8e0d0789b0d47e01412d61df6575e",
+        "bytes": 119
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "sha256": "e8df0d2ca4951c6633c7042f48846b302df6aac41b8b44f3a33687ff99d174ef",
+        "bytes": 4547
+      },
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "sha256": "7b4933357858b16ccb6f20506a3fef15d6eedefea9c6499830864fa3a1a565cb",
+        "bytes": 7215
+      }
+    ],
+    "sdk_literals": [
+      "minSdk = 24",
+      "targetSdk = 36"
+    ]
+  },
+  {
+    "id": "openshelf",
+    "repo": "wingedpanther/openshelf",
+    "url": "https://github.com/wingedpanther/openshelf",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "commit": "594128be26a85bc31b9f929c069ce84606e4ab37",
+    "tree_truncated": false,
+    "file_count": 88,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "bytes": 35149
+      },
+      {
+        "path": "README.md",
+        "sha256": "1ca42a5e1c0ea3c2d11d5a5966f2f2a62ab860c3146e059b2da6a207d75dec30",
+        "bytes": 8131
+      },
+      {
+        "path": "build.gradle.kts",
+        "sha256": "94d8c1095e47f8f5a27761367918fe4d4c3e27a0c2a05245f6769a022d4b5568",
+        "bytes": 149
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "sha256": "82970fbf4d130e8bd6eb7fa2228f076d2bfd3003e3fbc9f8bd715855b1c310df",
+        "bytes": 2131
+      },
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "sha256": "ecb26d772bd55b57dd4bf83c5754e79f8b4271ec8202e6d9ca72aeaa0dd50bfe",
+        "bytes": 3171
+      }
+    ],
+    "sdk_literals": [
+      "compileSdk = 37",
+      "minSdk = 23",
+      "targetSdk = 36"
+    ]
+  },
+  {
+    "id": "android-tv-detox",
+    "repo": "Potowai/android-tv-detox",
+    "url": "https://github.com/Potowai/android-tv-detox",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "commit": "6d3e486aa9738ad4007864cebc599e3a1eb8cc71",
+    "tree_truncated": false,
+    "file_count": 51,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "77201ad9ec10c844a00c6d79b4ca8a8299c30b9860a5b7ebfd5263cc6be7fb54",
+        "bytes": 1164
+      },
+      {
+        "path": "README.fr.md",
+        "sha256": "e3cfe2b7210945186d8a3a7fff036d7917f84730b2c44c770c63c32dec16a91f",
+        "bytes": 7217
+      },
+      {
+        "path": "README.md",
+        "sha256": "de7a2e99f67eaf0b20f7f644b82c33d3c677ace8a6256b59d9ed8d1cc41e6ed5",
+        "bytes": 6695
+      }
+    ]
+  },
+  {
+    "id": "accueil",
+    "repo": "sway-agency/tv",
+    "url": "https://github.com/sway-agency/tv",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "NOASSERTION",
+    "archived": false,
+    "fork": false,
+    "commit": "4fef1e88e819bd824360dfdd01368d3f337e1271",
+    "tree_truncated": false,
+    "file_count": 88,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "25f3bc5a7493ef4cc396d0c9d8939442e89425924879a24bf50914e55b1cb5fb",
+        "bytes": 1499
+      },
+      {
+        "path": "README.md",
+        "sha256": "0fe09395c35641cdc0979262319e83a21b43f5a4e5e02a61c80f00463e7e98f7",
+        "bytes": 6555
+      }
+    ]
+  },
+  {
+    "id": "earc-volume",
+    "repo": "nbrideau/EARC-Volume-Manager",
+    "url": "https://github.com/nbrideau/EARC-Volume-Manager",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "MIT",
+    "archived": false,
+    "fork": false,
+    "commit": "e9edf96e2a06084e2fcaf3e8a64d630b0bab0a50",
+    "tree_truncated": false,
+    "file_count": 95,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "25e9a3699b81b58366d034a69ba410096ffde8049b115b12c943ba9a05e41451",
+        "bytes": 1065
+      },
+      {
+        "path": "README.md",
+        "sha256": "c33f4e1317b9054820e8fa0b645b8e4f3a60bd6dc291f78201b1d2e4a2519021",
+        "bytes": 7747
+      },
+      {
+        "path": "build.gradle.kts",
+        "sha256": "5dad2d59c54beb7d7801e06e1c795456d1bea58c0ccbeddfce159cd8f58c2fa8",
+        "bytes": 167
+      },
+      {
+        "path": "app/build.gradle.kts",
+        "sha256": "bba39c5809c4e10fc4242d0a3b363df653f7bf141a0bd76101cc1f6496377c27",
+        "bytes": 2537
+      },
+      {
+        "path": "app/src/main/AndroidManifest.xml",
+        "sha256": "73420550b58487bda056082af6e70cc95cbfac331033484f49c7c9cca1529b23",
+        "bytes": 4245
+      }
+    ],
+    "sdk_literals": [
+      "minSdk = 33",
+      "targetSdk = 36"
+    ]
+  },
+  {
+    "id": "tv-firewall",
+    "repo": "FirstMistborn/tv-firewall-releases",
+    "url": "https://github.com/FirstMistborn/tv-firewall-releases",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": null,
+    "archived": false,
+    "fork": false,
+    "commit": "c2f12414b0b70252153f91fd5d162bc32ed6959a",
+    "tree_truncated": false,
+    "file_count": 6,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "1099fccb57a01fe24939a713490697557203e790147bcc01ff09e4e23b008318",
+        "bytes": 6755
+      }
+    ]
+  },
+  {
+    "id": "smart-connections",
+    "repo": "brianpetro/obsidian-smart-connections",
+    "url": "https://github.com/brianpetro/obsidian-smart-connections",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "NOASSERTION",
+    "archived": false,
+    "fork": false,
+    "commit": "ff6989f6cff90ee562b275886f42e8dd80ca965c",
+    "tree_truncated": false,
+    "file_count": 188,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "20695663286b89120e7cc824fb1242bd6c7c7f57120163be05a2f05b9b48a293",
+        "bytes": 2140
+      },
+      {
+        "path": "README.md",
+        "sha256": "dc010d599913826c3dcdc88dd55a006ade5b5545f2f4609410cab722261f035f",
+        "bytes": 43950
+      },
+      {
+        "path": "package.json",
+        "sha256": "3162e7f9ac2ec57c5a391eca369ec8fbf5bf6854a3733ba029e6b707f27e1abf",
+        "bytes": 2278
+      }
+    ]
+  },
+  {
+    "id": "open-connections",
+    "repo": "GoBeromsu/obsidian-open-connections",
+    "url": "https://github.com/GoBeromsu/obsidian-open-connections",
+    "status": "RESEARCH_ONLY",
+    "source_execution": false,
+    "default_branch": "main",
+    "license": "GPL-3.0",
+    "archived": false,
+    "fork": false,
+    "commit": "3d3499580204c43c7d898215efedc8737cf736f4",
+    "tree_truncated": false,
+    "file_count": 280,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+        "bytes": 35148
+      },
+      {
+        "path": "README.md",
+        "sha256": "d5d54f2edb8a74d12bf6638813c43b8f349e90c61f3f6c16030c103290c6949e",
+        "bytes": 3362
+      },
+      {
+        "path": "package.json",
+        "sha256": "31143b0327d346dde9e808ad3814dceb517dd65136bded593f52e9b7bb16a58e",
+        "bytes": 1531
+      }
+    ]
+  }
+]

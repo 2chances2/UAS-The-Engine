@@ -1,0 +1,210 @@
+{
+  "nodes": [
+    {
+      "id": "n0",
+      "type": "file",
+      "file": "UAS Engine.md",
+      "x": 0,
+      "y": 0,
+      "width": 340,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "Device Registry.md",
+      "x": 390,
+      "y": 0,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "Source Intake.md",
+      "x": 780,
+      "y": 0,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "Tool Registry.md",
+      "x": 0,
+      "y": 220,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "Agent Router.md",
+      "x": 390,
+      "y": 220,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "Test Rigs.md",
+      "x": 780,
+      "y": 220,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n6",
+      "type": "file",
+      "file": "Evidence Memory.md",
+      "x": 0,
+      "y": 440,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n7",
+      "type": "file",
+      "file": "Recovery Gates.md",
+      "x": 390,
+      "y": 440,
+      "width": 340,
+      "height": 180,
+      "color": "6"
+    },
+    {
+      "id": "n8",
+      "type": "file",
+      "file": "Release Factory.md",
+      "x": 780,
+      "y": 440,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "n9",
+      "type": "file",
+      "file": "Communications.md",
+      "x": 0,
+      "y": 660,
+      "width": 340,
+      "height": 180,
+      "color": "4"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e0",
+      "fromNode": "n0",
+      "fromSide": "right",
+      "toNode": "n1",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e1",
+      "fromNode": "n0",
+      "fromSide": "right",
+      "toNode": "n2",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n0",
+      "fromSide": "right",
+      "toNode": "n3",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n0",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n4",
+      "fromSide": "right",
+      "toNode": "n5",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n6",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e6",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n6",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e7",
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e8",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n7",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e9",
+      "fromNode": "n7",
+      "fromSide": "right",
+      "toNode": "n8",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e10",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n8",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e11",
+      "fromNode": "n6",
+      "fromSide": "right",
+      "toNode": "n9",
+      "toSide": "left",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "e12",
+      "fromNode": "n9",
+      "fromSide": "right",
+      "toNode": "n0",
+      "toSide": "left",
+      "toEnd": "arrow"
+    }
+  ]
+}

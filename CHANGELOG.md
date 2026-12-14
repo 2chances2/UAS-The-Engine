@@ -44,3 +44,5 @@ Historical chronology is reconstructed from available source files and reports, 
 - DEV121–122 consolidated archive: 43 files; source and license metadata, SQLite database, development scripts, redacted diagnostic evidence, XDA/OEM research, root/unlock and service-interface research. Queue and release bytes unchanged.
 
 - DEV123: existing ADB identity continuity, remote v2 TCP reachability, Bluetooth/Cast inventory, 11 pinned upstream reviews, isolated role router and SQLite memory/network registry. 5 PASS, 14 PARTIAL, 1 HOLD; 70 queued. No new installation or startup changes.
+
+- DEV123 infrastructure addendum: source-intake metadata, public board references, industrial path contracts, CLI and harness, five rigs, knowledge graph and tool index. No queue change or deployment.

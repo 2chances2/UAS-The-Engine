@@ -1,0 +1,1 @@
+10/10 scoped fixture groups passed; no hardware changes

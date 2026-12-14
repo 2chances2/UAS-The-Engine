@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "scope": "Six relevant public technical forum records, not full site or gated material",
+  "boards": [
+    {
+      "topic": 25297,
+      "board": "40-MT15H4-MAD2HG",
+      "chassis": "MT15HT4 / MT15H3",
+      "soc": "MT9615",
+      "remote": "RC902V-FMR1",
+      "manuals": [
+        "Manual_Service_98C735_MT15HT4-AP.pdf"
+      ],
+      "diagram": "40-MT15H4-MAD2HG.pdf",
+      "date": "2025-04-09",
+      "access": "Premium attachment not read",
+      "url": "https://www.mundotecnico.info/viewtopic.php?t=25297",
+      "qualification": "RELATED_FAMILY_RESEARCH_ONLY",
+      "reference_match": false
+    },
+    {
+      "topic": 23968,
+      "board": "40-MT15H3-MAB2HG",
+      "chassis": "MT15HB3-LA",
+      "soc": "MT9615",
+      "remote": "RC902V-FMR1",
+      "manuals": [
+        "Manual_Service_55UHD_MT15HB3-LA.pdf",
+        "Manual_Service_65UHD_MT15HB3-LA.pdf"
+      ],
+      "diagram": "40-MT15H3-MAB2HG.pdf",
+      "date": "2023-09-13",
+      "access": "Premium attachments not read",
+      "url": "https://www.mundotecnico.info/viewtopic.php?t=23968",
+      "qualification": "RELATED_FAMILY_RESEARCH_ONLY",
+      "reference_match": false
+    },
+    {
+      "topic": 24317,
+      "board": "40-MT15H7-MAB2HG",
+      "chassis": "MT15HB7-LA",
+      "soc": "MT9615",
+      "remote": "RC902V-FMR1",
+      "manuals": [
+        "Manual_Service_55UHD_MT15HB7-LA.pdf",
+        "Manual_Service_65UHD_MT15HB7-LA.pdf"
+      ],
+      "diagram": "40-MT15H7-MAB2HG.pdf",
+      "date": "2024-01-24",
+      "access": "Premium attachments not read",
+      "url": "https://www.mundotecnico.info/viewtopic.php?t=24317",
+      "qualification": "RELATED_FAMILY_RESEARCH_ONLY",
+      "reference_match": false
+    },
+    {
+      "topic": 25769,
+      "model": "65C755 Argentina",
+      "board": "40-M653G5-MAE2HG",
+      "chassis": "M653G5",
+      "soc": "MT9653 family reported",
+      "remote": "RC813 FMB7",
+      "powerboard": "40-P30SWL-PWA1ZG",
+      "panel": "LVU650NDJL CS9W38 V2 / ST6451D08-5",
+      "firmware_family": "T653T01",
+      "date": "2025-05-16",
+      "access": "Service manuals pending; firmware premium, not acquired",
+      "url": "https://www.mundotecnico.info/viewtopic.php?t=25769",
+      "qualification": "RELATED_FAMILY_RESEARCH_ONLY",
+      "reference_match": false
+    },
+    {
+      "topic": 25770,
+      "board": "40-M653G5-MAE2HG",
+      "chassis": "MT9653 / M653G5",
+      "soc": "MT9653 chassis; chip pending",
+      "date": "2025-05-16",
+      "access": "Manual and diagram pending",
+      "url": "https://www.mundotecnico.info/viewtopic.php?t=25770",
+      "qualification": "RELATED_FAMILY_RESEARCH_ONLY",
+      "reference_match": false
+    },
+    {
+      "topic": 26503,
+      "board": "40-M653GI-MAB2HG",
+      "chassis": "M653GI-AG / MT9653",
+      "soc": "MT9653 chassis; chip pending",
+      "diagram": "40-M653GI-MAB2HG.pdf",
+      "date": "2025-10-09",
+      "access": "Premium diagram not read; manual pending",
+      "url": "https://www.mundotecnico.info/viewtopic.php?t=26503",
+      "qualification": "RELATED_FAMILY_RESEARCH_ONLY",
+      "reference_match": false
+    }
+  ]
+}

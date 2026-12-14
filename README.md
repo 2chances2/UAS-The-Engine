@@ -36,6 +36,16 @@ Reference hardware: four CPU cores; ARMv7 application userspace; Mali-G52/OpenGL
 
 DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regression checks passed. Published Light and Full source remain unchanged; true cold boot, full regression, external Fastboot, stock recovery and exact OEM firmware remain open.
 
+## Industrial infrastructure and connected engineering memory
+
+DEV123 infrastructure addendum; queue remains **60/130 evaluated, 21 PASS, 37 PARTIAL, 2 HOLD, 70 queued**. No additional numbered wave completed. Published DEV120 Light/Full and active startup preserved.
+
+[Infrastructure architecture](infrastructure/README.md) · [Visual dashboard](docs/infrastructure/index.html) · [CLI](infrastructure/cli/uas.py) · [Test harness](infrastructure/harness/test_uas.py) · [Source intake](infrastructure/registries/upstream-intake.json) · [Mundo Técnico board registry](infrastructure/registries/mundo-tecnico.json) · [Tool-sector index](infrastructure/registries/tool-sectors.json) · [Obsidian-compatible knowledge vault](infrastructure/knowledge/) · [Work-order contract](infrastructure/contracts/work-order.json)
+
+25 new infrastructure files, 116 categorized tool references (overlap with existing registries), 8 pinned upstream projects, six public Mundo Técnico records, five rig profiles and a ten-note Canvas graph with 13 edges. Offline CLI/harness: 10/10 scoped fixture groups. Basic Memory secondary knowledge project created with three linked architecture notes. No external skill or APK installed. Premium attachments not retrieved. No upstream repository code incorporated; source intake branches isolate research metadata, not runtime forks. ISA-95/TPS/SSDF-inspired design, not certification.
+
+![UAS architecture](docs/infrastructure/architecture.svg)
+
 ## DEV123 — Connectivity and evidence intelligence
 
 **60 / 130 evaluated** · 21 PASS · 37 PARTIAL · 2 HOLD · 70 QUEUED. Wave 3: 5 scoped PASS, 14 PARTIAL, 1 HOLD.

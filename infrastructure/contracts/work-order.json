@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "version": "DEV123-infra.1",
+  "states": [
+    "DISCOVERED",
+    "SOURCE_PINNED",
+    "REVIEWED",
+    "FIXTURE_PASS",
+    "PHYSICAL_SCOPED",
+    "RELEASE_CANDIDATE",
+    "OWNER_APPROVED"
+  ],
+  "required": [
+    "assignment_id",
+    "device_identity",
+    "source_commit",
+    "license_review",
+    "publisher_verification",
+    "dependency_review",
+    "permission_scope",
+    "test_rig",
+    "expected_result",
+    "actual_result",
+    "evidence_sha256",
+    "reviewer",
+    "rollback_record"
+  ],
+  "limits": {
+    "max_wave_assignments": 20,
+    "default_execution": "read-only",
+    "light_optional_dependencies": 0
+  },
+  "prohibited_automatic_actions": [
+    "firmware flashing",
+    "bootloader unlocking",
+    "factory reset",
+    "security bypass",
+    "external pairing",
+    "unreviewed install",
+    "arbitrary remote commands",
+    "external messages"
+  ],
+  "note": "Contract only; CLI does not execute arbitrary jobs or issue release approval."
+}

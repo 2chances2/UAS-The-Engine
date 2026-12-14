@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "rigs": [
+    {
+      "id": "R0",
+      "name": "Offline fixture",
+      "status": "AVAILABLE",
+      "allowed": [
+        "source metadata",
+        "deterministic CLI tests",
+        "synthetic cases"
+      ]
+    },
+    {
+      "id": "R1",
+      "name": "TCL reference device",
+      "status": "AVAILABLE_SCOPED",
+      "allowed": [
+        "authorized local ADB",
+        "native inventory",
+        "bounded read-only tests"
+      ]
+    },
+    {
+      "id": "R2",
+      "name": "Independent workstation",
+      "status": "HOLD",
+      "allowed": [],
+      "requires": [
+        "external host",
+        "authorized USB or network transport",
+        "tool verification"
+      ]
+    },
+    {
+      "id": "R3",
+      "name": "Electronics service rig",
+      "status": "HOLD",
+      "allowed": [],
+      "requires": [
+        "qualified technician",
+        "exact PCB",
+        "OEM documentation",
+        "electrical safety"
+      ]
+    },
+    {
+      "id": "R4",
+      "name": "CI / release rig",
+      "status": "SCOPED_EXISTING",
+      "allowed": [
+        "source and checksum validation",
+        "fixture tests"
+      ],
+      "requires": [
+        "review",
+        "provenance",
+        "owner approval before promotion"
+      ]
+    }
+  ]
+}

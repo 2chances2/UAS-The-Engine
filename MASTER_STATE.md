@@ -115,3 +115,15 @@ Native Android TV Remote Service v7.00.999235495 responds on local TCP 6466/6467
 
 ![DEV123 progress](docs/dev123-progress.svg)
 
+
+
+## Industrial infrastructure and connected engineering memory
+
+DEV123 infrastructure addendum; queue remains **60/130 evaluated, 21 PASS, 37 PARTIAL, 2 HOLD, 70 queued**. No additional numbered wave completed. Published DEV120 Light/Full and active startup preserved.
+
+[Infrastructure architecture](infrastructure/README.md) · [Visual dashboard](docs/infrastructure/index.html) · [CLI](infrastructure/cli/uas.py) · [Test harness](infrastructure/harness/test_uas.py) · [Source intake](infrastructure/registries/upstream-intake.json) · [Mundo Técnico board registry](infrastructure/registries/mundo-tecnico.json) · [Tool-sector index](infrastructure/registries/tool-sectors.json) · [Obsidian-compatible knowledge vault](infrastructure/knowledge/) · [Work-order contract](infrastructure/contracts/work-order.json)
+
+25 new infrastructure files, 116 categorized tool references (overlap with existing registries), 8 pinned upstream projects, six public Mundo Técnico records, five rig profiles and a ten-note Canvas graph with 13 edges. Offline CLI/harness: 10/10 scoped fixture groups. Basic Memory secondary knowledge project created with three linked architecture notes. No external skill or APK installed. Premium attachments not retrieved. No upstream repository code incorporated; source intake branches isolate research metadata, not runtime forks. ISA-95/TPS/SSDF-inspired design, not certification.
+
+![UAS architecture](docs/infrastructure/architecture.svg)
+
