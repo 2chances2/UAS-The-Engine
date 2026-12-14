@@ -1,0 +1,1270 @@
+{
+  "schema": 1,
+  "project": "UAS — THE ENGINE",
+  "checkpoint": "DEV122",
+  "wave_cap": 20,
+  "selected": 130,
+  "core": 100,
+  "optional": 30,
+  "policy": "No automatic install, debloat, flash, unlock, reset or boot-mode transition. Source registration is not runtime qualification. Optional plugins are not startup dependencies.",
+  "tasks": [
+    {
+      "id": "001",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Recover all unresolved hardware requirements from DEV100–120",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Prior DEV119/120 manifests verified; historical queue preserved, unresolved hardware gates remain.",
+      "evaluated": true
+    },
+    {
+      "id": "002",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Import CleanYourTV model and device profiles",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "548 CleanYourTV example folder IDs imported at pinned commit; root MIT license file hashed; full per-device package instructions not imported or executed.",
+      "evaluated": true
+    },
+    {
+      "id": "003",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Import Tellyscope Devices compatibility registry",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "Tellyscope Devices pinned index.json retrieved, 548 entries with SDK/match/file/hash metadata, MIT license recorded. Index import only.",
+      "evaluated": true
+    },
+    {
+      "id": "004",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Expand TCL models, regional variants and project IDs",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "Existing TCL Q750G/R646/C-series PCB and region registry retained and linked to imported catalog; exact model board support not inferred.",
+      "evaluated": true
+    },
+    {
+      "id": "005",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Expand Sony Bravia and Hisense Android TV research",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Sony/Hisense source-index model IDs imported; no physical devices qualified; VIDAA separate.",
+      "evaluated": true
+    },
+    {
+      "id": "006",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Expand Xiaomi, Philips, Sharp and other Android TV families",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Xiaomi/Philips/Sharp and other source-index IDs imported; no model-level physical qualification.",
+      "evaluated": true
+    },
+    {
+      "id": "007",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Qualify NVIDIA Shield, Fire TV and Android TV boxes separately",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "NVIDIA SHIELD official Android 11 specs and Amazon Fire TV OS-specific device catalog recorded; Vega OS is separate; boxes need per-model identification.",
+      "evaluated": true
+    },
+    {
+      "id": "008",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Build motherboard, PCB and SoC identification database",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "SQLite catalog built with composite source/id key, reference fingerprint, integrity_check ok; 1,096 source rows, 548 unique IDs.",
+      "evaluated": true
+    },
+    {
+      "id": "009",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Research MediaTek, Amlogic, Rockchip, Qualcomm and Broadcom platforms",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "MediaTek reference observed and official Pentonic family reference linked. Amlogic/Rockchip/Qualcomm/Broadcom retained as separate research platforms, no board qualification.",
+      "evaluated": true
+    },
+    {
+      "id": "010",
+      "sector": "Hardware, brands and universal devices",
+      "name": "Develop universal hardware fingerprint and compatibility matching",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "Exact reference fingerprint matched and rejected mismatched board, ABI and SDK (4/4 synthetic fixtures); this is strict local reference matcher, not universal runtime compatibility.",
+      "evaluated": true
+    },
+    {
+      "id": "011",
+      "sector": "Android, firmware and operating systems",
+      "name": "Expand Android 9–16 compatibility matrix and future version research",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "Android API-level matrix 9–16 prepared, Android 11/API30 observed only; future OS claims explicitly excluded.",
+      "evaluated": true
+    },
+    {
+      "id": "012",
+      "sector": "Android, firmware and operating systems",
+      "name": "Map Android TV, Google TV and Fire OS architectural differences",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "AOSP/Google TV/Fire OS distinction recorded; Amazon Fire TV includes non-Android Vega OS devices; detailed device-specific runtime compatibility pending.",
+      "evaluated": true
+    },
+    {
+      "id": "013",
+      "sector": "Android, firmware and operating systems",
+      "name": "Research AOSP source and Android framework dependencies",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "Official Android TV, AOSP VINTF and GSI/DSU reference documentation registered; no build performed.",
+      "evaluated": true
+    },
+    {
+      "id": "014",
+      "sector": "Android, firmware and operating systems",
+      "name": "Qualify Android 14 and 16 candidate images offline",
+      "optional": false,
+      "selected": true,
+      "status": "HOLD",
+      "wave": 121,
+      "evidence": "Android 14/16 candidate image binaries, publisher provenance, VINTF and independent recovery not qualified; no image downloaded or installed.",
+      "evaluated": true
+    },
+    {
+      "id": "015",
+      "sector": "Android, firmware and operating systems",
+      "name": "Analyze Treble, VINTF, VNDK and Binder architecture",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Live Treble true, VNDK30 and zygote32 observed; Binder/VINTF complete compatibility not established.",
+      "evaluated": true
+    },
+    {
+      "id": "016",
+      "sector": "Android, firmware and operating systems",
+      "name": "Qualify DSU and GSI prerequisites without installation",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Dynamic system service and installer APK observed, AVB green and locked; DSU/GSI acceptance not demonstrated.",
+      "evaluated": true
+    },
+    {
+      "id": "017",
+      "sector": "Android, firmware and operating systems",
+      "name": "Map A/B slots, dynamic partitions and recovery architecture",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "A/B slot _a, dynamic partitions and named boot/recovery/vbmeta/super partitions observed via read-only inventory; no partition contents read/written.",
+      "evaluated": true
+    },
+    {
+      "id": "018",
+      "sector": "Android, firmware and operating systems",
+      "name": "Develop exact-model OEM firmware provenance registry",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Exact OEM firmware registry seeded with known family V305 and historical full suffix; authentic exact factory image remains missing.",
+      "evaluated": true
+    },
+    {
+      "id": "019",
+      "sector": "Android, firmware and operating systems",
+      "name": "Research native Android feature backporting",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 121,
+      "evidence": "Native Android framework capability references cataloged; actual backport development and native dependencies pending.",
+      "evaluated": true
+    },
+    {
+      "id": "020",
+      "sector": "Android, firmware and operating systems",
+      "name": "Develop per-board Android upgrade qualification gates",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 121,
+      "evidence": "Per-board upgrade gate policy recorded: exact model/board/panel/region, verified image, ABI/VINTF, AVB acceptance, independent recovery, functional regression and explicit approval; no deploy.",
+      "evaluated": true
+    },
+    {
+      "id": "021",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Qualify Perfetto tracing on the reference television",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Native Perfetto: 3s 4MB-bounded scheduler trace, documented directory, 1,330,969 bytes; device/local SHA256 match. Earlier stdout was diagnostic text, rejected. Raw trace retained privately; no root.",
+      "evaluated": true
+    },
+    {
+      "id": "022",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Research Simpleperf CPU profiling compatibility",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Native Simpleperf v1.build.AR71 software task-clock/context-switches and hardware CPU cycles/instructions on own one-second sleep workload; both rc0.",
+      "evaluated": true
+    },
+    {
+      "id": "023",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Map CPU scheduling, frequency, thermal and blocked threads",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Read-only 2s /proc/stat samples, four CPU frequencies 1.3GHz, thermal HAL CPU64/GPU63/status0, 65 D-state threads, load 53.34/53.80/54.02. Scoped snapshot not sustained benchmark.",
+      "evaluated": true
+    },
+    {
+      "id": "024",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Inventory GPU drivers, GLES, Vulkan and graphics dependencies",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "Mali-G52 OpenGL ES3.2 driver identified, Vulkan features declared and vulkan.mt5889.so present; no Vulkan workload test.",
+      "evaluated": true
+    },
+    {
+      "id": "025",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Map vendor HAL interfaces and native libraries",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "lshal and vendor/lib/hw inventory mapped audio6.0, composer2.1–2.4, graphics allocator4.0, C2/OMX, CEC, TIF, MediaTek-specific components. Full ELF transitive dependencies and ABI portability pending.",
+      "evaluated": true
+    },
+    {
+      "id": "026",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Inventory eMMC, UFS, USB storage and filesystem capabilities",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "Data volume 22,891,696 KiB, available 17,357,016 KiB; mmcblk0 and zram0, mounted private/emulated volumes, no external disk listed. Physical capacity/type and external throughput unqualified.",
+      "evaluated": true
+    },
+    {
+      "id": "027",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Analyze RAM, ZRAM, swap and memory-pressure behavior",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "MemAvailable 1,250,052 KiB of 2,788,640; swap 181,504 KiB used of 917,500; PSI and /proc/swaps access denied. No swap change.",
+      "evaluated": true
+    },
+    {
+      "id": "028",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Develop application startup latency benchmarks",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Koolest three HOT task resumes, Android TotalTime 85/85/85ms, WaitTime 90/503/33ms; Termux restored. Not cold-launch or rendered frame timing.",
+      "evaluated": true
+    },
+    {
+      "id": "029",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Develop resource-aware workload scheduling",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Manual read-only scheduler candidate with exact device guard, single lock, bounded timeout, thermal/memory/storage admission; 7/7 isolated fixtures, real READY. Not installed or autonomous.",
+      "evaluated": true
+    },
+    {
+      "id": "030",
+      "sector": "CPU, GPU, drivers and performance",
+      "name": "Build cross-device performance and driver compatibility matrix",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "Reference performance/driver matrix built, other 548 source model IDs remain untested; cross-device physical comparison pending.",
+      "evaluated": true
+    },
+    {
+      "id": "031",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Qualify Koolest, FLauncher and Projectivy launcher integration",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "Koolest 2.7.0 current HOME and three hot resumes. FLauncher and Projectivy upstream references reviewed; not installed, no launcher changes.",
+      "evaluated": true
+    },
+    {
+      "id": "032",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Research custom Evolution TV launcher architecture",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Evolution TV architecture documented as companion with overview/recovery/apps tabs, explicit native adapter contracts and no mutation controls. Design scope only; no APK compiled.",
+      "evaluated": true
+    },
+    {
+      "id": "033",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Develop remote-first graphical recovery interface",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Interactive blue/pink HTML prototype created, three section/tab IDs checked via HTMLParser. D-pad-style keyboard handler authored; native browser execution untested.",
+      "evaluated": true
+    },
+    {
+      "id": "034",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Analyze TVPilot, OmniShizuku and Tsuyu compatibility",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "TVPilot, OmniShizuku and Tsuyu staged APK bytes match DEV118 pinned hashes; apksigner API30 certificate digests match. Independent publisher pins and actual execution pending. Prior SHA256SUMS file contained unrelated missing aliases, exact hashes checked independently.",
+      "evaluated": true
+    },
+    {
+      "id": "035",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Expand RebootNya navigation and authorization testing",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "RebootNya requests Shizuku API_V23, runtime grant not shown; Shizuku PID5321 alive; standard LAUNCHER resolution for Shizuku UI returned no activity. No grant or activation. Earlier DEV120 nonactivating D-pad evidence retained.",
+      "evaluated": true
+    },
+    {
+      "id": "036",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Research native PiP and split-screen support",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "PiP/freeform feature declarations not present; AOSP TV guidance confirms platform/version-specific gates. No forced window mode or active media test.",
+      "evaluated": true
+    },
+    {
+      "id": "037",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Qualify HDR10, Dolby Vision, HLG and native rendering",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "1080p/60Hz display baseline; HDR capabilities 1–4 reported (Dolby Vision/HDR10/HLG/HDR10+); no verified actual HDR or Dolby playback. Prior 4K media evidence preserved.",
+      "evaluated": true
+    },
+    {
+      "id": "038",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Research audio DSP, Dolby/DTS and eARC preservation",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "Audio HAL, speaker routes, HDMI4 ARC, eARC supported and ARC reported; CEC disabled; global Dolby/DTS setting 0 vs baseline 2. No override, no external receiver playback.",
+      "evaluated": true
+    },
+    {
+      "id": "039",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Qualify SmartTube, Kodi, Jellyfin and VLC interoperability",
+      "optional": false,
+      "selected": true,
+      "status": "PARTIAL",
+      "wave": 122,
+      "evidence": "SmartTube beta32.97 and VLC3.7.2 installed, Leanback resolve; Kodi/Jellyfin not listed. No playback, casting or interoperability claim.",
+      "evaluated": true
+    },
+    {
+      "id": "040",
+      "sector": "Android TV interface, media and entertainment",
+      "name": "Develop modular application store and TV settings companion",
+      "optional": false,
+      "selected": true,
+      "status": "PASS",
+      "wave": 122,
+      "evidence": "Read-only modular app discovery/settings companion designed with per-source/version/signature/ABI/permissions/dependency gates, upstream OpenShelf GPL3 reference. Prototype structure verified; no APK install or store runtime certification.",
+      "evaluated": true
+    },
+    {
+      "id": "041",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Qualify Tellyscope mobile companion",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "042",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Research AndroidTVRemote2 native remote protocol",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "043",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Qualify Python Android TV integrations",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "044",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Research authorized Scrcpy display and control",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "045",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Qualify independent external ADB workstation",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "046",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Develop supported SSH and SFTP connectivity",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "047",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Research Bluetooth HID and remote key-event mapping",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "048",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Qualify Cast, AirPlay, DLNA and network discovery",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "049",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Research A4 TV Bridge and hybrid Bluetooth/Wi-Fi control",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "050",
+      "sector": "Networking, remote control and connectivity",
+      "name": "Develop authenticated multi-device network registry",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "051",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Import and qualify official Android development skills",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "052",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Research Addy Osmani Agent Skills engineering workflows",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "053",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Analyze Android TV Tune agent skill",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "054",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Integrate OpenAI Evals evaluation methodology",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "055",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Research Karpathy Autoresearch experimental loops",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "056",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Qualify Graphify codebase knowledge graph",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "057",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Research Context Mode context-management integration",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "058",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Develop specialized architecture, hardware and QA agents",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "059",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Develop adaptive planning and dependency-aware agent routing",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "060",
+      "sector": "AI agents, skills and intelligence",
+      "name": "Develop persistent evidence-backed memory and learning workflows",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 123
+    },
+    {
+      "id": "061",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Qualify Mobile MCP server",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "062",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Qualify Mobile Use MCP",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "063",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Qualify UIAutomator2 and reusable agent skills",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "064",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Research Androguard APK analysis and MCP integration",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "065",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Qualify GitHub MCP repository workflows",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "066",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Develop typed UAS MCP tool contracts",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "067",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Develop permission-scoped plugin discovery",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "068",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Develop Light/Full optional dependency registry",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "069",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Implement plugin version, license and integrity verification",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "070",
+      "sector": "MCP servers, plugins and tool integrations",
+      "name": "Develop plugin isolation, timeout and health monitoring",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "071",
+      "sector": "Recovery, reliability and security",
+      "name": "Continue Bash SIGSEGV root-cause investigation",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "072",
+      "sector": "Recovery, reliability and security",
+      "name": "Qualify genuine automatic startup and cold-boot receipts",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "073",
+      "sector": "Recovery, reliability and security",
+      "name": "Integrate safe automatic profile comparison candidate",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "074",
+      "sector": "Recovery, reliability and security",
+      "name": "Develop supported native Shizuku recovery and consent workflows",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "075",
+      "sector": "Recovery, reliability and security",
+      "name": "Qualify independent USB and Fastboot transport",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "076",
+      "sector": "Recovery, reliability and security",
+      "name": "Qualify interactive stock recovery without destructive operations",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "077",
+      "sector": "Recovery, reliability and security",
+      "name": "Develop signed firmware and recovery-image verification",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "078",
+      "sector": "Recovery, reliability and security",
+      "name": "Develop rollback, backup and configuration restoration contracts",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "079",
+      "sector": "Recovery, reliability and security",
+      "name": "Implement authorization and device identity continuity tests",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "080",
+      "sector": "Recovery, reliability and security",
+      "name": "Consolidate recovery interlocks and release-blocking safety gates",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 124
+    },
+    {
+      "id": "081",
+      "sector": "Testing, quality and production factory",
+      "name": "Integrate ShellCheck static Bash validation",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "082",
+      "sector": "Testing, quality and production factory",
+      "name": "Integrate Bats automated shell regression tests",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "083",
+      "sector": "Testing, quality and production factory",
+      "name": "Qualify Maestro interface testing",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "084",
+      "sector": "Testing, quality and production factory",
+      "name": "Qualify Appium Android regression testing",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "085",
+      "sector": "Testing, quality and production factory",
+      "name": "Develop Python pytest fixture and integration harness",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "086",
+      "sector": "Testing, quality and production factory",
+      "name": "Qualify JADX offline APK engineering",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "087",
+      "sector": "Testing, quality and production factory",
+      "name": "Integrate apksigner, apkanalyzer and Android Lint",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "088",
+      "sector": "Testing, quality and production factory",
+      "name": "Develop dependency and source-license quality gates",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "089",
+      "sector": "Testing, quality and production factory",
+      "name": "Build repeatable hardware and software acceptance benchmarks",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "090",
+      "sector": "Testing, quality and production factory",
+      "name": "Develop automated production review and independent test evidence",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "091",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Expand private engineering master archive and historical evidence index",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "092",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Develop SQLite hardware and software knowledge database",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "093",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Create searchable model, board, driver and firmware catalog",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "094",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Develop cross-version dependency and source lineage graph",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "095",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Consolidate all unresolved assignments and qualification history",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "096",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Develop GitHub Actions Light and Full release pipeline",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "097",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Update Evolution-inspired blue/pink visual progress dashboards",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "098",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Develop HTML engineering documentation and capability browser",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "099",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Maintain independent Light/Full checksums, changelogs and release notes",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "100",
+      "sector": "Knowledge, documentation and release engineering",
+      "name": "Generate consolidated engineering reports and stable-release gate review",
+      "optional": false,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 125
+    },
+    {
+      "id": "101",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "Home Assistant Android TV Remote integration",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "102",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "MQTT local device event bridge",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "103",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "ESPHome compatible controller research",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "104",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "TVAssist notification and sidebar integration",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "105",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "Keybridge remote event integration",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "106",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "Canta Shizuku application manager qualification",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "107",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "AppManager APK and component inspection",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "108",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "UAD-NG application classification import",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "109",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "Obtainium release-tracking integration",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "110",
+      "sector": "Smart home, companion apps and user experience",
+      "name": "F-Droid compatible application distribution research",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "111",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "Obsidian local engineering knowledge workspace",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "112",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "Miro architecture and collaboration integration",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "113",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "Mermaid and Graphviz engineering diagrams",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "114",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "OpenClaw / MyClaw agent integration research",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "115",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "Telegram engineering notifications",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "116",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "WhatsApp and messaging connector research",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "117",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "Ollama local model inference on external workstation",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "118",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "llama.cpp resource and inference qualification",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "119",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "LangGraph and OpenAI Agents SDK orchestration research",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "120",
+      "sector": "Advanced AI, knowledge and collaboration",
+      "name": "FAISS, Chroma or Qdrant optional knowledge retrieval",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 126
+    },
+    {
+      "id": "121",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Docker and Podman isolated engineering environments",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "122",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Termux proot-distro development laboratory",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "123",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Android Studio and Gradle build workstation",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "124",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "AOSP source analysis workstation",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "125",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Syft software bill of materials generation",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "126",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Grype and Trivy dependency security scanning",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "127",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Cosign and SLSA release provenance research",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "128",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Renovate and Dependabot dependency maintenance",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "129",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Prometheus and Grafana engineering telemetry",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    },
+    {
+      "id": "130",
+      "sector": "External workstation, infrastructure and supply chain",
+      "name": "Playwright documentation and dashboard regression tests",
+      "optional": true,
+      "selected": true,
+      "status": "QUEUED",
+      "wave": 127
+    }
+  ],
+  "evaluated": 40,
+  "counts": {
+    "PARTIAL": 23,
+    "PASS": 16,
+    "HOLD": 1,
+    "QUEUED": 90
+  },
+  "next_wave": 123
+}

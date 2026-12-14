@@ -1,0 +1,2 @@
+{"fixtures": "7/7", "scope": "policy + lock; no external jobs"}
+{"status": "READY", "mem_available_kib": 1281176, "free_bytes": 17771053056, "thermal_status": 0, "max_concurrency": 1, "job_timeout_seconds": 8, "scope": "manual status only, no boot installation"}

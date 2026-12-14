@@ -1,0 +1,23 @@
+DEV122 | 2026-12-14 | Native performance and Android TV companion
+130 selected assignments; wave 2 IDs 021–040, 20 evaluated. 8 PASS / 12 PARTIAL / 0 HOLD. Cumulative 16 PASS / 23 PARTIAL / 1 HOLD / 90 QUEUED. PASS limited to stated evidence or prototype deliverable, not complete runtime acceptance.
+21 PASS: Native Perfetto: 3s 4MB-bounded scheduler trace, documented directory, 1,330,969 bytes; device/local SHA256 match. Earlier stdout was diagnostic text, rejected. Raw trace retained privately; no root.
+22 PASS: Native Simpleperf v1.build.AR71 software task-clock/context-switches and hardware CPU cycles/instructions on own one-second sleep workload; both rc0.
+23 PASS: Read-only 2s /proc/stat samples, four CPU frequencies 1.3GHz, thermal HAL CPU64/GPU63/status0, 65 D-state threads, load 53.34/53.80/54.02. Scoped snapshot not sustained benchmark.
+24 PARTIAL: Mali-G52 OpenGL ES3.2 driver identified, Vulkan features declared and vulkan.mt5889.so present; no Vulkan workload test.
+25 PARTIAL: lshal and vendor/lib/hw inventory mapped audio6.0, composer2.1–2.4, graphics allocator4.0, C2/OMX, CEC, TIF, MediaTek-specific components. Full ELF transitive dependencies and ABI portability pending.
+26 PARTIAL: Data volume 22,891,696 KiB, available 17,357,016 KiB; mmcblk0 and zram0, mounted private/emulated volumes, no external disk listed. Physical capacity/type and external throughput unqualified.
+27 PARTIAL: MemAvailable 1,250,052 KiB of 2,788,640; swap 181,504 KiB used of 917,500; PSI and /proc/swaps access denied. No swap change.
+28 PASS: Koolest three HOT task resumes, Android TotalTime 85/85/85ms, WaitTime 90/503/33ms; Termux restored. Not cold-launch or rendered frame timing.
+29 PASS: Manual read-only scheduler candidate with exact device guard, single lock, bounded timeout, thermal/memory/storage admission; 7/7 isolated fixtures, real READY. Not installed or autonomous.
+30 PARTIAL: Reference performance/driver matrix built, other 548 source model IDs remain untested; cross-device physical comparison pending.
+31 PARTIAL: Koolest 2.7.0 current HOME and three hot resumes. FLauncher and Projectivy upstream references reviewed; not installed, no launcher changes.
+32 PASS: Evolution TV architecture documented as companion with overview/recovery/apps tabs, explicit native adapter contracts and no mutation controls. Design scope only; no APK compiled.
+33 PASS: Interactive blue/pink HTML prototype created, three section/tab IDs checked via HTMLParser. D-pad-style keyboard handler authored; native browser execution untested.
+34 PARTIAL: TVPilot, OmniShizuku and Tsuyu staged APK bytes match DEV118 pinned hashes; apksigner API30 certificate digests match. Independent publisher pins and actual execution pending. Prior SHA256SUMS file contained unrelated missing aliases, exact hashes checked independently.
+35 PARTIAL: RebootNya requests Shizuku API_V23, runtime grant not shown; Shizuku PID5321 alive; standard LAUNCHER resolution for Shizuku UI returned no activity. No grant or activation. Earlier DEV120 nonactivating D-pad evidence retained.
+36 PARTIAL: PiP/freeform feature declarations not present; AOSP TV guidance confirms platform/version-specific gates. No forced window mode or active media test.
+37 PARTIAL: 1080p/60Hz display baseline; HDR capabilities 1–4 reported (Dolby Vision/HDR10/HLG/HDR10+); no verified actual HDR or Dolby playback. Prior 4K media evidence preserved.
+38 PARTIAL: Audio HAL, speaker routes, HDMI4 ARC, eARC supported and ARC reported; CEC disabled; global Dolby/DTS setting 0 vs baseline 2. No override, no external receiver playback.
+39 PARTIAL: SmartTube beta32.97 and VLC3.7.2 installed, Leanback resolve; Kodi/Jellyfin not listed. No playback, casting or interoperability claim.
+40 PASS: Read-only modular app discovery/settings companion designed with per-source/version/signature/ABI/permissions/dependency gates, upstream OpenShelf GPL3 reference. Prototype structure verified; no APK install or store runtime certification.
+No install, reboot, root, permission override, default HOME change, firmware modification, service stop or unreviewed system change. Published DEV120 sources and DEV119 hook unchanged.

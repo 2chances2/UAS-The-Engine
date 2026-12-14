@@ -36,6 +36,16 @@ Reference hardware: four CPU cores; ARMv7 application userspace; Mali-G52/OpenGL
 
 DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regression checks passed. Published Light and Full source remain unchanged; true cold boot, full regression, external Fastboot, stock recovery and exact OEM firmware remain open.
 
+## DEV122 — Native performance and Evolution TV companion
+
+**40 of 130 assignments evaluated** · cumulative 16 PASS / 23 PARTIAL / 1 HOLD / 90 queued. Wave 2: 8 scoped PASS, 12 PARTIAL, no new HOLD. No new runtime installation.
+
+Native Perfetto captured a verified 1,330,969-byte scheduling trace; native Simpleperf measured software and hardware counters. Koolest remained default HOME after three HOT resumes. The bounded scheduler prototype passed 7/7 policy/lock fixtures and its live resource admission check. An interactive, read-only Evolution TV companion prototype adds Overview, Recovery and Apps & Settings. Vulkan execution, HDR/Dolby playback, external eARC, independent APK publisher trust, actual PiP and native UI integration remain unqualified. Raw device trace and full diagnostics retained on device, not uploaded.
+
+[Current 130-assignment queue](releases/dev122/queue.json) · [Wave 2 findings](releases/dev122/findings.txt) · [Performance/driver matrix](docs/registry/performance-matrix.md) · [Updated integration registry](docs/registry/integrations.json) · [Evolution interface prototype](docs/dev122-evolution-interface.html) · [Scheduler candidate](releases/dev122/dev122-scheduler.py)
+
+![DEV122 expansion progress](docs/dev122-progress.svg)
+
 ## DEV121 — Universal expansion
 
 [Community research supplement: XDA recovery, model-year threads, launchers and native Android TV tools](docs/registry/community-research.md)

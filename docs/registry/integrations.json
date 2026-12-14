@@ -108,7 +108,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PARTIAL_CONSENT"
     },
     {
       "sector": "Android TV tools",
@@ -120,7 +121,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PARTIAL_SIGNATURE"
     },
     {
       "sector": "Android TV tools",
@@ -132,7 +134,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PARTIAL_SIGNATURE"
     },
     {
       "sector": "Android TV tools",
@@ -144,7 +147,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PARTIAL_SIGNATURE"
     },
     {
       "sector": "Android TV tools",
@@ -156,7 +160,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "LIVE_PID_5321"
     },
     {
       "sector": "Android TV tools",
@@ -168,7 +173,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "RESEARCH_ONLY"
     },
     {
       "sector": "Android TV tools",
@@ -180,19 +186,21 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "RESEARCH_ONLY"
     },
     {
       "sector": "Android TV tools",
       "name": "Koolest",
-      "url": null,
+      "url": "https://github.com/KoolestTVLauncher/Koolest-TV-Launcher",
       "status": "REGISTERED_CANDIDATE",
       "edition": "Full on demand / external where appropriate",
       "auto_execute": false,
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PASS_SCOPED_HOT_RESUME"
     },
     {
       "sector": "Android TV tools",
@@ -204,7 +212,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PARTIAL_PACKAGE_RESOLUTION"
     },
     {
       "sector": "Android TV tools",
@@ -240,7 +249,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PARTIAL_PACKAGE_RESOLUTION"
     },
     {
       "sector": "Android TV tools",
@@ -312,7 +322,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PASS_SCOPED_TRACE"
     },
     {
       "sector": "Android TV tools",
@@ -324,7 +335,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev122_evidence": "PASS_SCOPED_COUNTERS"
     },
     {
       "sector": "Android TV tools",
@@ -1226,5 +1238,7 @@
       "abi": "PENDING",
       "permissions": "PENDING"
     }
-  ]
+  ],
+  "checkpoint": "DEV122",
+  "notes": "No new installation or MCP/remote runtime qualification; all earlier discovery records retained."
 }
