@@ -1,0 +1,58 @@
+{
+  "id": "earc-volume",
+  "repo": "nbrideau/EARC-Volume-Manager",
+  "url": "https://github.com/nbrideau/EARC-Volume-Manager",
+  "status": "RESEARCH_ONLY",
+  "source_execution": false,
+  "default_branch": "main",
+  "license": "MIT",
+  "archived": false,
+  "fork": false,
+  "commit": "e9edf96e2a06084e2fcaf3e8a64d630b0bab0a50",
+  "tree_truncated": false,
+  "file_count": 95,
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "25e9a3699b81b58366d034a69ba410096ffde8049b115b12c943ba9a05e41451",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha256": "c33f4e1317b9054820e8fa0b645b8e4f3a60bd6dc291f78201b1d2e4a2519021",
+      "bytes": 7747
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "5dad2d59c54beb7d7801e06e1c795456d1bea58c0ccbeddfce159cd8f58c2fa8",
+      "bytes": 167
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "bba39c5809c4e10fc4242d0a3b363df653f7bf141a0bd76101cc1f6496377c27",
+      "bytes": 2537
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "73420550b58487bda056082af6e70cc95cbfac331033484f49c7c9cca1529b23",
+      "bytes": 4245
+    }
+  ],
+  "sdk_literals": [
+    "minSdk = 33",
+    "targetSdk = 36"
+  ],
+  "branch": "intake/earc-volume",
+  "kind": "UAS isolated source-intake branch",
+  "state": "HOLD_RUNTIME",
+  "approved": false,
+  "required": [
+    "license and distribution review",
+    "publisher certificate",
+    "API/ABI and dependency check",
+    "fixture test",
+    "scoped physical acceptance",
+    "owner review"
+  ],
+  "note": "Based on UAS main, not upstream fork. Pinned source reference only; no third-party executable code merged."
+}
