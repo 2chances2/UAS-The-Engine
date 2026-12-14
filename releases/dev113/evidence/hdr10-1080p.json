@@ -1,0 +1,73 @@
+{
+  "source": "Jellyfin test videos (CC BY-SA, Gnattu)",
+  "test": "HDR10 HEVC 1080p 3 Mbps",
+  "utc": "2026-12-14T03:40:18.256345+00:00",
+  "sample_sha256": "d43f639286308c5f90f79d7df93828e995a674e9bb6cf54653d146bc72d360e9",
+  "samples": [
+    {
+      "foreground": [
+        "org.videolan.vlc"
+      ],
+      "playback_states": [
+        "3",
+        "7"
+      ],
+      "compositor_lines": [
+        "[SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0] 0.07 0.000 0.000 1.000",
+        "* Layer 0xef037000 (Background for -SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0)",
+        "* Layer 0xeeebf000 (Background for -SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#1)",
+        "* Layer 0xef1be800 (SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0)",
+        "isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=BT2020_ITU_PQ (298188800) hdr metadata types=0 colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]",
+        "* Layer 0xeed66000 (SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#1)",
+        "- Output Layer 0xef3fec00(SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0)",
+        "forceClientComposition=false clearClientTarget=false displayFrame=[0 0 1920 1080] sourceCrop=[0.000000 3.970588 1920.000000 1076.029419] bufferTransform=0 (0) dataspace=BT2020_ITU_PQ (298188800) z-index=0",
+        "SurfaceView - org.videolan.vlc/org.v[...].vlc.gui.video.VideoPlayerActivity#0",
+        "Mi window 0: Mi window[0xf58bca10] ,acquireFenceFd = -1,releaseFenceFd = 67,blending = 2 planeAlpha = 255 layerindex=-1 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001",
+        "0xf0087780: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0087b40: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0088180: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089300: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089440: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089580: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089940: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089a80: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089bc0: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638240, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false"
+      ],
+      "codec_lines": []
+    },
+    {
+      "foreground": [
+        "org.videolan.vlc"
+      ],
+      "playback_states": [
+        "3",
+        "7"
+      ],
+      "compositor_lines": [
+        "[SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0] 0.07 0.000 0.000 1.000",
+        "* Layer 0xef037000 (Background for -SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0)",
+        "* Layer 0xeeebf000 (Background for -SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#1)",
+        "* Layer 0xef1be800 (SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0)",
+        "isOpaque=true hasProtectedContent=false isColorspaceAgnostic=false dataspace=BT2020_ITU_PQ (298188800) hdr metadata types=0 colorTransform=[[1.000,0.000,0.000,0.000][0.000,1.000,0.000,0.000][0.000,0.000,1.000,0.000][0.000,0.000,0.000,1.000]",
+        "* Layer 0xeed66000 (SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#1)",
+        "- Output Layer 0xef3fec00(SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0)",
+        "forceClientComposition=false clearClientTarget=false displayFrame=[0 0 1920 1080] sourceCrop=[0.000000 3.970588 1920.000000 1076.029419] bufferTransform=0 (0) dataspace=BT2020_ITU_PQ (298188800) z-index=0",
+        "SurfaceView - org.videolan.vlc/org.v[...].vlc.gui.video.VideoPlayerActivity#0",
+        "Mi window 0: Mi window[0xf58bca10] ,acquireFenceFd = -1,releaseFenceFd = 67,blending = 2 planeAlpha = 255 layerindex=-1 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001",
+        "0xf0087780: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0087b40: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0088180: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089300: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089440: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089580: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089940: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089a80: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "0xf0089bc0: unknown     | 1920 (1920) x 1088 |    1 |       13 | 0x40000900 | SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0",
+        "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638240, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false"
+      ],
+      "codec_lines": []
+    }
+  ],
+  "note": "No assumption of HDR panel activation from playback alone."
+}
