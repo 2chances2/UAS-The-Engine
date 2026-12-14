@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/uas-evolution-tv-banner.svg" alt="UAS — THE ENGINE | Evolution TV" width="960"></p>
 
 <h1 align="center">UAS — THE ENGINE</h1>
-<p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Give existing hardware a second life. Modernize the software, preserve the device.</p>
+<p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Modular Android TV modernization, recovery engineering, diagnostics and automation.<br>Preserve the hardware. Evolve the experience.</p>
 
 <p align="center">
   🔵 DEV120 candidate · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
@@ -13,6 +13,12 @@
 
 > [!IMPORTANT]
 > UAS is an independent modernization and recovery project, not an official Evolution X port or a flashable ROM. The current controller runs on stock Android. No custom firmware is ready to install.
+
+## About the project
+
+**UAS — THE ENGINE** is a modular device intelligence and recovery engineering platform designed to extend the useful life of existing hardware. Evolution TV is its Android TV development track, currently qualified against a TCL reference television running stock Android 11. The project combines authorized diagnostics, reproducible engineering workflows, compatibility research, evidence-based recovery and carefully scoped automation without replacing the original firmware.
+
+**Light** provides focused startup and Shizuku continuity. **Full** retains the cumulative engineering engine, research registry, diagnostics, recovery tools and project-memory workflows. Both editions share a verification-first development model with versioned evidence, checksums, rollback and explicit hardware qualification gates. Universal-device support is a development objective, not a claim of compatibility with every device.
 
 ## Current engineering checkpoint
 

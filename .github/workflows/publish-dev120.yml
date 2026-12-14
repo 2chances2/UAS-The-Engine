@@ -18,7 +18,25 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Retrieve verified assets through GitHub API
+        shell: bash
+        run: |
+          set -euo pipefail
+          # No checkout dependency; read only the explicitly approved edition files.
+          head_before=$(gh api "repos/$GH_REPO/commits/main" --jq .sha)
+          fetch() {
+            local path="$1"
+            mkdir -p "$(dirname "$path")"
+            gh api "repos/$GH_REPO/contents/$path?ref=main" --jq .content | base64 --decode > "$path"
+          }
+          fetch releases/dev120-light/dev120-light.sh
+          fetch releases/dev120-light/SHA256SUMS
+          fetch releases/dev120-full/dev120.sh
+          fetch releases/dev120-full/SHA256SUMS
+          head_after=$(gh api "repos/$GH_REPO/commits/main" --jq .sha)
+          test -n "$head_before"
+          test "$head_before" = "$head_after"
+          echo "SOURCE_HEAD=$head_before" >> "$GITHUB_ENV"
       - name: Validate both editions before publication
         shell: bash
         run: |
@@ -27,18 +45,21 @@ jobs:
           (cd releases/dev120-full && sha256sum -c SHA256SUMS && bash -n dev120.sh)
           test "$(sha256sum releases/dev120-light/dev120-light.sh | cut -d' ' -f1)" = f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5
           test "$(sha256sum releases/dev120-full/dev120.sh | cut -d' ' -f1)" = 93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e
-      - name: Publish separate immutable edition tags and assets
+      - name: Publish and independently verify two prereleases
         shell: bash
         run: |
           set -euo pipefail
           publish() {
-            local edition="$1" filename="$2" title="$3" tag="v0.0.120-$1" dir="releases/dev120-$1"
+            local edition="$1" filename="$2" title="$3"
+            local tag="v0.0.120-$edition" dir="releases/dev120-$edition"
             if gh release view "$tag" --json tagName,isPrerelease >/dev/null 2>&1; then
               echo "Release $tag already exists; not overwriting"
             else
+              test "$(gh api "repos/$GH_REPO/commits/main" --jq .sha)" = "$SOURCE_HEAD"
+              local notes
               notes=$(mktemp)
-              printf '%s\n' "$title" 'Experimental pre-release. Stable v1.0.0 remains HOLD. No firmware or boot-mode transition.' 'Existing authorized Termux/ADB configuration required. No cold-boot certification.' "Source and checksums: $dir" > "$notes"
-              gh release create "$tag" "$dir/$filename" "$dir/SHA256SUMS" --target "$GITHUB_SHA" --title "$title" --notes-file "$notes" --prerelease
+              printf '%s\n' "$title" 'Experimental pre-release. Stable v1.0.0 remains HOLD. No flashable ROM, automatic boot transitions or cold-boot certification.' 'Existing authorized Termux/ADB configuration required.' "Source: $dir" > "$notes"
+              gh release create "$tag" "$dir/$filename" "$dir/SHA256SUMS" --target main --title "$title" --notes-file "$notes" --prerelease
               rm -f "$notes"
             fi
             local tmp
