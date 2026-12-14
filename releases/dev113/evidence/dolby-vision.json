@@ -1,0 +1,32 @@
+{
+  "test": "1080p Dolby Vision Profile 5",
+  "source": "Jellyfin test videos CC BY-SA Gnattu",
+  "utc": "2026-12-14T03:43:31.916368+00:00",
+  "sha256": "c0dedeeef7d11c404955e126f9544318cdeb6eab62423528cfde9b567e8ca1a4",
+  "foreground": [
+    "org.videolan.vlc"
+  ],
+  "playback_states": [
+    "3",
+    "7"
+  ],
+  "compositor": [
+    "Mi window 0: Mi window[0xf58bca10] ,acquireFenceFd = 68,releaseFenceFd = 67,blending = 2 planeAlpha = 255 layerindex=-1 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001,window rect[0,0,192",
+    "+ name:org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638343, size:8.3e+03KiB, w/h:1920x1080, usage: 0x40000002000b00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638339, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638338, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638337, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638335, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638334, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638332, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638324, size:8.3e+03KiB, w/h:1920x1080, usage: 0x40000002000b00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638336, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638323, size:8.3e+03KiB, w/h:1920x1080, usage: 0x40000002000b00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638333, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:SurfaceView - org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638331, size:1.8KiB, w/h:1920x1088, usage: 0x42000900, req fmt:842094169, fourcc/mod:842094169/0, compressed: false",
+    "+ name:org.videolan.vlc/org.videolan.vlc.gui.video.VideoPlayerActivity#0, id:1623497638322, size:8.3e+03KiB, w/h:1920x1080, usage: 0x40000002000b00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true"
+  ],
+  "resource_manager_decoder_names": [
+    "OMX.MS.HEVC.Decoder"
+  ]
+}
