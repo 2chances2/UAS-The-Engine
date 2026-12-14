@@ -1,0 +1,108 @@
+{
+  "version": "0.1.0-alpha.3",
+  "previous": "0.1.0-alpha.2",
+  "max_assignments": 20,
+  "items": [
+    {
+      "id": 1,
+      "name": "Dashboard animation",
+      "status": "SOURCE"
+    },
+    {
+      "id": 2,
+      "name": "Hardware adapters",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 3,
+      "name": "CPU/GPU/RAM monitoring",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 4,
+      "name": "Thermal/storage",
+      "status": "SOURCE"
+    },
+    {
+      "id": 5,
+      "name": "Package center",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 6,
+      "name": "Compatibility engine",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 7,
+      "name": "Shizuku",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 8,
+      "name": "Legacy migration",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 9,
+      "name": "SQLite memory",
+      "status": "SOURCE"
+    },
+    {
+      "id": 10,
+      "name": "Optimization profiles",
+      "status": "HOLD"
+    },
+    {
+      "id": 11,
+      "name": "Agent coordination",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 12,
+      "name": "Hermes",
+      "status": "HOLD"
+    },
+    {
+      "id": 13,
+      "name": "Persistent scheduler",
+      "status": "SOURCE"
+    },
+    {
+      "id": 14,
+      "name": "Rigs",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 15,
+      "name": "Update manager",
+      "status": "HOLD"
+    },
+    {
+      "id": 16,
+      "name": "Weekly notifications",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 17,
+      "name": "Manufacturer sync",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 18,
+      "name": "Device catalog sync",
+      "status": "PARTIAL"
+    },
+    {
+      "id": 19,
+      "name": "Privacy regression",
+      "status": "PENDING_TEST"
+    },
+    {
+      "id": 20,
+      "name": "APK qualification",
+      "status": "PENDING_TEST"
+    }
+  ],
+  "limits": "No inherited physical pass; no external AI, root escalation, network sync or firmware change. Build and physical receipts separate."
+}

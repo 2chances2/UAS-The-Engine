@@ -56,8 +56,8 @@ public final class MainActivity extends Activity {
         nav.addView(label("EvoXTV",27,blue,true));
         nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",14,muted,false));
         String[] pages=BuildConfig.FULL?
-            new String[]{"Home","Device","Capabilities","Packages","Firmware","Automation","Resources","Manufacturers","Updates","Privacy"}:
-            new String[]{"Home","Device","Packages","Updates","Privacy"};
+            new String[]{"Home","Device","Capabilities","Packages","Firmware","Terminal","Automation","Memory","Resources","Manufacturers","Updates","Privacy"}:
+            new String[]{"Home","Device","Packages","Memory","Updates","Privacy"};
         Button first=null;
         for(String p:pages) {
             Button btn=button(p,()->show(p)); nav.addView(btn);
@@ -105,7 +105,7 @@ public final class MainActivity extends Activity {
     private JSONObject obj(String key){JSONObject o=snapshot.optJSONObject(key);return o==null?new JSONObject():o;}
     private JSONArray arr(String key){JSONArray a=snapshot.optJSONArray(key);return a==null?new JSONArray():a;}
     private void show(String selected){
-        page=selected;body.removeAllViews();scroll.scrollTo(0,0);
+        page=selected;body.removeAllViews();scroll.scrollTo(0,0);body.setAlpha(0.88f);body.animate().alpha(1f).setDuration(140).start();
         body.addView(label(selected,30,ink,true));
         switch(selected){
             case "Home":
@@ -140,6 +140,9 @@ public final class MainActivity extends Activity {
                     item("HDR capabilities","Declared type count: "+display.getHdrCapabilities().getSupportedHdrTypes().length+"; actual playback not tested");
                 }
                 item("CPU cores","Runtime available processors: "+Runtime.getRuntime().availableProcessors());
+                item("Thermal state",Diagnostics.command(this,"thermal"));
+                item("Own process CPU",Diagnostics.command(this,"cpu"));
+                body.addView(button("Refresh hardware sample",()->show("Device")));
                 if(Build.VERSION.SDK_INT>=31)item("SoC",Build.SOC_MANUFACTURER+" / "+Build.SOC_MODEL);
                 item("Hardware identity","Exact PCB, panel and firmware qualification require independent evidence. No unique ID or raw log collection.");
                 break;
@@ -151,6 +154,26 @@ public final class MainActivity extends Activity {
                     for(int i=0;i<fw.length();i++){JSONObject f=fw.optJSONObject(i);if(f!=null)item(f.optString("version"),f.optString("archive_state")+" • "+f.optString("compatibility"));}
                     item("Preservation gate","Catalog metadata only. No firmware downloads, installation or extraction.");
                 }break;
+            case "Terminal":
+                if(BuildConfig.FULL){
+                    item("Local diagnostic console","Typed allowlisted commands only. No root, arbitrary shell, ADB connection or privileged requests.");
+                    android.widget.EditText cmd=new android.widget.EditText(this);cmd.setSingleLine(true);cmd.setHint("help");cmd.setTextColor(ink);cmd.setHintTextColor(muted);
+                    body.addView(cmd,new LinearLayout.LayoutParams(-1,-2));
+                    TextView result=label(Diagnostics.command(this,"help"),15,muted,false);
+                    body.addView(button("Run command",()->result.setText(Diagnostics.command(this,cmd.getText().toString()))));
+                    body.addView(result);
+                    for(String key:new String[]{"memory","storage","cpu","thermal","adb","root","shizuku","kernel"})body.addView(button(key,()->result.setText(Diagnostics.command(this,key))));
+                }break;
+            case "Memory":
+                item("Local evidence memory","Only available RAM, app-volume free storage, thermal severity and timestamp; retention 168 samples. No device IDs or raw logs.");
+                try(EvidenceStore db=new EvidenceStore(this)){item("Stored samples",db.summary());}catch(Exception ex){item("Memory","Unavailable");}
+                body.addView(button("Record local sample",()->{try(EvidenceStore db=new EvidenceStore(this)){db.record(this);}catch(Exception e){Toast.makeText(this,"Sample unavailable",Toast.LENGTH_SHORT).show();}show("Memory");}));
+                body.addView(button("Clear sample history",()->new android.app.AlertDialog.Builder(this).setTitle("Delete local samples?").setNegativeButton("Cancel",null).setPositiveButton("Delete",(d,w)->{try(EvidenceStore db=new EvidenceStore(this)){db.clear();}show("Memory");}).show()));
+                item("Background worker",SampleJob.state(this));
+                body.addView(button("Enable hourly samples",()->{boolean ok=SampleJob.enable(this);Toast.makeText(this,ok?"Background sampling enabled":"Unable to schedule",Toast.LENGTH_SHORT).show();show("Memory");}));
+                body.addView(button("Stop background samples",()->{SampleJob.disable(this);show("Memory");}));
+                item("Scheduling limits","Android may defer work, especially during standby or force-stop. No continuous CPU loop, network or automatic elevated commands.");
+                break;
             case "Automation":
                 if(BuildConfig.FULL){
                     JSONArray modules=arr("agent_modules");
@@ -159,7 +182,7 @@ public final class MainActivity extends Activity {
                         item(m.optString("title"),ModuleGate.evaluate(m.optString("kind"),m.optJSONArray("requires"),new String[]{"privacy_review"})+" • "+m.optString("status"));
                     }
                     item("Hermes","External integration remains a candidate. No model, shell, tool execution or background service.");
-                    item("Memory","Local research snapshot only. No private telemetry or external AI uploads.");
+                    item("Memory","Local bounded SQLite sample history and opt-in hourly scheduling. No external AI uploads.");
                     item("Rigs","Offline/physical/cloud qualifications are separate.");showRecords("rigs");
                 }break;
             case "Resources":
@@ -195,6 +218,7 @@ public final class MainActivity extends Activity {
                 break;
             case "Privacy":
                 item("Local by design","No Internet permission, analytics, advertising ID, device serial, MAC address, IP collection, raw logs, account access, backup or export.");
+                item("Permission","RECEIVE_BOOT_COMPLETED permits Android to restore an explicitly enabled periodic job. No boot receiver or elevated access.");
                 item("Scope","App uses Android's documented public APIs and narrowly scoped package visibility. No shell execution or privileged commands.");
                 break;
             default: item("Unavailable","Unknown page");

@@ -1,14 +1,16 @@
 {
-  "status": "DEVELOPMENT_APK_SCOPED_PHYSICAL_PASS",
-  "version": "0.1.0-alpha.2",
+  "status": "SOURCE_CANDIDATE",
+  "version": "0.1.0-alpha.3",
   "flavors": [
     "light",
     "full"
   ],
-  "build": "PASS_COMMAND_LINE",
-  "apk": "TWO_LOCAL_DEVELOPMENT_SIGNED_APKS",
-  "physical": "PASS_INSTALL_LAUNCH_BOTH; FULL_10_NAVIGATION_CHECKS",
-  "permissions": [],
+  "build": "NOT_RUN",
+  "apk": "NOT_CREATED",
+  "physical": "NOT_RUN",
+  "permissions": [
+    "android.permission.RECEIVE_BOOT_COMPLETED"
+  ],
   "native_modules": [
     "public Android hardware declarations",
     "RAM/storage",
@@ -30,5 +32,10 @@
     "sdk_jar_sha256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b"
   },
   "gradle": "NOT_RUN",
-  "receipt": "evidence/0.1.0-alpha.2.json"
+  "receipt": "evidence/0.1.0-alpha.2.json",
+  "previous_evidence": "evidence/0.1.0-alpha.2.json",
+  "background": "OPT_IN_PERSISTED_JOB; physical test pending",
+  "root": "NOT_GRANTED",
+  "adb": "EXTERNAL_AUTHORIZED_SHELL_ONLY",
+  "shizuku": "MANAGER_AND_SERVER_OBSERVED; APP_BINDER_NOT_INTEGRATED"
 }
