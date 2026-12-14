@@ -1,0 +1,44 @@
+{
+  "id": "open-connections",
+  "repo": "GoBeromsu/obsidian-open-connections",
+  "url": "https://github.com/GoBeromsu/obsidian-open-connections",
+  "status": "RESEARCH_ONLY",
+  "source_execution": false,
+  "default_branch": "main",
+  "license": "GPL-3.0",
+  "archived": false,
+  "fork": false,
+  "commit": "3d3499580204c43c7d898215efedc8737cf736f4",
+  "tree_truncated": false,
+  "file_count": 280,
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+      "bytes": 35148
+    },
+    {
+      "path": "README.md",
+      "sha256": "d5d54f2edb8a74d12bf6638813c43b8f349e90c61f3f6c16030c103290c6949e",
+      "bytes": 3362
+    },
+    {
+      "path": "package.json",
+      "sha256": "31143b0327d346dde9e808ad3814dceb517dd65136bded593f52e9b7bb16a58e",
+      "bytes": 1531
+    }
+  ],
+  "branch": "intake/open-connections",
+  "kind": "UAS isolated source-intake branch",
+  "state": "HOLD_RUNTIME",
+  "approved": false,
+  "required": [
+    "license and distribution review",
+    "publisher certificate",
+    "API/ABI and dependency check",
+    "fixture test",
+    "scoped physical acceptance",
+    "owner review"
+  ],
+  "note": "Based on UAS main, not upstream fork. Pinned source reference only; no third-party executable code merged."
+}

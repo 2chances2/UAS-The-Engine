@@ -75,5 +75,13 @@
       "status": "PUBLIC_METADATA_RETRIEVED_NOT_ACQUIRED"
     },
     "v302_cross_mirror_size_md5_match": true
+  },
+  "latest_checkpoint": {
+    "current_status": "../current-status.json",
+    "library": "README.md",
+    "source_directory": "source-directory.json",
+    "priority": "V305",
+    "verified_private_mirrors": 0,
+    "downloaded_binaries": 0
   }
 }

@@ -31,3 +31,7 @@ Online: scoped read-only inventory. Degraded: bounded retry, log, retain origina
 
 ## External integrations
 Source snapshots stay untrusted; code is not executed merely because a repository supplies a README or SKILL. Pin exact commit, inspect license and distribution conditions, dependencies, SDK/ABI, APK signatures and permissions. Separate GPL projects from proprietary/unlicensed release-only artifacts; no unlicensed code merge. Use adapter contracts on demand. Smart Connections and Open Connections are optional desktop knowledge plugins; no embeddings or API credentials sent automatically. Basic Memory is a secondary knowledge view; Git + SQLite evidence remains canonical. Miro/Mapify/MindMap can visualize a reviewed graph, not become a source of truth.
+
+## Consolidated research and source intake
+
+[Current checkpoint](../docs/CURRENT.md) · [Global firmware library](../docs/firmware/README.md) · [Eight source manifests](registries/intake-branches.json). All eight pinned intake manifests are now preserved in main under `infrastructure/intake/`; original branches and open PRs remain. No executable upstream code imported. Supabase project detected; UAS tables absent at last check. Git and local evidence remain canonical.

@@ -18,7 +18,7 @@
 
 [**Current status**](docs/CURRENT.md) · [**Global firmware library**](docs/firmware/README.md) · [Searchable HTML catalog](docs/firmware/index.html) · [Acquisition pipeline](docs/firmware/ACQUISITION.md)
 
-60/130 evaluated (21 PASS, 37 PARTIAL, 2 HOLD, 70 queued). 13 T615T02 OTA files cataloged, 22.57 GB; no binary independently verified. Supabase connected, UAS schema not verified. Opera disconnected and TV offline at last check. Published DEV120 Light/Full unchanged. Stable HOLD.
+60/130 evaluated (21 PASS, 37 PARTIAL, 2 HOLD, 70 queued). 13 T615T02 OTA files cataloged, 22.57 GB; no binary independently verified. Supabase connected, UAS schema not verified. Opera disconnected and TV offline at last check. Eight pinned intake manifests consolidated into main. Original branches and open PRs preserved. Published DEV120 Light/Full unchanged. Stable HOLD.
 
 ## About the project
 

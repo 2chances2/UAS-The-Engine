@@ -134,5 +134,39 @@
       "Grafana"
     ]
   },
-  "policy": "Existing 102 registry and 130 queue retained. Additional categories are a cross-index, not unique new assignments. Tool-specific qualification required; no default installs or external messages."
+  "policy": "Existing 102 registry and 130 queue retained. Additional categories are a cross-index, not unique new assignments. Tool-specific qualification required; no default installs or external messages.",
+  "additional_candidates": {
+    "firmware_lab": [
+      "Binwalk",
+      "Ghidra",
+      "Unixtract",
+      "AVBTool",
+      "Diffoscope",
+      "OpenSSL",
+      "AOSP OTA tools"
+    ],
+    "cloud": [
+      "Yandex Disk public API",
+      "pCloud MCP",
+      "MultCloud",
+      "Dropbox",
+      "Google Drive",
+      "MEGA",
+      "TeraBox",
+      "Supabase"
+    ],
+    "resource": [
+      "OpenTelemetry",
+      "CodeCarbon",
+      "ML.ENERGY"
+    ],
+    "research": [
+      "TinyFish",
+      "Firecrawl",
+      "4PDA",
+      "Mundo Técnico",
+      "Telegram"
+    ],
+    "policy": "Cross-index only; no installation, unique tool count or runtime certification claimed"
+  }
 }

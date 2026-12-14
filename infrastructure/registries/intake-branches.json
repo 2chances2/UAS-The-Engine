@@ -75,5 +75,19 @@
       "state": "HOLD_RUNTIME",
       "verified": true
     }
-  ]
+  ],
+  "consolidation": {
+    "date": "2026-12-14",
+    "scope": "Eight source manifests copied verbatim to main; no PR merges or executable source imports",
+    "paths": [
+      "infrastructure/intake/fugueti-tv/source.json",
+      "infrastructure/intake/openshelf/source.json",
+      "infrastructure/intake/android-tv-detox/source.json",
+      "infrastructure/intake/accueil/source.json",
+      "infrastructure/intake/earc-volume/source.json",
+      "infrastructure/intake/tv-firewall/source.json",
+      "infrastructure/intake/smart-connections/source.json",
+      "infrastructure/intake/open-connections/source.json"
+    ]
+  }
 }

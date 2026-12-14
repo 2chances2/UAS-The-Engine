@@ -49,7 +49,8 @@
     "intake_branches": 8,
     "open_prs": 6,
     "upstream_code_merged": false,
-    "automation": "Existing daily UAS queue and Artil incoming task; no new loop yet"
+    "automation": "Existing daily UAS queue and Artil incoming task; no new loop yet",
+    "intake_manifests_consolidated": 8
   },
   "outreach": {
     "manufacturer_requests": 6,
