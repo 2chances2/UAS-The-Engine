@@ -1,6 +1,6 @@
-# EvoXTV native TV application — 0.1.0-alpha.1 source candidate
+# EvoXTV native TV application — 0.1.0-alpha.2 source candidate
 
-One Android project with **UAS TV Light** and **UAS TV Full** APK flavors. Both use the same native Java UI and curated, offline research metadata. Light exposes status, basic device declarations, a small external app catalog, updates and privacy. Full adds the hardware capability matrix, engineering resource register and manufacturer outreach snapshot. No Android permissions requested, no shell execution, no bundled third-party APKs, and no changes to the active TV controller.
+One Android project with **UAS TV Light** and **UAS TV Full** APK flavors. Both use the same native Java UI and curated, offline research metadata. Light exposes status, basic device declarations, an expanded external app catalog, updates and privacy. Full adds the hardware capability matrix, engineering resource register and manufacturer outreach snapshot. No Android permissions requested, no shell execution, no bundled third-party APKs, and no changes to the active TV controller.
 
 ## Build requirements
 
@@ -8,7 +8,7 @@ JDK 17, Gradle 8.11.1, Android SDK Platform 35 and Build Tools 35.0.0. AGP pinne
 
     gradle :app:assembleLightDebug :app:assembleFullDebug
 
-Expected debug artifacts: app/build/outputs/apk/light/debug/app-light-debug.apk and app/build/outputs/apk/full/debug/app-full-debug.apk. These are expected paths, not existing APKs. Release signing keys must never be stored in Git. No Android SDK/Gradle build was run in the current environment.
+Expected debug artifacts: app/build/outputs/apk/light/debug/app-light-debug.apk and app/build/outputs/apk/full/debug/app-full-debug.apk. These are expected paths, not existing APKs. Release signing keys must never be stored in Git. The isolated command-line build uses official SDK platform 35 and R8/D8 8.9.35 with local AAPT, Java, zipalign and apksigner. Gradle build remains separate. See qualification.json for actual build results.
 
 ## Qualification and migration
 

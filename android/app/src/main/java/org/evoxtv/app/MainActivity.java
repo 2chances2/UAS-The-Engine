@@ -8,6 +8,11 @@ import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.StateListDrawable;
 import android.os.Build;
+import android.app.ActivityManager;
+import android.os.StatFs;
+import android.hardware.display.DisplayManager;
+import android.view.Display;
+import android.content.Context;
 import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
@@ -51,7 +56,7 @@ public final class MainActivity extends Activity {
         nav.addView(label("EvoXTV",27,blue,true));
         nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",14,muted,false));
         String[] pages=BuildConfig.FULL?
-            new String[]{"Home","Device","Capabilities","Packages","Resources","Manufacturers","Updates","Privacy"}:
+            new String[]{"Home","Device","Capabilities","Packages","Firmware","Automation","Resources","Manufacturers","Updates","Privacy"}:
             new String[]{"Home","Device","Packages","Updates","Privacy"};
         Button first=null;
         for(String p:pages) {
@@ -62,6 +67,8 @@ public final class MainActivity extends Activity {
         root.addView(navScroll,new LinearLayout.LayoutParams(dp(215),-1));
         scroll=new ScrollView(this);
         scroll.setFillViewport(true);
+        scroll.setFocusable(true);
+        scroll.setDescendantFocusability(ViewGroup.FOCUS_AFTER_DESCENDANTS);
         body=new LinearLayout(this);
         body.setOrientation(LinearLayout.VERTICAL);
         body.setPadding(dp(24),0,0,0);
@@ -114,12 +121,49 @@ public final class MainActivity extends Activity {
                 item("TV interface",pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK)?"Declared":"Not declared");
                 item("USB host",pm.hasSystemFeature(PackageManager.FEATURE_USB_HOST)?"Declared; operation not tested":"Not declared");
                 item("Picture-in-picture",pm.hasSystemFeature(PackageManager.FEATURE_PICTURE_IN_PICTURE)?"Declared; operation not tested":"Not declared");
-                item("Hardware identity","Exact PCB, SoC, panel, firmware and kernel qualification are separate evidence gates. This app does not probe unique IDs.");
+                ActivityManager am=(ActivityManager)getSystemService(Context.ACTIVITY_SERVICE);
+                if(am!=null){
+                    ActivityManager.MemoryInfo info=new ActivityManager.MemoryInfo();am.getMemoryInfo(info);
+                    item("RAM", (info.totalMem/1048576L)+" MiB total • "+(info.availMem/1048576L)+" MiB available");
+                    item("Graphics API",am.getDeviceConfigurationInfo().getGlEsVersion()+" GLES configuration");
+                }
+                StatFs storage=new StatFs(getFilesDir().getPath());
+                item("Application data volume",(storage.getAvailableBytes()/1048576L)+" MiB available");
+                String kernel=System.getProperty("os.version","");
+                java.util.regex.Matcher km=java.util.regex.Pattern.compile("^\\d+\\.\\d+(?:\\.\\d+)?").matcher(kernel);
+                item("Kernel",km.find()?km.group():"Unknown");
+                DisplayManager dm=(DisplayManager)getSystemService(Context.DISPLAY_SERVICE);
+                Display display=dm==null?null:dm.getDisplay(Display.DEFAULT_DISPLAY);
+                if(display!=null){
+                    Display.Mode mode=display.getMode();
+                    item("Current display mode",mode.getPhysicalWidth()+" × "+mode.getPhysicalHeight()+" • "+Math.round(mode.getRefreshRate())+" Hz; not proof of native panel or media pipeline");
+                    item("HDR capabilities","Declared type count: "+display.getHdrCapabilities().getSupportedHdrTypes().length+"; actual playback not tested");
+                }
+                item("CPU cores","Runtime available processors: "+Runtime.getRuntime().availableProcessors());
+                if(Build.VERSION.SDK_INT>=31)item("SoC",Build.SOC_MANUFACTURER+" / "+Build.SOC_MODEL);
+                item("Hardware identity","Exact PCB, panel and firmware qualification require independent evidence. No unique ID or raw log collection.");
                 break;
             case "Capabilities":
                 if(BuildConfig.FULL) showRecords("capabilities");break;
+            case "Firmware":
+                if(BuildConfig.FULL){
+                    JSONArray fw=arr("firmware");
+                    for(int i=0;i<fw.length();i++){JSONObject f=fw.optJSONObject(i);if(f!=null)item(f.optString("version"),f.optString("archive_state")+" • "+f.optString("compatibility"));}
+                    item("Preservation gate","Catalog metadata only. No firmware downloads, installation or extraction.");
+                }break;
+            case "Automation":
+                if(BuildConfig.FULL){
+                    JSONArray modules=arr("agent_modules");
+                    for(int i=0;i<modules.length();i++){
+                        JSONObject m=modules.optJSONObject(i);if(m==null)continue;
+                        item(m.optString("title"),ModuleGate.evaluate(m.optString("kind"),m.optJSONArray("requires"),new String[]{"privacy_review"})+" • "+m.optString("status"));
+                    }
+                    item("Hermes","External integration remains a candidate. No model, shell, tool execution or background service.");
+                    item("Memory","Local research snapshot only. No private telemetry or external AI uploads.");
+                    item("Rigs","Offline/physical/cloud qualifications are separate.");showRecords("rigs");
+                }break;
             case "Resources":
-                if(BuildConfig.FULL) showRecords("resources");break;
+                if(BuildConfig.FULL) {showRecords("resources");item("Registered integrations","Historical catalog; availability and runtime compatibility are unqualified.");showRecords("integration_catalog");}break;
             case "Manufacturers":
                 if(BuildConfig.FULL){
                     JSONObject m=obj("manufacturer_summary");
@@ -139,7 +183,7 @@ public final class MainActivity extends Activity {
                         try{startActivity(target);}catch(Exception ex){Toast.makeText(this,"Unable to open app",Toast.LENGTH_SHORT).show();}
                     }));
                 }
-                item("Package policy","Only the four explicitly declared external packages are queried. No APKs bundled, downloaded, installed, removed or configured.");
+                item("Package policy","Only the explicitly declared external packages are queried. No APKs bundled, downloaded, installed, removed or configured.");
                 break;
             case "Updates":
                 JSONArray updates=arr("updates");
@@ -147,6 +191,7 @@ public final class MainActivity extends Activity {
                     JSONObject a=updates.optJSONObject(i);if(a!=null)item(a.optString("name"),a.optBoolean("published")?a.optString("version","Unknown"):"No published release in bundled snapshot");
                 }
                 item("Update policy","Offline metadata only. Signed update verification and user-approved installation are future work.");
+                item("Weekly notifications","Existing EvoXTV weekly report is delivered through its external scheduled workflow, not by this APK.");
                 break;
             case "Privacy":
                 item("Local by design","No Internet permission, analytics, advertising ID, device serial, MAC address, IP collection, raw logs, account access, backup or export.");

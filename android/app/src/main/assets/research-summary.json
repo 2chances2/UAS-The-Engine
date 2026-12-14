@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "scope": "Curated historical research metadata; not live or universal device support.",
   "source_revision": "c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93493b7edc3b",
   "summary": {
@@ -13,222 +13,266 @@
     {
       "title": "CPU / architecture",
       "group": "hardware",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Exact silicon, ABI and workload testing"
     },
     {
       "title": "Motherboard / PCB",
       "group": "hardware",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Exact PCB assembly, panel and project evidence"
     },
     {
       "title": "Panel and calibration",
       "group": "hardware",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Model-specific panel identification and preservation"
     },
     {
       "title": "GPU and graphics driver",
       "group": "hardware",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Native workload and driver regression"
     },
     {
       "title": "Vulkan rendering",
       "group": "hardware",
-      "status": "DECLARED_ONLY"
+      "status": "DECLARED_ONLY",
+      "requires": "Authorized workload and driver validation"
     },
     {
       "title": "RAM / swap / storage",
       "group": "hardware",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Sustained workload and physical storage identity"
     },
     {
       "title": "Thermal / performance",
       "group": "hardware",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Repeat only under new documented workload"
     },
     {
       "title": "Power / resource efficiency",
       "group": "hardware",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Measured resource baseline; no invented savings"
     },
     {
       "title": "1080p 60Hz Android UI",
       "group": "display-media",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Cold boot and full navigation regression"
     },
     {
       "title": "Native 4K media pipeline",
       "group": "display-media",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Actual 4K playback and native pipeline validation"
     },
     {
       "title": "Native 4K UI composition",
       "group": "display-media",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Vendor compositor, GPU, memory and timing qualification"
     },
     {
       "title": "HDR / Dolby Vision",
       "group": "display-media",
-      "status": "DECLARED_ONLY"
+      "status": "DECLARED_ONLY",
+      "requires": "Licensed playback, panel and HDMI regression"
     },
     {
       "title": "Hardware video/audio codecs",
       "group": "display-media",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Per-codec playback and A/V synchronization"
     },
     {
       "title": "DRM / protected streaming",
       "group": "display-media",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Authorized streaming and certification regression"
     },
     {
       "title": "HDMI ARC/eARC",
       "group": "display-media",
-      "status": "DECLARED_ONLY"
+      "status": "DECLARED_ONLY",
+      "requires": "External receiver/soundbar tests"
     },
     {
       "title": "HDMI CEC / input switching",
       "group": "display-media",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Physical peripheral and input regression"
     },
     {
       "title": "VRR / gaming / dimming",
       "group": "display-media",
-      "status": "RESEARCH_ONLY"
+      "status": "RESEARCH_ONLY",
+      "requires": "Exact model, console, firmware and display test"
     },
     {
       "title": "Tuner / region-specific TV functions",
       "group": "display-media",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Exact region and authorized signal testing"
     },
     {
       "title": "Authorized local ADB",
       "group": "connectivity",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Current device connection and exact scope"
     },
     {
       "title": "Shizuku continuity",
       "group": "connectivity",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Cold-boot and native service regression"
     },
     {
       "title": "USB host / removable storage",
       "group": "connectivity",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Completed independent hash receipt"
     },
     {
       "title": "USB peripheral / independent recovery",
       "group": "connectivity",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Documented OEM interface, external rig"
     },
     {
       "title": "Wi-Fi / local network",
       "group": "connectivity",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Authorized isolated network regression"
     },
     {
       "title": "Bluetooth / remote keys",
       "group": "connectivity",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Physical remote, pairing and input validation"
     },
     {
       "title": "Android TV remote service",
       "group": "connectivity",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Native pairing and authenticated remote session"
     },
     {
       "title": "Google Cast / AirPlay / DLNA",
       "group": "connectivity",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Authorized peer streaming and media regression"
     },
     {
       "title": "SSH / SFTP and external host",
       "group": "connectivity",
-      "status": "RESEARCH_ONLY"
+      "status": "RESEARCH_ONLY",
+      "requires": "Approved host, peer verification and isolated scope"
     },
     {
       "title": "Android 11 / API 30",
       "group": "android",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Full physical regression"
     },
     {
       "title": "Launcher / D-pad experience",
       "group": "android",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Cold boot and native HOME/input regression"
     },
     {
       "title": "Accessibility / remote navigation",
       "group": "android",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Screen-reader and navigation acceptance"
     },
     {
       "title": "App-local dual-pane / overlay",
       "group": "android",
-      "status": "RESEARCH_ONLY"
+      "status": "RESEARCH_ONLY",
+      "requires": "Manifest, ABI, memory and actual UI testing"
     },
     {
       "title": "Native TV picture-in-picture",
       "group": "android",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "SDK and feature flag plus physical playback"
     },
     {
       "title": "System split-screen",
       "group": "android",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Platform feature, privileged boundary and regression"
     },
     {
       "title": "APK compatibility",
       "group": "android",
-      "status": "FIXTURE_PASS"
+      "status": "FIXTURE_PASS",
+      "requires": "Actual manifest, publisher, ABI and runtime testing"
     },
     {
       "title": "Android version / framework modernization",
       "group": "android",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Board, OEM compatibility, native HAL, signed image, recovery"
     },
     {
       "title": "Firmware catalog",
       "group": "recovery",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Exact OEM authenticity and variant compatibility"
     },
     {
       "title": "Resumable acquisition / USB copy",
       "group": "recovery",
-      "status": "SCOPED_OBSERVED"
+      "status": "SCOPED_OBSERVED",
+      "requires": "Full USB and cloud backup receipts"
     },
     {
       "title": "Archive inspection / selective extraction",
       "group": "recovery",
-      "status": "FIXTURE_PASS"
+      "status": "FIXTURE_PASS",
+      "requires": "Preservation gate and actual archive inventory"
     },
     {
       "title": "Kernel source / native dependency mapping",
       "group": "recovery",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Exact build, license, driver dependency and ABI match"
     },
     {
       "title": "OEM stock update",
       "group": "recovery",
-      "status": "DOCUMENTED"
+      "status": "DOCUMENTED",
+      "requires": "Authentic exact-board image and independent recovery"
     },
     {
       "title": "Supported rollback / downgrade",
       "group": "recovery",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Manufacturer authorization and rollback compatibility"
     },
     {
       "title": "Manufacturer-supported unlock eligibility",
       "group": "recovery",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "OEM documented eligibility and owner approval"
     },
     {
       "title": "Independent recovery rig",
       "group": "recovery",
-      "status": "HOLD"
+      "status": "HOLD",
+      "requires": "Exact board/panel, trained operator and documented transport"
     },
     {
       "title": "Security patch and vulnerability intelligence",
       "group": "recovery",
-      "status": "PARTIAL"
+      "status": "PARTIAL",
+      "requires": "Per-version patch applicability and coordinated disclosure"
     }
   ],
   "resources": [
@@ -384,6 +428,697 @@
       "package": "org.smarttube.beta",
       "role": "External media application; no settings or account access",
       "source": "https://github.com/yuliskov/SmartTube"
+    },
+    {
+      "name": "Termux:Boot",
+      "package": "com.termux.boot",
+      "role": "External startup companion; no hooks changed",
+      "source": null
+    },
+    {
+      "name": "Kodi",
+      "package": "org.xbmc.kodi",
+      "role": "External media application",
+      "source": null
+    },
+    {
+      "name": "VLC",
+      "package": "org.videolan.vlc",
+      "role": "External media application",
+      "source": null
+    },
+    {
+      "name": "Jellyfin",
+      "package": "org.jellyfin.androidtv",
+      "role": "External streaming client",
+      "source": null
+    },
+    {
+      "name": "F-Droid",
+      "package": "org.fdroid.fdroid",
+      "role": "External application catalog",
+      "source": null
+    },
+    {
+      "name": "Obtainium",
+      "package": "dev.imranr.obtainium",
+      "role": "External update manager",
+      "source": null
+    }
+  ],
+  "integration_catalog": [
+    {
+      "title": "CleanYourTV",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Tellyscope",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Tellyscope Devices",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Android TV Tune",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "TV Debloat",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "UAD-NG",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Canta",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "AppManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "RebootNya",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "TVPilot",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "OmniShizuku",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Tsuyu",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Shizuku",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "FLauncher",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Projectivy",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Koolest",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "SmartTube",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Kodi",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Jellyfin Android TV",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "VLC",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Obtainium",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "F-Droid",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Termux",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Termux:Boot",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Bugjaeger",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Perfetto",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Simpleperf",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "JADX",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Androguard",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "ShellCheck",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Bats",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Maestro",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Appium UIAutomator2",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "UIAutomator2",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Android TV tools"
+    },
+    {
+      "title": "Mobile MCP",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Mobile Use MCP",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "UIAutomator2 agent skill",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Android Skills",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Android TV Tune skill",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Androguard MCP",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "GitHub MCP",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "MCP SDK and registry",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Agent Skills",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "OpenAI Evals",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Autoresearch",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Graphify",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Context Mode",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "UAS typed MCP adapters",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Miro",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "Obsidian",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "OpenClaw / MyClaw",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "OpenAI Agents SDK",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "LangGraph",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "MCP and skills"
+    },
+    {
+      "title": "ADB platform tools",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "ActivityManager / am",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "PackageManager / pm",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "WindowManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "DisplayManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "AudioManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "MediaCodec",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "MediaSession",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "TV Input Framework",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "HDMI CEC / eARC",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "InputManager / KeyEvent",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Bluetooth HID / BLE",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Wi-Fi / ConnectivityManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "USB Host",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Accessibility / UIAutomator",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "SurfaceFlinger / Hardware Composer",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "HAL / VINTF / AIDL / HIDL",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Treble / VNDK",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Dynamic System Updates",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "AVB / recovery / A/B",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "PowerManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "StorageManager",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Settings / ContentResolver",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Leanback / TV Compose",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "PiP / multi-window",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Native DRM / MediaDrm",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "Vulkan / GLES",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "TCL extended services",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Native Android"
+    },
+    {
+      "title": "AndroidTVRemote2",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Python Android TV",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Scrcpy",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Home Assistant Android TV Remote",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "TVAssist",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Keybridge",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "TV Remote",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "A4 TV Bridge",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Local authorized ADB",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Wireless ADB TLS",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "SSH / SFTP",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Bluetooth HID / BLE remote",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "IR physical remote",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "HDMI CEC remote",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Google Cast",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "AirPlay receiver",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "DLNA / UPnP",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "USB host / independent Fastboot",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "Desktop Commander",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "MQTT",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    },
+    {
+      "title": "ESPHome",
+      "status": "REGISTERED_CANDIDATE",
+      "sector": "Remote and transport"
+    }
+  ],
+  "firmware": [
+    {
+      "version": "V097",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V126",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V139",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V159",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V256",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V258",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V276",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V283",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V291",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V295",
+      "archive_state": "SOURCE_METADATA",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V297",
+      "archive_state": "HISTORICAL_HASH_VERIFIED",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V302",
+      "archive_state": "HISTORICAL_HASH_VERIFIED",
+      "compatibility": "UNQUALIFIED"
+    },
+    {
+      "version": "V305",
+      "archive_state": "HISTORICAL_HASH_VERIFIED",
+      "compatibility": "UNQUALIFIED"
+    }
+  ],
+  "rigs": [
+    {
+      "title": "Offline fixture",
+      "status": "AVAILABLE"
+    },
+    {
+      "title": "TCL reference device",
+      "status": "AVAILABLE_SCOPED"
+    },
+    {
+      "title": "Independent workstation",
+      "status": "HOLD"
+    },
+    {
+      "title": "Electronics service rig",
+      "status": "HOLD"
+    },
+    {
+      "title": "CI / release rig",
+      "status": "SCOPED_EXISTING"
+    }
+  ],
+  "agent_modules": [
+    {
+      "title": "Device intelligence",
+      "status": "LOCAL_READ_ONLY",
+      "requires": [
+        "privacy_review"
+      ],
+      "kind": "local"
+    },
+    {
+      "title": "Capability review",
+      "status": "LOCAL_READ_ONLY",
+      "requires": [
+        "privacy_review"
+      ],
+      "kind": "local"
+    },
+    {
+      "title": "Package availability",
+      "status": "LOCAL_READ_ONLY",
+      "requires": [
+        "privacy_review"
+      ],
+      "kind": "local"
+    },
+    {
+      "title": "Firmware analysis",
+      "status": "HOLD",
+      "requires": [
+        "verified_backup",
+        "independent_rig"
+      ],
+      "kind": "external"
+    },
+    {
+      "title": "Hermes / external AI",
+      "status": "HOLD",
+      "requires": [
+        "approved_host",
+        "model_consent",
+        "tool_allowlist"
+      ],
+      "kind": "external"
+    },
+    {
+      "title": "Protected device operation",
+      "status": "HOLD",
+      "requires": [
+        "independent_recovery",
+        "owner_review"
+      ],
+      "kind": "protected"
     }
   ]
 }

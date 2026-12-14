@@ -1,16 +1,31 @@
 {
   "status": "SOURCE_CANDIDATE",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "flavors": [
     "light",
     "full"
   ],
-  "build": "NOT_RUN",
+  "build": "PENDING_ISOLATED_COMMAND_LINE_BUILD",
   "apk": "NOT_CREATED",
   "physical": "NOT_RUN",
   "permissions": [],
-  "runtime_dependencies": [],
-  "legacy_migration": "PENDING",
+  "native_modules": [
+    "public Android hardware declarations",
+    "RAM/storage",
+    "display mode",
+    "kernel version prefix",
+    "package launch center",
+    "curated firmware registry",
+    "deterministic module eligibility"
+  ],
+  "external_agent_execution": "HOLD",
+  "legacy_migration": "PARTIAL_READ_ONLY",
   "publication": "HOLD",
-  "source_revision": "c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93493b7edc3b"
+  "toolchain": {
+    "platform": "android-35 r02",
+    "platform_sha256": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
+    "r8": "8.9.35",
+    "r8_sha256": "204b2fc2b0f4e888dc0ef748b58090def1bf4185068d36abbb94841dbc7107a8",
+    "note": "Official downloads independently verified against provider SHA-1; local SHA-256 recorded."
+  }
 }
