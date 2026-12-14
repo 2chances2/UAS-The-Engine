@@ -26,6 +26,10 @@ Extend the useful life of Android TV and Google TV devices through supported sof
 
 [Device registry](devices/README.md) · [Hardware and firmware](devices/hardware.json) · [Brand workspaces](devices/branches.json) · [Device database](docs/site/devices.html).
 
+## Hardware-first capabilities & engineering system
+
+44 scoped capability records, organized by hardware and software dependencies. [Capability matrix](docs/hardware-capabilities.md) · [Integrated engineering system](docs/engineering-system.md) · [Resource register](infrastructure/registries/system-resources.json) · [Privacy](docs/privacy.md) · [Updates and notifications](docs/updates.md).
+
 ## Engineering progress
 
 | Measure | Last recorded evidence |

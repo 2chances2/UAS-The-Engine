@@ -1,0 +1,11 @@
+# Privacy, data minimization and publication
+
+EvoXTV never publishes unique device or owner identifiers. Do not collect them for public diagnostics in the first place. Raw engineering evidence remains in the restricted private environment. Model/board part numbers, shared firmware version, Android/API, generic chipset, kernel version, measured non-identifying counts and redacted feature results may be published only after review.
+
+**Excluded from public output:** serial numbers, MAC/BSSID addresses (including randomized), IP addresses, Wi-Fi SSIDs, Android/advertising/installation IDs, IMEI/IMSI, UUIDs and boot IDs, unique build or attestation identifiers, account identifiers, emails/phone/address/location, hostnames, ADB device identifiers or keys, tokens/passwords/cookies/session data, private endpoints, personal file paths, screenshots/EXIF, raw logcat/dumpsys/bugreports/network captures, private messages and attachments. Do not hash unique identifiers as a substitute for consent or anonymization. File hashes of reviewed public software or archives are different from hashed device IDs.
+
+## Publication boundary
+
+Use an explicit allowlist and structured, non-identifying summaries. The new CLI does not collect serials, MACs, network addresses or raw logs. Legacy controllers and archived logs remain private; broad diagnostic paths exist in the historical Full script. A pattern scanner catches some risks but cannot prove absence of personal information. Scan the entire proposed export, generated artifacts, filenames and metadata; manually review every result and verify license/redistribution rights. Do not make the existing repository public merely by deleting files from the current branch: historical commits, branches, tags, PRs, releases, Actions logs and attachments can retain information. Prefer a clean public export repository after review. Rotate any exposed credentials through their issuer.
+
+Vendor responses: publish only approved, factual status and timestamps, never the recipient, sender address, message ID or private contents. Responsible vulnerability reports go through appropriate private channels. No public publication or destructive hardware change without review.

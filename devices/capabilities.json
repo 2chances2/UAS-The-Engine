@@ -1,0 +1,479 @@
+{
+  "schema": 1,
+  "project": "EvoXTV",
+  "reference_profile": "tcl-75q750g-na-reference",
+  "groups": [
+    {
+      "id": "hardware",
+      "name": "Hardware and electrical identity"
+    },
+    {
+      "id": "display-media",
+      "name": "Display, media and audio"
+    },
+    {
+      "id": "connectivity",
+      "name": "Connectivity and peripherals"
+    },
+    {
+      "id": "android",
+      "name": "Android and user experience"
+    },
+    {
+      "id": "recovery",
+      "name": "Firmware, security and recovery"
+    }
+  ],
+  "features": [
+    {
+      "id": "cpu",
+      "group": "hardware",
+      "title": "CPU / architecture",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "MT9615 / mt5889, four cores historically observed",
+      "requires": "Exact silicon, ABI and workload testing",
+      "source": "docs/hardware-compatibility.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "board",
+      "group": "hardware",
+      "title": "Motherboard / PCB",
+      "status": "PARTIAL",
+      "evidence": "C05 reported; alternative PCB assemblies cataloged",
+      "requires": "Exact PCB assembly, panel and project evidence",
+      "source": "devices/hardware.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "panel",
+      "group": "hardware",
+      "title": "Panel and calibration",
+      "status": "HOLD",
+      "evidence": "Exact panel unknown",
+      "requires": "Model-specific panel identification and preservation",
+      "source": "devices/hardware.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "gpu",
+      "group": "hardware",
+      "title": "GPU and graphics driver",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Mali-G52, GLES 3.2, reported r25p1",
+      "requires": "Native workload and driver regression",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "vulkan",
+      "group": "hardware",
+      "title": "Vulkan rendering",
+      "status": "DECLARED_ONLY",
+      "evidence": "Feature reported",
+      "requires": "Authorized workload and driver validation",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "memory",
+      "group": "hardware",
+      "title": "RAM / swap / storage",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Historical memory and data-volume observations",
+      "requires": "Sustained workload and physical storage identity",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "thermal",
+      "group": "hardware",
+      "title": "Thermal / performance",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Historical short sample and native counters",
+      "requires": "Repeat only under new documented workload",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "power",
+      "group": "hardware",
+      "title": "Power / resource efficiency",
+      "status": "PARTIAL",
+      "evidence": "Resource meter fixture-tested; actual energy unknown",
+      "requires": "Measured resource baseline; no invented savings",
+      "source": "infrastructure/resource-accounting/README.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "ui1080",
+      "group": "display-media",
+      "title": "1080p 60Hz Android UI",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Historical stock UI composition",
+      "requires": "Cold boot and full navigation regression",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "media4k",
+      "group": "display-media",
+      "title": "Native 4K media pipeline",
+      "status": "PARTIAL",
+      "evidence": "Preserve separate native playback path",
+      "requires": "Actual 4K playback and native pipeline validation",
+      "source": "docs/hardware-compatibility.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "ui4k",
+      "group": "display-media",
+      "title": "Native 4K UI composition",
+      "status": "HOLD",
+      "evidence": "No verified 4K UI",
+      "requires": "Vendor compositor, GPU, memory and timing qualification",
+      "source": "docs/hardware-compatibility.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "hdr",
+      "group": "display-media",
+      "title": "HDR / Dolby Vision",
+      "status": "DECLARED_ONLY",
+      "evidence": "HDR capabilities declared",
+      "requires": "Licensed playback, panel and HDMI regression",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "codecs",
+      "group": "display-media",
+      "title": "Hardware video/audio codecs",
+      "status": "PARTIAL",
+      "evidence": "Native MediaCodec/HAL presence",
+      "requires": "Per-codec playback and A/V synchronization",
+      "source": "docs/hardware-compatibility.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "drm",
+      "group": "display-media",
+      "title": "DRM / protected streaming",
+      "status": "HOLD",
+      "evidence": "Must preserve original vendor security",
+      "requires": "Authorized streaming and certification regression",
+      "source": "docs/registry/platform-gates.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "arc",
+      "group": "display-media",
+      "title": "HDMI ARC/eARC",
+      "status": "DECLARED_ONLY",
+      "evidence": "Reported audio capabilities",
+      "requires": "External receiver/soundbar tests",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "cec",
+      "group": "display-media",
+      "title": "HDMI CEC / input switching",
+      "status": "PARTIAL",
+      "evidence": "Native interface evidence",
+      "requires": "Physical peripheral and input regression",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "vrr",
+      "group": "display-media",
+      "title": "VRR / gaming / dimming",
+      "status": "RESEARCH_ONLY",
+      "evidence": "Historical community reports",
+      "requires": "Exact model, console, firmware and display test",
+      "source": "releases/dev124/firmware-intelligence-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "tuner",
+      "group": "display-media",
+      "title": "Tuner / region-specific TV functions",
+      "status": "PARTIAL",
+      "evidence": "Preserve native tuner/TIF",
+      "requires": "Exact region and authorized signal testing",
+      "source": "docs/hardware-compatibility.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "adb",
+      "group": "connectivity",
+      "title": "Authorized local ADB",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Historical authorized shell continuity",
+      "requires": "Current device connection and exact scope",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "shizuku",
+      "group": "connectivity",
+      "title": "Shizuku continuity",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Previously restored and observed",
+      "requires": "Cold-boot and native service regression",
+      "source": "docs/engineering-findings.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "usbhost",
+      "group": "connectivity",
+      "title": "USB host / removable storage",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Historical writable USB and resumed copy",
+      "requires": "Completed independent hash receipt",
+      "source": "releases/dev124/continuation-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "usbdevice",
+      "group": "connectivity",
+      "title": "USB peripheral / independent recovery",
+      "status": "HOLD",
+      "evidence": "No verified independent transport",
+      "requires": "Documented OEM interface, external rig",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "wifi",
+      "group": "connectivity",
+      "title": "Wi-Fi / local network",
+      "status": "PARTIAL",
+      "evidence": "Historical local connectivity",
+      "requires": "Authorized isolated network regression",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "bt",
+      "group": "connectivity",
+      "title": "Bluetooth / remote keys",
+      "status": "PARTIAL",
+      "evidence": "Key mapping inventoried",
+      "requires": "Physical remote, pairing and input validation",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "remote",
+      "group": "connectivity",
+      "title": "Android TV remote service",
+      "status": "PARTIAL",
+      "evidence": "Local service reachability only",
+      "requires": "Native pairing and authenticated remote session",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "cast",
+      "group": "connectivity",
+      "title": "Google Cast / AirPlay / DLNA",
+      "status": "PARTIAL",
+      "evidence": "Service/package observations",
+      "requires": "Authorized peer streaming and media regression",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "ssh",
+      "group": "connectivity",
+      "title": "SSH / SFTP and external host",
+      "status": "RESEARCH_ONLY",
+      "evidence": "Contract documented, not enabled",
+      "requires": "Approved host, peer verification and isolated scope",
+      "source": "docs/registry/remote-ai-contracts.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "android11",
+      "group": "android",
+      "title": "Android 11 / API 30",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Reference stock OS",
+      "requires": "Full physical regression",
+      "source": "docs/registry/platform-gates.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "launcher",
+      "group": "android",
+      "title": "Launcher / D-pad experience",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Koolest scoped hot resume",
+      "requires": "Cold boot and native HOME/input regression",
+      "source": "docs/registry/performance-matrix.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "accessibility",
+      "group": "android",
+      "title": "Accessibility / remote navigation",
+      "status": "PARTIAL",
+      "evidence": "Preservation requirement",
+      "requires": "Screen-reader and navigation acceptance",
+      "source": "docs/hardware-compatibility.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "dual-pane",
+      "group": "android",
+      "title": "App-local dual-pane / overlay",
+      "status": "RESEARCH_ONLY",
+      "evidence": "Public API candidate",
+      "requires": "Manifest, ABI, memory and actual UI testing",
+      "source": "releases/dev124/firmware-intelligence-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "pip",
+      "group": "android",
+      "title": "Native TV picture-in-picture",
+      "status": "HOLD",
+      "evidence": "Documented TV API34 path; reference API30",
+      "requires": "SDK and feature flag plus physical playback",
+      "source": "https://developer.android.com/training/tv/get-started/multitasking",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "split-screen",
+      "group": "android",
+      "title": "System split-screen",
+      "status": "HOLD",
+      "evidence": "OEM feature unqualified",
+      "requires": "Platform feature, privileged boundary and regression",
+      "source": "docs/registry/platform-gates.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "app-compat",
+      "group": "android",
+      "title": "APK compatibility",
+      "status": "FIXTURE_PASS",
+      "evidence": "11 deterministic compatibility cases",
+      "requires": "Actual manifest, publisher, ABI and runtime testing",
+      "source": "releases/dev124/app-compatibility-candidate.mjs",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "android-upgrade",
+      "group": "android",
+      "title": "Android version / framework modernization",
+      "status": "HOLD",
+      "evidence": "No qualified exact image",
+      "requires": "Board, OEM compatibility, native HAL, signed image, recovery",
+      "source": "docs/registry/platform-gates.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "firmware-catalog",
+      "group": "recovery",
+      "title": "Firmware catalog",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "13 metadata records; 3 independent archive hash receipts",
+      "requires": "Exact OEM authenticity and variant compatibility",
+      "source": "devices/hardware.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "firmware-copy",
+      "group": "recovery",
+      "title": "Resumable acquisition / USB copy",
+      "status": "SCOPED_OBSERVED",
+      "evidence": "Prior interrupted worker resumed; USB prefix verified",
+      "requires": "Full USB and cloud backup receipts",
+      "source": "releases/dev124/continuation-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "extract",
+      "group": "recovery",
+      "title": "Archive inspection / selective extraction",
+      "status": "FIXTURE_PASS",
+      "evidence": "15 synthetic ZIP tests",
+      "requires": "Preservation gate and actual archive inventory",
+      "source": "infrastructure/production-lab-20261214/qualification.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "kernel",
+      "group": "recovery",
+      "title": "Kernel source / native dependency mapping",
+      "status": "PARTIAL",
+      "evidence": "Historical Linux 4.19.116+",
+      "requires": "Exact build, license, driver dependency and ABI match",
+      "source": "devices/hardware.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "stock-update",
+      "group": "recovery",
+      "title": "OEM stock update",
+      "status": "DOCUMENTED",
+      "evidence": "Model-specific manufacturer procedure",
+      "requires": "Authentic exact-board image and independent recovery",
+      "source": "releases/dev124/firmware-intelligence-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "rollback",
+      "group": "recovery",
+      "title": "Supported rollback / downgrade",
+      "status": "HOLD",
+      "evidence": "Community leads only",
+      "requires": "Manufacturer authorization and rollback compatibility",
+      "source": "releases/dev124/firmware-intelligence-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "bootloader",
+      "group": "recovery",
+      "title": "Manufacturer-supported unlock eligibility",
+      "status": "HOLD",
+      "evidence": "Historical locked state",
+      "requires": "OEM documented eligibility and owner approval",
+      "source": "docs/registry/platform-gates.md",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "recovery-rig",
+      "group": "recovery",
+      "title": "Independent recovery rig",
+      "status": "HOLD",
+      "evidence": "No qualified external recovery path",
+      "requires": "Exact board/panel, trained operator and documented transport",
+      "source": "infrastructure/rigs/registry.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    },
+    {
+      "id": "security-patch",
+      "group": "recovery",
+      "title": "Security patch and vulnerability intelligence",
+      "status": "PARTIAL",
+      "evidence": "Historical March 2025 patch label",
+      "requires": "Per-version patch applicability and coordinated disclosure",
+      "source": "releases/dev124/firmware-intelligence-02.json",
+      "scope": "TCL 75Q750G historical reference, not universal support"
+    }
+  ],
+  "qualification_states": {
+    "SCOPED_OBSERVED": "Historical scoped physical or archive observation; not full qualification",
+    "DECLARED_ONLY": "Feature declaration, no workload pass",
+    "FIXTURE_PASS": "Synthetic test only",
+    "DOCUMENTED": "Authoritative documented interface, not physical proof",
+    "PARTIAL": "Some evidence; gates open",
+    "RESEARCH_ONLY": "Candidate",
+    "HOLD": "Dependency or approval gate"
+  },
+  "policy": "Sort by hardware and software dependency; re-evaluate per exact device/board/panel/region/build. Unknown capabilities never inherit from a brand or chipset."
+}

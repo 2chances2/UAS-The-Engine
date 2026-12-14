@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "project": "EvoXTV",
+  "resources": [
+    {
+      "id": "canonical-registry",
+      "title": "Device and evidence registry",
+      "status": "ACTIVE_METADATA",
+      "path": "devices/registry.json",
+      "note": "Git main canonical; 548 catalog IDs, exact support not implied"
+    },
+    {
+      "id": "hardware-matrix",
+      "title": "Hardware feature and dependency matrix",
+      "status": "DOCUMENTED",
+      "path": "devices/capabilities.json",
+      "note": "Per-device qualification gates"
+    },
+    {
+      "id": "firmware-library",
+      "title": "Firmware sources and archive integrity",
+      "status": "PARTIAL",
+      "path": "docs/firmware/README.md",
+      "note": "13 indexed; 3 historically verified; preservation gate"
+    },
+    {
+      "id": "cli",
+      "title": "UAS read-only CLI",
+      "status": "FIXTURE_QUALIFIED",
+      "path": "infrastructure/cli/uas.py",
+      "note": "Plan, gate, status and checksum verification"
+    },
+    {
+      "id": "router",
+      "title": "Deterministic agent router / SQLite evidence",
+      "status": "FIXTURE_QUALIFIED",
+      "path": "releases/dev123/dev123-agent-engine.py",
+      "note": "No external LLM execution"
+    },
+    {
+      "id": "scheduler",
+      "title": "Bounded work-order scheduler",
+      "status": "FIXTURE_QUALIFIED",
+      "path": "infrastructure/production-lab-20261214/scheduler_candidate.py",
+      "note": "No live dispatch qualification"
+    },
+    {
+      "id": "memory",
+      "title": "Knowledge graph / evidence memory",
+      "status": "PARTIAL",
+      "path": "infrastructure/knowledge/UAS Engineering.canvas",
+      "note": "Git + SQLite canonical; Basic Memory secondary, other services optional"
+    },
+    {
+      "id": "rigs",
+      "title": "Engineering rigs",
+      "status": "PARTIAL",
+      "path": "infrastructure/rigs/registry.json",
+      "note": "Offline, TV, workstation, service, CI; device and independent transport gates"
+    },
+    {
+      "id": "resources",
+      "title": "Resource accounting",
+      "status": "FIXTURE_QUALIFIED",
+      "path": "infrastructure/resource-accounting/README.md",
+      "note": "Actual token, energy, water, cost unknown unless measured"
+    },
+    {
+      "id": "tools",
+      "title": "External tool and skill registry",
+      "status": "RESEARCH_REGISTRY",
+      "path": "infrastructure/registries/tool-sectors.json",
+      "note": "Qualification per source, license, version, permissions and cost"
+    },
+    {
+      "id": "integrations",
+      "title": "Integration and adapter registry",
+      "status": "RESEARCH_REGISTRY",
+      "path": "docs/registry/integrations.json",
+      "note": "No bulk install or automatic permission grants"
+    },
+    {
+      "id": "provenance",
+      "title": "Upstream credits",
+      "status": "DOCUMENTED",
+      "path": "docs/registry/upstream-credits.json",
+      "note": "Maintain source revisions and notices"
+    },
+    {
+      "id": "hermes",
+      "title": "Hermes Agent / Nous Research",
+      "status": "CANDIDATE",
+      "path": "https://github.com/NousResearch/hermes-agent",
+      "note": "External host candidate, not installed; scoped read-only tools, no automatic self-modification or secret migration"
+    },
+    {
+      "id": "ai-loop",
+      "title": "AI orchestration / review loop",
+      "status": "PARTIAL",
+      "path": "docs/engineering-system.md",
+      "note": "Deterministic routing and agent contracts exist; live external agent execution unqualified"
+    },
+    {
+      "id": "workflow",
+      "title": "Engineering lifecycle",
+      "status": "DOCUMENTED",
+      "path": "infrastructure/workflows/lifecycle.md",
+      "note": "Preserve gates and work orders"
+    },
+    {
+      "id": "cloud-lab",
+      "title": "GitHub firmware lab",
+      "status": "HOLD",
+      "path": ".github/workflows/firmware-cloud-lab.yml",
+      "note": "No dispatch; quota and backup gate"
+    },
+    {
+      "id": "database",
+      "title": "Private Supabase metadata registry",
+      "status": "HISTORICAL_VERIFIED",
+      "path": "docs/current-status.json",
+      "note": "Previously read back; no public access"
+    },
+    {
+      "id": "outreach",
+      "title": "Manufacturer response tracker",
+      "status": "ACTIVE_METADATA",
+      "path": "docs/registry/manufacturer-collaboration.json",
+      "note": "Sanitized public-safe events only; empty inbox checked this turn"
+    },
+    {
+      "id": "discovery",
+      "title": "Daily device discovery",
+      "status": "SCHEDULED",
+      "path": "devices/automation.md",
+      "note": "Existing enabled ChatGPT task; first run not verified"
+    },
+    {
+      "id": "physical-queue",
+      "title": "Physical testing queue",
+      "status": "SCHEDULED",
+      "path": "releases/dev123/queue.json",
+      "note": "Existing task, 20 per wave; physical claims require evidence"
+    },
+    {
+      "id": "brand-alerts",
+      "title": "Manufacturer inbound notification",
+      "status": "SCHEDULED",
+      "path": "docs/manufacturer-collaboration.md",
+      "note": "Existing inbound event task; preserve private correspondence"
+    },
+    {
+      "id": "weekly",
+      "title": "Weekly update briefing",
+      "status": "REQUESTED",
+      "path": "docs/updates.md",
+      "note": "Confirm task creation separately"
+    },
+    {
+      "id": "privacy",
+      "title": "Publication privacy gate",
+      "status": "REQUIRED",
+      "path": "docs/privacy.md",
+      "note": "Raw history private; clean export and manual review"
+    }
+  ],
+  "tool_sectors": {
+    "development": [
+      "Git/GitHub",
+      "GitHub Actions",
+      "Android Studio",
+      "Gradle",
+      "AOSP",
+      "Android SDK / ADB",
+      "Kotlin / Java",
+      "Python",
+      "Node.js",
+      "Termux",
+      "Termux proot-distro",
+      "Docker / Podman",
+      "VS Code",
+      "Android Lint",
+      "JADX",
+      "Androguard",
+      "apksigner",
+      "apkanalyzer",
+      "aapt",
+      "Graphify",
+      "Context Mode"
+    ],
+    "testing": [
+      "ShellCheck",
+      "Bats",
+      "pytest",
+      "UIAutomator2",
+      "Maestro",
+      "Appium",
+      "Playwright",
+      "Perfetto",
+      "Simpleperf",
+      "OpenAI Evals",
+      "Autoresearch",
+      "Android instrumentation",
+      "adb am start -W",
+      "Syft",
+      "Grype",
+      "Trivy",
+      "Cosign",
+      "SLSA provenance",
+      "Renovate",
+      "Dependabot"
+    ],
+    "native_tv": [
+      "Fugueti TV",
+      "OpenShelf",
+      "Android TV Detox",
+      "Accueil",
+      "eARC Volume",
+      "TV Firewall",
+      "CleanYourTV",
+      "Tellyscope",
+      "TVPilot",
+      "OmniShizuku",
+      "Tsuyu",
+      "Shizuku",
+      "RebootNya",
+      "Koolest",
+      "Projectivy",
+      "FLauncher",
+      "Canta",
+      "AppManager",
+      "UAD-NG",
+      "Obtainium",
+      "F-Droid",
+      "SmartTube",
+      "VLC",
+      "Kodi",
+      "Jellyfin"
+    ],
+    "remote": [
+      "AndroidTVRemote2",
+      "Python Android TV",
+      "A4 TV Bridge",
+      "Scrcpy",
+      "Desktop Commander",
+      "ADB TLS",
+      "SSH/SFTP",
+      "Bluetooth HID",
+      "HDMI CEC",
+      "Google Cast",
+      "AirPlay",
+      "DLNA",
+      "Home Assistant",
+      "MQTT",
+      "ESPHome"
+    ],
+    "intelligence": [
+      "Mobile MCP",
+      "Mobile Use MCP",
+      "GitHub MCP",
+      "UIAutomator2 skill",
+      "Androguard MCP",
+      "Android Skills",
+      "Agent Skills",
+      "Android TV Tune",
+      "OpenAI Agents SDK",
+      "LangGraph",
+      "OpenClaw / MyClaw",
+      "Ollama",
+      "llama.cpp"
+    ],
+    "knowledge": [
+      "Basic Memory Cloud",
+      "AI Passport",
+      "Obsidian",
+      "Smart Connections",
+      "Open Connections",
+      "Graphify",
+      "Mermaid",
+      "Graphviz",
+      "Miro",
+      "MindMap",
+      "Mapify",
+      "SQLite",
+      "FAISS / Chroma / Qdrant"
+    ],
+    "communications": [
+      "Telegram",
+      "WhatsApp",
+      "Artil",
+      "AgentMail",
+      "TaskNotify",
+      "GitHub Issues",
+      "GitHub discussions",
+      "Prometheus",
+      "Grafana"
+    ]
+  },
+  "additional_candidates": {
+    "firmware_lab": [
+      "Binwalk",
+      "Ghidra",
+      "Unixtract",
+      "AVBTool",
+      "Diffoscope",
+      "OpenSSL",
+      "AOSP OTA tools"
+    ],
+    "cloud": [
+      "Yandex Disk public API",
+      "pCloud MCP",
+      "MultCloud",
+      "Dropbox",
+      "Google Drive",
+      "MEGA",
+      "TeraBox",
+      "Supabase"
+    ],
+    "resource": [
+      "OpenTelemetry",
+      "CodeCarbon",
+      "ML.ENERGY"
+    ],
+    "research": [
+      "TinyFish",
+      "Firecrawl",
+      "4PDA",
+      "Mundo Técnico",
+      "Telegram"
+    ]
+  },
+  "integration_registry_count": 102,
+  "credit_count": 155,
+  "rig_count": 5,
+  "policy": "Link to source records; distinguish fixture, physical, scheduled, documented and candidates. No duplicate registry rewrites or unsupported live availability claims."
+}
