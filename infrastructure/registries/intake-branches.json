@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "source": "DEV123 infrastructure addendum",
+  "kind": "isolated UAS metadata branches, not external forks",
+  "branches": [
+    {
+      "id": "fugueti-tv",
+      "branch": "intake/fugueti-tv",
+      "commit": "0ca5ce45967750c440305adc3623c8af50b041a784178d07ff637aec0b3d2d12",
+      "upstream": "fugueti/tv",
+      "upstream_commit": "a6e1bf74452d950b8939e495b52308b467643cdd",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "openshelf",
+      "branch": "intake/openshelf",
+      "commit": "8dd043e960e4a6d70d4edf1679300abb9d785266413069c5bdeec8bfdff1ea2d",
+      "upstream": "wingedpanther/openshelf",
+      "upstream_commit": "594128be26a85bc31b9f929c069ce84606e4ab37",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "android-tv-detox",
+      "branch": "intake/android-tv-detox",
+      "commit": "2c9de204f98bc6950112415bd148abac11574defd128591e74c7eb6bb7064fe8",
+      "upstream": "Potowai/android-tv-detox",
+      "upstream_commit": "6d3e486aa9738ad4007864cebc599e3a1eb8cc71",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "accueil",
+      "branch": "intake/accueil",
+      "commit": "b03f5225bdbba3ffdbfabf40beb01b7215ed565a7cdc3f92dc00e786cfb5a90e",
+      "upstream": "sway-agency/tv",
+      "upstream_commit": "4fef1e88e819bd824360dfdd01368d3f337e1271",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "earc-volume",
+      "branch": "intake/earc-volume",
+      "commit": "ad8f965167416de6b0c8c5d0367186eb799faeba5e5c5dac88095b53a84f89f6",
+      "upstream": "nbrideau/EARC-Volume-Manager",
+      "upstream_commit": "e9edf96e2a06084e2fcaf3e8a64d630b0bab0a50",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "tv-firewall",
+      "branch": "intake/tv-firewall",
+      "commit": "c1d986eec0075a999f21f310e7dc27b52af9ae1a2515079793b3450be20eb4c9",
+      "upstream": "FirstMistborn/tv-firewall-releases",
+      "upstream_commit": "c2f12414b0b70252153f91fd5d162bc32ed6959a",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "smart-connections",
+      "branch": "intake/smart-connections",
+      "commit": "4c5bed03e1a6d437b0fd97b78082042846044183acb50df4a03f04261975d084",
+      "upstream": "brianpetro/obsidian-smart-connections",
+      "upstream_commit": "ff6989f6cff90ee562b275886f42e8dd80ca965c",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    },
+    {
+      "id": "open-connections",
+      "branch": "intake/open-connections",
+      "commit": "d019bf75703cb6138d39d6674de0f1b58adf09f28fb3db1e303f7c1efc2fd2ef",
+      "upstream": "GoBeromsu/obsidian-open-connections",
+      "upstream_commit": "3d3499580204c43c7d898215efedc8737cf736f4",
+      "state": "HOLD_RUNTIME",
+      "verified": true
+    }
+  ]
+}
