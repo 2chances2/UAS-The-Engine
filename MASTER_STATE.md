@@ -1,4 +1,16 @@
-# UAS master checkpoint — 2026-12-13, 19:35:50 EST
+# UAS master checkpoint — 2026-12-13, 20:22 EST
+## Latest physical checkpoint — DEV100 v0.0.100
+DEV100 is the latest physically executed experimental controller. DEV99 remains the latest source/PDF archival checkpoint. DEV100 source is not uploaded in this progress-only synchronization.
+- [DEV100 physical progress and remaining priorities](history/2026-12-13-dev100-progress.md)
+- [Visual progress dashboard](docs/dev100-progress.svg)
+
+![DEV100 measured progress](docs/dev100-progress.svg)
+
+Two focused runs each recorded 5 PASS, 5 PARTIAL, 0 FAILED. Local ADB UID 2000, Shizuku process/policy and Koolest HOME confirmed within the observed scope. DEV100 research run investigated 2/20 assignments: 1 probe complete, 1 partial/hold, 18 unprocessed. Root cause of early termination unknown. Consolidated report export verified; workflow exit 1. This is not complete physical acceptance.
+Bootloader remains locked; OEM eligibility, exact factory recovery and independent external transport unresolved. Native PiP/split-screen and actual external connectivity remain unverified. Prioritize execution-loop correction and remaining research, then physical compatibility tests. All earlier queues retained; maximum 20 assignments per batch. GitHub progress update only, no new source or deployment. Stable v1.0.0 HOLD; future synchronization HOLD unless approved.
+
+## Preserved prior checkpoint
+### UAS master checkpoint — 2026-12-13, 19:35:50 EST
 ## Current release
 Reference TCL 75Q750G / G05 / C05 / AR71, T615T02 V305, Android 11/API30; latest physically executed controller DEV99 v0.0.99. Source 370475 bytes, 4681 lines, SHA-256 6833d4420ab1e9c504708486867ac42ec1f510412152352071879ef61d1dc37c. Prior source releases preserved. Two focused DEV99 runs: 5 PASS, 5 PARTIAL, 0 failed each. Full 83-task scan not established for DEV99; do not treat cumulative source as physical acceptance.
 ## Verified state
