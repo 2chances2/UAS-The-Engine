@@ -90,6 +90,17 @@
       "candidate": "KD-65X85K and related BRAVIA source release 6.5771; community MT5895 reports, stock OS requires confirmation",
       "source": "https://oss.sony.net/Products/Linux/TV/XR-65A95K_USA_Ver65771.html",
       "contact": "https://oss.sony.net/ContactUS/ContactUS.html"
+    },
+    {
+      "brand": "TV Parts Today",
+      "role": "independent replacement-parts specialist",
+      "channel": "info@tvpartstoday.com",
+      "status": "SENT",
+      "id": "2010cdb5-1cde-4d14-8210-b0d39509b2c8",
+      "date": "2026-12-14",
+      "candidate": "Q750G assembly 30800-000879 versus 30800-001017",
+      "source": "https://tvpartstoday.com/pages/contact",
+      "request": "Production variant vs approved supersession, exact project/panel compatibility, stock OS, public service documentation. No purchase authorized."
     }
   ],
   "next_candidates": [
