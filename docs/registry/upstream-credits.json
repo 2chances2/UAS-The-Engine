@@ -1,0 +1,2680 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "policy": "Thank developers and contributors; links are not an endorsement, authorization or dependency declaration. No attribution replaces license compliance. Unverified identities and licenses remain unknown; no upstream code incorporation inferred.",
+  "sources": [
+    "infrastructure/registries/upstream-intake.json",
+    "docs/registry/skills-provenance.json",
+    "docs/registry/integrations.json",
+    "docs/registry/catalog-summary.json",
+    "docs/firmware/source-directory.json",
+    "infrastructure/registries/tool-sectors.json"
+  ],
+  "entries": [
+    {
+      "name": "4PDA",
+      "url": "https://4pda.to/forum/index.php?showtopic=1040297&st=57100",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Russian V302/V305 reports"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "A4 TV Bridge",
+      "url": "https://github.com/RatherAsif04/A4-TV-Bridge",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "PARTIAL_UPSTREAM"
+      ],
+      "credit": "RatherAsif04 and project contributors",
+      "maintainer_url": "https://github.com/RatherAsif04",
+      "contributors_url": "https://github.com/RatherAsif04/A4-TV-Bridge/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Accessibility / UIAutomator",
+      "url": "https://developer.android.com/training/testing/other-components/ui-automator",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "ActivityManager / am",
+      "url": "https://developer.android.com/reference/android/app/ActivityManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "ADB platform tools",
+      "url": "https://developer.android.com/tools/adb",
+      "aliases": [
+        "Wireless ADB TLS",
+        "ADB"
+      ],
+      "roles": [
+        "Native Android",
+        "Remote and transport",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "Authorized device diagnostics and transfers"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Agent Skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "aliases": [
+        "agent-skills"
+      ],
+      "roles": [
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_26_INDEXED",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "addyosmani and project contributors",
+      "maintainer_url": "https://github.com/addyosmani",
+      "contributors_url": "https://github.com/addyosmani/agent-skills/graphs/contributors",
+      "license": "MIT",
+      "pin": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "license_url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/LICENSE"
+    },
+    {
+      "name": "AirPlay receiver",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "PARTIAL_PACKAGE"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Androguard",
+      "url": "https://github.com/androguard/androguard",
+      "aliases": [
+        "Androguard MCP"
+      ],
+      "roles": [
+        "Android TV tools",
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "androguard and project contributors",
+      "maintainer_url": "https://github.com/androguard",
+      "contributors_url": "https://github.com/androguard/androguard/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Android File Host",
+      "url": "https://androidfilehost.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_UPLOAD_RIGHTS_PRIVACY"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Android Open Source Project",
+      "url": "https://source.android.com/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Android platform reference"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Android Skills",
+      "url": "https://github.com/android/skills",
+      "aliases": [
+        "skills"
+      ],
+      "roles": [
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_44_INDEXED",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "android and project contributors",
+      "maintainer_url": "https://github.com/android",
+      "contributors_url": "https://github.com/android/skills/graphs/contributors",
+      "license": "Apache-2.0",
+      "pin": "be1f7881aa19e20341208930ef7527eaca102d83",
+      "license_url": null
+    },
+    {
+      "name": "Android TV Tune",
+      "url": "https://github.com/ohernandezdev/android-tv-tune",
+      "aliases": [
+        "Android TV Tune skill",
+        "android-tv-tune"
+      ],
+      "roles": [
+        "Android TV tools",
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "PARTIAL_REVIEW",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "ohernandezdev and project contributors",
+      "maintainer_url": "https://github.com/ohernandezdev",
+      "contributors_url": "https://github.com/ohernandezdev/android-tv-tune/graphs/contributors",
+      "license": "MIT",
+      "pin": "be121f06b9027d982f835281adb86b9078679c25",
+      "license_url": "https://github.com/ohernandezdev/android-tv-tune/blob/be121f06b9027d982f835281adb86b9078679c25/LICENSE"
+    },
+    {
+      "name": "android-tv-detox",
+      "url": "https://github.com/Potowai/android-tv-detox",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "Potowai and project contributors",
+      "maintainer_url": "https://github.com/Potowai",
+      "contributors_url": "https://github.com/Potowai/android-tv-detox/graphs/contributors",
+      "license": "MIT",
+      "pin": "6d3e486aa9738ad4007864cebc599e3a1eb8cc71",
+      "license_url": "https://github.com/Potowai/android-tv-detox/blob/6d3e486aa9738ad4007864cebc599e3a1eb8cc71/LICENSE"
+    },
+    {
+      "name": "AndroidTVRemote2",
+      "url": "https://github.com/tronikos/androidtvremote2",
+      "aliases": [
+        "androidtvremote2"
+      ],
+      "roles": [
+        "Remote and transport",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_TCP_REACHABLE",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "tronikos and project contributors",
+      "maintainer_url": "https://github.com/tronikos",
+      "contributors_url": "https://github.com/tronikos/androidtvremote2/graphs/contributors",
+      "license": "Apache-2.0",
+      "pin": "387de891bd7d0cacf44ede7841470db153c53009",
+      "license_url": "https://github.com/tronikos/androidtvremote2/blob/387de891bd7d0cacf44ede7841470db153c53009/LICENSE"
+    },
+    {
+      "name": "Appium UIAutomator2",
+      "url": "https://github.com/appium/appium-uiautomator2-driver",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "appium and project contributors",
+      "maintainer_url": "https://github.com/appium",
+      "contributors_url": "https://github.com/appium/appium-uiautomator2-driver/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "AppManager",
+      "url": "https://github.com/MuntashirAkon/AppManager",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "MuntashirAkon and project contributors",
+      "maintainer_url": "https://github.com/MuntashirAkon",
+      "contributors_url": "https://github.com/MuntashirAkon/AppManager/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "AudioManager",
+      "url": "https://developer.android.com/reference/android/media/AudioManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "aliases": [
+        "autoresearch"
+      ],
+      "roles": [
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_RESEARCH",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "karpathy and project contributors",
+      "maintainer_url": "https://github.com/karpathy",
+      "contributors_url": "https://github.com/karpathy/autoresearch/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": "228791fb499afffb54b46200aca536f79142f117",
+      "license_url": null
+    },
+    {
+      "name": "AVB / recovery / A/B",
+      "url": "https://source.android.com/docs/security/features/verifiedboot",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "AVForums",
+      "url": "https://www.avforums.com/threads/tcl-tvs-software-firmware-downloads.2291848/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "International firmware discussion"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "AVS Forum",
+      "url": "https://www.avsforum.com/posts/63559388/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Community firmware lead"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Backblaze B2",
+      "url": "https://www.backblaze.com/cloud-storage",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_COST_AUTH"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Basic Memory",
+      "url": "https://basicmemory.com/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Secondary knowledge project documented"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Bats",
+      "url": "https://github.com/bats-core/bats-core",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "bats-core and project contributors",
+      "maintainer_url": "https://github.com/bats-core",
+      "contributors_url": "https://github.com/bats-core/bats-core/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Binwalk",
+      "url": "https://github.com/ReFirmLabs/binwalk",
+      "aliases": [],
+      "roles": [
+        "Additional research reference"
+      ],
+      "evidence": [
+        "Offline analysis candidate; not installed"
+      ],
+      "credit": "ReFirmLabs and project contributors",
+      "maintainer_url": "https://github.com/ReFirmLabs",
+      "contributors_url": "https://github.com/ReFirmLabs/binwalk/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Blanca",
+      "url": "https://blanca.com/TCL/T615T02/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Different size listing"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Bluetooth HID / BLE",
+      "url": "https://developer.android.com/develop/connectivity/bluetooth",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Bluetooth HID / BLE remote",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "PARTIAL_KEYMAP"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Bugjaeger",
+      "url": "https://sisik.eu/bugjaeger_faq",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Canta",
+      "url": "https://github.com/samolego/Canta",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "samolego and project contributors",
+      "maintainer_url": "https://github.com/samolego",
+      "contributors_url": "https://github.com/samolego/Canta/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Chipset tracker",
+      "url": "https://faserf.github.io/TCL-Discussion-Telegram/chipsets/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Platform leads"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "CleanYourTV",
+      "url": "https://github.com/Gathin23/cleanyourtv",
+      "aliases": [
+        "cleanyourtv"
+      ],
+      "roles": [
+        "Android TV tools",
+        "Imported catalog metadata"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "548 source entries; overlapping 548 unique model IDs, not 1,096; metadata only"
+      ],
+      "credit": "Gathin and contributors",
+      "maintainer_url": "https://github.com/Gathin23",
+      "contributors_url": "https://github.com/Gathin23/cleanyourtv/graphs/contributors",
+      "license": "MIT",
+      "pin": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
+      "license_url": "https://github.com/Gathin23/cleanyourtv/blob/1c3254d68d3f0e530de8d31e0076d179cd578ab9/LICENSE",
+      "local_notice": "third_party/licenses/CleanYourTV-LICENSE.txt"
+    },
+    {
+      "name": "Cloudflare R2",
+      "url": "https://developers.cloudflare.com/r2/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_COST_AUTH"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Context Mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "aliases": [
+        "context-mode"
+      ],
+      "roles": [
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_LICENSE_RUNTIME_GATE",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "mksglu and project contributors",
+      "maintainer_url": "https://github.com/mksglu",
+      "contributors_url": "https://github.com/mksglu/context-mode/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": "8567571bfbb258fa2e60a2e9f3a641571b04e00e",
+      "license_url": "https://github.com/mksglu/context-mode/blob/8567571bfbb258fa2e60a2e9f3a641571b04e00e/LICENSE"
+    },
+    {
+      "name": "Desktop Commander",
+      "url": "https://desktopcommander.app/",
+      "aliases": [],
+      "roles": [
+        "Remote and transport",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "Authorized remote terminal, historical use; live connection may be unavailable"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "DevDrive",
+      "url": "https://devdrive.cloud/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_FILE_LIMIT"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "DisplayManager",
+      "url": "https://developer.android.com/reference/android/hardware/display/DisplayManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "DLNA / UPnP",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "HOLD_UNTESTED"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Dropbox",
+      "url": "https://www.dropbox.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CONNECTED_NO_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Dynamic System Updates",
+      "url": "https://source.android.com/docs/core/ota/dynamic-system-updates",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "EARC-Volume-Manager",
+      "url": "https://github.com/nbrideau/EARC-Volume-Manager",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "nbrideau and project contributors",
+      "maintainer_url": "https://github.com/nbrideau",
+      "contributors_url": "https://github.com/nbrideau/EARC-Volume-Manager/graphs/contributors",
+      "license": "MIT",
+      "pin": "e9edf96e2a06084e2fcaf3e8a64d630b0bab0a50",
+      "license_url": "https://github.com/nbrideau/EARC-Volume-Manager/blob/e9edf96e2a06084e2fcaf3e8a64d630b0bab0a50/LICENSE"
+    },
+    {
+      "name": "ESPHome",
+      "url": "https://esphome.io/",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Evolution X",
+      "url": "https://evolution-x.org/",
+      "aliases": [],
+      "roles": [
+        "Additional research reference"
+      ],
+      "evidence": [
+        "Inspiration/reference only; independent project, not an official port"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "F-Droid",
+      "url": "https://f-droid.org/",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Firmware bot",
+      "url": "https://t.me/FirmwareTCLbot",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Manual search"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Firmware tracker",
+      "url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Catalog may lag actual releases"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "FLauncher",
+      "url": "https://gitlab.com/flauncher/flauncher",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "RESEARCH_ONLY"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Ghidra",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "aliases": [],
+      "roles": [
+        "Additional research reference"
+      ],
+      "evidence": [
+        "Offline analysis candidate"
+      ],
+      "credit": "NationalSecurityAgency and project contributors",
+      "maintainer_url": "https://github.com/NationalSecurityAgency",
+      "contributors_url": "https://github.com/NationalSecurityAgency/ghidra/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Git",
+      "url": "https://git-scm.com/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Version control"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Private repository and version history"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "GitHub Actions",
+      "url": "https://github.com/2chances2/UAS-The-Engine/actions/workflows/firmware-cloud-lab.yml",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CONFIGURED_NOT_EXECUTED"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "GitHub Actions",
+      "url": "https://github.com/features/actions",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Release verification previously documented; firmware cloud lab not dispatched"
+      ],
+      "credit": "features and project contributors",
+      "maintainer_url": "https://github.com/features",
+      "contributors_url": "https://github.com/features/actions/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "GitHub MCP",
+      "url": "https://github.com/github/github-mcp-server",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "github and project contributors",
+      "maintainer_url": "https://github.com/github",
+      "contributors_url": "https://github.com/github/github-mcp-server/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "GitHub Releases",
+      "url": "https://github.com/2chances2/UAS-The-Engine/releases",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CANDIDATE_NO_FIRMWARE_ASSETS"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Google Cast",
+      "url": "https://developers.google.com/cast",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "PARTIAL_PACKAGE"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Google Drive",
+      "url": "https://drive.google.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CONNECTED_NO_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "aliases": [
+        "graphify"
+      ],
+      "roles": [
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_SOURCE_REVIEW",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "Graphify-Labs and project contributors",
+      "maintainer_url": "https://github.com/Graphify-Labs",
+      "contributors_url": "https://github.com/Graphify-Labs/graphify/graphs/contributors",
+      "license": "Apache-2.0",
+      "pin": "27692ddcecec0e183315329e8f418a7c1ff62244",
+      "license_url": "https://github.com/Graphify-Labs/graphify/blob/27692ddcecec0e183315329e8f418a7c1ff62244/LICENSE"
+    },
+    {
+      "name": "HAL / VINTF / AIDL / HIDL",
+      "url": "https://source.android.com/docs/core/architecture",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "HDMI CEC / eARC",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "HDMI CEC remote",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Home Assistant Android TV Remote",
+      "url": "https://www.home-assistant.io/integrations/androidtv_remote/",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_POLICY_QUOTA_AUTH"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "InputManager / KeyEvent",
+      "url": "https://developer.android.com/reference/android/view/KeyEvent",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Internet Archive V302",
+      "url": "https://archive.org/details/v-8-t-615-t-02-lf-1-v-302",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Reported size and MD5 match Yandex"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "IR physical remote",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "JADX",
+      "url": "https://github.com/skylot/jadx",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "skylot and project contributors",
+      "maintainer_url": "https://github.com/skylot",
+      "contributors_url": "https://github.com/skylot/jadx/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Jellyfin Android TV",
+      "url": "https://github.com/jellyfin/jellyfin-androidtv",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "jellyfin and project contributors",
+      "maintainer_url": "https://github.com/jellyfin",
+      "contributors_url": "https://github.com/jellyfin/jellyfin-androidtv/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Keybridge",
+      "url": "https://github.com/Daisame/keybridge",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "Daisame and project contributors",
+      "maintainer_url": "https://github.com/Daisame",
+      "contributors_url": "https://github.com/Daisame/keybridge/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Kodi",
+      "url": "https://github.com/xbmc/xbmc",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "xbmc and project contributors",
+      "maintainer_url": "https://github.com/xbmc",
+      "contributors_url": "https://github.com/xbmc/xbmc/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Koolest",
+      "url": "https://github.com/KoolestTVLauncher/Koolest-TV-Launcher",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "PASS_SCOPED_HOT_RESUME",
+        "Previously verified HOME and scoped hot resume"
+      ],
+      "credit": "KoolestTVLauncher and project contributors",
+      "maintainer_url": "https://github.com/KoolestTVLauncher",
+      "contributors_url": "https://github.com/KoolestTVLauncher/Koolest-TV-Launcher/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "langchain-ai and project contributors",
+      "maintainer_url": "https://github.com/langchain-ai",
+      "contributors_url": "https://github.com/langchain-ai/langgraph/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Leanback / TV Compose",
+      "url": "https://developer.android.com/training/tv",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Local authorized ADB",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "PASS_SCOPED_KEY_CONTINUITY"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Maestro",
+      "url": "https://github.com/mobile-dev-inc/maestro",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "mobile-dev-inc and project contributors",
+      "maintainer_url": "https://github.com/mobile-dev-inc",
+      "contributors_url": "https://github.com/mobile-dev-inc/maestro/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MCP SDK and registry",
+      "url": "https://modelcontextprotocol.io/",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MediaCodec",
+      "url": "https://developer.android.com/reference/android/media/MediaCodec",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MediaFire",
+      "url": "https://www.mediafire.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CANDIDATE_NO_AUTH_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MediaSession",
+      "url": "https://developer.android.com/reference/android/media/session/MediaSession",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MEGA",
+      "url": "https://mega.nz/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CANDIDATE_NO_AUTH_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Miro",
+      "url": "https://miro.com/",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Mobile MCP",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "mobile-next and project contributors",
+      "maintainer_url": "https://github.com/mobile-next",
+      "contributors_url": "https://github.com/mobile-next/mobile-mcp/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Mobile Use MCP",
+      "url": "https://github.com/NeoAgentman/mobile-use-mcp",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "NeoAgentman and project contributors",
+      "maintainer_url": "https://github.com/NeoAgentman",
+      "contributors_url": "https://github.com/NeoAgentman/mobile-use-mcp/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MQTT",
+      "url": "https://mqtt.org/",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "MultCloud",
+      "url": "https://www.multcloud.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CANDIDATE_NO_AUTH_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Mundo Técnico",
+      "url": "https://www.mundotecnico.info/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Spanish service records"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Native DRM / MediaDrm",
+      "url": "https://developer.android.com/reference/android/media/MediaDrm",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Obsidian",
+      "url": "https://obsidian.md/",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "obsidian-open-connections",
+      "url": "https://github.com/GoBeromsu/obsidian-open-connections",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "GoBeromsu and project contributors",
+      "maintainer_url": "https://github.com/GoBeromsu",
+      "contributors_url": "https://github.com/GoBeromsu/obsidian-open-connections/graphs/contributors",
+      "license": "GPL-3.0",
+      "pin": "3d3499580204c43c7d898215efedc8737cf736f4",
+      "license_url": "https://github.com/GoBeromsu/obsidian-open-connections/blob/3d3499580204c43c7d898215efedc8737cf736f4/LICENSE"
+    },
+    {
+      "name": "obsidian-smart-connections",
+      "url": "https://github.com/brianpetro/obsidian-smart-connections",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "brianpetro and project contributors",
+      "maintainer_url": "https://github.com/brianpetro",
+      "contributors_url": "https://github.com/brianpetro/obsidian-smart-connections/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": "ff6989f6cff90ee562b275886f42e8dd80ca965c",
+      "license_url": "https://github.com/brianpetro/obsidian-smart-connections/blob/ff6989f6cff90ee562b275886f42e8dd80ca965c/LICENSE"
+    },
+    {
+      "name": "Obtainium",
+      "url": "https://github.com/ImranR98/Obtainium",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "ImranR98 and project contributors",
+      "maintainer_url": "https://github.com/ImranR98",
+      "contributors_url": "https://github.com/ImranR98/Obtainium/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "OmniShizuku",
+      "url": "https://github.com/krishna3163/OmniShizuku",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "PARTIAL_SIGNATURE"
+      ],
+      "credit": "krishna3163 and project contributors",
+      "maintainer_url": "https://github.com/krishna3163",
+      "contributors_url": "https://github.com/krishna3163/OmniShizuku/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "OpenAI Agents SDK",
+      "url": "https://github.com/openai/openai-agents-python",
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "openai and project contributors",
+      "maintainer_url": "https://github.com/openai",
+      "contributors_url": "https://github.com/openai/openai-agents-python/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "OpenAI Evals",
+      "url": "https://github.com/openai/evals",
+      "aliases": [
+        "evals"
+      ],
+      "roles": [
+        "MCP and skills",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_METHOD_ONLY",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "openai and project contributors",
+      "maintainer_url": "https://github.com/openai",
+      "contributors_url": "https://github.com/openai/evals/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": "8eac7a7de5215c907fbddc30efdaf316913eccdd",
+      "license_url": "https://github.com/openai/evals/blob/8eac7a7de5215c907fbddc30efdaf316913eccdd/LICENSE.md"
+    },
+    {
+      "name": "OpenClaw / MyClaw",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "openshelf",
+      "url": "https://github.com/wingedpanther/openshelf",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "wingedpanther and project contributors",
+      "maintainer_url": "https://github.com/wingedpanther",
+      "contributors_url": "https://github.com/wingedpanther/openshelf/graphs/contributors",
+      "license": "GPL-3.0",
+      "pin": "594128be26a85bc31b9f929c069ce84606e4ab37",
+      "license_url": "https://github.com/wingedpanther/openshelf/blob/594128be26a85bc31b9f929c069ce84606e4ab37/LICENSE"
+    },
+    {
+      "name": "OpenSSL",
+      "url": "https://openssl.org/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Tool availability previously recorded"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Oracle Cloud",
+      "url": "https://www.oracle.com/cloud/free/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_PROVISION_QUOTA"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "PackageManager / pm",
+      "url": "https://developer.android.com/reference/android/content/pm/PackageManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "pCloud",
+      "url": "https://www.pcloud.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CANDIDATE_NO_AUTH_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Perfetto",
+      "url": "https://github.com/google/perfetto",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "PASS_SCOPED_TRACE",
+        "Previously captured physical scheduling trace"
+      ],
+      "credit": "google and project contributors",
+      "maintainer_url": "https://github.com/google",
+      "contributors_url": "https://github.com/google/perfetto/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "PiP / multi-window",
+      "url": "https://developer.android.com/develop/ui/views/picture-in-picture",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "PostgreSQL",
+      "url": "https://www.postgresql.org/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Private metadata database engine"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "PowerManager",
+      "url": "https://developer.android.com/reference/android/os/PowerManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Projectivy",
+      "url": "https://github.com/spocky/miproja1",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "RESEARCH_ONLY"
+      ],
+      "credit": "spocky and project contributors",
+      "maintainer_url": "https://github.com/spocky",
+      "contributors_url": "https://github.com/spocky/miproja1/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Python",
+      "url": "https://www.python.org/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Used for acquisition, supervision and offline fixture tools"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Python Android TV",
+      "url": "https://github.com/JeffLIrion/python-androidtv",
+      "aliases": [
+        "python-androidtv"
+      ],
+      "roles": [
+        "Remote and transport",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_LOCAL_ADAPTER",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "JeffLIrion and project contributors",
+      "maintainer_url": "https://github.com/JeffLIrion",
+      "contributors_url": "https://github.com/JeffLIrion/python-androidtv/graphs/contributors",
+      "license": "MIT",
+      "pin": "343b74ea7bb3d159f8a715190b4b9d8c00c2c0fd",
+      "license_url": "https://github.com/JeffLIrion/python-androidtv/blob/343b74ea7bb3d159f8a715190b4b9d8c00c2c0fd/LICENSE"
+    },
+    {
+      "name": "RebootNya",
+      "url": "https://github.com/daisukiKaffuChino/RebootNya",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "PARTIAL_CONSENT",
+        "Earlier README records installed external app; independent publisher qualification separate"
+      ],
+      "credit": "daisukiKaffuChino and project contributors",
+      "maintainer_url": "https://github.com/daisukiKaffuChino",
+      "contributors_url": "https://github.com/daisukiKaffuChino/RebootNya/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "aliases": [
+        "scrcpy"
+      ],
+      "roles": [
+        "Remote and transport",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_HOST_MISSING",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "Genymobile and project contributors",
+      "maintainer_url": "https://github.com/Genymobile",
+      "contributors_url": "https://github.com/Genymobile/scrcpy/graphs/contributors",
+      "license": "Apache-2.0",
+      "pin": "3d624f8bab1295f3e8afc104296024128f62189a",
+      "license_url": "https://github.com/Genymobile/scrcpy/blob/3d624f8bab1295f3e8afc104296024128f62189a/LICENSE"
+    },
+    {
+      "name": "Settings / ContentResolver",
+      "url": "https://developer.android.com/reference/android/provider/Settings",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "ShellCheck",
+      "url": "https://github.com/koalaman/shellcheck",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "koalaman and project contributors",
+      "maintainer_url": "https://github.com/koalaman",
+      "contributors_url": "https://github.com/koalaman/shellcheck/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Shizuku",
+      "url": "https://github.com/RikkaApps/Shizuku",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "LIVE_PID_5321",
+        "Previously observed running on reference TV; external application, not bundled source"
+      ],
+      "credit": "RikkaApps and project contributors",
+      "maintainer_url": "https://github.com/RikkaApps",
+      "contributors_url": "https://github.com/RikkaApps/Shizuku/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Simpleperf",
+      "url": "https://android.googlesource.com/platform/system/extras/+/master/simpleperf/",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "PASS_SCOPED_COUNTERS",
+        "Previously measured counters"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "SmartTube",
+      "url": "https://github.com/yuliskov/SmartTube",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "PARTIAL_PACKAGE_RESOLUTION"
+      ],
+      "credit": "yuliskov and project contributors",
+      "maintainer_url": "https://github.com/yuliskov",
+      "contributors_url": "https://github.com/yuliskov/SmartTube/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Sony OSS",
+      "url": "https://oss.sony.net/Products/Linux/TV/category02.html",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Related source; not TCL compatibility"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "SourceForge",
+      "url": "https://sourceforge.net/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "HOLD_LICENSE_PUBLICATION"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "SQLite",
+      "url": "https://sqlite.org/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Used for persistent engineering records and fixture scheduler"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "SSH / SFTP",
+      "url": "https://www.openssh.com/",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "PARTIAL_CONTRACT"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "StorageManager",
+      "url": "https://developer.android.com/reference/android/os/storage/StorageManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Private metadata registry, deployed and read back"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "SurfaceFlinger / Hardware Composer",
+      "url": "https://source.android.com/docs/core/graphics",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TCL extended services",
+      "url": null,
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TCL source",
+      "url": "https://github.com/TCLOpenSource",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "OEM OSS"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TCL support",
+      "url": "https://support.tcl.com/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "OEM service"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TCL USB update",
+      "url": "https://support.tcl.com/en_CA/how-to-perform-a-manual-update-on-tcl-google-tvs",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Exact-model official update process"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Telegram announcements",
+      "url": "https://t.me/tclupdates",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Multilingual community"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Telegram discussion",
+      "url": "https://t.me/tclupdates_discussion",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Owner reports"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Tellyscope",
+      "url": "https://github.com/man15h/tellyscope",
+      "aliases": [
+        "tellyscope"
+      ],
+      "roles": [
+        "Android TV tools",
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "PARTIAL_UPSTREAM",
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "man15h and project contributors",
+      "maintainer_url": "https://github.com/man15h",
+      "contributors_url": "https://github.com/man15h/tellyscope/graphs/contributors",
+      "license": "GPL-3.0",
+      "pin": "3a72cf4db339a034eb358baf2289112b742d698f",
+      "license_url": "https://github.com/man15h/tellyscope/blob/3a72cf4db339a034eb358baf2289112b742d698f/LICENSE"
+    },
+    {
+      "name": "Tellyscope Devices",
+      "url": "https://github.com/man15h/tellyscope-devices",
+      "aliases": [
+        "tellyscope-devices"
+      ],
+      "roles": [
+        "Android TV tools",
+        "Imported catalog metadata"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "548 source entries; overlapping 548 unique model IDs, not 1,096; metadata only"
+      ],
+      "credit": "Tellyscope contributors",
+      "maintainer_url": "https://github.com/man15h",
+      "contributors_url": "https://github.com/man15h/tellyscope-devices/graphs/contributors",
+      "license": "MIT",
+      "pin": "c6db6a22f3c8cf5e4a9df877b57804192a2e92e1",
+      "license_url": "https://github.com/man15h/tellyscope-devices/blob/c6db6a22f3c8cf5e4a9df877b57804192a2e92e1/LICENSE",
+      "local_notice": "third_party/licenses/Tellyscope-Devices-LICENSE.txt"
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://www.terabox.com/wap/share/filelist?surl=VtiZhqF-yUNCGMWcpz_N4w&path=/TCL/T615T02/T615T02-OTA&",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "V305 lead, not acquired"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://www.terabox.com/",
+      "aliases": [],
+      "roles": [
+        "Hosting/processing candidate"
+      ],
+      "evidence": [
+        "CANDIDATE_NO_AUTH_TRANSFER"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Termux",
+      "url": "https://github.com/termux/termux-app",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "Reference TV terminal environment"
+      ],
+      "credit": "termux and project contributors",
+      "maintainer_url": "https://github.com/termux",
+      "contributors_url": "https://github.com/termux/termux-app/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Termux:Boot",
+      "url": "https://github.com/termux/termux-boot",
+      "aliases": [],
+      "roles": [
+        "Android TV tools",
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency",
+        "Startup hook infrastructure; new firmware hook next-boot qualification remains pending"
+      ],
+      "credit": "termux and project contributors",
+      "maintainer_url": "https://github.com/termux",
+      "contributors_url": "https://github.com/termux/termux-boot/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Treble / VNDK",
+      "url": "https://source.android.com/docs/core/architecture/vndk",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Tsuyu",
+      "url": "https://github.com/Sygix/Tsuyu",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "PARTIAL_SIGNATURE"
+      ],
+      "credit": "Sygix and project contributors",
+      "maintainer_url": "https://github.com/Sygix",
+      "contributors_url": "https://github.com/Sygix/Tsuyu/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "tv",
+      "url": "https://github.com/fugueti/tv",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "fugueti and project contributors",
+      "maintainer_url": "https://github.com/fugueti",
+      "contributors_url": "https://github.com/fugueti/tv/graphs/contributors",
+      "license": "GPL-3.0",
+      "pin": "a6e1bf74452d950b8939e495b52308b467643cdd",
+      "license_url": "https://github.com/fugueti/tv/blob/a6e1bf74452d950b8939e495b52308b467643cdd/LICENSE"
+    },
+    {
+      "name": "tv",
+      "url": "https://github.com/sway-agency/tv",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "sway-agency and project contributors",
+      "maintainer_url": "https://github.com/sway-agency",
+      "contributors_url": "https://github.com/sway-agency/tv/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": "4fef1e88e819bd824360dfdd01368d3f337e1271",
+      "license_url": "https://github.com/sway-agency/tv/blob/4fef1e88e819bd824360dfdd01368d3f337e1271/LICENSE"
+    },
+    {
+      "name": "TV Debloat",
+      "url": "https://github.com/AryamanSi17/tv-debloat",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "AryamanSi17 and project contributors",
+      "maintainer_url": "https://github.com/AryamanSi17",
+      "contributors_url": "https://github.com/AryamanSi17/tv-debloat/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TV Input Framework",
+      "url": "https://developer.android.com/training/tv/tif",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TV Remote",
+      "url": "https://github.com/Legvan/tv-remote",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "Legvan and project contributors",
+      "maintainer_url": "https://github.com/Legvan",
+      "contributors_url": "https://github.com/Legvan/tv-remote/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "tv-firewall-releases",
+      "url": "https://github.com/FirstMistborn/tv-firewall-releases",
+      "aliases": [],
+      "roles": [
+        "Pinned upstream research"
+      ],
+      "evidence": [
+        "Pinned source review; no upstream code execution claimed"
+      ],
+      "credit": "FirstMistborn and project contributors",
+      "maintainer_url": "https://github.com/FirstMistborn",
+      "contributors_url": "https://github.com/FirstMistborn/tv-firewall-releases/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": "c2f12414b0b70252153f91fd5d162bc32ed6959a",
+      "license_url": null
+    },
+    {
+      "name": "TVAssist",
+      "url": "https://github.com/manjotsc/tvassist_android",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "manjotsc and project contributors",
+      "maintainer_url": "https://github.com/manjotsc",
+      "contributors_url": "https://github.com/manjotsc/tvassist_android/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "TVPilot",
+      "url": "https://github.com/mahmutaunal/TVPilot",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "PARTIAL_SIGNATURE"
+      ],
+      "credit": "mahmutaunal and project contributors",
+      "maintainer_url": "https://github.com/mahmutaunal",
+      "contributors_url": "https://github.com/mahmutaunal/TVPilot/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "UAD-NG",
+      "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "Universal-Debloater-Alliance and project contributors",
+      "maintainer_url": "https://github.com/Universal-Debloater-Alliance",
+      "contributors_url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "UIAutomator2",
+      "url": "https://github.com/openatx/uiautomator2",
+      "aliases": [
+        "UIAutomator2 agent skill"
+      ],
+      "roles": [
+        "Android TV tools",
+        "MCP and skills"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": "openatx and project contributors",
+      "maintainer_url": "https://github.com/openatx",
+      "contributors_url": "https://github.com/openatx/uiautomator2/graphs/contributors",
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "USB Host",
+      "url": "https://developer.android.com/develop/connectivity/usb/host",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "USB host / independent Fastboot",
+      "url": "https://developer.android.com/tools/releases/platform-tools",
+      "aliases": [],
+      "roles": [
+        "Remote and transport"
+      ],
+      "evidence": [
+        "HOLD_EXTERNAL_HOST"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "VLC",
+      "url": "https://code.videolan.org/videolan/vlc-android",
+      "aliases": [],
+      "roles": [
+        "Android TV tools"
+      ],
+      "evidence": [
+        "PARTIAL_PACKAGE_RESOLUTION"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Vulkan / GLES",
+      "url": "https://developer.android.com/games/develop/vulkan",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Whirlpool",
+      "url": "https://forums.whirlpool.net.au/thread/9z4y1plm",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Australian models"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Wi-Fi / ConnectivityManager",
+      "url": "https://developer.android.com/reference/android/net/ConnectivityManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "WindowManager",
+      "url": "https://developer.android.com/reference/android/view/WindowManager",
+      "aliases": [],
+      "roles": [
+        "Native Android"
+      ],
+      "evidence": [
+        "Registered research candidate; not a confirmed dependency"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Wireshark",
+      "url": "https://www.wireshark.org/",
+      "aliases": [],
+      "roles": [
+        "Additional research reference"
+      ],
+      "evidence": [
+        "USB analysis candidate"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "XDA",
+      "url": "https://xdaforums.com/f/philips-sony-tcl-android-tv.8551/",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Android TV engineering"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Yandex Disk public API",
+      "url": "https://yandex.com/dev/disk-api/",
+      "aliases": [],
+      "roles": [
+        "Engineering environment / historical use"
+      ],
+      "evidence": [
+        "Public source metadata and acquisition route"
+      ],
+      "credit": null,
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    },
+    {
+      "name": "Yandex T615T02 folder",
+      "url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A",
+      "aliases": [],
+      "roles": [
+        "Firmware research source"
+      ],
+      "evidence": [
+        "Russian / 13 files and provider hashes"
+      ],
+      "credit": "Source maintainers, contributors and community members",
+      "maintainer_url": null,
+      "contributors_url": null,
+      "license": "UNVERIFIED",
+      "pin": null
+    }
+  ],
+  "unmatched_sector_labels": [
+    "Git/GitHub",
+    "Android Studio",
+    "Gradle",
+    "AOSP",
+    "Android SDK / ADB",
+    "Kotlin / Java",
+    "Node.js",
+    "Termux proot-distro",
+    "Docker / Podman",
+    "VS Code",
+    "Android Lint",
+    "apksigner",
+    "apkanalyzer",
+    "aapt",
+    "pytest",
+    "Appium",
+    "Playwright",
+    "Android instrumentation",
+    "adb am start -W",
+    "Syft",
+    "Grype",
+    "Trivy",
+    "Cosign",
+    "SLSA provenance",
+    "Renovate",
+    "Dependabot",
+    "Fugueti TV",
+    "Android TV Detox",
+    "Accueil",
+    "eARC Volume",
+    "TV Firewall",
+    "Jellyfin",
+    "ADB TLS",
+    "SSH/SFTP",
+    "Bluetooth HID",
+    "HDMI CEC",
+    "AirPlay",
+    "DLNA",
+    "Home Assistant",
+    "UIAutomator2 skill",
+    "Ollama",
+    "llama.cpp",
+    "Basic Memory Cloud",
+    "AI Passport",
+    "Smart Connections",
+    "Open Connections",
+    "Mermaid",
+    "Graphviz",
+    "MindMap",
+    "Mapify",
+    "FAISS / Chroma / Qdrant",
+    "Telegram",
+    "WhatsApp",
+    "Artil",
+    "AgentMail",
+    "TaskNotify",
+    "GitHub Issues",
+    "GitHub discussions",
+    "Prometheus",
+    "Grafana",
+    "Unixtract",
+    "AVBTool",
+    "Diffoscope",
+    "AOSP OTA tools",
+    "pCloud MCP",
+    "OpenTelemetry",
+    "CodeCarbon",
+    "ML.ENERGY",
+    "TinyFish",
+    "Firecrawl"
+  ],
+  "counts": {
+    "credit_entries": 155,
+    "linked": 146,
+    "github_contributor_links": 58,
+    "imported_catalog_sources": 2,
+    "unmatched_sector_labels": 70
+  }
+}

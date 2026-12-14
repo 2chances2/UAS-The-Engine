@@ -20,6 +20,14 @@
 
 60/130 evaluated (21 PASS, 37 PARTIAL, 2 HOLD, 70 queued). 13 T615T02 OTA files cataloged, 22.57 GB; no binary independently verified. Supabase connected, UAS schema not verified. Opera disconnected and TV offline at last check. Eight pinned intake manifests consolidated into main. Original branches and open PRs preserved. Published DEV120 Light/Full unchanged. Stable HOLD.
 
+## 🙏 Credits and acknowledgments
+
+UAS stands on the work of many independent developers and open-source communities. Thank you to **Gathin / CleanYourTV**, **man15h and the Tellyscope contributors**, **RikkaApps / Shizuku**, **Termux**, **Koolest**, **RebootNya**, the Android/AOSP teams, and every contributor whose research, tools and documentation help extend the life of existing hardware.
+
+[**Complete developer credits and upstream links**](CREDITS.md) · [**Third-party notices**](NOTICE.md) · [Machine-readable attribution registry](docs/registry/upstream-credits.json)
+
+Upstream research does not imply endorsement, official affiliation or bundled code. Original licenses and authorship must be respected.
+
 ## About the project
 
 **UAS — THE ENGINE** is a modular device intelligence and recovery engineering platform designed to extend the useful life of existing hardware. Evolution TV is its Android TV development track, currently qualified against a TCL reference television running stock Android 11. The project combines authorized diagnostics, reproducible engineering workflows, compatibility research, evidence-based recovery and carefully scoped automation without replacing the original firmware.
