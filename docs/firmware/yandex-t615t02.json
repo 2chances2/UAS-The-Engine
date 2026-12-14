@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "policy": "Search technical sources regardless of language, country or continent. Translate original evidence, retain source URLs and distinguish community reports from OEM documentation. Respect access, licensing, privacy and service limitations. Do not presume model or firmware interchangeability.",
+  "source": {
+    "folder": "https://disk.yandex.ru/d/kMq8a69TSK2I_A",
+    "api": "https://cloud-api.yandex.net/v1/disk/public/resources?public_key=https%3A%2F%2Fdisk.yandex.ru%2Fd%2FkMq8a69TSK2I_A&limit=50&fields=name%2C_embedded.items.name%2C_embedded.items.size%2C_embedded.items.md5%2C_embedded.items.sha256%2C_embedded.items.modified%2C_embedded.total",
+    "language": "Russian",
+    "status": "PUBLIC_METADATA_RETRIEVED"
+  },
+  "total_files": 13,
+  "total_bytes": 22567839585,
+  "files": [
+    {
+      "name": "V8-T615T02-LF1V097.zip",
+      "size": 1504894873,
+      "md5": "52676da14c68613557110cfce89936df",
+      "sha256": "8eb23ea6a281e9136ceb1134a0023291c3534379f759361d699d7d8f1dd12e44",
+      "modified": "2024-02-22T16:20:57+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V097.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V126.zip",
+      "size": 1670968485,
+      "md5": "252bf778d196724cd66e58e51e102a94",
+      "sha256": "7da67c767368547ff643c5f577af29a5f354c2459ed9739b59b8795a8432bc0d",
+      "modified": "2024-02-22T16:20:00+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V126.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V139.zip",
+      "size": 1693746998,
+      "md5": "c92915e88dfcb384906df2aa9d471316",
+      "sha256": "077aca2142838d94b3bf60a6d01d6bcf6f9904cb528d010dfb4d64e8d746a8f2",
+      "modified": "2024-02-22T16:31:18+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V139.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V159.zip",
+      "size": 1667474745,
+      "md5": "7db53eda182429358de1d7d02ae61c03",
+      "sha256": "a7b4cb41410318e28c7fd683bdabefb9b58b11fc8b68775098d5ef4629cb6b3b",
+      "modified": "2024-02-22T16:34:55+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V159.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V256.zip",
+      "size": 1636273379,
+      "md5": "e345d680d2fbcee09a06d40f76a17c3a",
+      "sha256": "9c19b3cadcc4588c6412e40a653ad1b4b9a0dc0f0a9e0292e1abdfa162cc748e",
+      "modified": "2024-02-22T16:31:38+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V256.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V258.zip",
+      "size": 1636354925,
+      "md5": "9242a490f93ef306356bda8b1c422910",
+      "sha256": "f2a4d53b28a98acea57609fde29e52d7dd0c2e89cb6c1451a20707f4d12c867e",
+      "modified": "2024-02-22T16:34:18+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V258.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V276.zip",
+      "size": 1808055754,
+      "md5": "3e9415b90a91fbbb0eab9598af4a2d9a",
+      "sha256": "90814a50f8a0b865e8d91f3adead83c404c84d258bf28d7fd6d863849a61b521",
+      "modified": "2024-02-22T16:39:05+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V276.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V283.zip",
+      "size": 1816764774,
+      "md5": "b17c58f4ff308e45f34a79fc97f4e5a0",
+      "sha256": "abdba22fc7d98f2d5173bf061687e0df49c0892eda0d03598993bcf9b76678d7",
+      "modified": "2024-02-22T16:42:28+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V283.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V291.zip",
+      "size": 1829348850,
+      "md5": "553a4621a02ab1867ec521485fe35b07",
+      "sha256": "d676ebb305caf800e701dfb312f700ab6c11d4cf373f764a964a4f47bf10a3da",
+      "modified": "2024-02-22T16:51:33+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V291.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V295.zip",
+      "size": 1830465196,
+      "md5": "0a4219455bb0988c13a83882df79ab35",
+      "sha256": "9c40014be091b74307ef7315874850030585d6daeafffa75f71264625e29301a",
+      "modified": "2024-11-08T17:48:30+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V295.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V297.zip",
+      "size": 1830335970,
+      "md5": "c53bff30d0908bc88bb02ac8757fb238",
+      "sha256": "97852a17cd702e3e39794f483721136acb4d4e17b5c4d7a2cebaa738c90319a1",
+      "modified": "2024-11-08T17:50:41+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V297.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V302.zip",
+      "size": 1830666429,
+      "md5": "23b78b963236402ca6aec509f5f9e9f1",
+      "sha256": "6840fbf5c859cd1dbe4e9e1f9640b20b1b966a9f04338fc7c8da955731f27c82",
+      "modified": "2025-01-09T14:41:05+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V302.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    {
+      "name": "V8-T615T02-LF1V305.zip",
+      "size": 1812489207,
+      "md5": "467613db8b38fbab0ec1ec5b94707443",
+      "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc",
+      "modified": "2025-05-31T13:08:42+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V305.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    }
+  ],
+  "v302_cross_mirror": {
+    "size_md5_match": true,
+    "other_source": "https://archive.org/details/v-8-t-615-t-02-lf-1-v-302",
+    "note": "Matches reported size and MD5, not independently hashed binary or verified manufacturer signature."
+  },
+  "v305": {
+    "build_suffix": "UNVERIFIED",
+    "downloaded": false,
+    "installation": "HOLD"
+  },
+  "research_sources": [
+    {
+      "language": "Russian",
+      "name": "4PDA",
+      "url": "https://4pda.to/forum/index.php?showtopic=1040297&st=57100",
+      "note": "V302/V305 owner reports including ARC troubleshooting"
+    },
+    {
+      "language": "Spanish",
+      "name": "Mundo Técnico",
+      "url": "https://www.mundotecnico.info/"
+    },
+    {
+      "language": "English",
+      "name": "AVS Forum",
+      "url": "https://www.avsforum.com/posts/63559388/"
+    },
+    {
+      "language": "Multilingual",
+      "name": "TCL Telegram",
+      "url": "https://t.me/tclupdates"
+    }
+  ]
+}

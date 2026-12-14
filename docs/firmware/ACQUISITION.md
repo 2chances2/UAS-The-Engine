@@ -11,3 +11,8 @@
 [TCL Updates](https://t.me/tclupdates) · [Discussion](https://t.me/tclupdates_discussion) · [Firmware bot](https://t.me/FirmwareTCLbot)
 
 Private mirror pipeline: source URL → authorized remote URL import → verify size and hash → register cloud file ID → independent backup → offline inspection. pCloud remote upload and OAuth MCP, or MultCloud free transfer allowance, are candidate routes; no authenticated transfer available today. Preserve original filenames under separate source directories. No public redistribution or firmware installation.
+
+
+## Global research: verified Yandex folder metadata
+
+[13 T615T02 OTA files with exact sizes and provider hashes](YANDEX-T615T02.md). [Original archive](https://disk.yandex.ru/d/kMq8a69TSK2I_A). V302 size/MD5 matches the Internet Archive listing; V305 metadata obtained, binary acquisition remains open. No language or geographic source restriction; preserve evidence and rights.

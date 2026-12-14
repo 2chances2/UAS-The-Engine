@@ -61,5 +61,19 @@
     "No new binary downloaded or mirrored. No account sign-in or paid transfer initiated.",
     "Reported hashes not independently calculated; copies with different sizes must not be treated as duplicates.",
     "Private backups only, subject to redistribution rights; no installation or cross-board flash."
-  ]
+  ],
+  "yandex_archive": {
+    "path": "yandex-t615t02.json",
+    "folder": "https://disk.yandex.ru/d/kMq8a69TSK2I_A",
+    "total_files": 13,
+    "total_bytes": 22567839585,
+    "v305": {
+      "filename": "V8-T615T02-LF1V305.zip",
+      "size": 1812489207,
+      "sha256_reported": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc",
+      "md5_reported": "467613db8b38fbab0ec1ec5b94707443",
+      "status": "PUBLIC_METADATA_RETRIEVED_NOT_ACQUIRED"
+    },
+    "v302_cross_mirror_size_md5_match": true
+  }
 }
