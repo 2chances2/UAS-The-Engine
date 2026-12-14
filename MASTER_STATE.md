@@ -55,3 +55,7 @@ OEM gate: developer settings enabled, native development activity resolves, serv
 Selections from every historical controller are next-version requirements, not physical PASS. Preserve all selected requirements; max 20 per batch. Offline engine remains independently usable; optional API agent with scoped tools and approval. Keep private credentials private. Reports: /sdcard/Download/TCL; some inherited export paths still need correction. Prioritize qualified factory recovery and OEM eligibility, external connectivity during playback, PiP, then compatible companion UI. Preserve 1080p60 Android UI and native 4K/HDR/Dolby/HDMI/audio/remote/DRM.
 ## Archives
 Read history/2026-12-13-dev85-99.md, history/dev99-source-manifest.tsv, docs/UAS_The_Engine_Merged_Master_DEV99.pdf, releases/dev99.sh. Full raw master archive is separately retained locally; privacy-minimized 28-page merged master in Git. All DEV85–99 sources added and readback verified. This GitHub archival synchronization is explicitly authorized for this checkpoint only; future sync HOLD. v1.0.0 and destructive deployment HOLD. No new device version generated or tested during archival operation.
+
+
+## DEV120 physical qualification
+11 PASS / 7 PARTIAL / 2 HOLD. 13/13 isolated checks. Published Light/Full hashes unchanged. [Findings](releases/dev120/qualification/dev120-findings.txt) · [Hardware compatibility](docs/hardware-compatibility.md). DEV119 startup hook remains active; candidate companion audit and verified export manually tested. Cold boot and full regression pending.

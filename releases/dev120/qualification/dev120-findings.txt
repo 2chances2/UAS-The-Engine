@@ -1,0 +1,26 @@
+UAS DEV120 | Recovery interface and startup reliability | 2026-12-14
+Physical qualification batch for published DEV120 Light/Full, not new release bytes.
+20 assignments: 11 PASS, 7 PARTIAL, 2 HOLD. PASS scope is explicitly limited.
+01 PARTIAL: original DEV100/119 backup manifests and DEV120 release manifests verified; historical queue and registry paths preserved; unresolved DEV100-119 requirements remain open; full closure audit not complete.
+02 PARTIAL: existing log confirms ARM Bionic sigsetjmp SIGSEGV (signal 11); isolated ledger passes three times, exact trigger of full pipeline not proven.
+03 PARTIAL: Bash 5.3.20 arm-unknown-linux-androideabi, uname armv8l, three isolated ledger and ten startup fixture checks pass; no full upstream runtime compatibility certification.
+04 PASS: exact original release_ledger/file_metrics/release_compare isolated without full main; 3/3 identical 2103-byte output hashes.
+05 PASS: isolated regression harness created and executed on TV, 13/13 overall including 10 fixture cases. Fixture HOME, key and adb are synthetic; production ADB not invoked by fixture.
+06 PASS simulated: delayed readiness returned success on attempt 3.
+07 PASS simulated: unavailable ADB returns HOLD after three attempts, no starter.
+08 PASS simulated: held lock suppresses duplicate invocation.
+09 PASS simulated: never-ready exhausts three retries; unauthorized/wrong identity stop after one; mismatched key stops.
+10 PARTIAL: simulated missing Shizuku service starts exactly once and failure stops; existing live PID5321 operational. No live service intentionally stopped; native restoration physically verified earlier DEV117, actual cold boot unverified.
+11 PARTIAL: extracted original profile_capture/profile_check tested independently; stable Dolby/DTS value 2 -> 0 drift detected, saved baseline unchanged; companion implements audit after readiness but automatic hook not replaced, cold boot not certified. No setting override.
+12 PASS scoped: companion performs bounded export retries and compares actual destination SHA256, live receipt export verified; fixture original export failure retains local receipt. No automatic hook change.
+13 HOLD: RebootNya package requests Shizuku API permission; Android dumpsys did not establish native app-level consent. No permission granted or confirmation activated.
+14 PASS scoped: directional selection sequence Lock Screen -> Reboot -> System UI -> Recovery -> Bootloader -> Power Off -> Bootloader; no center/confirm clicks; app force-stopped and Termux restored. Full GUI focus and activation unqualified.
+15 PASS scoped: standalone blue/pink graphical read-only recovery inventory HTML prototype created; no native APK/browser execution verified. No destructive controls.
+16 PARTIAL: TVPilot official source/release research; independent signing pin not found, no install.
+17 PARTIAL: OmniShizuku official source/release/security research and Tsuyu README/AGENTS signing continuity; no independent certificate pin established; staged APKs unchanged.
+18 HOLD: only reference TV host available, USB host_connected false, fastboot enumeration empty. No new boot transition.
+19 PASS scoped: original controller, all three backup hooks, DEV119 candidate and DEV120 published hashes verified; fixture identity/lock checks and prior rollback rehearsal retained. No new hook deployment.
+20 PASS: consolidated report, regression harness, companion, profile auditor, hardware compatibility registry and recovery interface saved with destination checksums.
+Published DEV120 Light SHA f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5; Full SHA 93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e. Source bytes preserved.
+Hardware catalog recovered from original DEV100 family_catalog and upgrade_candidates and DEV99 archive; current reference data sampled. Other models and Android upgrades are research candidates, not support claims. Physical MMC capacity/type access denied; data partition size measured.
+Native recovery, independent Fastboot, exact firmware, native full D-pad/consent, full regression, cold boot, automatic profile integration and publisher pins remain open. No reboot/flash/unlock/reset/grant/protected writes. Stable v1.0.0 HOLD.

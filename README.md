@@ -20,6 +20,22 @@
 
 **Light** provides focused startup and Shizuku continuity. **Full** retains the cumulative engineering engine, research registry, diagnostics, recovery tools and project-memory workflows. Both editions share a verification-first development model with versioned evidence, checksums, rollback and explicit hardware qualification gates. Universal-device support is a development objective, not a claim of compatibility with every device.
 
+## Hardware compatibility and future support
+
+[Complete brand / model / board / CPU / drive / driver / Android registry](docs/hardware-compatibility.md) · [Recovery interface prototype](docs/dev120-recovery-interface.html) · [DEV120 qualification findings](releases/dev120/qualification/dev120-findings.txt)
+
+| Device family | Current qualification |
+|---|---|
+| TCL 75Q750G, G05/C05, MT9615/mt5889 | Physically tested reference; Android 11/API30 |
+| Q750G 55/65/85, Canadian 65/75 variants | Candidate; exact board/region validation required |
+| R646 55/65/75, C728/C735/C835/C935/C825 | Historical research candidates |
+| C745/C845 X1 and X2 | Separate board/firmware gates; X2 T653/Pentonic |
+| Other brands and boards | Future research; no model-level acceptance |
+
+Reference hardware: four CPU cores; ARMv7 application userspace; Mali-G52/OpenGL ES 3.2; mmcblk0 block device; 22,891,696 KiB data volume; approximately 2.66 GiB RAM. Exact drive type and capacity not verified. Android 14/16 generic images are research candidates only, not compatible firmware releases.
+
+DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regression checks passed. Published Light and Full source remain unchanged; true cold boot, full regression, external Fastboot, stock recovery and exact OEM firmware remain open.
+
 ## Current engineering checkpoint
 
 ![DEV120 current engineering progress](docs/dev120-progress.svg)
@@ -43,6 +59,7 @@ Two independently published experimental editions: [Full v0.0.120](https://githu
 | DEV117 | 6 | 8 | 6 |
 | DEV118 | 15 | 4 | 1 |
 | DEV119 | 7 | 11 | 2 |
+| DEV120 qualification | 11 | 7 | 2 |
 
 RebootNya is installed; three other APKs remain staged. Native Bash SIGSEGV was isolated to the monolithic startup path; the exact trigger remains unproven. DEV119 lightweight startup hook is active, with verified original backup and rollback rehearsal. The DEV120 merged candidate is **not** installed as the active full controller. Actual stock recovery, independent Fastboot, cold boot and full legacy regression remain open. Counts measure individual assignments, not product completion.
 

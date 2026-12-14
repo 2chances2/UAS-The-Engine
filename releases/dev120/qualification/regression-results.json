@@ -1,0 +1,105 @@
+[
+  {
+    "test": "isolated ledger run 1",
+    "passed": true,
+    "rc": 0,
+    "bytes": 2103,
+    "sha256": "a7da0625f070cbbe0d5e90300269893606d93770830d3b38ab45196c8729239d"
+  },
+  {
+    "test": "isolated ledger run 2",
+    "passed": true,
+    "rc": 0,
+    "bytes": 2103,
+    "sha256": "a7da0625f070cbbe0d5e90300269893606d93770830d3b38ab45196c8729239d"
+  },
+  {
+    "test": "isolated ledger run 3",
+    "passed": true,
+    "rc": 0,
+    "bytes": 2103,
+    "sha256": "a7da0625f070cbbe0d5e90300269893606d93770830d3b38ab45196c8729239d"
+  },
+  {
+    "test": "fixture delay",
+    "passed": true,
+    "rc": 0,
+    "attempts": 3,
+    "starter_calls": 0,
+    "export_pending": false,
+    "adb_calls": 33
+  },
+  {
+    "test": "fixture offline",
+    "passed": true,
+    "rc": 2,
+    "attempts": 3,
+    "starter_calls": 0,
+    "export_pending": false,
+    "adb_calls": 9
+  },
+  {
+    "test": "fixture never_ready",
+    "passed": true,
+    "rc": 2,
+    "attempts": 3,
+    "starter_calls": 0,
+    "export_pending": false,
+    "adb_calls": 30
+  },
+  {
+    "test": "fixture unauthorized",
+    "passed": true,
+    "rc": 2,
+    "attempts": 1,
+    "starter_calls": 0,
+    "export_pending": false,
+    "adb_calls": 1
+  },
+  {
+    "test": "fixture wrong_device",
+    "passed": true,
+    "rc": 2,
+    "attempts": 1,
+    "starter_calls": 0,
+    "export_pending": false,
+    "adb_calls": 2
+  },
+  {
+    "test": "fixture restore",
+    "passed": true,
+    "rc": 0,
+    "attempts": 1,
+    "starter_calls": 1,
+    "export_pending": false,
+    "adb_calls": 15
+  },
+  {
+    "test": "fixture starter_fail",
+    "passed": true,
+    "rc": 2,
+    "attempts": 1,
+    "starter_calls": 1,
+    "export_pending": false,
+    "adb_calls": 12
+  },
+  {
+    "test": "fixture export_fail",
+    "passed": true,
+    "rc": 0,
+    "attempts": 1,
+    "starter_calls": 0,
+    "export_pending": true,
+    "adb_calls": 12
+  },
+  {
+    "test": "fixture duplicate lock",
+    "passed": true,
+    "rc": 2
+  },
+  {
+    "test": "fixture key mismatch",
+    "passed": true,
+    "rc": 2
+  }
+]
