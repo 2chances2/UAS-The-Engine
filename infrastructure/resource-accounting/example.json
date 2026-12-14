@@ -1,0 +1,16 @@
+{
+  "task_id": "UAS-breakthrough-2026-12-14",
+  "input_tokens": null,
+  "output_tokens": null,
+  "energy_wh": null,
+  "onsite_water_ml": null,
+  "grid_water_ml": null,
+  "co2e_g": null,
+  "api_cost_usd": null,
+  "tool_cost_usd": null,
+  "local_energy_wh": null,
+  "human_minutes": null,
+  "hardware_cost_usd": null,
+  "new_evidence": "Four manufacturer inquiries sent; no reply yet",
+  "decision": "REVIEW: wait for genuinely new evidence; do not repeat identical inventory"
+}

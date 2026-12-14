@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-14",
+  "scope": "Public or appropriately licensed repair and open-source documentation, no confidential keys, no purchased services, no cross-model firmware deployment",
+  "contacts": [
+    {
+      "brand": "TCL",
+      "channel": "USsupport@tcl.com",
+      "status": "SENT_PREVIOUS_TURN",
+      "id": "0a756cc1-7b85-4c55-b0df-f766e62c9734",
+      "model": "75Q750G"
+    },
+    {
+      "brand": "MediaTek",
+      "channel": "sales@mediatek.com",
+      "status": "SENT_PREVIOUS_TURN",
+      "id": "49a706a9-463d-4f46-9485-99f39f81b775",
+      "model": "MT9615"
+    },
+    {
+      "brand": "Philips / TP Vision",
+      "channel": "open.source@tpvision.com",
+      "status": "SENT",
+      "id": "559abb5a-bdcd-491a-aba9-f49db4d846a5",
+      "candidate": "55OLED707/12; 50PUS8517/12, community-reported MT5895 and Android 11",
+      "source": "https://cleanyour.tv/tvs"
+    },
+    {
+      "brand": "Hisense",
+      "channel": "service@hisense-usa.com",
+      "status": "SENT",
+      "id": "19b4237b-f759-47e4-89f9-a169638f1234",
+      "candidate": "U7H Android 11; A7N/QD5N community-reported Android 12, different boards",
+      "source": "https://www.rtings.com/tv/reviews/hisense/u7h-u7-u75h"
+    },
+    {
+      "brand": "Xiaomi",
+      "channel": "support.global@support.mi.com",
+      "status": "SENT",
+      "id": "a59af427-9cb0-4167-a066-9868df35bdd5",
+      "candidate": "Q2 50/55/65, MTK9611 OEM-confirmed, exact stock OS to confirm",
+      "source": "https://www.mi.com/global/support/faq/details/KA-501202/"
+    },
+    {
+      "brand": "Sharp Consumer Europe",
+      "channel": "service.gb@sharpconsumer.eu",
+      "status": "SENT",
+      "id": "ab2da9e7-ee8e-4d30-b23d-d911993af4d9",
+      "candidate": "55GP6260E, community-reported MTK9612 Android 11",
+      "source": "https://cleanyour.tv/tvs"
+    },
+    {
+      "brand": "Sony",
+      "status": "PUBLIC_SOURCE_LOCATED_NO_REQUEST_SENT",
+      "candidate": "KD-65X85K and related BRAVIA source release 6.5771; community MT5895 reports, stock OS requires confirmation",
+      "source": "https://oss.sony.net/Products/Linux/TV/XR-65A95K_USA_Ver65771.html",
+      "contact": "https://oss.sony.net/ContactUS/ContactUS.html"
+    }
+  ],
+  "next_candidates": [
+    "Skyworth",
+    "Panasonic",
+    "Toshiba (regional licensees)",
+    "JVC (regional licensees)",
+    "Motorola / Newsan",
+    "Nokia / StreamView",
+    "Thomson"
+  ],
+  "note": "Not exhaustive. Related MediaTek silicon is not identical motherboard or firmware. Android 13 TV was a Google developer release (https://developer.android.com/tv/release/13); verify any OEM-specific retail claims individually. No physical device modification or new assignment closure."
+}
