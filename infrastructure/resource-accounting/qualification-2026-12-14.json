@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "environment": "local isolated Python; not TV",
+  "tests": {
+    "unittest": "15/15",
+    "pytest": "15/15 same cases",
+    "py_compile": "PASS",
+    "provider_cli": "2/2 live aggregate inputs",
+    "api_import": "synthetic fixture",
+    "history_import": "synthetic fixture"
+  },
+  "source_sha256": {
+    "telemetry_import": "610013672b4fea20d142ff077cd1d4a9729c63915053d759b000a132734e25c9",
+    "test_telemetry_import": "c0dd9144fa08282d1ba19c4c24baa0686b702027be47a499c7f36a2770730930"
+  },
+  "actual_chat_tokens": null,
+  "actual_chat_energy_wh": null,
+  "actual_chat_water_ml": null,
+  "internal_cost_usd": null,
+  "tv_deployment": "HOLD_OFFLINE",
+  "live_openai_api_usage": "not connected",
+  "provider_aggregate_snapshots": "local only",
+  "outreach_followups": 6
+}

@@ -11,3 +11,17 @@ Reference scenarios use the OpenAI December 9, 2026 report on July 2026 ChatGPT/
 Optional future telemetry: OpenTelemetry GenAI input/output token counters (https://opentelemetry.io/blog/2026/genai-observability/), CodeCarbon local energy/emissions (https://docs.codecarbon.io/3.3/explanation/methodology/), ML.ENERGY benchmarks (https://ml.energy/leaderboard/). Do not install or expose telemetry by default. Track actual invoices and hardware power independently. No private prompts or credentials in ledger.
 
 Prioritize new evidence, reuse pinned records, batch nonduplicative requests, stop unchanged tests, and hold on missing dependencies. Review incremental money/time/energy/water against the owner's roughly $80 alternative, recognizing native-TV repair has separate value. Never treat a missing measurement as zero. No automatic spend or environmental claim. Existing 130-task queue and DEV120 releases remain unchanged.
+
+## v0.2 — Offline telemetry import and qualification (2026-12-14)
+
+Run from this directory:
+
+`python telemetry_import.py api saved-response.json`
+
+`python telemetry_import.py provider normalized-provider-input.json`
+
+`python telemetry_import.py history conversations.json --id YOUR_SELECTED_CONVERSATION_ID`
+
+Only supplied API usage fields are treated as provider-reported tokens. Cached input and reasoning subsets are not added twice. History parser supports the tested mapping/current_node export shape, counts visible text and messages only, never uploads conversation contents and cannot recover actual model token usage. Provider credit and time metrics stay separate and retain account/workspace scope. Live provider import tested with Firecrawl and Basic Memory; account totals not committed because they can include unrelated work. No API requests, purchases, new packages, or hidden telemetry access. No live ChatGPT token, power, water or internal cost access. TV offline; deployment HOLD, no retry loop. Local Python unittest 15/15, pytest 15/15 (same tests), py_compile PASS, two provider CLI imports PASS. API/history tests synthetic only. CodeCarbon and tiktoken absent; no installation. OpenTelemetry API available, no live trace exporter configured or tested. Preserve DEV120 and queue. Six sustainability follow-ups sent; see outreach registry.
+
+Official references: https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data ; https://platform.openai.com/docs/api-reference/usage ; https://openai.com/index/how-much-water-and-electricity-does-ai-use/ .
