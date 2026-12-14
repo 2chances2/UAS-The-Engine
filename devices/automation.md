@@ -1,3 +1,7 @@
 # Recurring discovery protocol
 
 Read the current registry and prior receipts. Review at most 10 new or materially changed records per day. Rotate brands, prioritizing missing exact model/region, board/panel, chipset, firmware, Android build, kernel and driver evidence. Use manufacturer support/OSS sources, pinned upstream catalogs and clearly marked community reports. Keep aliases provisional and preserve conflicts. Record source/revision, timestamp and hash where available. Append new evidence and update canonical summaries via non-force Git commits; no duplicates, mass branch creation, raw log publication, automated messages, paid services, firmware installation or destructive device commands. No repetitive unchanged checks. Add brand branches only as active workspaces. Do not treat missing evidence as a failed device or supported device. Report meaningful changes and blockers. A scheduled ChatGPT task is separate from GitHub Actions; no runner billing authorized.
+
+## Capability and update integration
+
+Read the hardware-first matrix at `devices/capabilities.json` and cross-index at `infrastructure/registries/system-resources.json`. Append evidence per exact device variant; do not infer support from hardware declarations. Observe update metadata at `updates/channels.json`; never install. Keep the weekly report separate from discovery. Follow `docs/privacy.md` and record only sanitized summaries.

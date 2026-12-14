@@ -12,3 +12,7 @@ Status: PRIVATE PREPARATION. Do not change repository visibility until a separat
 - Keep stable release gated; no automatic flash/unlock, no unverified install instructions.
 
 No public visibility change, tag creation, or outbound message is authorized by this documentation-only redesign.
+
+## Professional interface and privacy review
+
+The new read-only UAS TV Light/Full candidates and preliminary privacy scanner have offline fixture evidence. No current export or repository history has passed a complete privacy review. Use an explicitly staged clean export, scan every file and name, manually inspect any flagged or unrecognized content, exclude private registry receipts and raw historical artifacts, and obtain publication approval. Check [privacy policy](privacy.md) and [CLI migration](../tools/README.md).
