@@ -103,3 +103,15 @@ The 43-file archive includes source metadata, licenses, SQLite catalog, queue sn
 
 TCL T653 root/unlock reports and related MT15/C745 service documentation are research evidence, not Q750G qualification. Exact physical PCB identity, documented service interface, independent transport and exact factory recovery remain open. Published DEV120 Light/Full releases unchanged; no new wave executed.
 
+
+
+## DEV123 — Connectivity and evidence intelligence
+
+**60 / 130 evaluated** · 21 PASS · 37 PARTIAL · 2 HOLD · 70 QUEUED. Wave 3: 5 scoped PASS, 14 PARTIAL, 1 HOLD.
+
+Native Android TV Remote Service v7.00.999235495 responds on local TCP 6466/6467 (reachability only, not pairing or authenticated commands). Existing ADB identity/key continuity verified. Bluetooth key mapping, Cast/AirPlay package inventory and 11 pinned upstream project reviews recorded. Official Android skill index 44 entries and Agent Skills index 26 entries; representative documents held locally as reference, not activated. A4 TV Bridge upstream identified. New isolated deterministic agent router/evidence memory and network registry passed 15 fixtures (11 + 4); SQLite reopen integrity passed. No LLM runtime, new MCP server, SSH listener, pairing, external scan, package installation or independent USB transport qualified. DEV120 Light/Full and active startup unchanged.
+
+[Current queue](releases/dev123/queue.json) · [Wave 3 findings](releases/dev123/findings.txt) · [Remote/AI integration contracts](docs/registry/remote-ai-contracts.md) · [Upstream skills and source provenance](docs/registry/skills-provenance.json) · [Unified integration registry](docs/registry/integrations.json) · [Agent prototype](releases/dev123/dev123-agent-engine.py) · [Network registry](releases/dev123/network-registry.json)
+
+![DEV123 progress](docs/dev123-progress.svg)
+

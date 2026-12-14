@@ -1,0 +1,22 @@
+DEV123 | Connectivity, remote systems and AI | 2026-12-14
+20 evaluated (041–060): 5 PASS, 14 PARTIAL, 1 HOLD. Cumulative 21 PASS, 37 PARTIAL, 2 HOLD, 70 QUEUED; 60/130 evaluated. Scope-specific results. No pairing, external network scan, package install, service exposure, firmware modification or boot transition.
+41 PARTIAL: Tellyscope pinned upstream GPL-3.0, phone-side Wi-Fi ADB workflow and existing model catalog reviewed; no phone-side APK/signing or paired session qualified.
+42 PARTIAL: AndroidTVRemote2 Apache-2.0 upstream pinned, native Google Remote Service 7.00.999235495 and local TCP 6466/6467 responsive; no TLS/client auth or pairing.
+43 PARTIAL: Python Android TV MIT upstream pinned; independent fixed Python subprocess ADB adapter tested with exact identity and shell UID2000; upstream package not installed or executed.
+44 PARTIAL: Scrcpy Apache-2.0 upstream pinned, target API21+ documented, reference API30; host executable absent and mirror/control not tested.
+45 HOLD: Desktop Commander lists only reference television; Fastboot enumeration empty. Independent workstation, USB device mode and recovery transport not qualified.
+46 PARTIAL: Termux OpenSSH package candidate 10.6p2-1 and official recipe identified; key-only restricted SSH/SFTP contract documented. No package or service installed.
+47 PASS: Scoped research: Bluetooth ON, HID-related input sources and Generic.kl directional, home, back, enter and volume mapping inventoried; no physical controller pairing or playback.
+48 PARTIAL: Google Cast package 3.74.1015734857.04, TCL AirPlay2 1.1.29 and MediaTek AirPlay 1.1.25 detected; media_router and NSD services present. No peer discovery, DLNA or streaming test.
+49 PARTIAL: A4 TV Bridge actual upstream RatherAsif04/A4-TV-Bridge identified; MIT, phone API26+, Bluetooth HID/Wi-Fi ADB advertised. Root/system-change features excluded; exact APK/publisher and live session pending.
+50 PASS: Local network registry SQLite/JSON created with verified existing ADB public-key continuity, strict identity, explicit transport. Four fixtures passed and persisted reference reopened; no other peers authenticated.
+51 PARTIAL: Official Android skills pinned index contains 44 SKILL.md entries; representative Compose performance document retrieved and hashed. No bulk import/activation or Android TV runtime qualification.
+52 PARTIAL: Addy Osmani Agent Skills pinned MIT index contains 26 skills, representative browser testing document retrieved; review lifecycle mapped, no plugin installed.
+53 PARTIAL: Android TV Tune MIT pinned source and skill snapshot retrieved; reversible workflow claims reviewed, no debloat actions or imported instructions executed.
+54 PASS: Evals-inspired deterministic expected-result methodology implemented: 8 routing + 3 memory assertions pass; upstream Evals license file MIT, API metadata NOASSERTION. No LLM/API evaluation or upstream package execution.
+55 PARTIAL: Autoresearch pinned README and program concept reviewed; bounded offline experimentation contract, no GPU training or upstream code reuse. SPDX metadata absent.
+56 PARTIAL: Graphify Apache-2.0 pinned source and representative skill reviewed; Python >=3.11.5,<3.15 dependency gate recorded, no graphify runtime executed.
+57 PARTIAL: Context Mode pinned source, Elastic-2.0 license and Node >=24.15.0 requirements recorded; skill sample retrieved, no installation.
+58 PARTIAL: Three architecture-review/hardware-audit/qa-evidence role contracts implemented as deterministic labels; no autonomous LLM agents launched.
+59 PASS: Dependency-aware routing candidate passed 8 fixtures covering scope, role, mutation, prerequisites and external qualification. No autonomous command execution.
+60 PASS: Persistent SQLite evidence memory stores 3 records, content hashes and status; duplicate persist stays at 3; reopened integrity ok. Evidence storage, not self-training.

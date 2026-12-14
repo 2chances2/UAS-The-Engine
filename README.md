@@ -36,6 +36,16 @@ Reference hardware: four CPU cores; ARMv7 application userspace; Mali-G52/OpenGL
 
 DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regression checks passed. Published Light and Full source remain unchanged; true cold boot, full regression, external Fastboot, stock recovery and exact OEM firmware remain open.
 
+## DEV123 — Connectivity and evidence intelligence
+
+**60 / 130 evaluated** · 21 PASS · 37 PARTIAL · 2 HOLD · 70 QUEUED. Wave 3: 5 scoped PASS, 14 PARTIAL, 1 HOLD.
+
+Native Android TV Remote Service v7.00.999235495 responds on local TCP 6466/6467 (reachability only, not pairing or authenticated commands). Existing ADB identity/key continuity verified. Bluetooth key mapping, Cast/AirPlay package inventory and 11 pinned upstream project reviews recorded. Official Android skill index 44 entries and Agent Skills index 26 entries; representative documents held locally as reference, not activated. A4 TV Bridge upstream identified. New isolated deterministic agent router/evidence memory and network registry passed 15 fixtures (11 + 4); SQLite reopen integrity passed. No LLM runtime, new MCP server, SSH listener, pairing, external scan, package installation or independent USB transport qualified. DEV120 Light/Full and active startup unchanged.
+
+[Current queue](releases/dev123/queue.json) · [Wave 3 findings](releases/dev123/findings.txt) · [Remote/AI integration contracts](docs/registry/remote-ai-contracts.md) · [Upstream skills and source provenance](docs/registry/skills-provenance.json) · [Unified integration registry](docs/registry/integrations.json) · [Agent prototype](releases/dev123/dev123-agent-engine.py) · [Network registry](releases/dev123/network-registry.json)
+
+![DEV123 progress](docs/dev123-progress.svg)
+
 ## DEV121–122 consolidated engineering archive
 
 **40 / 130 assignments evaluated** · 16 PASS · 23 PARTIAL · 1 HOLD · 90 QUEUED.

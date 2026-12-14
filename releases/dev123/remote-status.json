@@ -1,0 +1,17 @@
+{
+  "reference": "TCL-75Q750G",
+  "identity": {
+    "ro.product.device": "G05",
+    "ro.product.board": "C05",
+    "ro.software.version_id": "V8-T615T02-LF1V305",
+    "ro.build.version.sdk": "30",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi"
+  },
+  "transport": "existing authorized ADB loopback",
+  "remote_tcp_connect_rc": {
+    "6466": 0,
+    "6467": 0
+  },
+  "scope": "TCP reachability only; no pairing/session authentication",
+  "remote_service_version": "versionName=7.00.999235495"
+}

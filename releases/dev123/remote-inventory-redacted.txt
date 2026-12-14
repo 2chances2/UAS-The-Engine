@@ -1,0 +1,102 @@
+LOCAL TRANSPORT
+device
+2000
+30
+armeabi-v7a,armeabi
+Android Debug Bridge version 1.0.41
+Version 37.0.1-android-tools
+Installed as /data/data/com.termux/files/usr/bin/adb
+HOST TOOLS
+ssh unavailable
+sftp unavailable
+sshd unavailable
+scrcpy unavailable
+/data/data/com.termux/files/usr/bin/python
+/data/data/com.termux/files/usr/bin/node
+/data/data/com.termux/files/usr/bin/git
+/data/data/com.termux/files/usr/bin/fastboot
+REMOTE PACKAGES
+package:com.mediatek.AirplayAPK
+package:com.android.bluetooth.auto_generated_rro_product__
+package:moe.shizuku.privileged.api
+package:com.tcl.airplay2
+package:com.android.bluetooth.auto_generated_rro_vendor__
+package:com.google.android.apps.education.cast2class
+package:com.google.android.tv.remote.service
+package:dev.koolest
+package:com.android.bluetooth
+REMOTE SERVICES
+31	bluetooth_manager: [android.bluetooth.IBluetoothManager]
+38	connectivity: [android.net.IConnectivityManager]
+39	connmetrics: [android.net.IIpConnectivityMetrics]
+68	hdmi_control: [android.hardware.hdmi.ITclHdmiControlServiceEx]
+73	input: [android.hardware.input.IInputManager]
+74	input_method: [com.android.internal.view.IInputMethodManager]
+75	inputflinger: [android.input.IInputFlinger]
+96	media_router: [android.media.IMediaRouterService]
+135	servicediscovery: [android.net.nsd.INsdManager]
+164	tv_input: [android.media.tv.ITvInputManager]
+176	wifi: [android.net.wifi.IWifiManager]
+177	wifinl80211: [android.net.wifi.nl80211.IWificond]
+178	wifip2p: [android.net.wifi.p2p.ITclWifiP2pManagerEx]
+179	wifiscanner: [android.net.wifi.IWifiScanner]
+FEATURES
+feature:android.hardware.bluetooth
+feature:android.hardware.bluetooth_le
+feature:android.hardware.ethernet
+feature:android.hardware.usb.host
+feature:android.hardware.wifi
+feature:android.hardware.wifi.direct
+feature:android.hardware.wifi.passpoint
+feature:android.software.leanback
+feature:android.software.leanback_only
+BLUETOOTH
+1
+  enabled: true
+  state: ON
+0 BLE apps registered
+INPUT
+  Device 7: virtual-search
+    Sources: 0x00000701
+    KeyboardType: 1
+      KeyboardType: 1
+  Device 6: sim-mouse
+    Sources: 0x00002703
+    KeyboardType: 1
+      KeyboardType: 1
+  Device 5: sim-kb
+    Sources: 0x00000701
+    KeyboardType: 1
+      KeyboardType: 1
+    Sources: 0x00000301
+    KeyboardType: 2
+      KeyboardType: 2
+  Device 4: gIrTouch_Mouse
+    Sources: 0x0010200a
+    KeyboardType: 0
+  Device 3: MTK TV KEYPAD
+    Sources: 0x00000101
+    KeyboardType: 1
+      KeyboardType: 1
+  Device 2: MStar Smart TV IR Receiver
+    Sources: 0x00000301
+    KeyboardType: 1
+      KeyboardType: 1
+CAST
+package:/data/app/[redacted]/[package-path]/base.apk
+package:/data/app/[redacted]/[package-path]/base.apk
+package:/data/app/[redacted]/[package-path]/base.apk
+package:/data/app/[redacted]/[package-path]/split_AdsDynamite_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_CronetDynamite_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_DynamiteLoader_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_DynamiteModulesA_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_DynamiteModulesC_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_GoogleCertificates_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_MapsDynamite_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_MeasurementDynamite_installtime.apk
+package:/data/app/[redacted]/[package-path]/split_config.en.apk
+package:/data/app/[redacted]/[package-path]/split_config.xhdpi.apk
+Service media_router: found
+Service servicediscovery: found
+SSH
+FASTBOOT

@@ -1,0 +1,380 @@
+[
+  {
+    "repo": "man15h/tellyscope",
+    "url": "https://github.com/man15h/tellyscope",
+    "execution": "NONE",
+    "license": "GPL-3.0",
+    "branch": "main",
+    "archived": false,
+    "commit": "3a72cf4db339a034eb358baf2289112b742d698f",
+    "skills": [],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "bytes": 35149
+      },
+      {
+        "path": "README.md",
+        "sha256": "618482d58e8d8d6fd8d813634a1bf14947dc9934ff60f32a478d8593720001f2",
+        "bytes": 17280
+      }
+    ]
+  },
+  {
+    "repo": "tronikos/androidtvremote2",
+    "url": "https://github.com/tronikos/androidtvremote2",
+    "execution": "NONE",
+    "license": "Apache-2.0",
+    "branch": "main",
+    "archived": false,
+    "commit": "387de891bd7d0cacf44ede7841470db153c53009",
+    "skills": [],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "bytes": 11357
+      },
+      {
+        "path": "README.md",
+        "sha256": "93e231db1517af755c65c962528d4893d0b177f6b77db495c66975562d130b2b",
+        "bytes": 2724
+      },
+      {
+        "path": "pyproject.toml",
+        "sha256": "f6f39b72f31d085b2159ede6649cf27fad3025f309e0a96c3f2249b064856bce",
+        "bytes": 2814
+      }
+    ]
+  },
+  {
+    "repo": "JeffLIrion/python-androidtv",
+    "url": "https://github.com/JeffLIrion/python-androidtv",
+    "execution": "NONE",
+    "license": "MIT",
+    "branch": "master",
+    "archived": false,
+    "commit": "343b74ea7bb3d159f8a715190b4b9d8c00c2c0fd",
+    "skills": [],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "785a5a1a3bab65712005802581572b57c4b519ac1676492027bd422210541464",
+        "bytes": 1077
+      }
+    ]
+  },
+  {
+    "repo": "Genymobile/scrcpy",
+    "url": "https://github.com/Genymobile/scrcpy",
+    "execution": "NONE",
+    "license": "Apache-2.0",
+    "branch": "master",
+    "archived": false,
+    "commit": "3d624f8bab1295f3e8afc104296024128f62189a",
+    "skills": [],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "01c12035bf35af37241298dc7ad538eb2a07e5c940437bc6876feeaa9d1951d0",
+        "bytes": 11387
+      },
+      {
+        "path": "README.md",
+        "sha256": "4141974ece616055fa99e6fe246e461647b9a85a4ae1b18872ea54bb4ce01547",
+        "bytes": 8139
+      }
+    ]
+  },
+  {
+    "repo": "android/skills",
+    "url": "https://github.com/android/skills",
+    "execution": "NONE",
+    "license": "Apache-2.0",
+    "branch": "main",
+    "archived": false,
+    "commit": "be1f7881aa19e20341208930ef7527eaca102d83",
+    "skills": [
+      "build-system/agp/agp-9-upgrade/SKILL.md",
+      "camera/camerax/SKILL.md",
+      "cars/android-for-cars-parked-apps/SKILL.md",
+      "device-ai/appfunctions/SKILL.md",
+      "device-ai/litert/litert-lm/SKILL.md",
+      "device-ai/litert/litert-runtime/SKILL.md",
+      "device-ai/ml-kit-genai-decision/SKILL.md",
+      "device-ai/ml-kit-genai-embedding/SKILL.md",
+      "device-ai/ml-kit-genai-prompt-api/SKILL.md",
+      "device-ai/mlkit-agent-api/SKILL.md",
+      "devtools/android-cli/SKILL.md",
+      "identity/digital-credentials/credential-holder/SKILL.md",
+      "identity/digital-credentials/credential-issuer/SKILL.md",
+      "identity/digital-credentials/credential-verifier/SKILL.md",
+      "identity/digital-credentials/phone-number-verification/SKILL.md",
+      "identity/restore-credentials/SKILL.md",
+      "identity/verified-email/SKILL.md",
+      "jetpack-compose/adaptive/SKILL.md",
+      "jetpack-compose/ink/ink-app-builder/SKILL.md",
+      "jetpack-compose/ink/ink-custom-brush-builder/SKILL.md",
+      "jetpack-compose/jetpack-compose-performance/SKILL.md",
+      "jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/SKILL.md",
+      "media/media3-cast-integration/SKILL.md",
+      "migration/ios-to-android/SKILL.md",
+      "navigation/navigation-3/SKILL.md",
+      "navigation/navigation-event/SKILL.md",
+      "performance/anr-audit-and-fix/SKILL.md",
+      "performance/r8-analyzer/SKILL.md",
+      "play/engage-sdk-integration/SKILL.md",
+      "play/play-billing-library-version-upgrade/SKILL.md",
+      "play/play-policy-insights/SKILL.md",
+      "profilers/android-profiler/SKILL.md",
+      "security/android-intent-security/SKILL.md",
+      "security/android-jni-security/SKILL.md",
+      "security/android-permissions-security/SKILL.md",
+      "system/edge-to-edge/SKILL.md",
+      "system/glance-appwidget-updates-and-memory/SKILL.md",
+      "system/glance-canonical-layouts/SKILL.md",
+      "testing/testing-setup/SKILL.md",
+      "tv/leanback-to-compose-tv-migration/SKILL.md",
+      "wear/wear-compose-m3/SKILL.md",
+      "wear/wear-widgets/SKILL.md",
+      "xr/display-glasses-with-jetpack-compose-glimmer/SKILL.md",
+      "xr/projected-hardware/SKILL.md"
+    ],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "ddb3ed68437a77d0650011d66435196f291c492989aeb0e673b1f9bf920fffb6",
+        "bytes": 3019
+      },
+      {
+        "path": "jetpack-compose/jetpack-compose-performance/SKILL.md",
+        "sha256": "ee512f95f861c9c9672b06fcc8231486cef77f020738177c7368ad86e1fed78c",
+        "bytes": 20807
+      }
+    ]
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "execution": "NONE",
+    "license": "MIT",
+    "branch": "main",
+    "archived": false,
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "skills": [
+      "skills/accessibility-engineering/SKILL.md",
+      "skills/api-and-interface-design/SKILL.md",
+      "skills/browser-testing-with-devtools/SKILL.md",
+      "skills/ci-cd-and-automation/SKILL.md",
+      "skills/code-review-and-quality/SKILL.md",
+      "skills/code-simplification/SKILL.md",
+      "skills/constraint-driven-development/SKILL.md",
+      "skills/context-engineering/SKILL.md",
+      "skills/debugging-and-error-recovery/SKILL.md",
+      "skills/deprecation-and-migration/SKILL.md",
+      "skills/documentation-and-adrs/SKILL.md",
+      "skills/doubt-driven-development/SKILL.md",
+      "skills/frontend-ui-engineering/SKILL.md",
+      "skills/git-workflow-and-versioning/SKILL.md",
+      "skills/idea-refine/SKILL.md",
+      "skills/incremental-implementation/SKILL.md",
+      "skills/interview-me/SKILL.md",
+      "skills/observability-and-instrumentation/SKILL.md",
+      "skills/performance-optimization/SKILL.md",
+      "skills/planning-and-task-breakdown/SKILL.md",
+      "skills/security-and-hardening/SKILL.md",
+      "skills/shipping-and-launch/SKILL.md",
+      "skills/source-driven-development/SKILL.md",
+      "skills/spec-driven-development/SKILL.md",
+      "skills/test-driven-development/SKILL.md",
+      "skills/using-agent-skills/SKILL.md"
+    ],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
+        "bytes": 1068
+      },
+      {
+        "path": "README.md",
+        "sha256": "0219902c8ff4e7fc562234ec2b4ed1b47bb56f12893f0beb5d3a036be195921d",
+        "bytes": 26062
+      },
+      {
+        "path": "skills/browser-testing-with-devtools/SKILL.md",
+        "sha256": "16375691721c2dd26b36037d2090509ea5c10628f336161a591900e25ca3fd00",
+        "bytes": 14684
+      }
+    ]
+  },
+  {
+    "repo": "ohernandezdev/android-tv-tune",
+    "url": "https://github.com/ohernandezdev/android-tv-tune",
+    "execution": "NONE",
+    "license": "MIT",
+    "branch": "main",
+    "archived": false,
+    "commit": "be121f06b9027d982f835281adb86b9078679c25",
+    "skills": [
+      ".claude/skills/android-tv-debloat/SKILL.md"
+    ],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+        "bytes": 1056
+      },
+      {
+        "path": "README.md",
+        "sha256": "eaa55541867716673f2f7193db147d26d38b16702504033f50ffac87116d9fba",
+        "bytes": 4913
+      },
+      {
+        "path": ".claude/skills/android-tv-debloat/SKILL.md",
+        "sha256": "11f960404886bc25fa42a0811b6b0e75979f6ce4e457455a53d1b3febadcd9f9",
+        "bytes": 5754
+      }
+    ]
+  },
+  {
+    "repo": "openai/evals",
+    "url": "https://github.com/openai/evals",
+    "execution": "NONE",
+    "license": "NOASSERTION",
+    "branch": "main",
+    "archived": false,
+    "commit": "8eac7a7de5215c907fbddc30efdaf316913eccdd",
+    "skills": [],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE.md",
+        "sha256": "055f213a5784ecbe4d24df5f539bd134490e327d5e83c51c2ba4e9d5cf308757",
+        "bytes": 7022
+      },
+      {
+        "path": "README.md",
+        "sha256": "f0b50bd53e2fbc81be774a6bfb0cf20997aa7509bd22925ae779a87d57c7c914",
+        "bytes": 6463
+      },
+      {
+        "path": "pyproject.toml",
+        "sha256": "98c876011a2c672545cfaada87335839bcb64558715e0bf7d38c111604e7cf3d",
+        "bytes": 1316
+      }
+    ]
+  },
+  {
+    "repo": "karpathy/autoresearch",
+    "url": "https://github.com/karpathy/autoresearch",
+    "execution": "NONE",
+    "license": null,
+    "branch": "master",
+    "archived": false,
+    "commit": "228791fb499afffb54b46200aca536f79142f117",
+    "skills": [],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "3958fd4195ac2f98ed35c4eaa4f3028a335165ee24945e96426c408d25793a41",
+        "bytes": 8039
+      },
+      {
+        "path": "pyproject.toml",
+        "sha256": "675c150a9e0769f0e39a43eb7d836934266fa348d6e2403521f1ff99f9b9f1af",
+        "bytes": 543
+      }
+    ]
+  },
+  {
+    "repo": "Graphify-Labs/graphify",
+    "url": "https://github.com/Graphify-Labs/graphify",
+    "execution": "NONE",
+    "license": "Apache-2.0",
+    "branch": "v8",
+    "archived": false,
+    "commit": "27692ddcecec0e183315329e8f418a7c1ff62244",
+    "skills": [
+      "skills/graphify/SKILL.md"
+    ],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "bytes": 11358
+      },
+      {
+        "path": "README.md",
+        "sha256": "52f012aa326cdcf68393e6fdbd99900f18214bd24245cc6138513dff1de49212",
+        "bytes": 46203
+      },
+      {
+        "path": "pyproject.toml",
+        "sha256": "36a60ed8092f182c1f66eac08f6da6f4510d4c0196d4c71c2816aa4c9b54a952",
+        "bytes": 10642
+      },
+      {
+        "path": "skills/graphify/SKILL.md",
+        "sha256": "1f6ebb5c412624a19b7447bed0c9d2ee4f29a104be307cb90819c8ffcc2bf902",
+        "bytes": 52253
+      }
+    ]
+  },
+  {
+    "repo": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "execution": "NONE",
+    "license": "NOASSERTION",
+    "branch": "main",
+    "archived": false,
+    "commit": "8567571bfbb258fa2e60a2e9f3a641571b04e00e",
+    "skills": [
+      ".claude/skills/release/SKILL.md",
+      "plugins/claude-code/codex/skills/ctx-doctor/SKILL.md",
+      "plugins/claude-code/codex/skills/ctx-stats/SKILL.md",
+      "plugins/claude-code/codex/skills/ctx-upgrade/SKILL.md",
+      "plugins/claude-code/pi/skills/ctx-doctor/SKILL.md",
+      "plugins/claude-code/pi/skills/ctx-stats/SKILL.md",
+      "plugins/claude-code/pi/skills/ctx-upgrade/SKILL.md",
+      "plugins/claude-code/skills/ctx-doctor/SKILL.md",
+      "plugins/claude-code/skills/ctx-stats/SKILL.md",
+      "plugins/claude-code/skills/ctx-upgrade/SKILL.md",
+      "skills/ctx-doctor/SKILL.md",
+      "skills/ctx-stats/SKILL.md",
+      "skills/ctx-upgrade/SKILL.md"
+    ],
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "92f11a867c41c9e575ccb978ff205ae2011c244a14aa3c576e914e537105caa0",
+        "bytes": 3840
+      },
+      {
+        "path": "README.md",
+        "sha256": "61edb23a60ffe1d9f0006ea85d256f053d5d2acd854055f50b808ffddf712d6a",
+        "bytes": 50414
+      },
+      {
+        "path": "package.json",
+        "sha256": "3e01106a42f28faebe5742981e5f89df35384d250372862a01c9ac00b7c98aae",
+        "bytes": 1370
+      },
+      {
+        "path": ".claude/skills/release/SKILL.md",
+        "sha256": "42e9e823efe583cae95eb55140009db319e535bd6ed3599d95bcf910acf05ac7",
+        "bytes": 2786
+      }
+    ]
+  }
+]

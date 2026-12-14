@@ -1,0 +1,23 @@
+{
+  "devices": [
+    {
+      "id": "TCL-75Q750G-G05-C05",
+      "identity": {
+        "ro.product.device": "G05",
+        "ro.product.board": "C05",
+        "ro.software.version_id": "V8-T615T02-LF1V305",
+        "ro.build.version.sdk": "30",
+        "ro.product.cpu.abilist": "armeabi-v7a,armeabi"
+      },
+      "transport": "authorized local ADB",
+      "key_continuity": true,
+      "peer_enrollment": "manual only",
+      "remote_v2": "TCP reachable; not authenticated",
+      "ssh": "not installed",
+      "scope": "read-only"
+    }
+  ],
+  "fixtures": "4/4",
+  "credential_storage": "none",
+  "unqualified_peers": "HOLD"
+}

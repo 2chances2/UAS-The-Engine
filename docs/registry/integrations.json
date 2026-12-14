@@ -24,7 +24,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_UPSTREAM"
     },
     {
       "sector": "Android TV tools",
@@ -468,7 +469,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_44_INDEXED"
     },
     {
       "sector": "MCP and skills",
@@ -480,7 +482,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_REVIEW"
     },
     {
       "sector": "MCP and skills",
@@ -528,7 +531,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_26_INDEXED"
     },
     {
       "sector": "MCP and skills",
@@ -540,7 +544,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_METHOD_ONLY"
     },
     {
       "sector": "MCP and skills",
@@ -552,7 +557,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_RESEARCH"
     },
     {
       "sector": "MCP and skills",
@@ -564,7 +570,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_SOURCE_REVIEW"
     },
     {
       "sector": "MCP and skills",
@@ -576,7 +583,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_LICENSE_RUNTIME_GATE"
     },
     {
       "sector": "MCP and skills",
@@ -996,7 +1004,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_TCP_REACHABLE"
     },
     {
       "sector": "Remote and transport",
@@ -1008,7 +1017,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_LOCAL_ADAPTER"
     },
     {
       "sector": "Remote and transport",
@@ -1020,7 +1030,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_HOST_MISSING"
     },
     {
       "sector": "Remote and transport",
@@ -1073,14 +1084,15 @@
     {
       "sector": "Remote and transport",
       "name": "A4 TV Bridge",
-      "url": null,
+      "url": "https://github.com/RatherAsif04/A4-TV-Bridge",
       "status": "REGISTERED_CANDIDATE",
       "edition": "Full on demand / external where appropriate",
       "auto_execute": false,
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_UPSTREAM"
     },
     {
       "sector": "Remote and transport",
@@ -1092,7 +1104,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PASS_SCOPED_KEY_CONTINUITY"
     },
     {
       "sector": "Remote and transport",
@@ -1116,7 +1129,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_CONTRACT"
     },
     {
       "sector": "Remote and transport",
@@ -1128,7 +1142,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_KEYMAP"
     },
     {
       "sector": "Remote and transport",
@@ -1164,7 +1179,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_PACKAGE"
     },
     {
       "sector": "Remote and transport",
@@ -1176,7 +1192,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "PARTIAL_PACKAGE"
     },
     {
       "sector": "Remote and transport",
@@ -1188,7 +1205,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "HOLD_UNTESTED"
     },
     {
       "sector": "Remote and transport",
@@ -1200,7 +1218,8 @@
       "license": "PENDING_PER_SOURCE",
       "publisher": "PENDING",
       "abi": "PENDING",
-      "permissions": "PENDING"
+      "permissions": "PENDING",
+      "dev123_evidence": "HOLD_EXTERNAL_HOST"
     },
     {
       "sector": "Remote and transport",
@@ -1239,6 +1258,6 @@
       "permissions": "PENDING"
     }
   ],
-  "checkpoint": "DEV122",
-  "notes": "No new installation or MCP/remote runtime qualification; all earlier discovery records retained."
+  "checkpoint": "DEV123",
+  "notes": "No upstream plugin installation or paired remote session; existing discovery records preserved."
 }
