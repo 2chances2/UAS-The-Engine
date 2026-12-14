@@ -38,6 +38,8 @@ DEV120 qualification: **11 PASS / 7 PARTIAL / 2 HOLD**; 13/13 isolated regressio
 
 ## DEV121 — Universal expansion
 
+[Community research supplement: XDA recovery, model-year threads, launchers and native Android TV tools](docs/registry/community-research.md)
+
 **130 selected assignments · 20 evaluated · 110 not started.** First wave: 8 PASS, 11 PARTIAL, 1 HOLD. Published DEV120 Light and Full release bytes unchanged.
 
 | Unified research registry | Entries |
