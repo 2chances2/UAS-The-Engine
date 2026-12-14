@@ -152,9 +152,9 @@
     {
       "id": "weekly",
       "title": "Weekly update briefing",
-      "status": "REQUESTED",
+      "status": "SCHEDULED",
       "path": "docs/updates.md",
-      "note": "Confirm task creation separately"
+      "note": "Confirmed enabled Monday mornings Eastern; first run pending"
     },
     {
       "id": "privacy",
@@ -162,6 +162,27 @@
       "status": "REQUIRED",
       "path": "docs/privacy.md",
       "note": "Raw history private; clean export and manual review"
+    },
+    {
+      "id": "professional-cli",
+      "title": "UAS TV Light and Full",
+      "status": "OFFLINE_CANDIDATE",
+      "path": "tools/README.md",
+      "note": "New read-only interfaces; active legacy controllers unchanged"
+    },
+    {
+      "id": "privacy-scanner",
+      "title": "Preliminary privacy gate",
+      "status": "FIXTURE_QUALIFIED",
+      "path": "tools/privacy-gate.py",
+      "note": "Staged export only; manual review required"
+    },
+    {
+      "id": "update-channels",
+      "title": "Update metadata",
+      "status": "OFFLINE_CANDIDATE",
+      "path": "updates/channels.json",
+      "note": "No professional release published; no install"
     }
   ],
   "tool_sectors": {

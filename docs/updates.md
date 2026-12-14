@@ -6,3 +6,7 @@ UAS TV Light and UAS TV Full use named professional entry points. Update metadat
 - Daily discovery reports meaningful evidence changes; incoming manufacturer alerts remain enabled. Weekly summary covers versions, new device records, capability changes, firmware provenance, issues/response times, automation outcomes, privacy/release blockers and measured resource usage when available.
 - No automatic firmware flashing, app install, controller replacement, public publication or paid cloud execution. Authenticity, source/license, SHA-256, compatibility, rollback and owner approval gates apply before activation.
 - A channel with no published release has no update available; a failed check is unknown, not current. Weekly scheduling status is verified separately.
+
+## Confirmed notification schedule
+
+Weekly ChatGPT notification enabled for Monday mornings Eastern time; first run pending. Daily discovery and inbound notifications remain enabled. See [CLI](../tools/README.md) and [channels](../updates/channels.json).

@@ -9,6 +9,8 @@ New public-facing naming uses Semantic Versioning (https://semver.org/). Existin
 | Beta | 0.x.y-beta.N | Future tested-device candidate |
 | Stable | 1.0.0 | HOLD pending release acceptance |
 
-Naming for future qualified deliverables: `EvoXTV-0.1.0-alpha.1-light.sh`, `EvoXTV-0.1.0-alpha.1-full.sh`, `EvoXTV-0.1.0-alpha.1-release-notes.md`, `EvoXTV-0.1.0-alpha.1-evidence.json`, `SHA256SUMS`. These are conventions, not created binaries. Internal work orders can retain existing IDs for audit.
+Naming for future qualified deliverables: `uas-tv-light-0.1.0-alpha.1.sh`, `uas-tv-full-0.1.0-alpha.1.sh`, `EvoXTV-0.1.0-alpha.1-release-notes.md`, `EvoXTV-0.1.0-alpha.1-evidence.json`, `SHA256SUMS`. These are conventions, not created binaries. Internal work orders can retain existing IDs for audit.
 
 Use human-readable issue and milestone names, reproducible SHA-256, hardware qualification matrix, installation and recovery instructions. Never rewrite existing release tags or claim untested compatibility.
+
+[UAS TV Light](../tools/uas-tv-light.sh) and [UAS TV Full](../tools/uas-tv-full.sh) are new read-only candidates, not released or deployed controllers.

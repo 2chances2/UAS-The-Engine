@@ -140,5 +140,27 @@
     "verified_brand_branches": 7,
     "automation": "SCHEDULED_DAILY",
     "publication": "PRIVATE_PREPARATION"
+  },
+  "professional_interface": {
+    "version": "0.1.0-alpha.1",
+    "state": "READ_ONLY_CANDIDATE",
+    "historical_scripts_indexed": 72,
+    "device_deployment": false
+  },
+  "hardware_capability_registry": {
+    "path": "devices/capabilities.json",
+    "entries": 44
+  },
+  "notifications": {
+    "daily_discovery": "ENABLED",
+    "weekly": "ENABLED_MONDAY_MORNING_ET",
+    "manufacturer_inbound": "ENABLED",
+    "first_weekly_run": "PENDING"
+  },
+  "privacy": {
+    "policy": "docs/privacy.md",
+    "scanner": "tools/privacy-gate.py",
+    "full_history_review": "PENDING",
+    "visibility": "PRIVATE"
   }
 }

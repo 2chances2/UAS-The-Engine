@@ -51,6 +51,12 @@ The reference device is TCL 75Q750G (North America), Android 11/API30, MT9615. S
 
 [Response timeline, pending ages and source methodology](docs/manufacturer-collaboration.md) · [Searchable dashboard source](docs/site/index.html). The directory includes TV and streaming partners, regional aliases and organizations that have not been contacted. It is not exhaustive model certification.
 
+## UAS TV Light & Full
+
+[UAS TV Light](tools/uas-tv-light.sh) · [UAS TV Full](tools/uas-tv-full.sh) · [CLI and migration](tools/README.md) · [Update channels](updates/channels.json) · [Privacy scanner](tools/privacy-gate.py).
+
+Professional read-only candidates; 72 historical scripts preserved. Daily discovery and weekly Monday notifications are enabled. No automatic installation or firmware changes.
+
 ## Releases and installation
 
 | Channel | Status |
