@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/bin/bash
+export HOME=/data/data/com.termux/files/home PREFIX=/data/data/com.termux/files/usr
+export PATH="$PREFIX/bin:/system/bin"
+umask 077
+exec "$PREFIX/bin/python" "$HOME/.tcl-system/firmware-stage/dev124-supervisor.py" boot

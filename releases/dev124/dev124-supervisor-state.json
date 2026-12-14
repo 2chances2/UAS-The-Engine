@@ -1,0 +1,18 @@
+{
+  "expires_epoch": 1797272139.688288,
+  "max_attempts_per_worker": 3,
+  "workers": {
+    "acquire": {
+      "boot": "4dd87d10-5ba2-49b0-8cd0-eee765e44d9a",
+      "attempts": 1,
+      "pid": 4358,
+      "log": "dev124-acquire-4dd87d10-5ba2-49b0-8cd0-eee765e44d9a.log"
+    },
+    "usb": {
+      "boot": "4dd87d10-5ba2-49b0-8cd0-eee765e44d9a",
+      "attempts": 1,
+      "pid": 4494,
+      "log": "dev124-usb-4dd87d10-5ba2-49b0-8cd0-eee765e44d9a.log"
+    }
+  }
+}

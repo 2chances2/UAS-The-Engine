@@ -1,0 +1,211 @@
+{
+  "scope": "Provider metadata and actual receipts; archive timestamps do not establish release dates.",
+  "versions": [
+    {
+      "filename": "V8-T615T02-LF1V097.zip",
+      "version": "V097",
+      "bytes": 1504894873,
+      "archive_modified": "2024-02-22T16:20:57+00:00",
+      "release_date": null,
+      "sha256_reported": "8eb23ea6a281e9136ceb1134a0023291c3534379f759361d699d7d8f1dd12e44",
+      "md5_reported": "52676da14c68613557110cfce89936df",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V097.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V126.zip",
+      "version": "V126",
+      "bytes": 1670968485,
+      "archive_modified": "2024-02-22T16:20:00+00:00",
+      "release_date": null,
+      "sha256_reported": "7da67c767368547ff643c5f577af29a5f354c2459ed9739b59b8795a8432bc0d",
+      "md5_reported": "252bf778d196724cd66e58e51e102a94",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V126.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V139.zip",
+      "version": "V139",
+      "bytes": 1693746998,
+      "archive_modified": "2024-02-22T16:31:18+00:00",
+      "release_date": null,
+      "sha256_reported": "077aca2142838d94b3bf60a6d01d6bcf6f9904cb528d010dfb4d64e8d746a8f2",
+      "md5_reported": "c92915e88dfcb384906df2aa9d471316",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V139.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V159.zip",
+      "version": "V159",
+      "bytes": 1667474745,
+      "archive_modified": "2024-02-22T16:34:55+00:00",
+      "release_date": null,
+      "sha256_reported": "a7b4cb41410318e28c7fd683bdabefb9b58b11fc8b68775098d5ef4629cb6b3b",
+      "md5_reported": "7db53eda182429358de1d7d02ae61c03",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V159.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V256.zip",
+      "version": "V256",
+      "bytes": 1636273379,
+      "archive_modified": "2024-02-22T16:31:38+00:00",
+      "release_date": null,
+      "sha256_reported": "9c19b3cadcc4588c6412e40a653ad1b4b9a0dc0f0a9e0292e1abdfa162cc748e",
+      "md5_reported": "e345d680d2fbcee09a06d40f76a17c3a",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V256.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V258.zip",
+      "version": "V258",
+      "bytes": 1636354925,
+      "archive_modified": "2024-02-22T16:34:18+00:00",
+      "release_date": null,
+      "sha256_reported": "f2a4d53b28a98acea57609fde29e52d7dd0c2e89cb6c1451a20707f4d12c867e",
+      "md5_reported": "9242a490f93ef306356bda8b1c422910",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V258.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V276.zip",
+      "version": "V276",
+      "bytes": 1808055754,
+      "archive_modified": "2024-02-22T16:39:05+00:00",
+      "release_date": null,
+      "sha256_reported": "90814a50f8a0b865e8d91f3adead83c404c84d258bf28d7fd6d863849a61b521",
+      "md5_reported": "3e9415b90a91fbbb0eab9598af4a2d9a",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V276.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V283.zip",
+      "version": "V283",
+      "bytes": 1816764774,
+      "archive_modified": "2024-02-22T16:42:28+00:00",
+      "release_date": null,
+      "sha256_reported": "abdba22fc7d98f2d5173bf061687e0df49c0892eda0d03598993bcf9b76678d7",
+      "md5_reported": "b17c58f4ff308e45f34a79fc97f4e5a0",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V283.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V291.zip",
+      "version": "V291",
+      "bytes": 1829348850,
+      "archive_modified": "2024-02-22T16:51:33+00:00",
+      "release_date": null,
+      "sha256_reported": "d676ebb305caf800e701dfb312f700ab6c11d4cf373f764a964a4f47bf10a3da",
+      "md5_reported": "553a4621a02ab1867ec521485fe35b07",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V291.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V295.zip",
+      "version": "V295",
+      "bytes": 1830465196,
+      "archive_modified": "2024-11-08T17:48:30+00:00",
+      "release_date": null,
+      "sha256_reported": "9c40014be091b74307ef7315874850030585d6daeafffa75f71264625e29301a",
+      "md5_reported": "0a4219455bb0988c13a83882df79ab35",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V295.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": null,
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V297.zip",
+      "version": "V297",
+      "bytes": 1830335970,
+      "archive_modified": "2024-11-08T17:50:41+00:00",
+      "release_date": null,
+      "sha256_reported": "97852a17cd702e3e39794f483721136acb4d4e17b5c4d7a2cebaa738c90319a1",
+      "md5_reported": "c53bff30d0908bc88bb02ac8757fb238",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V297.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": {
+        "source": "Yandex public archive",
+        "scope": "independent byte identity; OEM authenticity not established",
+        "verified": {
+          "name": "V8-T615T02-LF1V297.zip",
+          "bytes": 1830335970,
+          "sha256": "97852a17cd702e3e39794f483721136acb4d4e17b5c4d7a2cebaa738c90319a1"
+        }
+      },
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V302.zip",
+      "version": "V302",
+      "bytes": 1830666429,
+      "archive_modified": "2025-01-09T14:41:05+00:00",
+      "release_date": null,
+      "sha256_reported": "6840fbf5c859cd1dbe4e9e1f9640b20b1b966a9f04338fc7c8da955731f27c82",
+      "md5_reported": "23b78b963236402ca6aec509f5f9e9f1",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V302.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": {
+        "source": "Yandex public archive",
+        "scope": "independent byte identity; OEM authenticity not established",
+        "verified": {
+          "name": "V8-T615T02-LF1V302.zip",
+          "bytes": 1830666429,
+          "sha256": "6840fbf5c859cd1dbe4e9e1f9640b20b1b966a9f04338fc7c8da955731f27c82"
+        }
+      },
+      "usb_receipt": null
+    },
+    {
+      "filename": "V8-T615T02-LF1V305.zip",
+      "version": "V305",
+      "bytes": 1812489207,
+      "archive_modified": "2025-05-31T13:08:42+00:00",
+      "release_date": null,
+      "sha256_reported": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc",
+      "md5_reported": "467613db8b38fbab0ec1ec5b94707443",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V305.zip",
+      "release_notes": null,
+      "security_patch": null,
+      "verified_receipt": {
+        "source": "Yandex public archive",
+        "scope": "independent byte identity; OEM authenticity not established",
+        "verified": {
+          "name": "V8-T615T02-LF1V305.zip",
+          "bytes": 1812489207,
+          "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc"
+        }
+      },
+      "usb_receipt": null
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "boot_id": "4dd87d10-5ba2-49b0-8cd0-eee765e44d9a",
+  "worker_source_sha256": {
+    "dev124-usb-resume.py": "290e1a5de6fbf3868ff83fe94fcdaa8e5a420638b70bc689bad2443c56d020b8",
+    "dev124-supervisor.py": "6a5d5a488bcdc2c98cc479653aeb2db1847188ecf5a4d0a5fa260a5f70cbc135",
+    "97-uas-firmware-resume": "1c326fb23bc870af49a5c612b8936b3ccc7a664ebccf6c383d3d193944d6a05d",
+    "dev124-supervisor-state.json": "d5d44e04b01ba059d1ec80b9309479c7e2bed39d9531dfe126df69fa4082a77d"
+  },
+  "logs": {
+    "dev124-usb-4dd87d10-5ba2-49b0-8cd0-eee765e44d9a.log": "CHECKING PREFIX V8-T615T02-LF1V305.zip 1119268864\nPREFIX VERIFIED V8-T615T02-LF1V305.zip 1119268864\nAPPENDING V8-T615T02-LF1V305.zip from 1119268864\n",
+    "dev124-supervisor-monitor.log": "{\"utc\": \"2026-12-14T16:15:40.473923+00:00\", \"boot\": \"4dd87d10-5ba2-49b0-8cd0-eee765e44d9a\", \"event\": \"ACTIVE\", \"worker\": \"acquire\"}\n{\"utc\": \"2026-12-14T16:15:40.477443+00:00\", \"boot\": \"4dd87d10-5ba2-49b0-8cd0-eee765e44d9a\", \"event\": \"ACTIVE\", \"worker\": \"usb\"}\n",
+    "dev124-acquire-4dd87d10-5ba2-49b0-8cd0-eee765e44d9a.log": "PLAN 5 bytes remaining 4851251840 free 13536591872 reserve 5368709120 directory /data/data/com.termux/files/home/.tcl-system/firmware-stage/T615T02\nALREADY VERIFIED V8-T615T02-LF1V305.zip\nALREADY VERIFIED V8-T615T02-LF1V302.zip\nDOWNLOADING V8-T615T02-LF1V297.zip from byte 638898176\nVERIFYING V8-T615T02-LF1V297.zip.part 1830335970\nHASH VERIFIED V8-T615T02-LF1V297.zip 97852a17cd702e3e39794f483721136acb4d4e17b5c4d7a2cebaa738c90319a1\nDOWNLOADING V8-T615T02-LF1V295.zip from byte 0\n"
+  },
+  "receipts": {
+    "V8-T615T02-LF1V305.zip.verified.json": {
+      "source": "Yandex public archive",
+      "scope": "independent byte identity; OEM authenticity not established",
+      "verified": {
+        "name": "V8-T615T02-LF1V305.zip",
+        "bytes": 1812489207,
+        "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc"
+      }
+    },
+    "V8-T615T02-LF1V302.zip.verified.json": {
+      "source": "Yandex public archive",
+      "scope": "independent byte identity; OEM authenticity not established",
+      "verified": {
+        "name": "V8-T615T02-LF1V302.zip",
+        "bytes": 1830666429,
+        "sha256": "6840fbf5c859cd1dbe4e9e1f9640b20b1b966a9f04338fc7c8da955731f27c82"
+      }
+    },
+    "V8-T615T02-LF1V297.zip.verified.json": {
+      "source": "Yandex public archive",
+      "scope": "independent byte identity; OEM authenticity not established",
+      "verified": {
+        "name": "V8-T615T02-LF1V297.zip",
+        "bytes": 1830335970,
+        "sha256": "97852a17cd702e3e39794f483721136acb4d4e17b5c4d7a2cebaa738c90319a1"
+      }
+    }
+  },
+  "staging": {
+    "V8-T615T02-LF1V295.zip.part": 76263424,
+    "V8-T615T02-LF1V305.zip.verified.json": 278,
+    "V8-T615T02-LF1V305.zip": 1812489207,
+    "V8-T615T02-LF1V302.zip": 1830666429,
+    "V8-T615T02-LF1V302.zip.verified.json": 278,
+    "V8-T615T02-LF1V297.zip": 1830335970,
+    "V8-T615T02-LF1V297.zip.verified.json": 278
+  },
+  "scope": "Actual physical device checkpoint; full hashes required before PASS of final preservation. No flash, unlock, or extraction."
+}

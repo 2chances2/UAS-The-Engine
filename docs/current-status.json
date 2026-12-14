@@ -13,7 +13,7 @@
   "firmware": {
     "entries": 13,
     "total_bytes": 22567839585,
-    "verified_local_binaries": 2,
+    "verified_local_binaries": 3,
     "verified_private_mirrors": 0,
     "priority": {
       "name": "V8-T615T02-LF1V305.zip",
@@ -37,8 +37,8 @@
       ],
       "total_bytes": 9133305652,
       "partial_v305_bytes": 0,
-      "download_pid": 4776,
-      "usb_copy_pid": 5241,
+      "download_pid": 4358,
+      "usb_copy_pid": 4494,
       "state": "RUNNING_LAST_OBSERVED",
       "usb_mount": "77A1-120A",
       "plan": "firmware/execution-loop-2026-12-14.json",
@@ -50,14 +50,28 @@
       "partial_v297_bytes": 298684416,
       "usb_v305_partial_bytes": 1147650048,
       "verified_usb_binaries": 0,
-      "snapshot_local": "2026-12-14 11:00 ET"
+      "snapshot_local": "2026-12-14 11:00 ET",
+      "supervisor_pid": 4562,
+      "boot_id": "4dd87d10-5ba2-49b0-8cd0-eee765e44d9a",
+      "staging_snapshot": {
+        "V8-T615T02-LF1V295.zip.part": 76263424,
+        "V8-T615T02-LF1V305.zip.verified.json": 278,
+        "V8-T615T02-LF1V305.zip": 1812489207,
+        "V8-T615T02-LF1V302.zip": 1830666429,
+        "V8-T615T02-LF1V302.zip.verified.json": 278,
+        "V8-T615T02-LF1V297.zip": 1830335970,
+        "V8-T615T02-LF1V297.zip.verified.json": 278
+      },
+      "usb_resume": "PREFIX_HASH_VERIFIED_APPEND_STARTED",
+      "supervisor": "BOUNDED_BOOT_HOOK_INSTALLED_NEXT_BOOT_UNVERIFIED"
     },
     "source_registry": {
       "original_sources": 19,
       "hosting_processing_candidates": 16,
       "path": "firmware/source-directory.json",
       "cloud_binary_uploads": 0
-    }
+    },
+    "verified_usb_binaries": 0
   },
   "reference": {
     "model": "TCL 75Q750G",
@@ -72,7 +86,7 @@
     "stable": "HOLD"
   },
   "integration": {
-    "supabase": "ACTIVE_PROJECT; NO_UAS_TABLES_FOUND",
+    "supabase": "PRIVATE_SCHEMA_DEPLOYED; 4 RLS TABLES; 13 FIRMWARE AND 130 HISTORICAL ASSIGNMENTS VERIFIED",
     "opera": "DISCONNECTED",
     "desktop_commander": "ONLINE_LAST_OBSERVED",
     "dropbox": "CONNECTION_REPORTED; NO_TRANSFER_ADAPTER_VERIFIED",
@@ -96,5 +110,16 @@
     "water_ml": null,
     "internal_cost_usd": null
   },
-  "limits": "Latest physical staging receipts verify V305 and V302; USB copying and remaining downloads active. No verified USB final or cloud binary mirror in this snapshot. No firmware installation or stable release promotion. Supabase schema not deployed."
+  "limits": "DEV124 selected overlay preserved; firmware worker recovery active; no cloud binary upload or release promotion; no intentional reboot, flash or unlock.",
+  "latest_selected_batch": {
+    "name": "DEV124",
+    "count": 20,
+    "counts": {
+      "PASS": 3,
+      "PARTIAL": 10,
+      "HOLD": 7
+    },
+    "path": "../releases/dev124/assignments.json",
+    "parent_queue_unchanged": true
+  }
 }
