@@ -1,0 +1,793 @@
+{
+  "utc": "2026-12-14T03:54:54.307577+00:00",
+  "manifest_sha256": "17eaab5221c5083fa51bae06aad9300438a0cf48530541445b2d32b420c82164",
+  "declared_vendor_hal": [
+    {
+      "name": "android.hardware.audio",
+      "format": "hidl",
+      "versions": [
+        "6.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IDevicesFactory",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@6.0::IDevicesFactory/default"
+      ]
+    },
+    {
+      "name": "android.hardware.audio.effect",
+      "format": "hidl",
+      "versions": [
+        "6.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IEffectsFactory",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@6.0::IEffectsFactory/default"
+      ]
+    },
+    {
+      "name": "android.hardware.bluetooth",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IBluetoothHci",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IBluetoothHci/default"
+      ]
+    },
+    {
+      "name": "android.hardware.bluetooth.audio",
+      "format": "hidl",
+      "versions": [
+        "2.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IBluetoothAudioProvidersFactory",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@2.0::IBluetoothAudioProvidersFactory/default"
+      ]
+    },
+    {
+      "name": "android.hardware.camera.provider",
+      "format": "hidl",
+      "versions": [
+        "2.4"
+      ],
+      "interfaces": [
+        {
+          "name": "ICameraProvider",
+          "instances": [
+            "external/0"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@2.4::ICameraProvider/external/0"
+      ]
+    },
+    {
+      "name": "android.hardware.drm",
+      "format": "hidl",
+      "versions": [
+        "1.3"
+      ],
+      "interfaces": [],
+      "fqnames": [
+        "@1.3::ICryptoFactory/clearkey",
+        "@1.3::ICryptoFactory/fairplay",
+        "@1.3::ICryptoFactory/netflixdrm",
+        "@1.3::ICryptoFactory/playready",
+        "@1.3::ICryptoFactory/widevine",
+        "@1.3::IDrmFactory/clearkey",
+        "@1.3::IDrmFactory/fairplay",
+        "@1.3::IDrmFactory/netflixdrm",
+        "@1.3::IDrmFactory/playready",
+        "@1.3::IDrmFactory/widevine"
+      ]
+    },
+    {
+      "name": "android.hardware.gatekeeper",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IGatekeeper",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IGatekeeper/default"
+      ]
+    },
+    {
+      "name": "android.hardware.graphics.allocator",
+      "format": "hidl",
+      "versions": [
+        "4.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IAllocator",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@4.0::IAllocator/default"
+      ]
+    },
+    {
+      "name": "android.hardware.graphics.composer",
+      "format": "hidl",
+      "versions": [
+        "2.4"
+      ],
+      "interfaces": [
+        {
+          "name": "IComposer",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@2.4::IComposer/default"
+      ]
+    },
+    {
+      "name": "android.hardware.graphics.mapper",
+      "format": "hidl",
+      "versions": [
+        "4.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMapper",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@4.0::IMapper/default"
+      ]
+    },
+    {
+      "name": "android.hardware.keymaster",
+      "format": "hidl",
+      "versions": [
+        "4.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IKeymasterDevice",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@4.0::IKeymasterDevice/default"
+      ]
+    },
+    {
+      "name": "android.hardware.media.omx",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IOmx",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IOmxStore",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IOmx/default",
+        "@1.0::IOmxStore/default"
+      ]
+    },
+    {
+      "name": "android.hardware.memtrack",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMemtrack",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMemtrack/default"
+      ]
+    },
+    {
+      "name": "android.hardware.tv.cec",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IHdmiCec",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IHdmiCec/default"
+      ]
+    },
+    {
+      "name": "android.hardware.tv.input",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "ITvInput",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::ITvInput/default"
+      ]
+    },
+    {
+      "name": "mstar.hardware.mmdisp",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMmDisp",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMmDisp/default"
+      ]
+    },
+    {
+      "name": "vendor.assistant.led",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "ILed",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::ILed/default"
+      ]
+    },
+    {
+      "name": "vendor.dolby.ms12",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMs12",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMs12/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.graphics.externalbuffer",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IExternalbuffer",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IExternalbuffer/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.hardware.tv.networkproxy",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "INetworkProxy",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::INetworkProxy/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.hardware.wifi.supplicant",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkSupplicantP2pIface",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkSupplicantP2pIface/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.tv.Mm.Mm.mtktvfapicustom",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkTvFApiCustom",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkTvFApiCustom/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.tv.cmpb",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IHCmpb",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IHCmpb/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.tv.mtkdmservice",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkDmCommon",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkDmCommon/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.tv.mtkmtalservice",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkMediaPluginService",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkPhotoService",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkVssService",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkMediaPluginService/default",
+        "@1.0::IMtkPhotoService/default",
+        "@1.0::IMtkVssService/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.tv.mtkrm",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkRm",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkRm/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.tv.mtktvfactory",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkTvFApiAudio",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiDisplay",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiDisplayTest",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiInformation",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiInputSource",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiManager",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiNetwork",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiPeripheral",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiSystem",
+          "instances": [
+            "default"
+          ]
+        },
+        {
+          "name": "IMtkTvFApiTv",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkTvFApiAudio/default",
+        "@1.0::IMtkTvFApiDisplay/default",
+        "@1.0::IMtkTvFApiDisplayTest/default",
+        "@1.0::IMtkTvFApiInformation/default",
+        "@1.0::IMtkTvFApiInputSource/default",
+        "@1.0::IMtkTvFApiManager/default",
+        "@1.0::IMtkTvFApiNetwork/default",
+        "@1.0::IMtkTvFApiPeripheral/default",
+        "@1.0::IMtkTvFApiSystem/default",
+        "@1.0::IMtkTvFApiTv/default"
+      ]
+    },
+    {
+      "name": "vendor.mediatek.wifidisplay",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IMtkWifiDisplay",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IMtkWifiDisplay/default"
+      ]
+    },
+    {
+      "name": "vendor.tcl.earc",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IHdmiEarc",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IHdmiEarc/default"
+      ]
+    },
+    {
+      "name": "vendor.tcl.input",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "ITclInputService",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::ITclInputService/default"
+      ]
+    },
+    {
+      "name": "vendor.tcl.ipel",
+      "format": "hidl",
+      "versions": [
+        "1.0"
+      ],
+      "interfaces": [
+        {
+          "name": "IIpelEngine",
+          "instances": [
+            "default"
+          ]
+        }
+      ],
+      "fqnames": [
+        "@1.0::IIpelEngine/default"
+      ]
+    }
+  ],
+  "system_package_names": [
+    "android",
+    "android.auto_generated_rro_product__",
+    "android.auto_generated_rro_vendor__",
+    "android.autoinstalls.config.google.gtvpai",
+    "com.android.backupconfirm",
+    "com.android.bluetooth",
+    "com.android.bluetooth.auto_generated_rro_product__",
+    "com.android.bluetooth.auto_generated_rro_vendor__",
+    "com.android.captiveportallogin",
+    "com.android.certinstaller",
+    "com.android.companiondevicemanager",
+    "com.android.cts.ctsshim",
+    "com.android.cts.priv.ctsshim",
+    "com.android.dreams.basic",
+    "com.android.dynsystem",
+    "com.android.externalstorage",
+    "com.android.hotspot2.osulogin",
+    "com.android.htmlviewer",
+    "com.android.inputdevices",
+    "com.android.keychain",
+    "com.android.localtransport",
+    "com.android.location.fused",
+    "com.android.networkstack.inprocess",
+    "com.android.networkstack.permissionconfig",
+    "com.android.networkstack.tethering.inprocess",
+    "com.android.networkstack.tethering.inprocess.rro",
+    "com.android.networkstack.tethering.rro",
+    "com.android.pacprocessor",
+    "com.android.printspooler",
+    "com.android.providers.calendar",
+    "com.android.providers.contacts",
+    "com.android.providers.contacts.auto_generated_rro_product__",
+    "com.android.providers.downloads",
+    "com.android.providers.media",
+    "com.android.providers.media.module",
+    "com.android.providers.settings",
+    "com.android.providers.settings.auto_generated_rro_product__",
+    "com.android.providers.tv",
+    "com.android.providers.userdictionary",
+    "com.android.proxyhandler",
+    "com.android.se",
+    "com.android.settings.intelligence",
+    "com.android.sharedstoragebackup",
+    "com.android.shell",
+    "com.android.soundpicker",
+    "com.android.statementservice",
+    "com.android.systemui",
+    "com.android.tethering.overlay",
+    "com.android.tethering.overlay.gsi",
+    "com.android.tv.settings",
+    "com.android.tv.settings.google.resoverlay",
+    "com.android.tv.settings.vendor.resoverlay",
+    "com.android.vpndialogs",
+    "com.android.wallpaperbackup",
+    "com.android.wifi.resources",
+    "com.android.wifi.resources.rro",
+    "com.dolby.android.audio.service",
+    "com.google.android.apps.mediashell",
+    "com.google.android.apps.nbu.smartconnect.tv",
+    "com.google.android.apps.tv.dreamx",
+    "com.google.android.apps.tv.launcherx",
+    "com.google.android.ext.services",
+    "com.google.android.ext.shared",
+    "com.google.android.feedback",
+    "com.google.android.gms",
+    "com.google.android.gsf",
+    "com.google.android.inputmethod.latin",
+    "com.google.android.katniss",
+    "com.google.android.marvin.talkback",
+    "com.google.android.modulemetadata",
+    "com.google.android.onetimeinitializer",
+    "com.google.android.overlay.modules.ext.services",
+    "com.google.android.overlay.modules.modulemetadata.forframework",
+    "com.google.android.overlay.modules.permissioncontroller",
+    "com.google.android.overlay.modules.permissioncontroller.forframework",
+    "com.google.android.packageinstaller",
+    "com.google.android.partnersetup",
+    "com.google.android.permissioncontroller",
+    "com.google.android.sss.authbridge",
+    "com.google.android.syncadapters.calendar",
+    "com.google.android.tts",
+    "com.google.android.tungsten.setupwraith",
+    "com.google.android.tv.assistant",
+    "com.google.android.tv.frameworkpackagestubs",
+    "com.google.android.tv.remote.service",
+    "com.google.android.webview",
+    "com.mediatek.AirplayAPK",
+    "com.mediatek.backgrounddetection",
+    "com.tcl.airplay2",
+    "com.tcl.android.webview",
+    "com.tcl.assistant",
+    "com.tcl.autopair",
+    "com.tcl.dashboard",
+    "com.tcl.esticker",
+    "com.tcl.eva",
+    "com.tcl.externaldevice.update",
+    "com.tcl.factory.view",
+    "com.tcl.gallery",
+    "com.tcl.gamebar",
+    "com.tcl.guard",
+    "com.tcl.initsetup",
+    "com.tcl.keyhelp",
+    "com.tcl.messagebox",
+    "com.tcl.micmanager",
+    "com.tcl.ocean.instructions",
+    "com.tcl.providers.config",
+    "com.tcl.settings",
+    "com.tcl.suspension",
+    "com.tcl.system.server",
+    "com.tcl.tcl_bt_rcu_service",
+    "com.tcl.ttvs",
+    "com.tcl.tvinput",
+    "com.tcl.ui_mediaCenter",
+    "com.tcl.usercenter",
+    "com.tcl.wifi.resources.overlay"
+  ],
+  "vendor_hw_module_names": [
+    "assistantled.mt5889.so",
+    "audio.bluetooth.default.so",
+    "audio.mvs.default.so",
+    "audio.primary.default.so",
+    "audio.primary.mt5889.so",
+    "audio.r_submix.default.so",
+    "audio.stub.default.so",
+    "audio.usb.default.so",
+    "gatekeeper.mt5889.so",
+    "gralloc.default.so",
+    "hdmi_cec.default.so",
+    "hwcomposer.mt5889.so",
+    "local_time.default.so",
+    "memtrack.mt5889.so",
+    "sensors.default.so",
+    "synchronizer.mt5889.so",
+    "tv_input.default.so",
+    "vulkan.mt5889.so"
+  ],
+  "counts": {
+    "declared_hal_entries": 31,
+    "system_packages": 115,
+    "vendor_hw_modules": 18
+  },
+  "note": "HAL declarations from exact copied VINTF manifest; not runtime HAL acceptance. Names only for system packages and hardware modules. No private data or protected boot images."
+}
