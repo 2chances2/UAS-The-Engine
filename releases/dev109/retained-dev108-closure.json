@@ -1,0 +1,266 @@
+{
+  "version": "0.0.108",
+  "channel": "experimental",
+  "utc": "2026-12-14T03:29:25.781530+00:00",
+  "source_sha256": "a90fafc02b59d396c824f214bc6124b30db579dd3a51b6f6d0593d1838512a82",
+  "parent_sha256": "f1aade577b88813b8d178e7b1963e1592125959c0df50d97ba3ef9e9817128b0",
+  "assignments": [
+    {
+      "id": 1,
+      "assignment": "TCL vendor resolution controls",
+      "state": "PARTIAL",
+      "evidence": {
+        "services": [
+          "2\tTVKitService: [com.tcl.tvkitservice.ITVKitService]",
+          "35\tcolor_display: [android.hardware.display.IColorDisplayManager]",
+          "53\tdisplay: [android.hardware.display.IDisplayManager]",
+          "68\thdmi_control: [android.hardware.hdmi.ITclHdmiControlServiceEx]",
+          "151\ttcl_mode_manager: [android.mode.ITclModeManager]",
+          "152\ttcl_tv: [com.tcl.tvmanager.ITclTvService]",
+          "164\ttv_input: [android.media.tv.ITvInputManager]"
+        ],
+        "supported_4k_write": "not identified"
+      }
+    },
+    {
+      "id": 2,
+      "assignment": "Hardware Composer qualification",
+      "state": "PARTIAL",
+      "evidence": {
+        "hal": [
+          "DM,FC Y android.hardware.graphics.allocator@4.0::IAllocator/default                   N/A        N/A",
+          "DM,FC ? android.hardware.graphics.composer@2.1::IComposer/default                     N/A        N/A",
+          "DM,FC ? android.hardware.graphics.composer@2.2::IComposer/default                     N/A        N/A",
+          "DM,FC ? android.hardware.graphics.composer@2.3::IComposer/default                     N/A        N/A",
+          "DM,FC ? android.hardware.graphics.composer@2.4::IComposer/default                     N/A        N/A",
+          "FC    ? android.hardware.graphics.allocator@4.0::IAllocator/default                   N/A        378    378",
+          "DM,FC ? android.hardware.graphics.mapper@4.0::IMapper/default                         N/A        N/A    381 402 430 882 1221 1613 1886 2438 4955 8724 8896 10864",
+          "X     ? android.hardware.graphics.allocator@4.0::I*/* (/vendor/lib/hw/) (-arm) N/A        N/A",
+          "X     ? android.hardware.graphics.mapper@4.0::I*/* (/vendor/lib/hw/) (-arm)    N/A        N/A"
+        ],
+        "compositor": [
+          "default-size=[1920x1080] default-format=1      transform-hint=00 frame-counter=3048",
+          "Mi window 0: Mi window[0xf5462510] ,acquireFenceFd = -1,releaseFenceFd = 69,blending = 1 planeAlpha = 255 layerindex=0 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001,window rect[0,0,1920,1080],surface width",
+          "+ name:FramebufferSurface, id:1623497637890, size:8.3e+03KiB, w/h:1920x1080, usage: 0x2001a00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true",
+          "+ name:FramebufferSurface, id:1623497637892, size:8.3e+03KiB, w/h:1920x1080, usage: 0x2001a00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true"
+        ]
+      },
+      "closure_evidence": "4K video SurfaceView buffers and full 3840x2160 source crop; hardware compositor mode for entire UI remains unqualified."
+    },
+    {
+      "id": 3,
+      "assignment": "Native 4K framebuffer",
+      "state": "HOLD",
+      "evidence": {
+        "actual": "Physical size: 1920x1080\nPhysical density: 320",
+        "mode": [
+          "DisplayDeviceInfo{\"Built-in Screen\": uniqueId=\"local:0\", 1920 x 1080, modeId 1, defaultModeId 1, supportedModes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], colorMode 0, supportedColorModes [0], HdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported true, gameContentTypeSupported false, density 320, 34.0 x 34.0 dpi, appVsyncOff 1000000, presDeadline 16666666, touch INTERNAL, rotation 0, type INTERNAL, address {port=0}, deviceProductInfo null, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}"
+        ],
+        "prior_4k_override": "did not change hardware framebuffer"
+      }
+    },
+    {
+      "id": 4,
+      "assignment": "10-bit HDR-aware composition",
+      "state": "PARTIAL",
+      "evidence": "HDR advertised; no 10-bit active app buffer qualification",
+      "closure_evidence": "BT2020_ITU_PQ on 4K internal video layer. Native 10-bit UI and output precision remain unverified."
+    },
+    {
+      "id": 5,
+      "assignment": "GPU and graphics optimization",
+      "state": "PARTIAL",
+      "evidence": "No unsupported clock or allocator writes; current compositor baseline"
+    },
+    {
+      "id": 6,
+      "assignment": "Dolby Vision and HDR10+ playback",
+      "state": "PARTIAL",
+      "evidence": "No validated active test sample",
+      "closure_evidence": "Checksum-verified Dolby Vision P5 sample opened and playback state active; HEVC decoder reported, no Dolby Vision output confirmation. HDR10+ untested. HDR10 PQ 4K independently demonstrated."
+    },
+    {
+      "id": 7,
+      "assignment": "All picture profile calibration",
+      "state": "PARTIAL",
+      "evidence": "Cinema Reference R1 recorded; other source-specific modes pending"
+    },
+    {
+      "id": 8,
+      "assignment": "All sound profile calibration",
+      "state": "PARTIAL",
+      "evidence": "Standard and processing OFF previously verified; other modes pending"
+    },
+    {
+      "id": 9,
+      "assignment": "SmartTube maximum video quality",
+      "state": "PARTIAL",
+      "evidence": "Application present; maximum preset not yet verified",
+      "closure_evidence": "SmartTube account password prompt returned; no new setting applied."
+    },
+    {
+      "id": 10,
+      "assignment": "VLC hardware acceleration testing",
+      "state": "PASS",
+      "evidence": "Full acceleration previously verified via UI; playback pending",
+      "closure_evidence": "VLC UID-matched vendor HEVC decoder runtime metric: 3840x2160, 30382 ms lifetime; 4K HDR10 PQ video layer sampled twice. No guarantee for every codec or dropped-frame performance."
+    },
+    {
+      "id": 11,
+      "assignment": "Offline official firmware analysis",
+      "state": "HOLD",
+      "evidence": "No exact-model authenticated offline firmware image supplied"
+    },
+    {
+      "id": 12,
+      "assignment": "Supported privileged operation qualification",
+      "state": "PASS",
+      "evidence": {
+        "scope": "authorized ADB shell UID 2000 only",
+        "security": "green\nlocked\nEnforcing"
+      }
+    },
+    {
+      "id": 13,
+      "assignment": "Vendor API compatibility",
+      "state": "PARTIAL",
+      "evidence": {
+        "services": [
+          "2\tTVKitService: [com.tcl.tvkitservice.ITVKitService]",
+          "35\tcolor_display: [android.hardware.display.IColorDisplayManager]",
+          "53\tdisplay: [android.hardware.display.IDisplayManager]",
+          "68\thdmi_control: [android.hardware.hdmi.ITclHdmiControlServiceEx]",
+          "151\ttcl_mode_manager: [android.mode.ITclModeManager]",
+          "152\ttcl_tv: [com.tcl.tvmanager.ITclTvService]",
+          "164\ttv_input: [android.media.tv.ITvInputManager]"
+        ],
+        "note": "No unknown binder transactions invoked"
+      }
+    },
+    {
+      "id": 14,
+      "assignment": "Memory and resource optimization",
+      "state": "PARTIAL",
+      "evidence": {
+        "before_kib": {
+          "MemTotal": 2788640,
+          "MemAvailable": 1010780,
+          "SwapTotal": 917500,
+          "SwapFree": 818940
+        },
+        "after_kib": {
+          "MemTotal": 2788640,
+          "MemAvailable": 1011156,
+          "SwapTotal": 917500,
+          "SwapFree": 818940
+        },
+        "policy": "bounded local batch, no swap write"
+      }
+    },
+    {
+      "id": 15,
+      "assignment": "Native PiP and multitasking",
+      "state": "HOLD",
+      "evidence": {
+        "features": [
+          "feature:android.hardware.bluetooth",
+          "feature:android.hardware.bluetooth_le",
+          "feature:android.hardware.usb.host",
+          "feature:android.software.leanback",
+          "feature:android.software.leanback_only"
+        ],
+        "note": "No physical PiP or split-screen certification"
+      }
+    },
+    {
+      "id": 16,
+      "assignment": "Automatic restart recovery",
+      "state": "PARTIAL",
+      "evidence": {
+        "hooks_match": true,
+        "boot_id": "066dd121-35af-4e00-9b50-ac5510207b4e",
+        "note": "New recovery hooks not proven on new boot"
+      }
+    },
+    {
+      "id": 17,
+      "assignment": "Power-loss recovery testing",
+      "state": "HOLD",
+      "evidence": "No deliberate power cut"
+    },
+    {
+      "id": 18,
+      "assignment": "Reversible system modifications",
+      "state": "PASS",
+      "evidence": "Prior rollback receipt retained; current UI baseline verified"
+    },
+    {
+      "id": 19,
+      "assignment": "Accelerated local engineering loops",
+      "state": "PASS",
+      "evidence": {
+        "elapsed_before_export_s": 1.679,
+        "note": "One local batch, no 4x comparative speed claim"
+      }
+    },
+    {
+      "id": 20,
+      "assignment": "Consolidated physical regression tests",
+      "state": "PASS",
+      "evidence": {
+        "harness_selftest": true,
+        "syntax": true,
+        "hooks_unchanged": true,
+        "parent": "f1aade577b88813b8d178e7b1963e1592125959c0df50d97ba3ef9e9817128b0"
+      }
+    }
+  ],
+  "counts": {
+    "PASS": 5,
+    "PARTIAL": 11,
+    "HOLD": 4,
+    "FAIL": 0
+  },
+  "profile_sha256": {
+    "ultra-cinema-4k60-r1.json": "bf4e80600d09b4642b956e129d185b49181edcebd9e6327a53af55df2c2a31f6",
+    "cinema-reference-r1.json": "8880a71ea418763f188dbeb741a6cb27543ba54140bb3e668001333a91031688"
+  },
+  "hooks": {
+    "90-tcl-advanced-system": "cf7850bf44a9a2a39ba7338f1e35475524b11f04d70d0232a265a47775d0cce3",
+    "95-uas-remote-recovery": "17f136dc70828fa0300a7be57f1bc2f4dd80bd7d2fa823d159febd352ce8a9e3",
+    "96-uas-startup-check": "fa434e136e745005a9bb7ed5bfbe1b8ad5a19597909a7739dfd3f34928f8bff4"
+  },
+  "security": "green\nlocked\nEnforcing",
+  "ui": "Physical size: 1920x1080\nPhysical density: 320",
+  "github": "HOLD; no new sync",
+  "stable": "HOLD",
+  "notes": [
+    "No physical mode or firmware modification inferred from declarations.",
+    "No account information or credentials in report."
+  ],
+  "closure_revision": 1,
+  "closure_utc": "2026-12-14T03:43:59.998430+00:00",
+  "original_state_sha256": "59600f839131b751febf9f29b882049fdf21b3fbae6a4e902a071567b0c222c7",
+  "closure_evidence_sha256": {
+    "hdr10-test.json": "b1d23e23ccd805ac558f5c8c0ced5345cdcbe3cf243b1b147b87f1a729406201",
+    "hdr10-4k-test.json": "f4b65d5c5264971d993254638fb89268c4a6bc2d1defbaa75c832f83c547dcd0",
+    "vlc-decoder-test.json": "6bcb6a618d60f882b8c14306c6550ffe1eb584079f9b69c4c66ba4482babb8e0",
+    "dolby-vision-test.json": "cde8b2f03e755c0affe1352a31b48d531b07bd7a905ac411e5ee2ba99ab794bf"
+  },
+  "sample_attribution": "Jellyfin test videos, Gnattu, CC BY-SA, https://fra1.mirror.jellyfin.org/test-videos/",
+  "test_media": {
+    "HDR10_1080p": {
+      "sha256": "d43f639286308c5f90f79d7df93828e995a674e9bb6cf54653d146bc72d360e9",
+      "bytes": 11298717
+    },
+    "HDR10_4K": {
+      "sha256": "da108da499153ae4816b6cd50296a6dc56996ae3d30a08c7a14a1108b25a4221",
+      "bytes": 147413868
+    },
+    "Dolby_Vision_P5_1080p": {
+      "sha256": "c0dedeeef7d11c404955e126f9544318cdeb6eab62423528cfde9b567e8ca1a4",
+      "bytes": 50039227
+    }
+  },
+  "closure_regression": "parent state, source, hooks, UI unchanged"
+}
