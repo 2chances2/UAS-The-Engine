@@ -1,0 +1,13 @@
+{
+  "vlc_uid": "10083",
+  "4k_vendor_decoder_records": [
+    {
+      "codec": "OMX.MS.HEVC.Decoder",
+      "encoder": "0",
+      "height": "2160",
+      "lifetimeMs": "30382",
+      "mime": "video/hevc",
+      "width": "3840)"
+    }
+  ]
+}
