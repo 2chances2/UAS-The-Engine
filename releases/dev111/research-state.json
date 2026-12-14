@@ -1,0 +1,82 @@
+{
+  "version": "DEV111",
+  "utc": "2026-12-14T04:04:01.222077+00:00",
+  "parent_sha256": "743d23b41eb327b1d2d7f85627f13cdf14e94bebcd6568e9b7787f6f2eb1aef8",
+  "source_sha256": "e6efadf2d3325c80b43b6794f22bb279910da1f4eac904c9ba11b0f86946692f",
+  "sources": [
+    {
+      "url": "https://androidfilehost.com/?manufacturer=TCL&w=devices",
+      "finding": "TCL phones indexed; exact TV recovery image not identified"
+    },
+    {
+      "url": "https://remurusama.github.io/OTA-Pulse/",
+      "finding": "OnePlus Realme OPPO native OTA architecture; not a TCL client"
+    },
+    {
+      "url": "https://filehunts.com/sources/",
+      "finding": "indexed source directory; direct page unavailable during review"
+    },
+    {
+      "url": "https://github.com/FaserF/TCL-Discussion-Telegram/blob/main/docs/firmwares.md",
+      "finding": "T615T02 V073 catalog entry differs from V305; not deployment-qualified"
+    },
+    {
+      "url": "https://support.tcl.com/en_US/us-googletv-troubleshooting/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+      "finding": "manufacturer requires exact model USB software"
+    }
+  ],
+  "offline_snapshot": {
+    "files": 18,
+    "bytes": 186012,
+    "references": [
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "to": "/vendor/etc/bluetooth_audio_policy_configuration.xml",
+        "resolved": true
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "to": "/vendor/etc/usb_audio_policy_configuration.xml",
+        "resolved": true
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "to": "/vendor/etc/r_submix_audio_policy_configuration.xml",
+        "resolved": true
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "to": "/vendor/etc/audio_policy_volumes.xml",
+        "resolved": true
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "to": "/vendor/etc/default_volume_tables.xml",
+        "resolved": true
+      },
+      {
+        "from": "/vendor/etc/media_codecs.xml",
+        "to": "/vendor/etc/media_codecs_google_audio.xml",
+        "resolved": true
+      },
+      {
+        "from": "/vendor/etc/media_codecs.xml",
+        "to": "/vendor/etc/media_codecs_google_video_le.xml",
+        "resolved": true
+      }
+    ],
+    "unresolved": 0
+  },
+  "package_inspect_fixture_pass": true,
+  "package_inspection_scope": "metadata and SHA-256; no image installation or OEM signature verification",
+  "retained_DEV108_counts": {
+    "PASS": 5,
+    "PARTIAL": 11,
+    "HOLD": 4,
+    "FAIL": 0
+  },
+  "live_firmware_write": false,
+  "unlock_verified": false,
+  "github": "HOLD",
+  "stable": "HOLD"
+}
