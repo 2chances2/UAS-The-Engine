@@ -1,3 +1,9 @@
+# DEV109 — Latest engineering archive
+
+[Device inventory, architecture index, cumulative controller and firmware lab](releases/dev109/README.md). DEV109: 2 PASS, 11 PARTIAL, 7 HOLD, 0 FAIL. DEV108 closure retained: 5 PASS, 11 PARTIAL, 4 HOLD, 0 FAIL. 14 real firmware configuration files copied locally and checksum verified. No full firmware dump, ownership change or live flash. Stable v1.0.0 HOLD. This GitHub archive update explicitly authorized.
+
+## Preserved prior checkpoint
+
 # UAS master checkpoint — DEV108 (2026-12-13, 22:29 EST)
 
 Latest experimental cumulative controller: [DEV108 v0.0.108](releases/dev108/dev108.sh). Full source read-back matched TV SHA-256 `a90fafc02b59d396c824f214bc6124b30db579dd3a51b6f6d0593d1838512a82`.
