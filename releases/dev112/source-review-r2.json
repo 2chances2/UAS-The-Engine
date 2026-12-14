@@ -1,0 +1,53 @@
+{
+  "version": "DEV112-source-review-r2",
+  "sources": [
+    {
+      "url": "https://github.com/FaserF/TCL-Discussion-Telegram/tree/main",
+      "status": "reviewed_via_repository_root_and_published_documentation",
+      "resolved_url": "https://github.com/FaserF/TCL-Discussion-Telegram",
+      "license": "MIT repository code per GitHub",
+      "classification": "community tracker, not TCL-authorized recovery provider",
+      "use": "catalog metadata and dependency research only"
+    },
+    {
+      "url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares/",
+      "status": "reviewed",
+      "catalog_updated": "2026-12-12T19:21:10.980008+00:00",
+      "candidate": {
+        "platform": "T615T02",
+        "version": "V073",
+        "package_type": "Full OTA ZIP",
+        "catalog_size": "1.89 GB",
+        "catalog_sha256": "f3c352d122d8bc55ed826239479dc3dfcc9523597cd11c370bba2c94b280e61c",
+        "catalog_release": "2024-04",
+        "catalog_build_date": "2026-08-07",
+        "catalog_incremental": "LF1V001",
+        "catalog_region": "EU",
+        "separate_recovery_image_listed": false
+      },
+      "disposition": "REFERENCE_ONLY",
+      "reason": "Older revision than recorded V305; internally inconsistent metadata; no manufacturer authentication or exact-project recovery qualification"
+    },
+    {
+      "url": "https://www.avsforum.com/threads/tcl-2023-q7-series-owners-thread.3275429/page-9",
+      "status": "access_unavailable",
+      "use": "potential owner reports, picture and sound calibration; no claims extracted"
+    },
+    {
+      "url": "https://www.rtings.com/tv/reviews/tcl/q7-q750g-qled/settings",
+      "status": "reviewed_search_result",
+      "use": "independent Q750G calibration reference, not firmware authority"
+    }
+  ],
+  "next": [
+    "Compare authentic OEM recovery metadata to exact model/project and region",
+    "Validate picture/audio presets on actual SDR/HDR sources",
+    "Retain native 4K HDR video evidence separately from system framebuffer goal"
+  ],
+  "live_firmware_write": false,
+  "unlock_attempted": false,
+  "github": "HOLD",
+  "stable": "HOLD",
+  "utc": "2026-12-14T04:15:33.508237+00:00",
+  "parent_registry_sha256": "c85868ab7fe503f1fa1373c1d1b5891ff5d66c471de72ca30d2ef1850506c02e"
+}
