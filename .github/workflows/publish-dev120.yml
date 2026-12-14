@@ -1,0 +1,55 @@
+name: Publish DEV120 Light and Full prereleases
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-dev120.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-dev120
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate both editions before publication
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd releases/dev120-light && sha256sum -c SHA256SUMS && bash -n dev120-light.sh)
+          (cd releases/dev120-full && sha256sum -c SHA256SUMS && bash -n dev120.sh)
+          test "$(sha256sum releases/dev120-light/dev120-light.sh | cut -d' ' -f1)" = f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5
+          test "$(sha256sum releases/dev120-full/dev120.sh | cut -d' ' -f1)" = 93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e
+      - name: Publish separate immutable edition tags and assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          publish() {
+            local edition="$1" filename="$2" title="$3" tag="v0.0.120-$1" dir="releases/dev120-$1"
+            if gh release view "$tag" --json tagName,isPrerelease >/dev/null 2>&1; then
+              echo "Release $tag already exists; not overwriting"
+            else
+              notes=$(mktemp)
+              printf '%s\n' "$title" 'Experimental pre-release. Stable v1.0.0 remains HOLD. No firmware or boot-mode transition.' 'Existing authorized Termux/ADB configuration required. No cold-boot certification.' "Source and checksums: $dir" > "$notes"
+              gh release create "$tag" "$dir/$filename" "$dir/SHA256SUMS" --target "$GITHUB_SHA" --title "$title" --notes-file "$notes" --prerelease
+              rm -f "$notes"
+            fi
+            local tmp
+            tmp=$(mktemp -d)
+            gh release download "$tag" --pattern "$filename" --pattern SHA256SUMS --dir "$tmp"
+            (cd "$tmp" && sha256sum -c SHA256SUMS)
+            cmp "$tmp/$filename" "$dir/$filename"
+            cmp "$tmp/SHA256SUMS" "$dir/SHA256SUMS"
+            test "$(gh release view "$tag" --json isPrerelease --jq .isPrerelease)" = true
+            rm -rf "$tmp"
+            gh release view "$tag" --json url,tagName,isPrerelease,assets
+          }
+          publish light dev120-light.sh "UAS — THE ENGINE DEV120 Light"
+          publish full dev120.sh "UAS — THE ENGINE DEV120 Full"
