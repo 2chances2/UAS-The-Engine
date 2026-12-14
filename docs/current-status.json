@@ -124,5 +124,21 @@
     "parent_queue_unchanged": true,
     "latest_revision": "../releases/dev124/continuation-02.json",
     "prior_overlay_unchanged": true
+  },
+  "project_identity": "EvoXTV",
+  "device_intelligence": {
+    "catalog_ids": 548,
+    "brand_directory_records": 236,
+    "provisional_brand_mappings": 441,
+    "unassigned": 107,
+    "brands_with_candidates": 69,
+    "scoped_physical_references": 1,
+    "firmware_records": 13,
+    "verified_archives": 3,
+    "stable_supported_devices": 0,
+    "registry": "devices/registry.json",
+    "verified_brand_branches": 7,
+    "automation": "SCHEDULED_DAILY",
+    "publication": "PRIVATE_PREPARATION"
   }
 }

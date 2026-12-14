@@ -5,44 +5,64 @@
       "brand_id": "tcl",
       "branch": "brands/tcl",
       "path": "devices/brands/tcl",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     },
     {
       "brand_id": "sony",
       "branch": "brands/sony",
       "path": "devices/brands/sony",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     },
     {
       "brand_id": "hisense",
       "branch": "brands/hisense",
       "path": "devices/brands/hisense",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     },
     {
       "brand_id": "philips",
       "branch": "brands/philips",
       "path": "devices/brands/philips",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     },
     {
       "brand_id": "xiaomi",
       "branch": "brands/xiaomi",
       "path": "devices/brands/xiaomi",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     },
     {
       "brand_id": "sharp",
       "branch": "brands/sharp",
       "path": "devices/brands/sharp",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     },
     {
       "brand_id": "skyworth",
       "branch": "brands/skyworth",
       "path": "devices/brands/skyworth",
-      "policy": "Isolated brand intake; main is canonical; use review for merging"
+      "policy": "Isolated brand intake; main is canonical; use review for merging",
+      "verified": true,
+      "initial_commit": "23d53c4c35eae1bb322ec24808c544f3301ecd89e6862f091625ae4d60424028"
     }
   ],
-  "status": "PROVISIONING_PENDING"
+  "status": "VERIFIED",
+  "automation": {
+    "id": "Automation_ba884dad65488191a2f2ed15bf35216e",
+    "state": "SCHEDULED_DAILY",
+    "max_changed_records_per_cycle": 10,
+    "first_run": "NOT_YET_VERIFIED"
+  }
 }
