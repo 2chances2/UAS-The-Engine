@@ -1,0 +1,59 @@
+{
+  "id": "openshelf",
+  "repo": "wingedpanther/openshelf",
+  "url": "https://github.com/wingedpanther/openshelf",
+  "status": "RESEARCH_ONLY",
+  "source_execution": false,
+  "default_branch": "main",
+  "license": "GPL-3.0",
+  "archived": false,
+  "fork": false,
+  "commit": "594128be26a85bc31b9f929c069ce84606e4ab37",
+  "tree_truncated": false,
+  "file_count": 88,
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "README.md",
+      "sha256": "1ca42a5e1c0ea3c2d11d5a5966f2f2a62ab860c3146e059b2da6a207d75dec30",
+      "bytes": 8131
+    },
+    {
+      "path": "build.gradle.kts",
+      "sha256": "94d8c1095e47f8f5a27761367918fe4d4c3e27a0c2a05245f6769a022d4b5568",
+      "bytes": 149
+    },
+    {
+      "path": "app/build.gradle.kts",
+      "sha256": "82970fbf4d130e8bd6eb7fa2228f076d2bfd3003e3fbc9f8bd715855b1c310df",
+      "bytes": 2131
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "ecb26d772bd55b57dd4bf83c5754e79f8b4271ec8202e6d9ca72aeaa0dd50bfe",
+      "bytes": 3171
+    }
+  ],
+  "sdk_literals": [
+    "compileSdk = 37",
+    "minSdk = 23",
+    "targetSdk = 36"
+  ],
+  "branch": "intake/openshelf",
+  "kind": "UAS isolated source-intake branch",
+  "state": "HOLD_RUNTIME",
+  "approved": false,
+  "required": [
+    "license and distribution review",
+    "publisher certificate",
+    "API/ABI and dependency check",
+    "fixture test",
+    "scoped physical acceptance",
+    "owner review"
+  ],
+  "note": "Based on UAS main, not upstream fork. Pinned source reference only; no third-party executable code merged."
+}
