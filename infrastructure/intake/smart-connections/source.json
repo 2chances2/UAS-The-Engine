@@ -1,0 +1,44 @@
+{
+  "id": "smart-connections",
+  "repo": "brianpetro/obsidian-smart-connections",
+  "url": "https://github.com/brianpetro/obsidian-smart-connections",
+  "status": "RESEARCH_ONLY",
+  "source_execution": false,
+  "default_branch": "main",
+  "license": "NOASSERTION",
+  "archived": false,
+  "fork": false,
+  "commit": "ff6989f6cff90ee562b275886f42e8dd80ca965c",
+  "tree_truncated": false,
+  "file_count": 188,
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "20695663286b89120e7cc824fb1242bd6c7c7f57120163be05a2f05b9b48a293",
+      "bytes": 2140
+    },
+    {
+      "path": "README.md",
+      "sha256": "dc010d599913826c3dcdc88dd55a006ade5b5545f2f4609410cab722261f035f",
+      "bytes": 43950
+    },
+    {
+      "path": "package.json",
+      "sha256": "3162e7f9ac2ec57c5a391eca369ec8fbf5bf6854a3733ba029e6b707f27e1abf",
+      "bytes": 2278
+    }
+  ],
+  "branch": "intake/smart-connections",
+  "kind": "UAS isolated source-intake branch",
+  "state": "HOLD_RUNTIME",
+  "approved": false,
+  "required": [
+    "license and distribution review",
+    "publisher certificate",
+    "API/ABI and dependency check",
+    "fixture test",
+    "scoped physical acceptance",
+    "owner review"
+  ],
+  "note": "Based on UAS main, not upstream fork. Pinned source reference only; no third-party executable code merged."
+}
