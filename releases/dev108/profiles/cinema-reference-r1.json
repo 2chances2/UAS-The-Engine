@@ -1,0 +1,76 @@
+{
+  "profile": "UAS Cinema Reference R1",
+  "utc": "2026-12-14T03:19:21.945628+00:00",
+  "source": "https://www.rtings.com/tv/reviews/tcl/q7-q750g-qled/settings",
+  "audio_source": "https://support.tcl.com/en_CA/tcl-google-tv-audio-settings",
+  "verified_ui": {
+    "SDR_Movie": {
+      "brightness": 29,
+      "contrast": 100,
+      "black_level": 50,
+      "color_saturation": 50,
+      "dynamic_contrast": "Off"
+    },
+    "intelligent_picture": {
+      "adaptive_brightness": false,
+      "adaptive_content": false
+    },
+    "intelligent_sound": {
+      "adaptive_content": false
+    },
+    "audio": {
+      "mode": "Standard",
+      "processing": "OFF",
+      "output": "Auto",
+      "active_route": "speaker",
+      "delay": 0,
+      "balance": 0,
+      "auto_volume_control": false,
+      "digital_audio_out": "Auto",
+      "DTS_DRC": true
+    }
+  },
+  "changes": {
+    "adaptive_brightness": {
+      "before": true,
+      "after": false
+    },
+    "brightness": {
+      "initial_observed": 7,
+      "after_adaptive_off_observed": 80,
+      "final": 29
+    },
+    "audio_processing": {
+      "before": "Dolby Atmos",
+      "after": "OFF"
+    },
+    "sound_mode": {
+      "initial": "Voice",
+      "after": "Standard"
+    }
+  },
+  "pending_SDR_targets": {
+    "contrast": 96,
+    "gamma": 2.2,
+    "local_contrast": "High",
+    "tint": 50,
+    "temperature": "Warm",
+    "sharpness": 0,
+    "black_stretch": "Off",
+    "dynamic_brightness": "Off",
+    "micro_contrast": "Off",
+    "noise_reduction": "Off",
+    "motion_interpolation": "Off"
+  },
+  "pending_HDR": {
+    "HDR10_HDR10+": "Native HDR active content required; brightness 100, retain HDR defaults, test Native gamut vs Auto",
+    "Dolby_Vision": "Native Dolby Vision active content required; retain format-specific defaults; prefer Dark in dim room if available"
+  },
+  "limitations": [
+    "SDR source only; no HDR10+ or Dolby Vision playback verified.",
+    "Contrast adjustment did not take effect; remained 100.",
+    "Equalizer not shown in current audio menu. No acoustic measurement or subjective listening verification.",
+    "No unit-specific white balance or color management values copied.",
+    "No global apply-all-inputs command, no firmware changes."
+  ]
+}
