@@ -1,0 +1,12 @@
+{
+  "mode": "Movie",
+  "source": "RTINGS Q750G reference",
+  "before": {
+    "Brightness": 29,
+    "Contrast": 100,
+    "Black Level": 50
+  },
+  "after": {},
+  "target_contrast": 96,
+  "all_profiles_verified": false
+}
