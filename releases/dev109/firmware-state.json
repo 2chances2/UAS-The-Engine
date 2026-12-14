@@ -1,0 +1,290 @@
+{
+  "version": "0.0.109",
+  "channel": "experimental",
+  "utc": "2026-12-14T03:51:15.996965+00:00",
+  "candidate_sha256": "0aab955272ddda88248b9ec9bb4dee35347fc3fd629c76f4c32fcd08d2391cd7",
+  "parent_sha256": "a90fafc02b59d396c824f214bc6124b30db579dd3a51b6f6d0593d1838512a82",
+  "prior_DEV108_closure_sha256": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064",
+  "retained_DEV108_counts": {
+    "PASS": 5,
+    "PARTIAL": 11,
+    "HOLD": 4,
+    "FAIL": 0
+  },
+  "firmware_read_manifest": [
+    {
+      "path": "/vendor/etc/vintf/manifest.xml",
+      "bytes": 13003,
+      "sha256": "17eaab5221c5083fa51bae06aad9300438a0cf48530541445b2d32b420c82164",
+      "xml_root": "manifest"
+    },
+    {
+      "path": "/vendor/etc/media_codecs.xml",
+      "bytes": 30841,
+      "sha256": "09ede9c4688906fb7c2f97cee1a89a07a708d65173c129d9a6b74bc23f9bac03",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_c2.xml",
+      "bytes": 17454,
+      "sha256": "153aa2cdc35d7eb7f262a4a47412454df6517e9ae749de0989300f26c334dc93",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_performance.xml",
+      "bytes": 6365,
+      "sha256": "24382cbb8f20dc18a4e7e59c0f25a1f0e52b87d3cb46d711fcc918e12fa11839",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_performance_c2.xml",
+      "bytes": 4278,
+      "sha256": "9cf1fccf0030741fe0cb12ca1bd7023e7f91c6df4069bcf4022904e538ecd2d3",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_google_video_le.xml",
+      "bytes": 6283,
+      "sha256": "ca7037940fa11644ef737b7bdb599debef8574d6872d7811a9663722490ef061",
+      "xml_root": "Included"
+    }
+  ],
+  "offline_patch": {
+    "file": "media_codecs.xml",
+    "kind": "nonfunctional XML annotation",
+    "purpose": "offline write and rollback qualification; no semantic change",
+    "original_sha256": "09ede9c4688906fb7c2f97cee1a89a07a708d65173c129d9a6b74bc23f9bac03",
+    "candidate_sha256": "2ecfaa700a8825e006c5fd55fc45b4a66d23731df9719cbd78fd450a63111948",
+    "restored_sha256": "09ede9c4688906fb7c2f97cee1a89a07a708d65173c129d9a6b74bc23f9bac03",
+    "rollback_verified": true
+  },
+  "identity": {
+    "ro.product.device": "G05",
+    "ro.build.display.id": "AR2101",
+    "ro.build.version.incremental": "AR71",
+    "ro.build.version.sdk": "30",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.treble.enabled": "true",
+    "ro.boot.vbmeta.device_state": "locked",
+    "ro.boot.verifiedbootstate": "green",
+    "ro.oem_unlock_supported": ""
+  },
+  "checks": {
+    "parent": true,
+    "closure": true,
+    "hooks": true,
+    "ui_unchanged": true,
+    "source_files_unchanged": true,
+    "offline_rollback": true,
+    "syntax": true,
+    "harness": true
+  },
+  "assignments": [
+    {
+      "id": 1,
+      "assignment": "Official bootloader unlock qualification",
+      "state": "HOLD",
+      "evidence": "No manufacturer-confirmed unlock procedure for exact device; no unlock attempted"
+    },
+    {
+      "id": 2,
+      "assignment": "Offline firmware extraction and analysis",
+      "state": "PARTIAL",
+      "evidence": {
+        "verified_component_files": 6,
+        "full_image": "absent"
+      }
+    },
+    {
+      "id": 3,
+      "assignment": "Custom ROM architecture research",
+      "state": "PARTIAL",
+      "evidence": {
+        "identity": {
+          "ro.product.device": "G05",
+          "ro.build.display.id": "AR2101",
+          "ro.build.version.incremental": "AR71",
+          "ro.build.version.sdk": "30",
+          "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+          "ro.treble.enabled": "true",
+          "ro.boot.vbmeta.device_state": "locked",
+          "ro.boot.verifiedbootstate": "green",
+          "ro.oem_unlock_supported": ""
+        },
+        "note": "no custom ROM image built"
+      }
+    },
+    {
+      "id": 4,
+      "assignment": "Android framework modification",
+      "state": "HOLD",
+      "evidence": "No qualified framework build or deployment"
+    },
+    {
+      "id": 5,
+      "assignment": "TCL vendor library reverse engineering",
+      "state": "PARTIAL",
+      "evidence": "Vendor configuration XML examined; proprietary binary/source analysis not performed"
+    },
+    {
+      "id": 6,
+      "assignment": "Hardware Composer source analysis",
+      "state": "PARTIAL",
+      "evidence": {
+        "graphics_HAL_manifest": [
+          {
+            "name": "android.hardware.graphics.allocator",
+            "versions": [
+              "4.0"
+            ]
+          },
+          {
+            "name": "android.hardware.graphics.composer",
+            "versions": [
+              "2.4"
+            ]
+          },
+          {
+            "name": "android.hardware.graphics.mapper",
+            "versions": [
+              "4.0"
+            ]
+          }
+        ],
+        "source": "not acquired"
+      }
+    },
+    {
+      "id": 7,
+      "assignment": "Native 4K framebuffer development",
+      "state": "HOLD",
+      "evidence": "Prior 4K system mode gate unchanged; native 4K HDR video separately verified"
+    },
+    {
+      "id": 8,
+      "assignment": "10-bit graphics composition",
+      "state": "PARTIAL",
+      "evidence": "Prior BT.2020 PQ video evidence; UI bit depth not verified"
+    },
+    {
+      "id": 9,
+      "assignment": "Authorized runtime instrumentation",
+      "state": "PARTIAL",
+      "evidence": "Prior ADB media metrics; no new runtime instrumentation deployed"
+    },
+    {
+      "id": 10,
+      "assignment": "Controlled vulnerability testing",
+      "state": "HOLD",
+      "evidence": "No exploit or vulnerability test performed in this batch"
+    },
+    {
+      "id": 11,
+      "assignment": "Android HAL compatibility",
+      "state": "PARTIAL",
+      "evidence": {
+        "graphics_HAL_manifest": [
+          {
+            "name": "android.hardware.graphics.allocator",
+            "versions": [
+              "4.0"
+            ]
+          },
+          {
+            "name": "android.hardware.graphics.composer",
+            "versions": [
+              "2.4"
+            ]
+          },
+          {
+            "name": "android.hardware.graphics.mapper",
+            "versions": [
+              "4.0"
+            ]
+          }
+        ],
+        "full_VTS": "not run"
+      }
+    },
+    {
+      "id": 12,
+      "assignment": "Vendor API integration",
+      "state": "PARTIAL",
+      "evidence": "Read-only supported system file access verified"
+    },
+    {
+      "id": 13,
+      "assignment": "Custom kernel compatibility research",
+      "state": "HOLD",
+      "evidence": "No exact kernel build/source acquired"
+    },
+    {
+      "id": 14,
+      "assignment": "Native PiP and multitasking development",
+      "state": "HOLD",
+      "evidence": "Prior feature gate unchanged"
+    },
+    {
+      "id": 15,
+      "assignment": "GPU and memory optimization",
+      "state": "PARTIAL",
+      "evidence": "Offline codec concurrency experiment only, not applied or benchmarked"
+    },
+    {
+      "id": 16,
+      "assignment": "Authenticated administration service",
+      "state": "PARTIAL",
+      "evidence": "Existing authorized bridge retained; new service not deployed"
+    },
+    {
+      "id": 17,
+      "assignment": "Automated engineering and correction loops",
+      "state": "PASS",
+      "evidence": {
+        "copy_modify_parse_restore_verify": true
+      }
+    },
+    {
+      "id": 18,
+      "assignment": "Factory firmware recovery qualification",
+      "state": "HOLD",
+      "evidence": "Exact-model OEM signed recovery package unavailable"
+    },
+    {
+      "id": 19,
+      "assignment": "Independent rollback system",
+      "state": "PARTIAL",
+      "evidence": {
+        "offline_byte_exact_rollback": true,
+        "live_firmware_recovery": false
+      }
+    },
+    {
+      "id": 20,
+      "assignment": "Consolidated physical regression testing",
+      "state": "PASS",
+      "evidence": {
+        "parent": true,
+        "closure": true,
+        "hooks": true,
+        "ui_unchanged": true,
+        "source_files_unchanged": true,
+        "offline_rollback": true,
+        "syntax": true,
+        "harness": true
+      }
+    }
+  ],
+  "counts": {
+    "PASS": 2,
+    "PARTIAL": 11,
+    "HOLD": 7,
+    "FAIL": 0
+  },
+  "workspace": ".tcl-system/firmware109/run-awxw_149",
+  "elapsed_before_export_s": 2.749,
+  "live_firmware_write": false,
+  "full_firmware_image": false,
+  "github": "HOLD",
+  "stable": "HOLD"
+}
