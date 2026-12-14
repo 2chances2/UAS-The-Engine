@@ -1,0 +1,500 @@
+{
+  "version": "DEV113-closure-r1",
+  "utc": "2026-12-14T04:24:53.284089+00:00",
+  "source_sha256": "095b28b41d17aa49e75c2fb0217fc6245cc54c8be4f0e9c03accb8f042dbfcd0",
+  "dev108": {
+    "prior_sha256": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064",
+    "assignments": [
+      {
+        "id": 1,
+        "assignment": "TCL vendor resolution controls",
+        "state": "PARTIAL",
+        "evidence": {
+          "services": [
+            "2\tTVKitService: [com.tcl.tvkitservice.ITVKitService]",
+            "35\tcolor_display: [android.hardware.display.IColorDisplayManager]",
+            "53\tdisplay: [android.hardware.display.IDisplayManager]",
+            "68\thdmi_control: [android.hardware.hdmi.ITclHdmiControlServiceEx]",
+            "151\ttcl_mode_manager: [android.mode.ITclModeManager]",
+            "152\ttcl_tv: [com.tcl.tvmanager.ITclTvService]",
+            "164\ttv_input: [android.media.tv.ITvInputManager]"
+          ],
+          "supported_4k_write": "not identified"
+        }
+      },
+      {
+        "id": 2,
+        "assignment": "Hardware Composer qualification",
+        "state": "PARTIAL",
+        "evidence": {
+          "hal": [
+            "DM,FC Y android.hardware.graphics.allocator@4.0::IAllocator/default                   N/A        N/A",
+            "DM,FC ? android.hardware.graphics.composer@2.1::IComposer/default                     N/A        N/A",
+            "DM,FC ? android.hardware.graphics.composer@2.2::IComposer/default                     N/A        N/A",
+            "DM,FC ? android.hardware.graphics.composer@2.3::IComposer/default                     N/A        N/A",
+            "DM,FC ? android.hardware.graphics.composer@2.4::IComposer/default                     N/A        N/A",
+            "FC    ? android.hardware.graphics.allocator@4.0::IAllocator/default                   N/A        378    378",
+            "DM,FC ? android.hardware.graphics.mapper@4.0::IMapper/default                         N/A        N/A    381 402 430 882 1221 1613 1886 2438 4955 8724 8896 10864",
+            "X     ? android.hardware.graphics.allocator@4.0::I*/* (/vendor/lib/hw/) (-arm) N/A        N/A",
+            "X     ? android.hardware.graphics.mapper@4.0::I*/* (/vendor/lib/hw/) (-arm)    N/A        N/A"
+          ],
+          "compositor": [
+            "default-size=[1920x1080] default-format=1      transform-hint=00 frame-counter=3048",
+            "Mi window 0: Mi window[0xf5462510] ,acquireFenceFd = -1,releaseFenceFd = 69,blending = 1 planeAlpha = 255 layerindex=0 bFrameBufferTarget=0,layer[0],handle = 20000,Layer custom size src:1920 x 1080,dst [0,0,3840,2160],window handle = 40001,window rect[0,0,1920,1080],surface width",
+            "+ name:FramebufferSurface, id:1623497637890, size:8.3e+03KiB, w/h:1920x1080, usage: 0x2001a00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true",
+            "+ name:FramebufferSurface, id:1623497637892, size:8.3e+03KiB, w/h:1920x1080, usage: 0x2001a00, req fmt:1, fourcc/mod:875708993/576460752303423586, compressed: true"
+          ]
+        },
+        "closure_evidence": "4K video SurfaceView buffers and full 3840x2160 source crop; hardware compositor mode for entire UI remains unqualified."
+      },
+      {
+        "id": 3,
+        "assignment": "Native 4K framebuffer",
+        "state": "HOLD",
+        "evidence": {
+          "actual": "Physical size: 1920x1080\nPhysical density: 320",
+          "mode": [
+            "DisplayDeviceInfo{\"Built-in Screen\": uniqueId=\"local:0\", 1920 x 1080, modeId 1, defaultModeId 1, supportedModes [{id=1, width=1920, height=1080, fps=60.000004}, {id=2, width=1920, height=1080, fps=50.0}], colorMode 0, supportedColorModes [0], HdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, allmSupported true, gameContentTypeSupported false, density 320, 34.0 x 34.0 dpi, appVsyncOff 1000000, presDeadline 16666666, touch INTERNAL, rotation 0, type INTERNAL, address {port=0}, deviceProductInfo null, state ON, FLAG_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}"
+          ],
+          "prior_4k_override": "did not change hardware framebuffer"
+        }
+      },
+      {
+        "id": 4,
+        "assignment": "10-bit HDR-aware composition",
+        "state": "PARTIAL",
+        "evidence": "HDR advertised; no 10-bit active app buffer qualification",
+        "closure_evidence": "BT2020_ITU_PQ on 4K internal video layer. Native 10-bit UI and output precision remain unverified."
+      },
+      {
+        "id": 5,
+        "assignment": "GPU and graphics optimization",
+        "state": "PARTIAL",
+        "evidence": "No unsupported clock or allocator writes; current compositor baseline"
+      },
+      {
+        "id": 6,
+        "assignment": "Dolby Vision and HDR10+ playback",
+        "state": "PARTIAL",
+        "evidence": "No validated active test sample",
+        "closure_evidence": "Checksum-verified Dolby Vision P5 sample opened and playback state active; HEVC decoder reported, no Dolby Vision output confirmation. HDR10+ untested. HDR10 PQ 4K independently demonstrated."
+      },
+      {
+        "id": 7,
+        "assignment": "All picture profile calibration",
+        "state": "PARTIAL",
+        "evidence": "Cinema Reference R1 recorded; other source-specific modes pending"
+      },
+      {
+        "id": 8,
+        "assignment": "All sound profile calibration",
+        "state": "PARTIAL",
+        "evidence": "Standard and processing OFF previously verified; other modes pending"
+      },
+      {
+        "id": 9,
+        "assignment": "SmartTube maximum video quality",
+        "state": "PARTIAL",
+        "evidence": "Application present; maximum preset not yet verified",
+        "closure_evidence": "SmartTube account password prompt returned; no new setting applied."
+      },
+      {
+        "id": 10,
+        "assignment": "VLC hardware acceleration testing",
+        "state": "PASS",
+        "evidence": "Full acceleration previously verified via UI; playback pending",
+        "closure_evidence": "VLC UID-matched vendor HEVC decoder runtime metric: 3840x2160, 30382 ms lifetime; 4K HDR10 PQ video layer sampled twice. No guarantee for every codec or dropped-frame performance."
+      },
+      {
+        "id": 11,
+        "assignment": "Offline official firmware analysis",
+        "state": "HOLD",
+        "evidence": "No exact-model authenticated offline firmware image supplied"
+      },
+      {
+        "id": 12,
+        "assignment": "Supported privileged operation qualification",
+        "state": "PASS",
+        "evidence": {
+          "scope": "authorized ADB shell UID 2000 only",
+          "security": "green\nlocked\nEnforcing"
+        }
+      },
+      {
+        "id": 13,
+        "assignment": "Vendor API compatibility",
+        "state": "PARTIAL",
+        "evidence": {
+          "services": [
+            "2\tTVKitService: [com.tcl.tvkitservice.ITVKitService]",
+            "35\tcolor_display: [android.hardware.display.IColorDisplayManager]",
+            "53\tdisplay: [android.hardware.display.IDisplayManager]",
+            "68\thdmi_control: [android.hardware.hdmi.ITclHdmiControlServiceEx]",
+            "151\ttcl_mode_manager: [android.mode.ITclModeManager]",
+            "152\ttcl_tv: [com.tcl.tvmanager.ITclTvService]",
+            "164\ttv_input: [android.media.tv.ITvInputManager]"
+          ],
+          "note": "No unknown binder transactions invoked"
+        }
+      },
+      {
+        "id": 14,
+        "assignment": "Memory and resource optimization",
+        "state": "PASS",
+        "evidence": {
+          "before_kib": {
+            "MemTotal": 2788640,
+            "MemAvailable": 1010780,
+            "SwapTotal": 917500,
+            "SwapFree": 818940
+          },
+          "after_kib": {
+            "MemTotal": 2788640,
+            "MemAvailable": 1011156,
+            "SwapTotal": 917500,
+            "SwapFree": 818940
+          },
+          "policy": "bounded local batch, no swap write"
+        },
+        "closure_evidence": "19/19 UAS memory regression checks; equivalent streaming SHA-256 with reduced process peak RSS; persistent disk-backed report index. Scope is UAS resource management, not full Android or GPU optimization."
+      },
+      {
+        "id": 15,
+        "assignment": "Native PiP and multitasking",
+        "state": "HOLD",
+        "evidence": {
+          "features": [
+            "feature:android.hardware.bluetooth",
+            "feature:android.hardware.bluetooth_le",
+            "feature:android.hardware.usb.host",
+            "feature:android.software.leanback",
+            "feature:android.software.leanback_only"
+          ],
+          "note": "No physical PiP or split-screen certification"
+        }
+      },
+      {
+        "id": 16,
+        "assignment": "Automatic restart recovery",
+        "state": "PARTIAL",
+        "evidence": {
+          "hooks_match": true,
+          "boot_id": "066dd121-35af-4e00-9b50-ac5510207b4e",
+          "note": "New recovery hooks not proven on new boot"
+        }
+      },
+      {
+        "id": 17,
+        "assignment": "Power-loss recovery testing",
+        "state": "HOLD",
+        "evidence": "No deliberate power cut"
+      },
+      {
+        "id": 18,
+        "assignment": "Reversible system modifications",
+        "state": "PASS",
+        "evidence": "Prior rollback receipt retained; current UI baseline verified"
+      },
+      {
+        "id": 19,
+        "assignment": "Accelerated local engineering loops",
+        "state": "PASS",
+        "evidence": {
+          "elapsed_before_export_s": 1.679,
+          "note": "One local batch, no 4x comparative speed claim"
+        }
+      },
+      {
+        "id": 20,
+        "assignment": "Consolidated physical regression tests",
+        "state": "PASS",
+        "evidence": {
+          "harness_selftest": true,
+          "syntax": true,
+          "hooks_unchanged": true,
+          "parent": "f1aade577b88813b8d178e7b1963e1592125959c0df50d97ba3ef9e9817128b0"
+        }
+      }
+    ],
+    "counts": {
+      "PASS": 6,
+      "PARTIAL": 10,
+      "HOLD": 4,
+      "FAIL": 0
+    }
+  },
+  "dev109": {
+    "prior_sha256": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa",
+    "assignments": [
+      {
+        "id": 1,
+        "assignment": "Official bootloader unlock qualification",
+        "state": "HOLD",
+        "evidence": "No manufacturer-confirmed unlock procedure for exact device; no unlock attempted"
+      },
+      {
+        "id": 2,
+        "assignment": "Offline firmware extraction and analysis",
+        "state": "PARTIAL",
+        "evidence": {
+          "verified_component_files": 6,
+          "full_image": "absent"
+        }
+      },
+      {
+        "id": 3,
+        "assignment": "Custom ROM architecture research",
+        "state": "PARTIAL",
+        "evidence": {
+          "identity": {
+            "ro.product.device": "G05",
+            "ro.build.display.id": "AR2101",
+            "ro.build.version.incremental": "AR71",
+            "ro.build.version.sdk": "30",
+            "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+            "ro.treble.enabled": "true",
+            "ro.boot.vbmeta.device_state": "locked",
+            "ro.boot.verifiedbootstate": "green",
+            "ro.oem_unlock_supported": ""
+          },
+          "note": "no custom ROM image built"
+        }
+      },
+      {
+        "id": 4,
+        "assignment": "Android framework modification",
+        "state": "HOLD",
+        "evidence": "No qualified framework build or deployment"
+      },
+      {
+        "id": 5,
+        "assignment": "TCL vendor library reverse engineering",
+        "state": "PARTIAL",
+        "evidence": "Vendor configuration XML examined; proprietary binary/source analysis not performed"
+      },
+      {
+        "id": 6,
+        "assignment": "Hardware Composer source analysis",
+        "state": "PARTIAL",
+        "evidence": {
+          "graphics_HAL_manifest": [
+            {
+              "name": "android.hardware.graphics.allocator",
+              "versions": [
+                "4.0"
+              ]
+            },
+            {
+              "name": "android.hardware.graphics.composer",
+              "versions": [
+                "2.4"
+              ]
+            },
+            {
+              "name": "android.hardware.graphics.mapper",
+              "versions": [
+                "4.0"
+              ]
+            }
+          ],
+          "source": "not acquired"
+        }
+      },
+      {
+        "id": 7,
+        "assignment": "Native 4K framebuffer development",
+        "state": "HOLD",
+        "evidence": "Prior 4K system mode gate unchanged; native 4K HDR video separately verified"
+      },
+      {
+        "id": 8,
+        "assignment": "10-bit graphics composition",
+        "state": "PARTIAL",
+        "evidence": "Prior BT.2020 PQ video evidence; UI bit depth not verified"
+      },
+      {
+        "id": 9,
+        "assignment": "Authorized runtime instrumentation",
+        "state": "PARTIAL",
+        "evidence": "Prior ADB media metrics; no new runtime instrumentation deployed"
+      },
+      {
+        "id": 10,
+        "assignment": "Controlled vulnerability testing",
+        "state": "HOLD",
+        "evidence": "No exploit or vulnerability test performed in this batch"
+      },
+      {
+        "id": 11,
+        "assignment": "Android HAL compatibility",
+        "state": "PARTIAL",
+        "evidence": {
+          "graphics_HAL_manifest": [
+            {
+              "name": "android.hardware.graphics.allocator",
+              "versions": [
+                "4.0"
+              ]
+            },
+            {
+              "name": "android.hardware.graphics.composer",
+              "versions": [
+                "2.4"
+              ]
+            },
+            {
+              "name": "android.hardware.graphics.mapper",
+              "versions": [
+                "4.0"
+              ]
+            }
+          ],
+          "full_VTS": "not run"
+        }
+      },
+      {
+        "id": 12,
+        "assignment": "Vendor API integration",
+        "state": "PARTIAL",
+        "evidence": "Read-only supported system file access verified"
+      },
+      {
+        "id": 13,
+        "assignment": "Custom kernel compatibility research",
+        "state": "HOLD",
+        "evidence": "No exact kernel build/source acquired"
+      },
+      {
+        "id": 14,
+        "assignment": "Native PiP and multitasking development",
+        "state": "HOLD",
+        "evidence": "Prior feature gate unchanged"
+      },
+      {
+        "id": 15,
+        "assignment": "GPU and memory optimization",
+        "state": "PARTIAL",
+        "evidence": "Offline codec concurrency experiment only, not applied or benchmarked"
+      },
+      {
+        "id": 16,
+        "assignment": "Authenticated administration service",
+        "state": "PARTIAL",
+        "evidence": "Existing authorized bridge retained; new service not deployed"
+      },
+      {
+        "id": 17,
+        "assignment": "Automated engineering and correction loops",
+        "state": "PASS",
+        "evidence": {
+          "copy_modify_parse_restore_verify": true
+        }
+      },
+      {
+        "id": 18,
+        "assignment": "Factory firmware recovery qualification",
+        "state": "HOLD",
+        "evidence": "Exact-model OEM signed recovery package unavailable"
+      },
+      {
+        "id": 19,
+        "assignment": "Independent rollback system",
+        "state": "PARTIAL",
+        "evidence": {
+          "offline_byte_exact_rollback": true,
+          "live_firmware_recovery": false
+        }
+      },
+      {
+        "id": 20,
+        "assignment": "Consolidated physical regression testing",
+        "state": "PASS",
+        "evidence": {
+          "parent": true,
+          "closure": true,
+          "hooks": true,
+          "ui_unchanged": true,
+          "source_files_unchanged": true,
+          "offline_rollback": true,
+          "syntax": true,
+          "harness": true
+        }
+      }
+    ],
+    "counts": {
+      "PASS": 2,
+      "PARTIAL": 11,
+      "HOLD": 7,
+      "FAIL": 0
+    }
+  },
+  "dev113": {
+    "jobs_pass": 11,
+    "jobs_total": 11,
+    "receipt_sha256": "ca26caa3254fe1049f0730b7c7d9098dae1b48195d66d834b4a241dda6f398fe"
+  },
+  "memory": {
+    "receipt_sha256": "e4f5abd96a057c7c6ba1c7a5dbf36a9b3133f5db18cf60f8922a190509956f26",
+    "tests_pass": 19,
+    "tests_fail": 0,
+    "benchmark": [
+      {
+        "mode": "whole",
+        "sha256": "fbef5aa4c080b4197651e2316d4efbf55c85fa6e09cbd8d8425435c3703c865f",
+        "peak_rss_kib": 27996,
+        "seconds": 0.0512
+      },
+      {
+        "mode": "stream",
+        "sha256": "fbef5aa4c080b4197651e2316d4efbf55c85fa6e09cbd8d8425435c3703c865f",
+        "peak_rss_kib": 16064,
+        "seconds": 0.0626
+      }
+    ],
+    "peak_rss_reduction_pct": 42.62,
+    "runtime_samples": [
+      {
+        "MemTotal": 2788640,
+        "MemAvailable": 988040,
+        "SwapTotal": 917500,
+        "SwapFree": 560636
+      },
+      {
+        "MemTotal": 2788640,
+        "MemAvailable": 988496,
+        "SwapTotal": 917500,
+        "SwapFree": 560636
+      },
+      {
+        "MemTotal": 2788640,
+        "MemAvailable": 987740,
+        "SwapTotal": 917500,
+        "SwapFree": 560636
+      }
+    ],
+    "proc_stat": "permission denied; CPU sample not claimed"
+  },
+  "picture": {
+    "before": {
+      "Brightness": 29,
+      "Contrast": 100,
+      "Black Level": 50
+    },
+    "after": "menu no longer identified; no successful change verified",
+    "all_profiles_verified": false
+  },
+  "sources": {
+    "avsforum": "access failed",
+    "rtings": "https://www.rtings.com/tv/reviews/tcl/q7-q750g-qled/settings"
+  },
+  "firmware_inbox": [],
+  "hooks": {
+    "90-tcl-advanced-system": "cf7850bf44a9a2a39ba7338f1e35475524b11f04d70d0232a265a47775d0cce3",
+    "96-uas-startup-check": "fa434e136e745005a9bb7ed5bfbe1b8ad5a19597909a7739dfd3f34928f8bff4",
+    "95-uas-remote-recovery": "17f136dc70828fa0300a7be57f1bc2f4dd80bd7d2fa823d159febd352ce8a9e3"
+  },
+  "ui": "Physical size: 1920x1080\nPhysical density: 320",
+  "firmware_written": false,
+  "stable": "HOLD",
+  "github": "archive authorized, not deployment"
+}
