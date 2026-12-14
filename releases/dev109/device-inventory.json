@@ -1,0 +1,934 @@
+{
+  "version": "DEV109-inventory-r1",
+  "utc": "2026-12-14T03:53:07.948516+00:00",
+  "scope": "authorized read-only system inventory and selected local firmware configuration copies",
+  "identity": {
+    "ro.product.model": "Smart TV Pro",
+    "ro.product.device": "G05",
+    "ro.product.board": "C05",
+    "ro.board.platform": "mt5889",
+    "ro.hardware": "mt5889",
+    "ro.build.display.id": "AR2101",
+    "ro.build.version.release": "11",
+    "ro.build.version.sdk": "30",
+    "ro.build.version.incremental": "AR71",
+    "ro.product.cpu.abilist": "armeabi-v7a,armeabi",
+    "ro.treble.enabled": "true",
+    "ro.boot.slot_suffix": "_a",
+    "ro.boot.verifiedbootstate": "green",
+    "ro.boot.vbmeta.device_state": "locked",
+    "ro.boot.flash.locked": "",
+    "ro.oem_unlock_supported": "",
+    "ro.build.ab_update": "true",
+    "ro.boot.dynamic_partitions": "true"
+  },
+  "cpu": {
+    "Hardware": "MT5889",
+    "model name": "ARMv8 Processor rev 0 (v8l)",
+    "CPU implementer": "0x41",
+    "CPU architecture": "8",
+    "CPU part": "0xd09",
+    "logical_cpu_count": 4
+  },
+  "kernel": "4.19.116+",
+  "memory_kib": {
+    "MemTotal": 2788640,
+    "MemAvailable": 720612,
+    "SwapTotal": 917500,
+    "SwapFree": 569596
+  },
+  "display": "Physical size: 1920x1080\nPhysical density: 320",
+  "selinux": "Enforcing",
+  "features": [
+    "reqGlEsVersion=0x30002",
+    "android.hardware.audio.output",
+    "android.hardware.bluetooth",
+    "android.hardware.bluetooth_le",
+    "android.hardware.camera.any",
+    "android.hardware.camera.external",
+    "android.hardware.ethernet",
+    "android.hardware.gamepad",
+    "android.hardware.hdmi.cec",
+    "android.hardware.location",
+    "android.hardware.location.network",
+    "android.hardware.opengles.aep",
+    "android.hardware.ram.normal",
+    "android.hardware.screen.landscape",
+    "android.hardware.type.television",
+    "android.hardware.usb.host",
+    "android.hardware.vulkan.compute",
+    "android.hardware.vulkan.level=1",
+    "android.hardware.vulkan.version=4198400",
+    "android.hardware.wifi",
+    "android.hardware.wifi.direct",
+    "android.hardware.wifi.passpoint",
+    "android.software.activities_on_secondary_displays",
+    "android.software.adoptable_storage",
+    "android.software.app_enumeration",
+    "android.software.app_widgets",
+    "android.software.autofill",
+    "android.software.backup",
+    "android.software.cant_save_state",
+    "android.software.companion_device_setup",
+    "android.software.cts",
+    "android.software.file_based_encryption",
+    "android.software.incremental_delivery",
+    "android.software.input_methods",
+    "android.software.ipsec_tunnels",
+    "android.software.leanback",
+    "android.software.leanback_only",
+    "android.software.live_tv",
+    "android.software.securely_removes_users",
+    "android.software.verified_boot",
+    "android.software.voice_recognizers",
+    "android.software.vulkan.deqp.level=132383489",
+    "android.software.webview",
+    "com.google.android.feature.AMATI_EXPERIENCE",
+    "com.google.android.feature.ECHO_REFERENCE",
+    "com.google.android.feature.GLOBAL_ASSIST_TRIGGERING",
+    "com.google.android.feature.HOTWORD",
+    "com.google.android.feature.device_supervisor",
+    "com.google.android.feature.managed_profiles",
+    "com.google.android.tv.installed",
+    "nrdp.modelgroup"
+  ],
+  "binder_services": [
+    {
+      "name": "SurfaceFlinger",
+      "interface": "android.ui.ISurfaceComposer"
+    },
+    {
+      "name": "TVKitService",
+      "interface": "com.tcl.tvkitservice.ITVKitService"
+    },
+    {
+      "name": "accessibility",
+      "interface": "android.view.accessibility.IAccessibilityManager"
+    },
+    {
+      "name": "account",
+      "interface": "android.accounts.IAccountManager"
+    },
+    {
+      "name": "activity",
+      "interface": "android.app.ITclActivityManagerEx"
+    },
+    {
+      "name": "activity_task",
+      "interface": "android.app.ITclActivityTaskManagerEx"
+    },
+    {
+      "name": "adb",
+      "interface": "android.debug.IAdbManager"
+    },
+    {
+      "name": "alarm",
+      "interface": "android.app.IAlarmManager"
+    },
+    {
+      "name": "android.security.identity",
+      "interface": "android.security.identity.ICredentialStoreFactory"
+    },
+    {
+      "name": "android.security.keystore",
+      "interface": "android.security.keystore.IKeystoreService"
+    },
+    {
+      "name": "app_integrity",
+      "interface": "android.content.integrity.IAppIntegrityManager"
+    },
+    {
+      "name": "appops",
+      "interface": "com.android.internal.app.IAppOpsService"
+    },
+    {
+      "name": "apprecorder",
+      "interface": "android.apprecord.ITclAppRecordService"
+    },
+    {
+      "name": "appwidget",
+      "interface": "com.android.internal.appwidget.IAppWidgetService"
+    },
+    {
+      "name": "audio",
+      "interface": "android.media.ITclAudioServiceEx"
+    },
+    {
+      "name": "auth",
+      "interface": "android.hardware.biometrics.IAuthService"
+    },
+    {
+      "name": "autofill",
+      "interface": "android.view.autofill.IAutoFillManager"
+    },
+    {
+      "name": "backup",
+      "interface": "android.app.backup.IBackupManager"
+    },
+    {
+      "name": "batteryproperties",
+      "interface": "android.os.IBatteryPropertiesRegistrar"
+    },
+    {
+      "name": "batterystats",
+      "interface": "com.android.internal.app.IBatteryStats"
+    },
+    {
+      "name": "biometric",
+      "interface": "android.hardware.biometrics.IBiometricService"
+    },
+    {
+      "name": "blob_store",
+      "interface": "android.app.blob.IBlobStoreManager"
+    },
+    {
+      "name": "blockmonitor",
+      "interface": "tcl.resource.IBlockMonitorManager"
+    },
+    {
+      "name": "bluetooth_manager",
+      "interface": "android.bluetooth.IBluetoothManager"
+    },
+    {
+      "name": "bugreport",
+      "interface": "android.os.IDumpstate"
+    },
+    {
+      "name": "clipboard",
+      "interface": "android.content.IClipboard"
+    },
+    {
+      "name": "color_display",
+      "interface": "android.hardware.display.IColorDisplayManager"
+    },
+    {
+      "name": "companiondevice",
+      "interface": "android.companion.ICompanionDeviceManager"
+    },
+    {
+      "name": "connectivity",
+      "interface": "android.net.IConnectivityManager"
+    },
+    {
+      "name": "connmetrics",
+      "interface": "android.net.IIpConnectivityMetrics"
+    },
+    {
+      "name": "consumer_ir",
+      "interface": "android.hardware.IConsumerIrService"
+    },
+    {
+      "name": "content",
+      "interface": "android.content.IContentService"
+    },
+    {
+      "name": "country_detector",
+      "interface": "android.location.ICountryDetector"
+    },
+    {
+      "name": "crossprofileapps",
+      "interface": "android.content.pm.ICrossProfileApps"
+    },
+    {
+      "name": "dataloader_manager",
+      "interface": "android.content.pm.IDataLoaderManager"
+    },
+    {
+      "name": "device_identifiers",
+      "interface": "android.os.IDeviceIdentifiersPolicyService"
+    },
+    {
+      "name": "device_policy",
+      "interface": "android.app.admin.IDevicePolicyManager"
+    },
+    {
+      "name": "deviceidle",
+      "interface": "android.os.IDeviceIdleController"
+    },
+    {
+      "name": "display",
+      "interface": "android.hardware.display.IDisplayManager"
+    },
+    {
+      "name": "dreams",
+      "interface": "android.service.dreams.IDreamManager"
+    },
+    {
+      "name": "drm.drmManager",
+      "interface": "drm.IDrmManagerService"
+    },
+    {
+      "name": "dropbox",
+      "interface": "com.android.internal.os.IDropBoxManagerService"
+    },
+    {
+      "name": "dynamic_system",
+      "interface": "android.os.image.IDynamicSystemService"
+    },
+    {
+      "name": "ethernet",
+      "interface": "android.net.IEthernetManager"
+    },
+    {
+      "name": "external_vibrator_service",
+      "interface": "android.os.IExternalVibratorService"
+    },
+    {
+      "name": "file_integrity",
+      "interface": "android.security.IFileIntegrityService"
+    },
+    {
+      "name": "gpu",
+      "interface": "android.graphicsenv.IGpuService"
+    },
+    {
+      "name": "graphicsstats",
+      "interface": "android.view.IGraphicsStats"
+    },
+    {
+      "name": "hardware_properties",
+      "interface": "android.os.IHardwarePropertiesManager"
+    },
+    {
+      "name": "hdmi_control",
+      "interface": "android.hardware.hdmi.ITclHdmiControlServiceEx"
+    },
+    {
+      "name": "imms",
+      "interface": "com.android.internal.telephony.IMms"
+    },
+    {
+      "name": "incidentcompanion",
+      "interface": "android.os.IIncidentCompanion"
+    },
+    {
+      "name": "incremental",
+      "interface": "android.os.incremental.IIncrementalService"
+    },
+    {
+      "name": "input",
+      "interface": "android.hardware.input.IInputManager"
+    },
+    {
+      "name": "input_method",
+      "interface": "com.android.internal.view.IInputMethodManager"
+    },
+    {
+      "name": "inputflinger",
+      "interface": "android.input.IInputFlinger"
+    },
+    {
+      "name": "ipel",
+      "interface": "android.util.IIpelService"
+    },
+    {
+      "name": "ipsec",
+      "interface": "android.net.IIpSecService"
+    },
+    {
+      "name": "jobscheduler",
+      "interface": "android.app.job.IJobScheduler"
+    },
+    {
+      "name": "launcherapps",
+      "interface": "android.content.pm.ILauncherApps"
+    },
+    {
+      "name": "lights",
+      "interface": "android.hardware.lights.ILightsManager"
+    },
+    {
+      "name": "location",
+      "interface": "android.location.ILocationManager"
+    },
+    {
+      "name": "lock_settings",
+      "interface": "com.android.internal.widget.ILockSettings"
+    },
+    {
+      "name": "manager",
+      "interface": "android.os.IServiceManager"
+    },
+    {
+      "name": "media.aaudio",
+      "interface": "IAAudioService"
+    },
+    {
+      "name": "media.audio_flinger",
+      "interface": "android.media.IAudioFlinger"
+    },
+    {
+      "name": "media.audio_policy",
+      "interface": "android.media.IAudioPolicyService"
+    },
+    {
+      "name": "media.camera",
+      "interface": "android.hardware.ICameraService"
+    },
+    {
+      "name": "media.camera.proxy",
+      "interface": "android.hardware.ICameraServiceProxy"
+    },
+    {
+      "name": "media.extractor",
+      "interface": "android.IMediaExtractorService"
+    },
+    {
+      "name": "media.metrics",
+      "interface": "android.media.IMediaMetricsService"
+    },
+    {
+      "name": "media.player",
+      "interface": "android.media.IMediaPlayerService"
+    },
+    {
+      "name": "media.resource_manager",
+      "interface": "android.media.IResourceManagerService"
+    },
+    {
+      "name": "media_projection",
+      "interface": "android.media.projection.IMediaProjectionManager"
+    },
+    {
+      "name": "media_router",
+      "interface": "android.media.IMediaRouterService"
+    },
+    {
+      "name": "media_session",
+      "interface": "android.media.session.ISessionManager"
+    },
+    {
+      "name": "mount",
+      "interface": "android.os.storage.ITclStorageManagerEx"
+    },
+    {
+      "name": "netd_listener",
+      "interface": "android.net.metrics.INetdEventListener"
+    },
+    {
+      "name": "netpolicy",
+      "interface": "android.net.INetworkPolicyManager"
+    },
+    {
+      "name": "netstats",
+      "interface": "android.net.INetworkStatsService"
+    },
+    {
+      "name": "network_management",
+      "interface": "android.os.INetworkManagementService"
+    },
+    {
+      "name": "network_score",
+      "interface": "android.net.INetworkScoreService"
+    },
+    {
+      "name": "network_stack",
+      "interface": "android.net.INetworkStackConnector"
+    },
+    {
+      "name": "network_watchlist",
+      "interface": "com.android.internal.net.INetworkWatchlistManager"
+    },
+    {
+      "name": "notification",
+      "interface": "android.app.INotificationManager"
+    },
+    {
+      "name": "otadexopt",
+      "interface": "android.content.pm.IOtaDexopt"
+    },
+    {
+      "name": "overlay",
+      "interface": "android.content.om.IOverlayManager"
+    },
+    {
+      "name": "package",
+      "interface": "android.content.pm.IPackageManager"
+    },
+    {
+      "name": "package_native",
+      "interface": "android.content.pm.IPackageManagerNative"
+    },
+    {
+      "name": "permission",
+      "interface": "android.os.IPermissionController"
+    },
+    {
+      "name": "permissionmgr",
+      "interface": "android.permission.IPermissionManager"
+    },
+    {
+      "name": "platform_compat",
+      "interface": "com.android.internal.compat.IPlatformCompat"
+    },
+    {
+      "name": "platform_compat_native",
+      "interface": "com.android.internal.compat.IPlatformCompatNative"
+    },
+    {
+      "name": "power",
+      "interface": "android.os.IPowerManager"
+    },
+    {
+      "name": "processinfo",
+      "interface": "android.os.IProcessInfoService"
+    },
+    {
+      "name": "procstats",
+      "interface": "com.android.internal.app.procstats.IProcessStats"
+    },
+    {
+      "name": "recovery",
+      "interface": "android.os.IRecoverySystem"
+    },
+    {
+      "name": "resource",
+      "interface": "tcl.resource.IResourceManager"
+    },
+    {
+      "name": "restrictions",
+      "interface": "android.content.IRestrictionsManager"
+    },
+    {
+      "name": "role",
+      "interface": "android.app.role.IRoleManager"
+    },
+    {
+      "name": "rollback",
+      "interface": "android.content.rollback.IRollbackManager"
+    },
+    {
+      "name": "scheduling_policy",
+      "interface": "android.os.ISchedulingPolicyService"
+    },
+    {
+      "name": "search",
+      "interface": "android.app.ISearchManager"
+    },
+    {
+      "name": "sec_key_att_app_id_provider",
+      "interface": "android.security.keymaster.IKeyAttestationApplicationIdProvider"
+    },
+    {
+      "name": "secure_element",
+      "interface": "android.se.omapi.ISecureElementService"
+    },
+    {
+      "name": "sensor_privacy",
+      "interface": "android.hardware.ISensorPrivacyManager"
+    },
+    {
+      "name": "sensorservice",
+      "interface": "android.gui.SensorServer"
+    },
+    {
+      "name": "serial",
+      "interface": "android.hardware.ISerialManager"
+    },
+    {
+      "name": "servicediscovery",
+      "interface": "android.net.nsd.INsdManager"
+    },
+    {
+      "name": "shortcut",
+      "interface": "android.content.pm.IShortcutService"
+    },
+    {
+      "name": "slice",
+      "interface": "android.app.slice.ISliceManager"
+    },
+    {
+      "name": "soundtrigger",
+      "interface": "com.android.internal.app.ISoundTriggerService"
+    },
+    {
+      "name": "soundtrigger_middleware",
+      "interface": "android.media.soundtrigger_middleware.ISoundTriggerMiddlewareService"
+    },
+    {
+      "name": "stats",
+      "interface": "android.os.IStatsd"
+    },
+    {
+      "name": "statscompanion",
+      "interface": "android.os.IStatsCompanionService"
+    },
+    {
+      "name": "statsmanager",
+      "interface": "android.os.IStatsManagerService"
+    },
+    {
+      "name": "statusbar",
+      "interface": "com.android.internal.statusbar.IStatusBarService"
+    },
+    {
+      "name": "storaged",
+      "interface": "android.os.IStoraged"
+    },
+    {
+      "name": "storaged_pri",
+      "interface": "android.os.storaged.IStoragedPrivate"
+    },
+    {
+      "name": "storagestats",
+      "interface": "android.app.usage.IStorageStatsManager"
+    },
+    {
+      "name": "system_config",
+      "interface": "android.os.ISystemConfig"
+    },
+    {
+      "name": "system_update",
+      "interface": "android.os.ISystemUpdateManager"
+    },
+    {
+      "name": "tcl_mode_manager",
+      "interface": "android.mode.ITclModeManager"
+    },
+    {
+      "name": "tcl_tv",
+      "interface": "com.tcl.tvmanager.ITclTvService"
+    },
+    {
+      "name": "telephony.registry",
+      "interface": "com.android.internal.telephony.ITelephonyRegistry"
+    },
+    {
+      "name": "tethering",
+      "interface": "android.net.ITetheringConnector"
+    },
+    {
+      "name": "textclassification",
+      "interface": "android.service.textclassifier.ITextClassifierService"
+    },
+    {
+      "name": "textservices",
+      "interface": "com.android.internal.textservice.ITextServicesManager"
+    },
+    {
+      "name": "tguard",
+      "interface": "android.util.ITGuardService"
+    },
+    {
+      "name": "thermalservice",
+      "interface": "android.os.IThermalService"
+    },
+    {
+      "name": "time_detector",
+      "interface": "android.app.timedetector.ITimeDetectorService"
+    },
+    {
+      "name": "time_zone_detector",
+      "interface": "android.app.timezonedetector.ITimeZoneDetectorService"
+    },
+    {
+      "name": "trust",
+      "interface": "android.app.trust.ITrustManager"
+    },
+    {
+      "name": "tstreamingservice",
+      "interface": "com.tcl.tstreaming.ITStreaming"
+    },
+    {
+      "name": "tv_input",
+      "interface": "android.media.tv.ITvInputManager"
+    },
+    {
+      "name": "uimode",
+      "interface": "android.app.IUiModeManager"
+    },
+    {
+      "name": "updatelock",
+      "interface": "android.os.IUpdateLock"
+    },
+    {
+      "name": "uri_grants",
+      "interface": "android.app.IUriGrantsManager"
+    },
+    {
+      "name": "usagestats",
+      "interface": "android.app.usage.IUsageStatsManager"
+    },
+    {
+      "name": "usb",
+      "interface": "android.hardware.usb.IUsbManager"
+    },
+    {
+      "name": "user",
+      "interface": "android.os.IUserManager"
+    },
+    {
+      "name": "vibrator",
+      "interface": "android.os.IVibratorService"
+    },
+    {
+      "name": "voiceinteraction",
+      "interface": "com.android.internal.app.IVoiceInteractionManagerService"
+    },
+    {
+      "name": "wallpaper",
+      "interface": "android.app.IWallpaperManager"
+    },
+    {
+      "name": "webviewupdate",
+      "interface": "android.webkit.IWebViewUpdateService"
+    },
+    {
+      "name": "wifi",
+      "interface": "android.net.wifi.IWifiManager"
+    },
+    {
+      "name": "wifinl80211",
+      "interface": "android.net.wifi.nl80211.IWificond"
+    },
+    {
+      "name": "wifip2p",
+      "interface": "android.net.wifi.p2p.ITclWifiP2pManagerEx"
+    },
+    {
+      "name": "wifiscanner",
+      "interface": "android.net.wifi.IWifiScanner"
+    },
+    {
+      "name": "window",
+      "interface": "android.view.IWindowManager"
+    }
+  ],
+  "standard_hal_interfaces": [],
+  "system_mounts": [
+    {
+      "mount": "/",
+      "filesystem": "ext4",
+      "read_only": true
+    },
+    {
+      "mount": "/vendor",
+      "filesystem": "ext4",
+      "read_only": true
+    },
+    {
+      "mount": "/product",
+      "filesystem": "ext4",
+      "read_only": true
+    },
+    {
+      "mount": "/system_ext",
+      "filesystem": "ext4",
+      "read_only": true
+    }
+  ],
+  "tools": {
+    "adb": true,
+    "fastboot": true,
+    "python": true,
+    "bash": true,
+    "readelf": true,
+    "ffmpeg": false,
+    "ffprobe": false,
+    "javac": false,
+    "aapt": false,
+    "d8": false,
+    "git": true,
+    "tmux": true,
+    "curl": true
+  },
+  "source_manifest": {
+    "dev100.sh": {
+      "bytes": 396535,
+      "sha256": "c93dcaee7891bc7de783603df669b4277db7bc16480ad041593c9dbf13f77512"
+    },
+    "dev101.sh": {
+      "bytes": 412319,
+      "sha256": "aa07e3872e96d154983d148ae552f5945441083031453e50bc6d5bfe0d051a29"
+    },
+    "dev102.sh": {
+      "bytes": 422795,
+      "sha256": "e3def7e52899cb2bc9e10627320f03f31efe10a75062412fc09c284a26585a32"
+    },
+    "dev103.sh": {
+      "bytes": 433640,
+      "sha256": "af0d19f2d14e6552d53dbfd72ba017e348ed40abc348b78ce5de9c2dc298cc29"
+    },
+    "dev105-r1.sh": {
+      "bytes": 443655,
+      "sha256": "814e4a3de9cdcb5f99becf489fa518999ea9284cdc07650b610bcf5562e16259"
+    },
+    "dev105.sh": {
+      "bytes": 443653,
+      "sha256": "eaee1f5b8583c92efb6a9a407ef47085c0638edce7863f805a953243364b44ae"
+    },
+    "dev106.sh": {
+      "bytes": 456923,
+      "sha256": "eb239175ccafa34585505d6430bd0e235c6abe41f3f4dc102fb53d6f73233132"
+    },
+    "dev107.sh": {
+      "bytes": 461297,
+      "sha256": "f1aade577b88813b8d178e7b1963e1592125959c0df50d97ba3ef9e9817128b0"
+    },
+    "dev108.sh": {
+      "bytes": 470929,
+      "sha256": "a90fafc02b59d396c824f214bc6124b30db579dd3a51b6f6d0593d1838512a82"
+    },
+    "dev109.sh": {
+      "bytes": 481434,
+      "sha256": "0aab955272ddda88248b9ec9bb4dee35347fc3fd629c76f4c32fcd08d2391cd7"
+    }
+  },
+  "recovery_hook_hashes": {
+    "90-tcl-advanced-system": "cf7850bf44a9a2a39ba7338f1e35475524b11f04d70d0232a265a47775d0cce3",
+    "95-uas-remote-recovery": "17f136dc70828fa0300a7be57f1bc2f4dd80bd7d2fa823d159febd352ce8a9e3",
+    "96-uas-startup-check": "fa434e136e745005a9bb7ed5bfbe1b8ad5a19597909a7739dfd3f34928f8bff4"
+  },
+  "extracted_files": [
+    {
+      "path": "/vendor/etc/vintf/manifest.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 13003,
+      "sha256": "17eaab5221c5083fa51bae06aad9300438a0cf48530541445b2d32b420c82164",
+      "xml_root": "manifest"
+    },
+    {
+      "path": "/system/etc/vintf/manifest.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 2960,
+      "sha256": "74dfe6011002b22e38d1879d7667d6df8279be1ae985db86f9a5542fcbfab370",
+      "xml_root": "manifest"
+    },
+    {
+      "path": "/system/etc/vintf/compatibility_matrix.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/vendor/etc/vintf/compatibility_matrix.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 4268,
+      "sha256": "818c570f718ce94009268eceae1ed4915797d72e29e0206776674d874dc1d56f",
+      "xml_root": "compatibility-matrix"
+    },
+    {
+      "path": "/odm/etc/vintf/manifest.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/vendor/etc/media_codecs.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 30841,
+      "sha256": "09ede9c4688906fb7c2f97cee1a89a07a708d65173c129d9a6b74bc23f9bac03",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_c2.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 17454,
+      "sha256": "153aa2cdc35d7eb7f262a4a47412454df6517e9ae749de0989300f26c334dc93",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_performance.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 6365,
+      "sha256": "24382cbb8f20dc18a4e7e59c0f25a1f0e52b87d3cb46d711fcc918e12fa11839",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_performance_c2.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 4278,
+      "sha256": "9cf1fccf0030741fe0cb12ca1bd7023e7f91c6df4069bcf4022904e538ecd2d3",
+      "xml_root": "MediaCodecs"
+    },
+    {
+      "path": "/vendor/etc/media_codecs_google_video_le.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 6283,
+      "sha256": "ca7037940fa11644ef737b7bdb599debef8574d6872d7811a9663722490ef061",
+      "xml_root": "Included"
+    },
+    {
+      "path": "/vendor/etc/media_profiles.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/vendor/etc/media_profiles_V1_0.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 16487,
+      "sha256": "01717b5a8a32478d56efe53b1e24f08aa46f7fb5f254b9c8d80f51981922fbff",
+      "xml_root": "MediaSettings"
+    },
+    {
+      "path": "/vendor/etc/audio_policy_configuration.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 36973,
+      "sha256": "75ad006290e185fd05562f575e69b775a3c4e44cda902adb3fa4ac5e4c6d73c7",
+      "xml_root": "audioPolicyConfiguration"
+    },
+    {
+      "path": "/vendor/etc/audio_effects.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 7359,
+      "sha256": "ff84ec7bab57c2e5514064890137c4fa6c7a35b61c46f768c520bd4be56f13f4",
+      "xml_root": "{http://schemas.android.com/audio/audio_effects_conf/v2_0}audio_effects_conf"
+    },
+    {
+      "path": "/vendor/etc/audio_platform_info.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/vendor/etc/audio_policy_volumes.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 10238,
+      "sha256": "62cbb46d5ceb4fad90ff5b3e9c79ed39e60efbba46eab1ca8ae2b2860c80159e",
+      "xml_root": "volumes"
+    },
+    {
+      "path": "/vendor/etc/default_volume_tables.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 18877,
+      "sha256": "bc10ef2eb99216306cdddc4aca01ea926894198fd5008b7cbf48352c1d262b72",
+      "xml_root": "volumes"
+    },
+    {
+      "path": "/system/etc/permissions/android.hardware.bluetooth.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/system/etc/permissions/android.hardware.usb.host.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/system/etc/permissions/android.software.leanback.xml",
+      "state": "UNAVAILABLE",
+      "reason": "RuntimeError"
+    },
+    {
+      "path": "/vendor/etc/permissions/android.hardware.vulkan.level.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 865,
+      "sha256": "8d78cbae54e60692944a5a8ea4fb41a5d8ac3b0f7ca467028e7b8e6552dc13bc",
+      "xml_root": "permissions"
+    }
+  ],
+  "counts": {
+    "verified_files": 14,
+    "unavailable_files": 7,
+    "verified_bytes": 176251,
+    "services": 150,
+    "hal_interfaces": 0,
+    "features": 51
+  },
+  "excluded": [
+    "personal app data, account credentials, DRM material, private keys, device identity secrets",
+    "raw bootloader, boot, recovery and other protected partition images",
+    "proprietary source or binary publication without redistribution permission"
+  ],
+  "live_ownership_changed": false,
+  "firmware_written": false,
+  "full_hardware_inventory": false,
+  "stable": "HOLD"
+}
