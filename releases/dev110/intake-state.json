@@ -1,0 +1,141 @@
+{
+  "version": "0.0.110",
+  "utc": "2026-12-14T03:58:32.731344+00:00",
+  "parent_sha256": "0aab955272ddda88248b9ec9bb4dee35347fc3fd629c76f4c32fcd08d2391cd7",
+  "source_sha256": "743d23b41eb327b1d2d7f85627f13cdf14e94bebcd6568e9b7787f6f2eb1aef8",
+  "retained_dev108_counts": {
+    "PASS": 5,
+    "PARTIAL": 11,
+    "HOLD": 4,
+    "FAIL": 0
+  },
+  "firmware_inbox": "/sdcard/Download/TCL/FirmwareInbox",
+  "candidate_filenames": [],
+  "package_acquired": false,
+  "source": "TCL exact-model support route",
+  "dependencies": {
+    "verified_xml_files": 14,
+    "files": [
+      {
+        "path": "/vendor/etc/vintf/manifest.xml",
+        "root": "manifest",
+        "sha256": "17eaab5221c5083fa51bae06aad9300438a0cf48530541445b2d32b420c82164"
+      },
+      {
+        "path": "/system/etc/vintf/manifest.xml",
+        "root": "manifest",
+        "sha256": "74dfe6011002b22e38d1879d7667d6df8279be1ae985db86f9a5542fcbfab370"
+      },
+      {
+        "path": "/vendor/etc/vintf/compatibility_matrix.xml",
+        "root": "compatibility-matrix",
+        "sha256": "818c570f718ce94009268eceae1ed4915797d72e29e0206776674d874dc1d56f"
+      },
+      {
+        "path": "/vendor/etc/media_codecs.xml",
+        "root": "MediaCodecs",
+        "sha256": "09ede9c4688906fb7c2f97cee1a89a07a708d65173c129d9a6b74bc23f9bac03"
+      },
+      {
+        "path": "/vendor/etc/media_codecs_c2.xml",
+        "root": "MediaCodecs",
+        "sha256": "153aa2cdc35d7eb7f262a4a47412454df6517e9ae749de0989300f26c334dc93"
+      },
+      {
+        "path": "/vendor/etc/media_codecs_performance.xml",
+        "root": "MediaCodecs",
+        "sha256": "24382cbb8f20dc18a4e7e59c0f25a1f0e52b87d3cb46d711fcc918e12fa11839"
+      },
+      {
+        "path": "/vendor/etc/media_codecs_performance_c2.xml",
+        "root": "MediaCodecs",
+        "sha256": "9cf1fccf0030741fe0cb12ca1bd7023e7f91c6df4069bcf4022904e538ecd2d3"
+      },
+      {
+        "path": "/vendor/etc/media_codecs_google_video_le.xml",
+        "root": "Included",
+        "sha256": "ca7037940fa11644ef737b7bdb599debef8574d6872d7811a9663722490ef061"
+      },
+      {
+        "path": "/vendor/etc/media_profiles_V1_0.xml",
+        "root": "MediaSettings",
+        "sha256": "01717b5a8a32478d56efe53b1e24f08aa46f7fb5f254b9c8d80f51981922fbff"
+      },
+      {
+        "path": "/vendor/etc/audio_policy_configuration.xml",
+        "root": "audioPolicyConfiguration",
+        "sha256": "75ad006290e185fd05562f575e69b775a3c4e44cda902adb3fa4ac5e4c6d73c7"
+      },
+      {
+        "path": "/vendor/etc/audio_effects.xml",
+        "root": "{http://schemas.android.com/audio/audio_effects_conf/v2_0}audio_effects_conf",
+        "sha256": "ff84ec7bab57c2e5514064890137c4fa6c7a35b61c46f768c520bd4be56f13f4"
+      },
+      {
+        "path": "/vendor/etc/audio_policy_volumes.xml",
+        "root": "volumes",
+        "sha256": "62cbb46d5ceb4fad90ff5b3e9c79ed39e60efbba46eab1ca8ae2b2860c80159e"
+      },
+      {
+        "path": "/vendor/etc/default_volume_tables.xml",
+        "root": "volumes",
+        "sha256": "bc10ef2eb99216306cdddc4aca01ea926894198fd5008b7cbf48352c1d262b72"
+      },
+      {
+        "path": "/vendor/etc/permissions/android.hardware.vulkan.level.xml",
+        "root": "permissions",
+        "sha256": "8d78cbae54e60692944a5a8ea4fb41a5d8ac3b0f7ca467028e7b8e6552dc13bc"
+      }
+    ],
+    "references": [
+      {
+        "from": "/vendor/etc/media_codecs.xml",
+        "reference": "media_codecs_google_audio.xml",
+        "resolved_in_snapshot": false
+      },
+      {
+        "from": "/vendor/etc/media_codecs.xml",
+        "reference": "media_codecs_google_video_le.xml",
+        "resolved_in_snapshot": true
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "reference": "bluetooth_audio_policy_configuration.xml",
+        "resolved_in_snapshot": false
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "reference": "usb_audio_policy_configuration.xml",
+        "resolved_in_snapshot": false
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "reference": "r_submix_audio_policy_configuration.xml",
+        "resolved_in_snapshot": false
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "reference": "audio_policy_volumes.xml",
+        "resolved_in_snapshot": true
+      },
+      {
+        "from": "/vendor/etc/audio_policy_configuration.xml",
+        "reference": "default_volume_tables.xml",
+        "resolved_in_snapshot": true
+      }
+    ],
+    "unresolved_count": 4
+  },
+  "selftests": {
+    "metadata_parse": true,
+    "unsafe_path_rejected": true,
+    "fixture_not_approved": true,
+    "fixture_only": true
+  },
+  "elapsed_before_export_s": 0.244,
+  "live_firmware_write": false,
+  "manufacturer_signature_verified": false,
+  "stable": "HOLD",
+  "github": "HOLD",
+  "next_gate": "exact-model OEM recovery file from TCL; independent recovery setup and explicit installation authorization"
+}
