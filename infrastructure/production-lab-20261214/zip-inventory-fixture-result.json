@@ -1,0 +1,21 @@
+{
+  "scope": "synthetic ZIP fixtures only; actual firmware inspection deferred",
+  "passed": 15,
+  "tests": [
+    "entry inventory",
+    "added",
+    "removed",
+    "modified candidates",
+    "unchanged metadata candidate",
+    "expanded capacity gate",
+    "traversal rejected",
+    "absolute path rejected",
+    "drive path rejected",
+    "normalized traversal rejected",
+    "case collision",
+    "symlink detection",
+    "compression expansion guard",
+    "entry count guard",
+    "no extraction"
+  ]
+}

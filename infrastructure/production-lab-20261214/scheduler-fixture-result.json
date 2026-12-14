@@ -1,0 +1,22 @@
+{
+  "scope": "synthetic fixtures only; no live dispatch",
+  "passed": 15,
+  "tests": [
+    "idempotent seed",
+    "protected reserve",
+    "dependency order",
+    "duplicate claim blocked",
+    "foreign lease rejected",
+    "evidence required",
+    "persistent running state",
+    "nontransient retry blocked",
+    "transient retry admitted",
+    "retry claim",
+    "retry cap",
+    "dependent tasks blocked on failed prerequisite",
+    "complete ordered fixture",
+    "completed work not repeated",
+    "database integrity"
+  ],
+  "sqlite_version": "3.55.0"
+}

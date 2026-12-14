@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14",
+  "scope": "Physical TV lightweight candidate tests; not new numbered DEV wave or release",
+  "tests": {
+    "scheduler": 15,
+    "zip_inventory": 15,
+    "sqlite": "3.55.0",
+    "supabase_read_only": "Postgres 17.12 returned expected sum 9133305652; uas_private tables 0"
+  },
+  "source_hashes": {
+    "scheduler_candidate.py": "d36203ef2c9ae34f6ed1885dfce02c2b8f9d8540d235dfe4df44296d343b13d7",
+    "scheduler-fixture-result.json": "ebdc935a080f59605162693fe3f495e74ac154fe79fd34f3f7512fce27ff245d",
+    "zip_inventory_candidate.py": "b3d86a728348d736e182110110d2f5160109a453178721fb9549215b75093e1d",
+    "zip-inventory-fixture-result.json": "dfe047fa00f4efa5b5192c5c31d1053eeb43231f509c35b4063cff3b5d04e1b7"
+  },
+  "staging_snapshot": {
+    "V8-T615T02-LF1V305.zip.verified.json": 278,
+    "V8-T615T02-LF1V305.zip": 1812489207,
+    "V8-T615T02-LF1V302.zip.part": 460402688
+  },
+  "verified_v305": {
+    "source": "Yandex public archive",
+    "scope": "independent byte identity; OEM authenticity not established",
+    "verified": {
+      "name": "V8-T615T02-LF1V305.zip",
+      "bytes": 1812489207,
+      "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc"
+    }
+  },
+  "limits": [
+    "No real archive extraction or analysis yet",
+    "No live dispatch by scheduler candidate",
+    "No cloud mirror verified",
+    "No new reboot or firmware installation",
+    "USB copy worker running; staging verification is distinct from USB verification"
+  ]
+}
