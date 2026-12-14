@@ -1,0 +1,297 @@
+{
+  "queues": [
+    {
+      "origin": "closure108",
+      "id": 1,
+      "assignment": "TCL vendor resolution controls",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 2,
+      "assignment": "Hardware Composer qualification",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 3,
+      "assignment": "Native 4K framebuffer",
+      "state": "HOLD",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 4,
+      "assignment": "10-bit HDR-aware composition",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 5,
+      "assignment": "GPU and graphics optimization",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 6,
+      "assignment": "Dolby Vision and HDR10+ playback",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 7,
+      "assignment": "All picture profile calibration",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 8,
+      "assignment": "All sound profile calibration",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 9,
+      "assignment": "SmartTube maximum video quality",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 10,
+      "assignment": "VLC hardware acceleration testing",
+      "state": "PASS",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 11,
+      "assignment": "Offline official firmware analysis",
+      "state": "HOLD",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 12,
+      "assignment": "Supported privileged operation qualification",
+      "state": "PASS",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 13,
+      "assignment": "Vendor API compatibility",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 14,
+      "assignment": "Memory and resource optimization",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 15,
+      "assignment": "Native PiP and multitasking",
+      "state": "HOLD",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 16,
+      "assignment": "Automatic restart recovery",
+      "state": "PARTIAL",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 17,
+      "assignment": "Power-loss recovery testing",
+      "state": "HOLD",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 18,
+      "assignment": "Reversible system modifications",
+      "state": "PASS",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 19,
+      "assignment": "Accelerated local engineering loops",
+      "state": "PASS",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "closure108",
+      "id": 20,
+      "assignment": "Consolidated physical regression tests",
+      "state": "PASS",
+      "source_digest": "9a8a72692f1b30729de1b6d7bd4c21bc1d185cb6e4598b68945bb7737cdbb064"
+    },
+    {
+      "origin": "lab109",
+      "id": 1,
+      "assignment": "Official bootloader unlock qualification",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 2,
+      "assignment": "Offline firmware extraction and analysis",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 3,
+      "assignment": "Custom ROM architecture research",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 4,
+      "assignment": "Android framework modification",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 5,
+      "assignment": "TCL vendor library reverse engineering",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 6,
+      "assignment": "Hardware Composer source analysis",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 7,
+      "assignment": "Native 4K framebuffer development",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 8,
+      "assignment": "10-bit graphics composition",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 9,
+      "assignment": "Authorized runtime instrumentation",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 10,
+      "assignment": "Controlled vulnerability testing",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 11,
+      "assignment": "Android HAL compatibility",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 12,
+      "assignment": "Vendor API integration",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 13,
+      "assignment": "Custom kernel compatibility research",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 14,
+      "assignment": "Native PiP and multitasking development",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 15,
+      "assignment": "GPU and memory optimization",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 16,
+      "assignment": "Authenticated administration service",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 17,
+      "assignment": "Automated engineering and correction loops",
+      "state": "PASS",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 18,
+      "assignment": "Factory firmware recovery qualification",
+      "state": "HOLD",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 19,
+      "assignment": "Independent rollback system",
+      "state": "PARTIAL",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    },
+    {
+      "origin": "lab109",
+      "id": 20,
+      "assignment": "Consolidated physical regression testing",
+      "state": "PASS",
+      "source_digest": "672e3f6eed788b3b5d97f1e677211c8ff3ca5eac2efdd9aafac7bd7242ae87fa"
+    }
+  ],
+  "counts": {
+    "PASS": 7,
+    "PARTIAL": 22,
+    "HOLD": 11,
+    "FAIL": 0
+  },
+  "next_eligible": [
+    "complete audio/picture profile calibration",
+    "confirm HDR10+ and Dolby Vision output",
+    "qualify official package provenance and recovery",
+    "review source metadata conflicts"
+  ],
+  "rule": "Do not promote historical physical states from an agent harness self-test. Maximum 20 actions per batch."
+}
