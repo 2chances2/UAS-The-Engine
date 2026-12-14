@@ -1,0 +1,68 @@
+name: UAS qualification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/qualification.yml'
+      - 'infrastructure/cli/uas.py'
+      - 'infrastructure/harness/test_uas.py'
+      - 'infrastructure/resource-accounting/*.py'
+      - 'releases/dev123/queue.json'
+      - 'releases/dev120-light/**'
+      - 'releases/dev120-full/**'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/qualification.yml'
+      - 'infrastructure/cli/uas.py'
+      - 'infrastructure/harness/test_uas.py'
+      - 'infrastructure/resource-accounting/*.py'
+      - 'releases/dev123/queue.json'
+      - 'releases/dev120-light/**'
+      - 'releases/dev120-full/**'
+permissions:
+  contents: read
+concurrency:
+  group: uas-qualification-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    name: UAS scoped validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Fetch only required files at exact run SHA
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for p in \
+            infrastructure/cli/uas.py \
+            infrastructure/harness/test_uas.py \
+            infrastructure/resource-accounting/resource_meter.py \
+            infrastructure/resource-accounting/telemetry_import.py \
+            infrastructure/resource-accounting/test_resource_meter.py \
+            infrastructure/resource-accounting/test_telemetry_import.py \
+            releases/dev123/queue.json \
+            releases/dev120-light/dev120-light.sh \
+            releases/dev120-light/SHA256SUMS \
+            releases/dev120-full/dev120.sh \
+            releases/dev120-full/SHA256SUMS; do
+            mkdir -p "$(dirname "$p")"
+            gh api "repos/$GH_REPO/contents/$p?ref=$GITHUB_SHA" --jq .content | base64 --decode > "$p"
+            test -s "$p"
+          done
+      - name: Validate immutable editions and offline fixtures
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(sha256sum releases/dev120-light/dev120-light.sh | cut -d' ' -f1)" = f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5
+          test "$(sha256sum releases/dev120-full/dev120.sh | cut -d' ' -f1)" = 93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e
+          (cd releases/dev120-light && sha256sum -c SHA256SUMS && bash -n dev120-light.sh)
+          (cd releases/dev120-full && sha256sum -c SHA256SUMS && bash -n dev120.sh)
+          python3 infrastructure/harness/test_uas.py releases/dev123/queue.json
+          python3 -m unittest discover -s infrastructure/resource-accounting -p 'test_*.py' -v
+          echo 'Scoped validation only; not physical TV certification.'

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "project": "UAS — THE ENGINE",
+  "description": "Universal Device Intelligence & Autonomous Engineering: repair, preserve, reuse and evolve Android TV hardware and native apps through qualified recovery, testing, AI/MCP tools and resource-conscious development.",
+  "topics": [
+    "android-tv",
+    "google-tv",
+    "device-repair",
+    "android",
+    "adb",
+    "shizuku",
+    "hardware-reuse",
+    "firmware-research",
+    "mcp",
+    "engineering",
+    "sustainability"
+  ],
+  "repository": {
+    "visibility": "private",
+    "default_branch": "main",
+    "issues": true,
+    "projects": true,
+    "wiki": false,
+    "pages": false,
+    "allow_merge_commit": true,
+    "allow_squash_merge": true,
+    "allow_rebase_merge": false,
+    "delete_branch_on_merge": false,
+    "allow_auto_merge": false
+  },
+  "actions": {
+    "default_permissions": "read",
+    "allow_actions_pr_creation_or_approval": false,
+    "qualification": "read-only path-filtered one job, timeout 3 minutes",
+    "release": "existing dedicated contents-write DEV120 publishing job retained",
+    "scheduled_runs": false
+  },
+  "rulesets": {
+    "enforcement": "BLOCKED_CURRENT_PLAN",
+    "branch": {
+      "name": "UAS Main Integrity",
+      "target": "default branch",
+      "restrict_deletions": true,
+      "block_force_pushes": true,
+      "require_pull_request": true,
+      "required_approvals": 0,
+      "require_status_checks": [
+        "UAS scoped validation"
+      ],
+      "require_linear_history": false,
+      "restrict_creations": false,
+      "restrict_updates": false,
+      "bypass": []
+    },
+    "tag": {
+      "name": "UAS Release Integrity",
+      "target": "v*",
+      "restrict_deletions": true,
+      "restrict_updates": true,
+      "block_force_pushes": true,
+      "bypass": []
+    }
+  },
+  "notes": [
+    "Desired configuration, not a claim that admin settings were changed.",
+    "Rulesets API returned 403; do not change privacy or purchase plan.",
+    "Path-filtered CI is advisory and cannot be mandatory for all PRs without adjusting trigger policy; only select required check after making it run for every targeted PR.",
+    "Retain existing open PRs and intake branches, no auto-merge or deletion.",
+    "Existing release workflow retained; default read-only permissions can be overridden by its explicit job scope."
+  ]
+}

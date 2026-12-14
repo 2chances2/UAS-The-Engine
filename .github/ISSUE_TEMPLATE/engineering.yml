@@ -1,0 +1,31 @@
+name: Engineering evidence or blocker
+description: Record a new engineering problem or evidence without repeating prior work.
+title: "[UAS] "
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and new evidence
+      description: State what changed since the previous attempt.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Device / source / version
+      description: Exclude serial numbers, credentials and personal data.
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resource use and blocker
+      description: Measured or unknown, never assumed zero.
+  - type: textarea
+    id: next
+    attributes:
+      label: Next qualified action and rollback
