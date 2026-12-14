@@ -26,7 +26,23 @@
       "sha256_independently_verified": false,
       "local_copy": false
     },
-    "provider_hashes_only": true
+    "provider_hashes_only": true,
+    "active_acquisition": {
+      "versions": [
+        "V305",
+        "V302",
+        "V297",
+        "V295",
+        "V291"
+      ],
+      "total_bytes": 9133305652,
+      "partial_v305_bytes": 661282816,
+      "download_pid": 4776,
+      "usb_copy_pid": 5241,
+      "state": "RUNNING_LAST_OBSERVED",
+      "usb_mount": "77A1-120A",
+      "plan": "firmware/execution-loop-2026-12-14.json"
+    }
   },
   "reference": {
     "model": "TCL 75Q750G",
@@ -43,14 +59,16 @@
   "integration": {
     "supabase": "ACTIVE_PROJECT; NO_UAS_TABLES_FOUND",
     "opera": "DISCONNECTED",
-    "desktop_commander": "OFFLINE",
+    "desktop_commander": "ONLINE_LAST_OBSERVED",
     "dropbox": "CONNECTION_REPORTED; NO_TRANSFER_ADAPTER_VERIFIED",
     "google_drive": "MOUNT_VISIBLE; NO_BINARY_REFERENCE",
     "intake_branches": 8,
     "open_prs": 6,
     "upstream_code_merged": false,
-    "automation": "Existing daily UAS queue and Artil incoming task; no new loop yet",
-    "intake_manifests_consolidated": 8
+    "automation": "Existing bounded two hourly acquisition checks updated; daily queue unchanged",
+    "intake_manifests_consolidated": 8,
+    "chrome": "OWNER_PREFERRED; BROWSER_CONTEXT_UNAVAILABLE",
+    "remote_recovery": "LOG_ROTATION_PATCH_APPLIED; 4/4 FIXTURES; COLD_BOOT_PENDING"
   },
   "outreach": {
     "manufacturer_requests": 6,

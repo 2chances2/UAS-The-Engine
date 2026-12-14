@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "name": "UAS firmware acquisition and offline analysis",
+  "scope": "Five stock T615T02 ZIP packages; legitimate offline interoperability and recovery analysis",
+  "versions": [
+    "V305",
+    "V302",
+    "V297",
+    "V295",
+    "V291"
+  ],
+  "total_bytes": 9133305652,
+  "source_manifest": "docs/firmware/yandex-t615t02.json",
+  "staging": "$HOME/.tcl-system/firmware-stage/T615T02",
+  "usb": "/storage/77A1-120A/UAS-USB/firmware/T615T02",
+  "browser": "Chrome preferred by owner; session attachment unavailable at last check; no cookie export",
+  "stages": [
+    {
+      "id": 1,
+      "name": "Acquire",
+      "state": "RUNNING",
+      "gate": "Fresh official download URL, exact byte size, exclusive acquisition lock, 5 GiB internal reserve; resume partials; stop on permanent failure"
+    },
+    {
+      "id": 2,
+      "name": "Verify and preserve",
+      "state": "WAITING_FOR_COMPLETE_ZIP",
+      "gate": "Independent SHA-256, exact size, ZIP signature, no overwrite; ADB copy to USB and independent USB SHA-256"
+    },
+    {
+      "id": 3,
+      "name": "Private cloud backup",
+      "state": "BLOCKED_UNVERIFIED_AUTHORIZED_TRANSFER",
+      "gate": "All five originals verified; authorized account and adequate quota; verify remote readback integrity; no paid service or public share"
+    },
+    {
+      "id": 4,
+      "name": "Offline inventory and version comparison",
+      "state": "DEFERRED_LAST",
+      "gate": "All five verified and cloud backup completed or explicitly deferred by owner; list ZIP central directories without execution, validate paths and sizes, hash streamed members, compare adjacent versions and V305 baseline, then selectively extract under space budget and preserve originals"
+    },
+    {
+      "id": 5,
+      "name": "Engineering qualification",
+      "state": "DEFERRED",
+      "gate": "Document OEM provenance, package signing, compatibility and licenses; no protected changes or automatic firmware installation"
+    }
+  ],
+  "loop": {
+    "policy": "Inspect → select eligible stage → execute one bounded operation → verify → record → advance only with evidence; stop unchanged failures",
+    "on_active": "Monitor only; never duplicate",
+    "on_transient": "At most one bounded retry with fresh URL; retain partial",
+    "on_hash_mismatch": "Quarantine by retaining partial and stop",
+    "on_offline": "Stop iteration; existing scheduled check may revisit",
+    "on_storage": "Stop before protected reserve breached",
+    "max_numbered_assignments": 20,
+    "schedule": "Existing bounded two hourly checks; no indefinite polling"
+  },
+  "observed": {
+    "v305_partial_bytes": 661282816,
+    "download_pid": 4776,
+    "usb_copy_pid": 5241,
+    "verified_firmware": 0,
+    "usb_verified_firmware": 0,
+    "cloud_verified_firmware": 0,
+    "usb_format": "FAT32 public partition, write probe passed",
+    "usb_free_bytes": 31032639488,
+    "remote_recovery": "Boot hook ran; HOLD_LOG_LIMIT due to 3,568,934 byte log; backed up controller, archived log, bounded rotation patch 4/4 fixtures; no reboot acceptance",
+    "recovery_sha256": "3a4119175af7ef95b628db2d451c87a09fb11ab9b3102da21849fd948c533911"
+  },
+  "limits": "No automatic execution of extracted binaries, flash, security bypass, credentials extraction, protected device changes, bulk decompression without verified capacity or public redistribution."
+}
