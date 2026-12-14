@@ -46,3 +46,5 @@ Historical chronology is reconstructed from available source files and reports, 
 - DEV123: existing ADB identity continuity, remote v2 TCP reachability, Bluetooth/Cast inventory, 11 pinned upstream reviews, isolated role router and SQLite memory/network registry. 5 PASS, 14 PARTIAL, 1 HOLD; 70 queued. No new installation or startup changes.
 
 - DEV123 infrastructure addendum: source-intake metadata, public board references, industrial path contracts, CLI and harness, five rigs, knowledge graph and tool index. No queue change or deployment.
+
+- DEV123 consolidated research: 13 OTA metadata records, V302 reported cross-mirror match, global source portal and current integration status. No runtime, schema or firmware deployment; queue and releases unchanged.

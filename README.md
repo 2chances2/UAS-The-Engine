@@ -4,7 +4,7 @@
 <p align="center"><strong>Universal Device Intelligence &amp; Autonomous Recovery Factory</strong><br>Modular Android TV modernization, recovery engineering, diagnostics and automation.<br>Preserve the hardware. Evolve the experience.</p>
 
 <p align="center">
-  🔵 DEV120 candidate · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
+  🔵 DEV123 research checkpoint · DEV120 prereleases · 🧪 Experimental · 🔒 Private engineering repository · 🌱 Repair &amp; reuse
 </p>
 
 <p align="center">
@@ -13,6 +13,12 @@
 
 > [!IMPORTANT]
 > UAS is an independent modernization and recovery project, not an official Evolution X port or a flashable ROM. The current controller runs on stock Android. No custom firmware is ready to install.
+
+## Latest consolidated checkpoint — DEV123
+
+[**Current status**](docs/CURRENT.md) · [**Global firmware library**](docs/firmware/README.md) · [Searchable HTML catalog](docs/firmware/index.html) · [Acquisition pipeline](docs/firmware/ACQUISITION.md)
+
+60/130 evaluated (21 PASS, 37 PARTIAL, 2 HOLD, 70 queued). 13 T615T02 OTA files cataloged, 22.57 GB; no binary independently verified. Supabase connected, UAS schema not verified. Opera disconnected and TV offline at last check. Published DEV120 Light/Full unchanged. Stable HOLD.
 
 ## About the project
 

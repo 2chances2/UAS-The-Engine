@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "checkpoint": "DEV123 research consolidation",
+  "queue": {
+    "total": 130,
+    "evaluated": 60,
+    "PASS": 21,
+    "PARTIAL": 37,
+    "HOLD": 2,
+    "QUEUED": 70,
+    "next_wave": 124
+  },
+  "firmware": {
+    "entries": 13,
+    "total_bytes": 22567839585,
+    "verified_local_binaries": 0,
+    "verified_private_mirrors": 0,
+    "priority": {
+      "name": "V8-T615T02-LF1V305.zip",
+      "size": 1812489207,
+      "md5": "467613db8b38fbab0ec1ec5b94707443",
+      "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc",
+      "modified": "2025-05-31T13:08:42+00:00",
+      "source_url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A/V8-T615T02-LF1V305.zip",
+      "status": "PROVIDER_REPORTED_METADATA_ONLY",
+      "sha256_independently_verified": false,
+      "local_copy": false
+    },
+    "provider_hashes_only": true
+  },
+  "reference": {
+    "model": "TCL 75Q750G",
+    "family": "T615T02",
+    "android": 11,
+    "status": "OFFLINE_LAST_CHECK"
+  },
+  "release": {
+    "light": "v0.0.120-light",
+    "full": "v0.0.120-full",
+    "published_prereleases": true,
+    "stable": "HOLD"
+  },
+  "integration": {
+    "supabase": "ACTIVE_PROJECT; NO_UAS_TABLES_FOUND",
+    "opera": "DISCONNECTED",
+    "desktop_commander": "OFFLINE",
+    "dropbox": "CONNECTION_REPORTED; NO_TRANSFER_ADAPTER_VERIFIED",
+    "google_drive": "MOUNT_VISIBLE; NO_BINARY_REFERENCE",
+    "intake_branches": 8,
+    "open_prs": 6,
+    "upstream_code_merged": false,
+    "automation": "Existing daily UAS queue and Artil incoming task; no new loop yet"
+  },
+  "outreach": {
+    "manufacturer_requests": 6,
+    "followups": 6,
+    "parts_specialist_requests": 1
+  },
+  "resource": {
+    "actual_tokens": null,
+    "energy_wh": null,
+    "water_ml": null,
+    "internal_cost_usd": null
+  },
+  "limits": "No new binary download, runtime test, firmware install, database schema success, paid resource or release promotion."
+}

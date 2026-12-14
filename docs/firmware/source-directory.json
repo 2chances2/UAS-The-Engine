@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "name": "Yandex T615T02 folder",
+      "url": "https://disk.yandex.ru/d/kMq8a69TSK2I_A",
+      "evidence": "Russian / 13 files and provider hashes"
+    },
+    {
+      "name": "Internet Archive V302",
+      "url": "https://archive.org/details/v-8-t-615-t-02-lf-1-v-302",
+      "evidence": "Reported size and MD5 match Yandex"
+    },
+    {
+      "name": "Blanca",
+      "url": "https://blanca.com/TCL/T615T02/",
+      "evidence": "Different size listing"
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://www.terabox.com/wap/share/filelist?surl=VtiZhqF-yUNCGMWcpz_N4w&path=/TCL/T615T02/T615T02-OTA&",
+      "evidence": "V305 lead, not acquired"
+    },
+    {
+      "name": "Telegram announcements",
+      "url": "https://t.me/tclupdates",
+      "evidence": "Multilingual community"
+    },
+    {
+      "name": "Telegram discussion",
+      "url": "https://t.me/tclupdates_discussion",
+      "evidence": "Owner reports"
+    },
+    {
+      "name": "Firmware bot",
+      "url": "https://t.me/FirmwareTCLbot",
+      "evidence": "Manual search"
+    },
+    {
+      "name": "4PDA",
+      "url": "https://4pda.to/forum/index.php?showtopic=1040297&st=57100",
+      "evidence": "Russian V302/V305 reports"
+    },
+    {
+      "name": "Mundo Técnico",
+      "url": "https://www.mundotecnico.info/",
+      "evidence": "Spanish service records"
+    },
+    {
+      "name": "AVS Forum",
+      "url": "https://www.avsforum.com/posts/63559388/",
+      "evidence": "Community firmware lead"
+    },
+    {
+      "name": "AVForums",
+      "url": "https://www.avforums.com/threads/tcl-tvs-software-firmware-downloads.2291848/",
+      "evidence": "International firmware discussion"
+    },
+    {
+      "name": "XDA",
+      "url": "https://xdaforums.com/f/philips-sony-tcl-android-tv.8551/",
+      "evidence": "Android TV engineering"
+    },
+    {
+      "name": "Whirlpool",
+      "url": "https://forums.whirlpool.net.au/thread/9z4y1plm",
+      "evidence": "Australian models"
+    },
+    {
+      "name": "Firmware tracker",
+      "url": "https://faserf.github.io/TCL-Discussion-Telegram/firmwares/",
+      "evidence": "Catalog may lag actual releases"
+    },
+    {
+      "name": "Chipset tracker",
+      "url": "https://faserf.github.io/TCL-Discussion-Telegram/chipsets/",
+      "evidence": "Platform leads"
+    },
+    {
+      "name": "TCL support",
+      "url": "https://support.tcl.com/",
+      "evidence": "OEM service"
+    },
+    {
+      "name": "TCL USB update",
+      "url": "https://support.tcl.com/en_CA/how-to-perform-a-manual-update-on-tcl-google-tvs",
+      "evidence": "Exact-model official update process"
+    },
+    {
+      "name": "TCL source",
+      "url": "https://github.com/TCLOpenSource",
+      "evidence": "OEM OSS"
+    },
+    {
+      "name": "Sony OSS",
+      "url": "https://oss.sony.net/Products/Linux/TV/category02.html",
+      "evidence": "Related source; not TCL compatibility"
+    }
+  ]
+}

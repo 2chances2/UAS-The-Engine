@@ -16,3 +16,7 @@ Private mirror pipeline: source URL → authorized remote URL import → verify 
 ## Global research: verified Yandex folder metadata
 
 [13 T615T02 OTA files with exact sizes and provider hashes](YANDEX-T615T02.md). [Original archive](https://disk.yandex.ru/d/kMq8a69TSK2I_A). V302 size/MD5 matches the Internet Archive listing; V305 metadata obtained, binary acquisition remains open. No language or geographic source restriction; preserve evidence and rights.
+
+## Current acquisition gate
+
+[Global library](README.md) · [Searchable catalog](index.html) · [Current state](../CURRENT.md). V305 first; no verified transfer to a private destination yet. Supabase connected but metadata schema unverified. No bulk download or installation.
