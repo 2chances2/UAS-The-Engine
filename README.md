@@ -16,11 +16,13 @@
 
 ## Current engineering checkpoint
 
+Two separately packaged experimental editions: [Full](releases/dev120-full/) and [Light](releases/dev120-light/). Proposed release tags: `v0.0.120-full` and `v0.0.120-light`. GitHub Releases entries are not yet published.
+
 **DEV120 unified candidate** · **DEV119 physical startup repair** · Stable v1.0.0 HOLD
 
 | Full cumulative controller | Lightweight startup |
 |---|---|
-| [DEV120 AIO](releases/dev120/dev120.sh) | [DEV120 lightweight](releases/dev120/dev120-light.sh) |
+| [DEV120 Full edition](releases/dev120-full/) | [DEV120 Light edition](releases/dev120-light/) |
 | 534,057 bytes; exact DEV115 body retained with early dispatch | 2,872 bytes; DEV119 tested startup path |
 | Syntax and live status tested | Manual startup hook and rollback tested |
 

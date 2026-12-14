@@ -1,0 +1,11 @@
+{
+  "tag_name": "v0.0.120-full",
+  "name": "UAS — THE ENGINE DEV120 Full",
+  "prerelease": true,
+  "draft": false,
+  "asset": "dev120.sh",
+  "bytes": 534057,
+  "sha256": "93b3dcd637d8e7d981d9c6b6a716b368e7de17bf67aa650b7b17dd60353c2f3e",
+  "github_release_published": false,
+  "stable": "HOLD"
+}

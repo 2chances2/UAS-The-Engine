@@ -1,0 +1,11 @@
+{
+  "tag_name": "v0.0.120-light",
+  "name": "UAS — THE ENGINE DEV120 Light",
+  "prerelease": true,
+  "draft": false,
+  "asset": "dev120-light.sh",
+  "bytes": 2872,
+  "sha256": "f4117ab18fa461b78d8b6e2d61e00b08e03aa29d5e5bb82456cfc86c13c5a3f5",
+  "github_release_published": false,
+  "stable": "HOLD"
+}
