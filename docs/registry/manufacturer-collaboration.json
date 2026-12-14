@@ -1,0 +1,3446 @@
+{
+  "schema": 1,
+  "project": "EvoTVX",
+  "snapshot_at": "2026-12-14T22:58:00Z",
+  "observation": "Outbound status and timestamps checked in correspondence; inbound list empty at check. No claim of delivery/read or no response through other channels. Elapsed time computed as of snapshot.",
+  "sources": [
+    {
+      "name": "Google TV global partners",
+      "url": "https://tv.google/partners/"
+    },
+    {
+      "name": "Android TV global TV/streaming partners",
+      "url": "https://www.android.com/tv/"
+    },
+    {
+      "name": "Android TV Guide supplementary discovery",
+      "url": "https://www.androidtv-guide.com/televisions/television-brands/"
+    }
+  ],
+  "stats": {
+    "listed_partner_records": 234,
+    "contacted_tv_brands": 5,
+    "contacted_other_organizations": 2,
+    "outbound_messages": 13,
+    "followups": 6,
+    "first_replies_observed": 0,
+    "median_first_reply_hours": null,
+    "source_list_scope": "Directory snapshot, not exhaustive certification or supported-device coverage; regional licensees and remaining aliases need reconciliation."
+  },
+  "rows": [
+    {
+      "id": "1und1",
+      "name": "1und1",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "acer",
+      "name": "ACER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "acerpure",
+      "name": "ACERPURE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "aconatic",
+      "name": "ACONATIC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "aiwa",
+      "name": "AIWA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "aiwa-brasil",
+      "name": "AIWA Brasil",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "akai",
+      "name": "AKAI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "akino",
+      "name": "Akino",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "alhafidh",
+      "name": "ALHAFIDH",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "altus",
+      "name": "ALTUS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "amstrad",
+      "name": "Amstrad",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "anam",
+      "name": "ANAM",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "anker",
+      "name": "Anker",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "aqua",
+      "name": "AQUA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "arcelik",
+      "name": "ARCELIK",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "arrow-modern-future-company",
+      "name": "Arrow Modern Future Company",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "artel",
+      "name": "ARTEL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "asanzo",
+      "name": "ASANZO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ashima",
+      "name": "ASHIMA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "astech",
+      "name": "ASTECH",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "asus",
+      "name": "Asus",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ayonz",
+      "name": "Ayonz",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "banoika",
+      "name": "BANOIKA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "bauhn",
+      "name": "Bauhn",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "beko",
+      "name": "BEKO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "benq",
+      "name": "BENQ",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "bgh",
+      "name": "BGH",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "binge",
+      "name": "Binge",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "blackline",
+      "name": "BLACKLINE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "blaupunkt",
+      "name": "BLAUPUNKT",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "boe-technology-group",
+      "name": "BOE Technology Group",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "bpl",
+      "name": "BPL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "brandt",
+      "name": "BRANDT",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "caixun",
+      "name": "CAIXUN",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "casper",
+      "name": "Casper",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "cepter",
+      "name": "CEPTER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "cg",
+      "name": "CG",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "challenger",
+      "name": "CHALLENGER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "changhong",
+      "name": "Changhong",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "chimei",
+      "name": "CHIMEI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "chiq",
+      "name": "CHIQ",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "coex",
+      "name": "COEX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "compaq",
+      "name": "COMPAQ",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "condor",
+      "name": "CONDOR",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "continentaledison",
+      "name": "CONTINENTALEDISON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "daewoo",
+      "name": "DAEWOO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "daiichi",
+      "name": "DAIICHI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "daiwa",
+      "name": "DAIWA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "damasco",
+      "name": "DAMASCO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dawlance",
+      "name": "DAWLANCE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dcolor",
+      "name": "DCOLOR",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dijitv",
+      "name": "Dijitv",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dish-tv",
+      "name": "Dish TV",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "doshisha",
+      "name": "DOSHISHA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dreame",
+      "name": "DREAME",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dreamstar",
+      "name": "DREAMSTAR",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dw-summus",
+      "name": "DW SUMMUS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dwsummus",
+      "name": "DWSUMMUS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dynalink",
+      "name": "DYNALINK",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "dyon",
+      "name": "DYON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ecostar",
+      "name": "ECOSTAR",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "eko",
+      "name": "EKO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "element",
+      "name": "ELEMENT",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "elsys",
+      "name": "Elsys",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ematic",
+      "name": "Ematic",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "engel",
+      "name": "Engel",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "englaon-television",
+      "name": "ENGLAON TELEVISION",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "enova",
+      "name": "ENOVA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "entv",
+      "name": "ENTV",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "epson",
+      "name": "EPSON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ergo",
+      "name": "ERGO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "estla",
+      "name": "ESTLA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "etoe",
+      "name": "ETOE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "evvoli",
+      "name": "Evvoli",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "f-u",
+      "name": "F&U",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "fandu",
+      "name": "FANDU",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "flipkart",
+      "name": "Flipkart",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "formovie",
+      "name": "Formovie",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "foxconn",
+      "name": "Foxconn",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "foxtel",
+      "name": "Foxtel",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "fpd",
+      "name": "FPD",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "fuego",
+      "name": "FUEGO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "funai",
+      "name": "Funai",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "g-guard",
+      "name": "G-GUARD",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "global",
+      "name": "GLOBAL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "globe-telecom",
+      "name": "Globe Telecom",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "greenhouse",
+      "name": "GREENHOUSE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "grundig",
+      "name": "GRUNDIG",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "haam",
+      "name": "HAAM",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "haier",
+      "name": "HAIER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "hansung",
+      "name": "Hansung",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "harmon-tec",
+      "name": "HARMON-TEC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "heran",
+      "name": "HERAN",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "hisense",
+      "name": "Hisense",
+      "role": "tv_brand",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory",
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:41:35.677Z",
+      "first_reply_at": null,
+      "last_followup_at": "2026-12-14T13:45:55.840Z",
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:41:35.677Z"
+        },
+        {
+          "type": "followup_sent",
+          "at": "2026-12-14T13:45:55.840Z"
+        }
+      ]
+    },
+    {
+      "id": "hkc",
+      "name": "HKC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "homatics",
+      "name": "HOMATICS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "horizon",
+      "name": "HORIZON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "hyundai",
+      "name": "HYUNDAI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "iffalcon",
+      "name": "IFFALCON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ikon",
+      "name": "IKON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "impex",
+      "name": "IMPEX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "indurama",
+      "name": "INDURAMA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "infiniton",
+      "name": "INFINITON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "infinix",
+      "name": "Infinix",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "infomir",
+      "name": "infomir",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "innos",
+      "name": "INNOS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "innova",
+      "name": "INNOVA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ioplee",
+      "name": "IOPLEE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "iris",
+      "name": "IRIS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "iriver",
+      "name": "Iriver",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "itel",
+      "name": "Itel",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "jbl",
+      "name": "JBL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "jooyon",
+      "name": "Jooyon",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "jvc",
+      "name": "JVC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kalley",
+      "name": "KALLEY",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kanji",
+      "name": "KANJI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kenwood",
+      "name": "KENWOOD",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kiowa",
+      "name": "KIOWA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kivi",
+      "name": "KIVI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kleinz-co-ltd",
+      "name": "KLEINZ CO.,LTD",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kodak",
+      "name": "KODAK",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kogan",
+      "name": "KOGAN",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "konka",
+      "name": "KONKA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "kooda",
+      "name": "KOODA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ktc",
+      "name": "KTC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "linsar",
+      "name": "Linsar",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "lloyd",
+      "name": "LLOYD",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "lucoms",
+      "name": "LUCOMS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "lumio",
+      "name": "LUMIO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "mag",
+      "name": "MAG",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "marcel",
+      "name": "Marcel",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "marq",
+      "name": "MarQ",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "master-g",
+      "name": "MASTER-G",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "mediabox",
+      "name": "Mediabox",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "mediatek",
+      "name": "MediaTek",
+      "sources": [
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "role": "chipset_partner",
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:38:35.934Z",
+      "first_reply_at": null,
+      "last_followup_at": "2026-12-14T13:45:51.902Z",
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:38:35.934Z"
+        },
+        {
+          "type": "followup_sent",
+          "at": "2026-12-14T13:45:51.902Z"
+        }
+      ]
+    },
+    {
+      "id": "miray",
+      "name": "MIRAY",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "motorola",
+      "name": "MOTOROLA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "multynet",
+      "name": "MULTYNET",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "mystic",
+      "name": "MYSTIC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "nano",
+      "name": "NANO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "next",
+      "name": "NEXT",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "nobleskiodo",
+      "name": "NOBLESKIODO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "noblex",
+      "name": "NOBLEX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "nokia",
+      "name": "NOKIA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "oboni",
+      "name": "OBONI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "ok",
+      "name": "OK",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "olimpo",
+      "name": "OLIMPO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "oneplus",
+      "name": "OnePlus",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "onida",
+      "name": "ONIDA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "onn",
+      "name": "ONN",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "onvo",
+      "name": "ONVO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "panasonic",
+      "name": "PANASONIC",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "panavox",
+      "name": "PANAVOX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "panorama",
+      "name": "PANORAMA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "peaq",
+      "name": "PEAQ",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "philips",
+      "name": "Philips / TP Vision",
+      "role": "tv_brand",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory",
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:41:31.712Z",
+      "first_reply_at": null,
+      "last_followup_at": "2026-12-14T13:45:54.292Z",
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:41:31.712Z"
+        },
+        {
+          "type": "followup_sent",
+          "at": "2026-12-14T13:45:54.292Z"
+        }
+      ]
+    },
+    {
+      "id": "pioneer",
+      "name": "PIONEER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "pixela",
+      "name": "PIXELA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "polaroid",
+      "name": "Polaroid",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "polytron",
+      "name": "POLYTRON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "prism-korea",
+      "name": "PRISM Korea",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "prismplus",
+      "name": "PRISMPLUS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "profilo",
+      "name": "PROFILO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "qilive",
+      "name": "QILIVE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "qriom",
+      "name": "QRIOM",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "quint",
+      "name": "QUINT",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "qvwi",
+      "name": "QVWI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "rangs",
+      "name": "Rangs",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "rca",
+      "name": "RCA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "realme",
+      "name": "REALME",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "realmetechlife",
+      "name": "REALMETECHLIFE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "rfl-electronics-ltd",
+      "name": "RFL Electronics Ltd",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "riviera",
+      "name": "RIVIERA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "robi-axiata-limited",
+      "name": "Robi Axiata Limited",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "rocktek",
+      "name": "ROCKTEK",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "saba",
+      "name": "SABA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sampo",
+      "name": "SAMPO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sansui",
+      "name": "SANSUI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sanyo",
+      "name": "Sanyo",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "saterex-eurl",
+      "name": "SATEREX EURL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sceptre",
+      "name": "Sceptre",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "seiki",
+      "name": "Seiki",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sfr",
+      "name": "SFR",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sharp",
+      "name": "Sharp Consumer Europe",
+      "role": "tv_brand",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory",
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:41:38.858Z",
+      "first_reply_at": null,
+      "last_followup_at": "2026-12-14T13:45:59.011Z",
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:41:38.858Z"
+        },
+        {
+          "type": "followup_sent",
+          "at": "2026-12-14T13:45:59.011Z"
+        }
+      ]
+    },
+    {
+      "id": "shivaki",
+      "name": "SHIVAKI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "silo",
+      "name": "SILO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "singer",
+      "name": "SINGER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "siragon",
+      "name": "SIRAGON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "skyworth",
+      "name": "SKYWORTH",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "smart-technology",
+      "name": "SMART-TECHNOLOGY",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "smartever",
+      "name": "SMARTEVER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "smarttech",
+      "name": "SMARTTECH",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "snowa",
+      "name": "SNOWA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "soneview",
+      "name": "SONEVIEW",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "soniq-australia",
+      "name": "SONIQ Australia",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sony",
+      "name": "SONY",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory",
+        "Manufacturer public source archive; no request sent"
+      ],
+      "status": "PUBLIC_SOURCE_LOCATED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sppl",
+      "name": "SPPL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "stream",
+      "name": "STREAM",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "stream-system",
+      "name": "STREAM-SYSTEM",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "strong",
+      "name": "STRONG",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "svi",
+      "name": "SVI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "syinix",
+      "name": "SYINIX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "sylvox",
+      "name": "SYLVOX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "t-mobile-polska",
+      "name": "T-Mobile Polska",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "tcl",
+      "name": "TCL",
+      "role": "tv_brand",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory",
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:38:33.610Z",
+      "first_reply_at": null,
+      "last_followup_at": "2026-12-14T13:45:50.068Z",
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:38:33.610Z"
+        },
+        {
+          "type": "followup_sent",
+          "at": "2026-12-14T13:45:50.068Z"
+        }
+      ]
+    },
+    {
+      "id": "tdsystems",
+      "name": "TDSYSTEMS",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "telekom-malaysia",
+      "name": "Telekom Malaysia",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "tempo",
+      "name": "Tempo",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "tesla",
+      "name": "TESLA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "thehaam",
+      "name": "THEHAAM",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "thomson",
+      "name": "THOMSON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "tokyo",
+      "name": "TOKYO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "tornado",
+      "name": "TORNADO",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "toshiba",
+      "name": "TOSHIBA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "turbo-x",
+      "name": "Turbo-X",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "tv-parts-today",
+      "name": "TV Parts Today",
+      "sources": [
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "role": "parts_specialist",
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:52:39.694Z",
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:52:39.694Z"
+        }
+      ]
+    },
+    {
+      "id": "umax",
+      "name": "UMAX",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "valerion",
+      "name": "VALERION",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "veon",
+      "name": "VEON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "vestel",
+      "name": "Vestel",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "vezzer",
+      "name": "VEZZER",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "vision",
+      "name": "VISION",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "vista-electronics-ltd",
+      "name": "Vista Electronics Ltd",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "vu",
+      "name": "VU",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "walton",
+      "name": "WALTON",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "wansa",
+      "name": "WANSA",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "widevu",
+      "name": "WIDEVU",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "wybor",
+      "name": "WYBOR",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "xell",
+      "name": "XELL",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "xgimi",
+      "name": "XGIMI",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi",
+      "role": "tv_brand",
+      "sources": [
+        "Google TV global partner directory",
+        "Android TV global TV/streaming brands directory",
+        "Verified outbound correspondence; empty inbound list at this check"
+      ],
+      "status": "AWAITING_REPLY",
+      "first_sent_at": "2026-12-14T13:41:37.145Z",
+      "first_reply_at": null,
+      "last_followup_at": "2026-12-14T13:45:57.325Z",
+      "issue_count": null,
+      "events": [
+        {
+          "type": "request_sent",
+          "at": "2026-12-14T13:41:37.145Z"
+        },
+        {
+          "type": "followup_sent",
+          "at": "2026-12-14T13:45:57.325Z"
+        }
+      ]
+    },
+    {
+      "id": "yasin",
+      "name": "YASIN",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "yuksel-elektroteknik",
+      "name": "Yuksel Elektroteknik",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Android TV global TV/streaming brands directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    },
+    {
+      "id": "zte",
+      "name": "ZTE",
+      "role": "listed_tv_or_streaming_partner",
+      "sources": [
+        "Google TV global partner directory"
+      ],
+      "status": "NOT_CONTACTED",
+      "first_sent_at": null,
+      "first_reply_at": null,
+      "last_followup_at": null,
+      "issue_count": null,
+      "events": []
+    }
+  ]
+}

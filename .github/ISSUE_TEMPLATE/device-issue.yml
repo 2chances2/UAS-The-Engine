@@ -1,0 +1,30 @@
+name: Device issue or compatibility report
+description: Report a reproducible Android TV / Google TV problem.
+title: "[Device issue] "
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Brand, exact model and region
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware / Android version / security patch (if known)
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected and actual behavior, reproducible steps and public evidence
+      description: Remove credentials, serial numbers, private logs and personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: Manufacturer response / public case status
+      description: Optional dates and public references; do not post private messages or contact identifiers.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Native functionality affected and known safe workarounds

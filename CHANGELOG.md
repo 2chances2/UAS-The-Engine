@@ -1,3 +1,11 @@
+# EvoTVX changelog
+
+## Unreleased — professional project identity
+
+Original EvoTVX branding, consolidated evidence directory, manufacturer activity dashboard and proposed semantic release naming. No new binary or stable release. Existing historical version aliases remain below.
+
+---
+
 # Recovered development history
 Historical chronology is reconstructed from available source files and reports, not fabricated individual releases.
 - Early engineering: PORT, G05, t182/t183, AV, upg/upg41, hardware inventory, optimization and baseline comparison; exact first numbered release not recovered.

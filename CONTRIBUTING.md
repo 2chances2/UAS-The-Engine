@@ -1,4 +1,6 @@
-# Contributing to UAS
+# Contributing to EvoTVX
+
+EvoTVX is the public-facing project; UAS is the internal engineering engine. Use [device issue reports](https://github.com/2chances2/UAS-The-Engine/issues/new/choose) and respect the [publication checklist](docs/public-release-readiness.md).
 
 1. Register the specific engineering objective and reuse existing evidence.
 2. Work in an isolated branch; pin upstream provenance and retain required licenses.
