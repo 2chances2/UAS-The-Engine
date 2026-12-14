@@ -1,0 +1,13 @@
+# Firmware acquisition and backup pipeline
+
+[Machine-readable manifest](acquisition-2026-12-14.json)
+
+| Source | File | Evidence |
+|---|---|---|
+| [Internet Archive](https://archive.org/details/v-8-t-615-t-02-lf-1-v-302) | [V302 ZIP](https://archive.org/download/v-8-t-615-t-02-lf-1-v-302/V8-T615T02-LF1V302.zip) | 1,830,666,429 bytes; remote manifest and ZIP directory inspected; not locally acquired |
+| [Blanca](https://blanca.com/TCL/T615T02/) | [V302 ZIP](https://blanca.com/TCL/T615T02/V8-T615T02-LF1V302.zip) | Different listed size, unknown identity |
+| [TeraBox](https://www.terabox.com/wap/share/filelist?surl=VtiZhqF-yUNCGMWcpz_N4w&path=/TCL/T615T02/T615T02-OTA&) | V305 lead | Folder accessible, exact file not confirmed |
+
+[TCL Updates](https://t.me/tclupdates) · [Discussion](https://t.me/tclupdates_discussion) · [Firmware bot](https://t.me/FirmwareTCLbot)
+
+Private mirror pipeline: source URL → authorized remote URL import → verify size and hash → register cloud file ID → independent backup → offline inspection. pCloud remote upload and OAuth MCP, or MultCloud free transfer allowance, are candidate routes; no authenticated transfer available today. Preserve original filenames under separate source directories. No public redistribution or firmware installation.

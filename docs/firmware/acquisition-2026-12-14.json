@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-14",
+  "scope": "Public stock firmware acquisition, metadata only; no new firmware copy or installation",
+  "reference": "TCL 75Q750G / T615T02 / Android 11",
+  "firmware": [
+    {
+      "version": "V302",
+      "filename": "V8-T615T02-LF1V302.zip",
+      "url": "https://archive.org/download/v-8-t-615-t-02-lf-1-v-302/V8-T615T02-LF1V302.zip",
+      "listing": "https://archive.org/details/v-8-t-615-t-02-lf-1-v-302",
+      "manifest": "https://archive.org/download/v-8-t-615-t-02-lf-1-v-302/v-8-t-615-t-02-lf-1-v-302_files.xml",
+      "contents": "https://archive.org/download/v-8-t-615-t-02-lf-1-v-302/V8-T615T02-LF1V302.zip/",
+      "bytes": 1830666429,
+      "md5_reported": "23b78b963236402ca6aec509f5f9e9f1",
+      "sha1_reported": "8b1380c3dcc632e2ef18fd28278d49c78ea53389",
+      "sha256": null,
+      "status": "MANIFEST_AND_DIRECTORY_INSPECTED_NOT_ACQUIRED"
+    },
+    {
+      "version": "V302",
+      "url": "https://blanca.com/TCL/T615T02/V8-T615T02-LF1V302.zip",
+      "size_reported": "2.1G",
+      "status": "LISTED_NOT_ACQUIRED_DIFFERENT_SIZE"
+    },
+    {
+      "version": "V305.000880",
+      "url": "https://www.terabox.com/wap/share/filelist?surl=VtiZhqF-yUNCGMWcpz_N4w&path=/TCL/T615T02/T615T02-OTA&",
+      "status": "COMMUNITY_FOLDER_LEAD_FILE_NOT_CONFIRMED",
+      "discussion": "https://www.reddit.com/r/tcltvs/comments/1tl8nes/55r646_firmware/"
+    }
+  ],
+  "telegram": [
+    "https://t.me/tclupdates",
+    "https://t.me/tclupdates_discussion",
+    "https://t.me/FirmwareTCLbot"
+  ],
+  "mirror_candidates": [
+    {
+      "provider": "pCloud",
+      "mcp": "https://mcp.pcloud.com/mcp",
+      "docs": "https://help.pcloud.com/article/uploading-downloading-organizing",
+      "status": "AUTHORIZATION_AND_QUOTA_REQUIRED"
+    },
+    {
+      "provider": "MultCloud",
+      "docs": "https://www.multcloud.com/price.html",
+      "free_transfer_monthly_gb": 5,
+      "status": "AUTHORIZATION_REQUIRED"
+    },
+    {
+      "provider": "Google Drive",
+      "status": "NO_VERIFIED_BINARY_SOURCE_REFERENCE"
+    },
+    {
+      "provider": "MEGA",
+      "status": "NO_CONNECTED_TRANSFER_ADAPTER"
+    }
+  ],
+  "limitations": [
+    "Opera disconnected; browser context unavailable; television offline; local archive hostname DNS resolution failed.",
+    "No new binary downloaded or mirrored. No account sign-in or paid transfer initiated.",
+    "Reported hashes not independently calculated; copies with different sizes must not be treated as duplicates.",
+    "Private backups only, subject to redistribution rights; no installation or cross-board flash."
+  ]
+}
