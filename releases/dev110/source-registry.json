@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-14T04:01:11.773333+00:00",
+  "parent_report_sha256": "c73e5d8bd755815742acee593e457f09205585f2cbca7f9d2e9b40631c511dfc",
+  "sources": [
+    {
+      "name": "TCL exact-model recovery instructions",
+      "url": "https://support.tcl.com/en_US/how-to-troubleshoot-a-tcl-google-tv-in-recovery-mode",
+      "role": "official recovery authority"
+    },
+    {
+      "name": "Android bootloader documentation",
+      "url": "https://source.android.com/docs/core/architecture/bootloader/locking_unlocking",
+      "role": "supported unlock behavior, not device-specific proof"
+    },
+    {
+      "name": "Android Platform Tools",
+      "url": "https://developer.android.com/tools/releases/platform-tools/",
+      "role": "official development tools"
+    },
+    {
+      "name": "7-Zip SourceForge",
+      "url": "https://sourceforge.net/projects/sevenzip/",
+      "role": "offline archive analysis"
+    },
+    {
+      "name": "payload-dumper-go SourceForge mirror",
+      "url": "https://sourceforge.net/projects/payload-dumper-go.mirror/",
+      "role": "offline OTA analysis; not yet qualified or installed"
+    }
+  ],
+  "dependency_supplement": [
+    {
+      "reference": "/vendor/etc/media_codecs_google_audio.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 5657,
+      "sha256": "82d0d2b2b7282432c18ffcccce86199951c24edf27a4334cfa1471e1339328d4"
+    },
+    {
+      "reference": "/vendor/etc/bluetooth_audio_policy_configuration.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 780,
+      "sha256": "06a08c178870a7af626560a7a02f9c17d550e37f55bc8b45b2ccd0464a8b5edd"
+    },
+    {
+      "reference": "/vendor/etc/usb_audio_policy_configuration.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 1219,
+      "sha256": "7a86e4b0c2658ff42dfcff450555438731bd6d2fac866718ebbfaeb1d72983bd"
+    },
+    {
+      "reference": "/vendor/etc/r_submix_audio_policy_configuration.xml",
+      "state": "VERIFIED_LOCAL_COPY",
+      "bytes": 2105,
+      "sha256": "44aa04e6a3fe674bf22e1e87fee602ca4d42e701740bf96f0101fe6c3b2abe09"
+    }
+  ],
+  "resolved": 4,
+  "total": 4,
+  "unlock_verified": false,
+  "live_firmware_written": false,
+  "stable": "HOLD",
+  "github": "HOLD"
+}
