@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14T11:19:00-05:00",
+  "staging_verified": [
+    "V305",
+    "V302",
+    "V297"
+  ],
+  "usb_verified": [
+    {
+      "version": "V305",
+      "bytes": 1812489207,
+      "sha256": "da1331fc5ee6d23422a72c0f5c96076d7569912f6db58e1daffeb4435a240edc"
+    }
+  ],
+  "partial": {
+    "V295": 568446976,
+    "USB_V302": 223345623
+  },
+  "workers": {
+    "acquisition": 4358,
+    "usb": 4494,
+    "supervisor": 4562
+  },
+  "locks": "both busy",
+  "free_internal_kib": 11500244,
+  "free_usb_kib": 28317504,
+  "cloud": "deferred until all five verified",
+  "action": "monitor only; no duplicate workers or changes"
+}
