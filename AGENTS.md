@@ -47,3 +47,6 @@ Before any collection, persistence, external transfer, upload, commit, release o
 
 ## Privacy memory skill
 Load [skills/privacy-memory/SKILL.md](skills/privacy-memory/SKILL.md) before memory, file, server, plugin or outbound-transfer work. Run local privacy prechecks and independently verify all twelve controls before release.
+
+## Operational Workflow & File Generation v2
+Read [VALIDATION_IMPLEMENTATION_CHECKLIST.md](VALIDATION_IMPLEMENTATION_CHECKLIST.md) and [VALIDATION_PROJECT_ADDENDUM.md](VALIDATION_PROJECT_ADDENDUM.md) before every implementation, generation, dispatch or release cycle. Follow [PRIVACY.md](PRIVACY.md) and the [privacy-memory skill](skills/privacy-memory/SKILL.md). Record trajectory, verified files, authorized communications, pending tasks, evidence and checkpoints. Existing stricter project rules remain authoritative. Unverified applicable gates remain HOLD; documentation adoption is not runtime qualification.
