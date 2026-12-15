@@ -1,0 +1,14 @@
+{
+  "project": "EvoXTV",
+  "revision": "DEV145",
+  "version": "1.0.0-alpha.9",
+  "androidVersionCode": 24,
+  "status": "proposed_unqualified",
+  "abi": "armeabi-v7a",
+  "baseline": {
+    "revision": "DEV144",
+    "version": "1.0.0-alpha.8",
+    "androidVersionCode": 23
+  },
+  "artifactPattern": "evoxtv-v{version}-{revision}-arm32-{edition}.apk"
+}
