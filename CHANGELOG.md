@@ -1,3 +1,17 @@
+# DEV134 — 0.1.0-alpha.14 (2026-12-15)
+
+Unified Three.js primary shell, live device metrics, MCP action cards and launcher redesign. Both APKs compiled, signed and installed; Full 3D startup and live control verified, native secure pairing dialog opened. Keystore credential storage and saved-token update path implemented; encrypted persistence and authenticated update not tested. Native utility screens remain secondary. Shared website HTML committed, browser hosting not verified.
+
+### Actual Full APK startup
+
+![Spatial startup](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-spatial.png)
+
+### Live device and operations
+
+![Live control](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-live-control.png)
+
+---
+
 # DEV133 — local tool extension for 0.1.0-alpha.13 (2026-12-15)
 
 Full APK pairing completed on actual TCL ARM32 via existing loopback bridge, nine tools negotiated. Live runtime scan and the fixed npm action completed from the native UI. The project-local npm dependency semver 7.7.3 was installed with lifecycle scripts disabled and pinned by package-lock.json. The npm action now validates actual Light/Full APK and source SHA-256 against the local release manifest (3/3), not a constant-string fixture. APK binaries unchanged; host tool extension only. Captures are physical device evidence using injected D-pad navigation and ADB screencap, not mockups. No credential/pairing screen included. Numeric keyboard remained visible after pairing until Back was pressed; clean screenshots captured after dismissal. Automatic keyboard dismissal and structured status-card rendering remain UI improvements. Hermes, scrcpy and other candidate tools are not newly installed; ARM64, Light UI and authenticated GitHub update remain untested.

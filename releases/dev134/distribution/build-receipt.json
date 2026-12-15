@@ -1,0 +1,46 @@
+{
+  "source_revision": "dev134-spatial-vault",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "filename": "dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk",
+      "sha256": "af11f2aaa567915c3e131e655dba4f231561065b60e8742d69a188e050910529",
+      "edition": "light",
+      "bytes": 586797,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    },
+    {
+      "filename": "dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk",
+      "sha256": "d98f983538a863dbe6a5986f606d4e342b86f90e4c6fcba00a151390d978a70d",
+      "edition": "full",
+      "bytes": 586797,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    }
+  ],
+  "signing": "local development only; continuity verified",
+  "physical": {
+    "install_both": "PASS",
+    "reference": "TCL ARM32 Android 11",
+    "full_startup": "PASS",
+    "three_js_startup": "PASS",
+    "live_device_cards": "PASS",
+    "native_pair_dialog": "PASS",
+    "full_launch_ms": 1122,
+    "encrypted_pairing_persistence": "NOT_RUN",
+    "private_github_auth": "NOT_RUN",
+    "in_app_update": "NOT_RUN",
+    "arm64": "NOT_RUN",
+    "light_ui": "NOT_RUN"
+  },
+  "website": {
+    "shared_html": "apps/android/src/assets/mission-control.html",
+    "site": "docs/site/index.html",
+    "syntax": "PASS",
+    "browser_render": "NOT_RUN",
+    "webgl_dependency": "pinned Three.js r180 CDN; Android bundled vendor"
+  }
+}

@@ -1,0 +1,9 @@
+# DEV134 — EvoXTV 0.1.0-alpha.14
+
+Private experimental prerelease. Replaces native startup with the unified Three.js spatial engineering workspace; integrates native device metrics, local MCP operation cards, application launch, credential and update entry points. New connected-node launcher icon and TV banner. Native tools and Android installer remain accessible in secondary screens. Full startup on actual TCL ARM32 reported Three.js active, and live-control cards displayed actual device metrics. Both APKs signed and installed over alpha.13; matching certificates verified. Full launch 1122 ms (single observation, includes transition to WebView; not an improvement claim).
+
+CredentialVault uses Android Keystore AES-256-GCM and private preferences for ciphertext; no credentials in HTML, APK source, screenshot or Git. Local pairing dialog verified; secure session save/reopen and authenticated GitHub download/install not completed. GitHub read token must be supplied by owner on the TV. Existing update installer verifies release digest, package identity, certificate continuity and version before handing off to Android. No private signing key stored in application. Native fallback pages retained. Light UI and ARM64 physical regression not tested. Source archive contains 30 files and passed targeted credential-pattern check. No firmware changes.
+
+The GitHub site index uses exactly the same HTML as the app; browser mode uses pinned Three.js 0.180.0 CDN with 2D fallback and cannot execute local TV tools. Website source committed; hosting and browser rendering not independently verified.
+
+[Light](distribution/dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk) · [Full](distribution/dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk) · [Source](distribution/dev134-evoxtv-v0.1.0-alpha.14-source.tar.gz) · [SHA256SUMS](distribution/SHA256SUMS) · [Changelog](../../CHANGELOG.md) · [Site source](../../docs/site/index.html).

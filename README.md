@@ -1,3 +1,11 @@
+## DEV134 · Spatial engineering
+
+**EvoXTV 0.1.0-alpha.14** — unified 3D startup, live device cards, encrypted access vault and new launcher icon. Both universal APKs installed on ARM32 reference; private update authorization and persistence qualification pending.
+
+![Physical TV spatial startup](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-spatial.png)
+
+[Unified website](docs/site/index.html) · [Light APK](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk) · [Full APK](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk) · [Release qualification](releases/dev134/README.md)
+
 ## DEV132 · Resource hub
 
 [Alpha.13 distribution](releases/dev132/) · [Local tools](tools/local-runtime/) · [Physical screenshots and changelog](CHANGELOG.md)
