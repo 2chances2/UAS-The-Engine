@@ -35,6 +35,11 @@ public final class MainActivity extends Activity {
     private ScrollView scroll;
     private JSONObject snapshot;
     private String page="Overview";
+    private AdaptiveLayout layout;
+    private final java.util.Map<String,Button> navButtons=new java.util.LinkedHashMap<>();
+    private static String parentOf(String p){
+        switch(p){case "Device":case "Capabilities":case "Terminal":return "Device & tools";case "Packages":case "Firmware":case "Manufacturers":return "Apps & firmware";case "Memory":case "Automation":case "Resources":return "Automation hub";case "Updates":case "Privacy":return "Settings";default:return p;}
+    }
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -46,45 +51,59 @@ public final class MainActivity extends Activity {
             }
             snapshot=new JSONObject(new String(bytes.toByteArray(),StandardCharsets.UTF_8));
         } catch(Exception e) { snapshot=new JSONObject(); }
+        android.content.res.Configuration config=getResources().getConfiguration();
+        boolean tv=(config.uiMode & android.content.res.Configuration.UI_MODE_TYPE_MASK)==android.content.res.Configuration.UI_MODE_TYPE_TELEVISION || getPackageManager().hasSystemFeature(PackageManager.FEATURE_LEANBACK);
+        layout=AdaptiveLayout.of(config.screenWidthDp,config.screenHeightDp,config.fontScale,tv);
         LinearLayout root=new LinearLayout(this);
-        root.setOrientation(LinearLayout.HORIZONTAL);
-        int widthDp=getResources().getConfiguration().screenWidthDp;
-        int heightDp=getResources().getConfiguration().screenHeightDp;
-        int insetX=Math.max(16,Math.round(widthDp*0.05f));
-        int insetY=Math.max(12,Math.round(heightDp*0.05f));
-        root.setPadding(dp(insetX),dp(insetY),dp(insetX),dp(insetY));
+        root.setOrientation(layout.stacked?LinearLayout.VERTICAL:LinearLayout.HORIZONTAL);
+        root.setPadding(dp(layout.marginX),dp(layout.marginY),dp(layout.marginX),dp(layout.marginY));
         root.setBackgroundColor(bg);
-        ScrollView navScroll=new ScrollView(this);
         LinearLayout nav=new LinearLayout(this);
-        nav.setOrientation(LinearLayout.VERTICAL);
-        nav.addView(label("EvoXTV",27,blue,true));
-        nav.addView(label("PRESERVE · EVOLVE",11,Color.rgb(251,118,195),true));
-        nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",14,muted,false));
-        String[] pages=BuildConfig.FULL?
-            new String[]{"Overview","Device & tools","Apps & firmware","Automation hub","Settings"}:
-            new String[]{"Overview","Device & tools","Apps & firmware","Automation hub","Settings"};
-        Button first=null;
-        for(String p:pages) {
-            Button btn=button(p,()->show(p)); nav.addView(btn);
-            if(first==null) first=btn;
+        nav.setOrientation(layout.stacked?LinearLayout.HORIZONTAL:LinearLayout.VERTICAL);
+        if(!layout.stacked){
+            nav.addView(label("EvoXTV",27,blue,true));
+            nav.addView(label("PRESERVE · EVOLVE",12,Color.rgb(251,118,195),true));
+            nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",15,muted,false));
+        }else{
+            root.addView(label("EvoXTV  •  "+(BuildConfig.FULL?"Full":"Light"),layout.title,blue,true));
         }
-        navScroll.addView(nav);
-        root.addView(navScroll,new LinearLayout.LayoutParams(dp(Math.max(144,Math.min(260,Math.round(widthDp*0.22f)))),-1));
-        scroll=new ScrollView(this);
-        scroll.setFillViewport(true);
-        scroll.setFocusable(true);
+        String[] pages={"Overview","Device & tools","Apps & firmware","Automation hub","Settings"};
+        Button first=null;
+        for(String p:pages){
+            Button btn=button(p,()->show(p));
+            btn.setId(View.generateViewId());
+            if(layout.stacked){
+                LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-2,-2);
+                lp.rightMargin=dp(8);btn.setLayoutParams(lp);btn.setPadding(dp(14),dp(8),dp(14),dp(8));
+            }
+            nav.addView(btn);navButtons.put(p,btn);
+            if(first==null)first=btn;
+        }
+        if(layout.stacked){
+            android.widget.HorizontalScrollView rail=new android.widget.HorizontalScrollView(this);
+            rail.setFillViewport(false);rail.setHorizontalScrollBarEnabled(false);rail.addView(nav);
+            root.addView(rail,new LinearLayout.LayoutParams(-1,-2));
+        }else{
+            ScrollView rail=new ScrollView(this);rail.setFillViewport(true);rail.addView(nav);
+            root.addView(rail,new LinearLayout.LayoutParams(dp(layout.rail),-1));
+        }
+        scroll=new ScrollView(this);scroll.setFillViewport(true);scroll.setFocusable(true);
         scroll.setDescendantFocusability(ViewGroup.FOCUS_AFTER_DESCENDANTS);
-        body=new LinearLayout(this);
-        body.setOrientation(LinearLayout.VERTICAL);
-        body.setPadding(dp(24),0,0,0);
+        body=new LinearLayout(this);body.setOrientation(LinearLayout.VERTICAL);
+        body.setPadding(dp(layout.stacked?0:layout.gap),dp(layout.stacked?8:0),0,0);
         scroll.addView(body);
-        root.addView(scroll,new LinearLayout.LayoutParams(0,-1,1f));
+        root.addView(scroll,layout.stacked?new LinearLayout.LayoutParams(-1,0,1f):new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
-        show("Overview"); if(first!=null) first.requestFocus();
+        String restored=state==null?"Overview":state.getString("page","Overview");
+        if(!BuildConfig.FULL && !java.util.Arrays.asList(pages).contains(restored) && !java.util.Arrays.asList("Device","Packages","Memory","Updates","Privacy").contains(restored))restored="Overview";
+        show(restored);
+        Button selected=navButtons.get(parentOf(restored));
+        if(selected!=null)selected.requestFocus();else if(first!=null)first.requestFocus();
     }
+    @Override protected void onSaveInstanceState(Bundle out){out.putString("page",page);super.onSaveInstanceState(out);}
     private int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
     private TextView label(String s,int size,int color,boolean bold){
-        TextView t=new TextView(this);t.setText(s);t.setTextSize(size);t.setTextColor(color);
+        TextView t=new TextView(this);t.setText(s);t.setTextSize(size>=28?layout.title:size>=15?Math.max(size,layout.body):size);t.setTextColor(color);
         if(bold)t.setTypeface(Typeface.DEFAULT,Typeface.BOLD); t.setPadding(0,dp(5),0,dp(7));return t;
     }
     private GradientDrawable shape(int color, boolean focused){
@@ -93,9 +112,10 @@ public final class MainActivity extends Activity {
     }
     private Button button(String title,Runnable action){
         Button b=new Button(this);b.setText(title);b.setAllCaps(false);b.setTextColor(ink);
-        b.setFocusable(true);b.setMinHeight(dp(48));b.setTextSize(15);
+        b.setFocusable(true);b.setMinHeight(dp(layout.touch));b.setTextSize(layout.nav);
         StateListDrawable states=new StateListDrawable();
         states.addState(new int[]{android.R.attr.state_focused},shape(Color.rgb(37,57,91),true));
+        states.addState(new int[]{android.R.attr.state_selected},shape(Color.rgb(29,45,71),false));
         states.addState(new int[]{},shape(card,false));b.setBackground(states);
         LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-1,-2);lp.bottomMargin=dp(7);b.setLayoutParams(lp);
         b.setOnClickListener(v->action.run());return b;
@@ -110,7 +130,7 @@ public final class MainActivity extends Activity {
     private JSONObject obj(String key){JSONObject o=snapshot.optJSONObject(key);return o==null?new JSONObject():o;}
     private JSONArray arr(String key){JSONArray a=snapshot.optJSONArray(key);return a==null?new JSONArray():a;}
     private void show(String selected){
-        page=selected;body.animate().cancel();body.removeAllViews();scroll.scrollTo(0,0);body.setAlpha(0.88f);body.animate().alpha(1f).setDuration(140).start();
+        page=selected;for(java.util.Map.Entry<String,Button> e:navButtons.entrySet())e.getValue().setSelected(e.getKey().equals(parentOf(selected)));body.animate().cancel();body.removeAllViews();scroll.scrollTo(0,0);body.setAlpha(0.88f);body.animate().alpha(1f).setDuration(140).start();
         body.addView(label(selected,30,ink,true));
         switch(selected){
             case "Overview":
@@ -150,7 +170,7 @@ public final class MainActivity extends Activity {
                 }
                 break;
             case "Settings":
-                item("Adaptive display",getResources().getConfiguration().screenWidthDp+" × "+getResources().getConfiguration().screenHeightDp+" dp; "+getResources().getDisplayMetrics().densityDpi+" logical DPI");
+                item("Adaptive display",getResources().getConfiguration().screenWidthDp+" × "+getResources().getConfiguration().screenHeightDp+" dp; "+getResources().getDisplayMetrics().densityDpi+" logical DPI · "+layout.mode+" · font scale "+getResources().getConfiguration().fontScale);
                 body.addView(button("Update channels",()->show("Updates")));
                 body.addView(button("Privacy",()->show("Privacy")));
                 break;
@@ -271,5 +291,5 @@ public final class MainActivity extends Activity {
         for(int i=0;i<a.length();i++){JSONObject o=a.optJSONObject(i);if(o!=null)item(o.optString("title"),o.optString("status").replace('_',' '));}
         if(a.length()==0)item("Unavailable","No bundled research records.");
     }
-    @Override public void onBackPressed(){if(!"Overview".equals(page))show("Overview");else super.onBackPressed();}
+    @Override public void onBackPressed(){if(!"Overview".equals(page)){String parent=parentOf(page);show(parent.equals(page)?"Overview":parent);Button b=navButtons.get(parentOf(page));if(b!=null)b.requestFocus();}else super.onBackPressed();}
 }

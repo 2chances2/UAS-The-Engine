@@ -44,11 +44,14 @@
   "adb": "EXTERNAL_AUTHORIZED_SHELL_ONLY",
   "shizuku": "MANAGER_AND_SERVER_OBSERVED; APP_BINDER_NOT_INTEGRATED",
   "next_candidate": {
-    "status": "HOST_POLICY_AND_ADAPTIVE_NAVIGATION_SOURCE",
+    "status": "NATIVE_ADAPTIVE_LAYOUT_SOURCE",
     "physical_baseline": "0.1.0-alpha.3",
     "new_apk": "NOT_BUILT",
     "transport": "NOT_CONNECTED",
     "local_host_policy_tests": "19/19",
-    "note": "Source ahead of installed alpha.3; preserve prior receipt and APK"
+    "note": "Source ahead of installed alpha.3; preserve prior receipt and APK",
+    "version": "0.1.0-alpha.4",
+    "layout_tests": "PENDING",
+    "screen_policy": "window dp, font scale, TV safe area; stacked or rail; no system changes"
   }
 }
