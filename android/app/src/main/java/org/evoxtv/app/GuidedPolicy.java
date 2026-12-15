@@ -8,6 +8,9 @@ public final class GuidedPolicy {
         if(thermal>2||ram<128||storage<512)return "Deferred — device needs resources";
         return "Eligible — Android schedules samples";
     }
+    public static boolean canSample(int api,int thermal,long ram,long storage,boolean consent){
+        return api>=26 && consent && thermal>=0 && thermal<=2 && ram>=128 && storage>=512;
+    }
     public static boolean advanced(boolean full,boolean preference){return full&&preference;}
     public static String firmware(){return "HOLD — exact hardware, recovery and owner review required";}
     public static String[] menus(boolean advanced){

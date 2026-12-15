@@ -16,6 +16,12 @@ public final class GuidedPolicyTest {
         check(GuidedPolicy.sampling(30,-1,512,1024,true).startsWith("Waiting"));
         check(GuidedPolicy.sampling(25,0,512,1024,true).startsWith("Unsupported"));
         check(GuidedPolicy.firmware().startsWith("HOLD"));
+        check(GuidedPolicy.canSample(30,2,128,512,true));
+        check(!GuidedPolicy.canSample(30,3,128,512,true));
+        check(!GuidedPolicy.canSample(30,-1,128,512,true));
+        check(!GuidedPolicy.canSample(30,0,128,512,false));
+        check(!GuidedPolicy.canSample(30,0,127,512,true));
+        check(!GuidedPolicy.canSample(30,0,128,511,true));
         System.out.println("GUIDED POLICY PASS "+n);
     }
 }
