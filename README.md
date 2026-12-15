@@ -4,7 +4,7 @@
 
 **An engineering operating system for Android TV.** Device intelligence, local diagnostics, governed automation, recovery, testing and versioned software production in one connected workspace.
 
-[Command center](docs/site/index.html) · [Engine architecture](infrastructure/workflows/closed-loop-engine.md) · [Current build](releases/dev143/README.md) · [Published releases](https://github.com/2chances2/UAS-The-Engine/releases)
+[Command center](docs/site/index.html) · [Engine architecture](infrastructure/workflows/closed-loop-engine.md) · [Current candidate](releases/dev144/README.md) · [Published releases](https://github.com/2chances2/UAS-The-Engine/releases)
 
 <p align="center"><img src="docs/assets/evoxtv-closed-loop.svg" alt="Eight-stage closed-loop engineering operating model; target architecture, not live telemetry" width="1000"></p>
 
@@ -20,7 +20,8 @@ The diagram describes the **target operating model**. The hourly external AI dev
 
 | Layer | Verified state |
 |---|---|
-| **DEV143 · 1.0.0-alpha.7** | Signed Lite and Full installed on the ARM32 reference TV |
+| **DEV144 · 1.0.0-alpha.8** | Latest reported installed candidate; source compilation recorded. Physical stock qualification remains 0/15. |
+| **Native AI** | DEV145 runtime preparation reported; JNI integration and sandbox inference not yet qualified. |
 | **Native access** | Shizuku connection and permission request observed on Lite; grant unverified |
 | **Offline runtime** | 80 ARM/all package archives, verified locally; execution requires compatible authorized Termux |
 | **Automation** | Hourly external development task; last inspected run reconciled evidence without new implementation |
