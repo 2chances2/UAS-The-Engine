@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "device-catalog",
+      "name": "Hardware reference catalog",
+      "version": "1.0.0",
+      "asset": "engineering-catalog.sqlite",
+      "bytes": 421888,
+      "sha256": "e0a9c7f933f7e72c283feea6d3888d810ad84a1f564f05592a2cdf00390c1db1",
+      "kind": "embedded"
+    },
+    {
+      "id": "runtime-arm",
+      "name": "ARM offline runtime packages",
+      "version": "1.0.0",
+      "asset": "offline-runtime-arm.zip",
+      "bytes": 216061516,
+      "sha256": "e4922c06b1add7dbb41ccc7fbe82b1d81a17d46f3a74cf7f48ee89eec6a8fd5c",
+      "kind": "embedded"
+    },
+    {
+      "id": "resources",
+      "name": "Engineering resources",
+      "version": "1.0.0",
+      "asset": "resource-catalog.json",
+      "bytes": 5547,
+      "sha256": "e5ae33110606a4558e6733ad66635890708d3f1b36dc0abce1bf05c67565ceb6",
+      "kind": "embedded"
+    },
+    {
+      "id": "research",
+      "name": "Research database",
+      "version": "1.0.0",
+      "asset": "research-summary.json",
+      "bytes": 28382,
+      "sha256": "e4187fc6d6b2b2db373d003b2e1301c914e9b2316ba667022cfc77eee089c930",
+      "kind": "embedded"
+    }
+  ]
+}
