@@ -10,3 +10,16 @@ __pycache__/
 *.key
 *.pftrace
 ledger.jsonl
+# Universal privacy: keep sensitive raw/runtime data outside Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+security/private/
+security/raw/
+security/sanitized-audit-logs/*
+!security/sanitized-audit-logs/README.md
+__pycache__/

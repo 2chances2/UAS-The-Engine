@@ -1,0 +1,95 @@
+{
+  "policy_version": "1.0.0",
+  "project_alias": "",
+  "scope": "",
+  "artifact_sha256": "",
+  "timestamp_utc": "",
+  "destination_class": "",
+  "controls": [
+    {
+      "id": "01",
+      "name": "Sensitive information detection",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "02",
+      "name": "Secret and credential scanning",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "03",
+      "name": "Device identifier anonymization",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "04",
+      "name": "Image and video metadata sanitization",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "05",
+      "name": "Document and PDF metadata inspection",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "06",
+      "name": "Database privacy validation",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "07",
+      "name": "Server file permission verification",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "08",
+      "name": "GitHub pre-commit privacy checks",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "09",
+      "name": "Pre-upload and pre-release validation",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "10",
+      "name": "Encrypted private storage where necessary",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "11",
+      "name": "Existing exposure detection",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    },
+    {
+      "id": "12",
+      "name": "Sanitized audit logging",
+      "status": "HOLD",
+      "evidence": "",
+      "reason": ""
+    }
+  ],
+  "release_authorized": false
+}

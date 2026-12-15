@@ -44,3 +44,6 @@ Use conventional canonical entry points `install.sh`, `tools/evoxtv.sh`, `tools/
 
 ## Mandatory universal privacy release gate
 Before any collection, persistence, external transfer, upload, commit, release or automated handoff, follow the root [PRIVACY.md](PRIVACY.md). All 12 controls are mandatory; an applicable unverified or failed control is HOLD. Never treat a policy, checkbox selection or scan alone as verified PASS. Keep raw sensitive material out of GitHub and external agents; record only sanitized evidence. Preserve existing project safety constraints. If an exposure is discovered, stop propagation and report without reproducing the sensitive value. Technical enforcement and historical audits must be separately verified.
+
+## Privacy memory skill
+Load [skills/privacy-memory/SKILL.md](skills/privacy-memory/SKILL.md) before memory, file, server, plugin or outbound-transfer work. Run local privacy prechecks and independently verify all twelve controls before release.

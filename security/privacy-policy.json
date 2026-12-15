@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "status": "mandatory",
+  "default": "HOLD",
+  "raw_sensitive_data_in_git": false,
+  "external_sanitization_of_raw_data": false,
+  "approved_destination_required": true,
+  "private_by_default": true,
+  "retention": "minimum necessary",
+  "policy": "../PRIVACY.md",
+  "skill": "../skills/privacy-memory/SKILL.md"
+}

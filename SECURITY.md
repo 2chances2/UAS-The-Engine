@@ -5,3 +5,5 @@ EvoXTV is an independent, US-based repairability and modernization project curre
 Report suspected issues privately to the repository owner through a trusted channel. Do not include credentials or private device data in issues or pull requests. Manufacturer vulnerabilities should be reported through the respective vendor's coordinated disclosure process. No promise of response time or bounty.
 
 The historical Light and Full editions are experimental prereleases, not production firmware. Independent recovery and explicit approval are prerequisites for any protected or destructive change. The new read-only interfaces do not replace the active startup controller. Public release requires a clean, reviewed export and license audit.
+
+See [PRIVACY.md](PRIVACY.md) and [privacy-memory skill](skills/privacy-memory/SKILL.md) for the mandatory release gate.

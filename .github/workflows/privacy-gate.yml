@@ -1,0 +1,16 @@
+name: Privacy gate - preliminary scan
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  privacy-precheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Synthetic unit tests
+        run: python3 -m unittest discover -s security/tests -v
+      - name: Scan committed snapshot (counts only)
+        run: python3 security/secrets-scanner/scan.py
