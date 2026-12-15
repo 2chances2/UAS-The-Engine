@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "parent": "DEV003",
+  "status": "proposed_pending_workspace_creation",
+  "humanDesktop": "PERSONAL",
+  "workspaceAssignments": [
+    {
+      "name": "DEVELOPMENT AI",
+      "adapter": "terminal/api"
+    },
+    {
+      "name": "RESEARCH AI",
+      "adapter": "headless-browser/api"
+    },
+    {
+      "name": "AUTOMATION AI",
+      "adapter": "UIA pattern only after qualification"
+    }
+  ],
+  "policy": {
+    "maxConcurrentBackgroundJobs": 4,
+    "physicalInput": "human_only",
+    "allowForegroundSwitch": false,
+    "allowGlobalSendInput": false,
+    "mouseMuxArm": "human_only",
+    "mcp": "loopback_only",
+    "fallback": "defer",
+    "workspaceCreation": "human Task View",
+    "desktopIds": "unbound",
+    "preserveDev003Queue": true
+  }
+}
