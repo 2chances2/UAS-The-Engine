@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "maintenance-policy",
+      "version": "1.0.0",
+      "kind": "data",
+      "path": "data/maintenance-policy/1.0.0.json",
+      "bytes": 659,
+      "sha256": "74b8a418de0b5065081d7a10296169d94aabf6da433a104a026657716f6b3835"
+    }
+  ]
+}
