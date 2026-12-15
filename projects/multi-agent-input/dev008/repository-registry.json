@@ -1,0 +1,55 @@
+{
+  "master": "MCP01",
+  "workerSlots": [
+    "MCP02",
+    "MCP03",
+    "MCP04"
+  ],
+  "maxGlobalWorkers": 3,
+  "mode": "stopped",
+  "repositories": [
+    {
+      "name": "UAS-The-Engine",
+      "default_branch": "main",
+      "archived": false,
+      "localQualification": null,
+      "enrollment": "not_production_enrolled"
+    },
+    {
+      "name": "UAS-Live-Document-OS",
+      "default_branch": "main",
+      "archived": false,
+      "localQualification": null,
+      "enrollment": "not_production_enrolled"
+    },
+    {
+      "name": "UAS-OSIRIS-Windows-Recovery",
+      "default_branch": "main",
+      "archived": false,
+      "localQualification": null,
+      "enrollment": "not_production_enrolled"
+    },
+    {
+      "name": "UAS-Message-Gateway",
+      "default_branch": "main",
+      "archived": false,
+      "localQualification": {
+        "worktree": "DEV007/umg-MCP02",
+        "head": "843194a40cf6db1b88d9a72d0b2359fcfd9b589d",
+        "mode": "detached_read_only_qualification"
+      },
+      "enrollment": "not_production_enrolled"
+    },
+    {
+      "name": "UAS-Monitor-Status",
+      "default_branch": "main",
+      "archived": false,
+      "localQualification": null,
+      "enrollment": "not_production_enrolled"
+    }
+  ],
+  "unverified": [
+    "EvoXTV (separate repository not established)"
+  ],
+  "dispatch": "blocked"
+}
