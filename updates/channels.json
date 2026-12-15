@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "EvoXTV",
-  "candidate_version": "0.1.0-alpha.9",
+  "candidate_version": "0.1.0-alpha.10",
   "channels": {
     "stable": {
       "published": false,
@@ -33,7 +33,27 @@
       ],
       "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9",
       "verification_workflow": "https://github.com/2chances2/UAS-The-Engine/actions/runs/49481387561",
-      "release_commit": "9860ad313fffb3fdb54acf63bb6f6263f1aa0b4b0cd815317290d5e7c85a357b"
+      "release_commit": "9860ad313fffb3fdb54acf63bb6f6263f1aa0b4b0cd815317290d5e7c85a357b",
+      "candidate": {
+        "version": "0.1.0-alpha.10",
+        "repository_distribution": "releases/dev129/distribution",
+        "release_tag": "v0.1.0-alpha.10",
+        "published": false,
+        "artifacts": [
+          {
+            "name": "dev129-uas-tv-light-universal-alpha10.apk",
+            "sha256": "678ea8b5a849d65f271971a0c272708c5ad175b8450cc7225dfa87781ae2c0f6"
+          },
+          {
+            "name": "dev129-uas-tv-full-universal-alpha10.apk",
+            "sha256": "02d65401e276f27e4d926f7eb9c985420d0cc6a906fd6b7216d9f8ef3b9e9b80"
+          },
+          {
+            "name": "dev129-source-alpha10.tar.gz",
+            "sha256": "d92be34000a77732a153cd3d1028139d1bf964cf7a4f868239ad59551ca63acf"
+          }
+        ]
+      }
     }
   },
   "policy": "Manual verified update only; no automatic install or firmware change."

@@ -1,0 +1,50 @@
+{
+  "source_revision": "dev129-device-intelligence",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "edition": "light",
+      "filename": "dev129-uas-tv-light-universal-alpha10.apk",
+      "bytes": 545763,
+      "sha256": "678ea8b5a849d65f271971a0c272708c5ad175b8450cc7225dfa87781ae2c0f6",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 3
+    },
+    {
+      "edition": "full",
+      "filename": "dev129-uas-tv-full-universal-alpha10.apk",
+      "bytes": 549859,
+      "sha256": "02d65401e276f27e4d926f7eb9c985420d0cc6a906fd6b7216d9f8ef3b9e9b80",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 3
+    }
+  ],
+  "signing": "local development only",
+  "physical": {
+    "scope": "TCL Android 11/API30 ARM32 reference",
+    "install_both": "PASS",
+    "signature_continuity": "PASS",
+    "full_cold_launch_ms": 630,
+    "light_cold_launch_ms": 505,
+    "full_scan": "PASS",
+    "light_scan": "PASS",
+    "targeted_detected": 13,
+    "targeted_count": 17,
+    "visible_tv_apps": 19,
+    "native_rail_collapse_expand": "PASS",
+    "first_two_combo_cards": "PASS",
+    "github_unauthenticated": "HTTP 404 reported accurately",
+    "github_authenticated": "NOT_RUN",
+    "release_notification_delivery": "NOT_RUN",
+    "webview_rail": "NOT_RUN",
+    "arm64": "NOT_RUN",
+    "remote_handset": "NOT_RUN"
+  },
+  "distribution": {
+    "source_archive_sha256": "d92be34000a77732a153cd3d1028139d1bf964cf7a4f868239ad59551ca63acf",
+    "github_blob_readback": "PASS",
+    "release_object": "not claimed by this receipt"
+  }
+}
