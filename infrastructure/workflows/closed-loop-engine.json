@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "title": "EvoXTV closed-loop engineering",
+  "kind": "stage-contract-not-executable",
+  "entry": "sense",
+  "max_assignments_per_external_cycle": 3,
+  "stages": [
+    {
+      "id": "sense",
+      "role": "Device intelligence",
+      "next": "plan",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "plan",
+      "role": "Coordinator",
+      "next": "engineer",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "engineer",
+      "role": "Software specialist",
+      "next": "build",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "build",
+      "role": "Production",
+      "next": "verify",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "verify",
+      "role": "Independent QA",
+      "next": "distribute",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "distribute",
+      "role": "Release controller",
+      "next": "learn",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "learn",
+      "role": "Memory / feedback",
+      "next": "requeue",
+      "exit_evidence_required": true
+    },
+    {
+      "id": "requeue",
+      "role": "Recovery coordinator",
+      "next": "sense",
+      "exit_evidence_required": true
+    }
+  ],
+  "failure": {
+    "action": "record blocker and return to eligible repair stage; continue independent work",
+    "max_changed_condition_retries": 3
+  },
+  "states": [
+    "source",
+    "built",
+    "installed",
+    "functional",
+    "authorized",
+    "published"
+  ],
+  "runtime": {
+    "external_scheduler": "active hourly, bounded",
+    "native_multi_agent": "not qualified"
+  },
+  "policy": "docs/autonomous-development-policy-20261215.md"
+}
