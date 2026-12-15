@@ -1,0 +1,8 @@
+(function(){
+const records=JSON.parse(document.getElementById('reportData').textContent).records;
+const search=document.getElementById('reportSearch'), category=document.getElementById('reportCategory'), rows=document.getElementById('reportRows'), prev=document.getElementById('reportPrevious'), next=document.getElementById('reportNext');
+let page=0; const size=20;
+for(const name of new Set(records.map(r=>r.category))){const o=document.createElement('option');o.value=name;o.textContent=name;category.append(o)}
+function render(){const q=search.value.toLowerCase();const results=records.filter(r=>(!category.value||r.category===category.value)&&JSON.stringify(r).toLowerCase().includes(q));page=Math.max(0,Math.min(page,Math.ceil(results.length/size)-1));document.getElementById('reportCount').textContent=results.length+' records | Page '+(page+1)+' of '+Math.max(1,Math.ceil(results.length/size));rows.replaceChildren();for(const r of results.slice(page*size,(page+1)*size)){const box=document.createElement('details');box.className='glass';const heading=document.createElement('summary');heading.tabIndex=0;heading.textContent=r.category+' | '+r.title;const body=document.createElement('pre');body.style.whiteSpace='pre-wrap';body.style.overflowWrap='anywhere';body.textContent=JSON.stringify(r.record,null,2);box.append(heading,body);rows.append(box)}prev.disabled=page===0;next.disabled=(page+1)*size>=results.length}
+search.oninput=category.onchange=()=>{page=0;render()};prev.onclick=()=>{page--;render()};next.onclick=()=>{page++;render()};render();
+})();
