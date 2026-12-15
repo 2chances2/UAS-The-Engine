@@ -17,3 +17,6 @@ For each completed bounded engineering cycle, read latest native checkpoint and 
 
 ## Automation boundaries
 Existing hourly tasks remain unchanged. The hub is ready for agent-driven updates; autonomous status refresh, alerting, and standalone repository creation are not yet qualified. Do not add schedules, duplicate work or enable new service costs implicitly. Monitor adoption is not a release. Android local synchronization is pending while offline.
+
+## Migration notice — 2026-12-15
+The standalone private [UAS-Monitor-Status](https://github.com/2chances2/UAS-Monitor-Status) repository is now the canonical monitor destination. This directory and its previous receipts remain historical evidence. Do not write new status snapshots here.
