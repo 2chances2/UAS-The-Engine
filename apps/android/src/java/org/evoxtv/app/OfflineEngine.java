@@ -19,9 +19,7 @@ final class OfflineEngine extends SQLiteOpenHelper {
   long[] ram=Diagnostics.memory(c);JSONObject j=new JSONObject().put("status","PASS").put("source","Native Android APIs · offline").put("observed",System.currentTimeMillis()).put("version",BuildConfig.VERSION_NAME).put("device",Build.MANUFACTURER+" "+Build.MODEL).put("android",Build.VERSION.RELEASE+" / API "+Build.VERSION.SDK_INT).put("abi",Arrays.toString(Build.SUPPORTED_ABIS)).put("cores",Runtime.getRuntime().availableProcessors()).put("ram_available_mib",ram[1]).put("ram_total_mib",ram[0]).put("free_storage_mib",Diagnostics.freeMiB(c)).put("thermal_severity",Diagnostics.thermal(c));
   PackageManager p=c.getPackageManager();j.put("TV",p.hasSystemFeature(PackageManager.FEATURE_LEANBACK)).put("USB_host_declared",p.hasSystemFeature(PackageManager.FEATURE_USB_HOST)).put("PiP_declared",p.hasSystemFeature(PackageManager.FEATURE_PICTURE_IN_PICTURE));
   DisplayManager dm=c.getSystemService(DisplayManager.class);Display dis=dm==null?null:dm.getDisplay(Display.DEFAULT_DISPLAY);if(dis!=null){Display.Mode m=dis.getMode();j.put("display",m.getPhysicalWidth()+" x "+m.getPhysicalHeight()+" @ "+Math.round(m.getRefreshRate())+" Hz");}
-  ResolveInfo home=p.resolveActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME),PackageManager.MATCH_DEFAULT_ONLY);j.put("HOME_resolver",home==null||home.activityInfo==null?"Unresolved":home.activityInfo.packageName);
-  JSONArray apps=new JSONArray();Set<String> seen=new TreeSet<>();for(ResolveInfo x:p.queryIntentActivities(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LEANBACK_LAUNCHER),0))if(x.activityInfo!=null)seen.add(x.activityInfo.packageName);for(String name:seen){try{PackageInfo pi=p.getPackageInfo(name,0);apps.put(new JSONObject().put("package",name).put("version",pi.versionName).put("enabled",pi.applicationInfo!=null&&pi.applicationInfo.enabled));}catch(Exception ignored){}}
-  j.put("visible_TV_apps",apps.length()).put("apps",apps);
+  j.put("visible_TV_apps",0).put("app_inventory","EXCLUDED_BY_PRIVACY_POLICY").put("kernel",System.getProperty("os.version","unknown")).put("security_patch",Build.VERSION.SECURITY_PATCH).put("build_id",Build.ID).put("build_type",Build.TYPE).put("bootloader_version",Build.BOOTLOADER);
   JSONArray a=new JSONArray();if(ram[1]>=0&&ram[1]<256)a.put("Low available RAM; defer concurrent tools.");if(Diagnostics.freeMiB(c)<1024)a.put("Low storage; review downloads before installing tools.");if(Diagnostics.thermal(c)>2)a.put("Elevated thermal severity; defer workloads.");if(a.length()==0)a.put("No conservative RAM, storage or thermal threshold triggered. Performance is not certified.");if(!p.hasSystemFeature(PackageManager.FEATURE_PICTURE_IN_PICTURE))a.put("PiP not declared; avoid claiming native support.");a.put("Preserve stock launcher and recovery path; confirm app/service grants independently.");j.put("recommendations",a);
   save("native_scan",j);return j;
  }
@@ -39,4 +37,3 @@ final class OfflineEngine extends SQLiteOpenHelper {
   return new JSONObject().put("status","PASS").put("source","Local SQLite evidence").put("count",n).put("receipts",rows);
  }
 }
-

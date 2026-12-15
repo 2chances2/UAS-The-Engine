@@ -317,9 +317,9 @@ public final class MainActivity extends FullscreenActivity {
                     for(int k=0;k<list.length();k++){
                         JSONObject x=list.getJSONObject(k);String name=x.getString("name"),pkg=x.optString("pkg"),url=x.getString("url");
                         String state="Research candidate / not installed by EvoXTV";
-                        if(!pkg.isEmpty())try{android.content.pm.PackageInfo pi=getPackageManager().getPackageInfo(pkg,0);state=(pi.applicationInfo.enabled?"Installed / enabled":"Installed / disabled")+" · "+pi.versionName;}catch(PackageManager.NameNotFoundException e){state="Absent or not visible";}
+                        if(!pkg.isEmpty()&&!pkg.startsWith("com.google.")&&!pkg.contains("notifications.google"))try{android.content.pm.PackageInfo pi=getPackageManager().getPackageInfo(pkg,0);state=(pi.applicationInfo.enabled?"Installed / enabled":"Installed / disabled")+" · "+pi.versionName;}catch(PackageManager.NameNotFoundException e){state="Absent or not visible";}
                         item(name,x.getString("scope")+" · "+state+"\n"+x.getString("note"));
-                        if(!pkg.isEmpty() && (getPackageManager().getLeanbackLaunchIntentForPackage(pkg)!=null||getPackageManager().getLaunchIntentForPackage(pkg)!=null))body.addView(button("Open "+name,()->launchPackage(pkg)));
+                        if(!pkg.isEmpty() && !pkg.startsWith("com.google.") && !pkg.contains("notifications.google") && (getPackageManager().getLeanbackLaunchIntentForPackage(pkg)!=null||getPackageManager().getLaunchIntentForPackage(pkg)!=null))body.addView(button("Open "+name,()->launchPackage(pkg)));
                         body.addView(button("Upstream: "+name,()->openIntent(new Intent(Intent.ACTION_VIEW,android.net.Uri.parse(url)))));
                     }
                 }catch(Exception e){item("Resource catalog","Unavailable: "+e.getClass().getSimpleName());}

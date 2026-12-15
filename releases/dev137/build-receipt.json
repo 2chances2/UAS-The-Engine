@@ -1,0 +1,28 @@
+{
+  "source_revision": "dev137-privacy-offline-runtime",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "edition": "light",
+      "filename": "dev137-evoxtv-v1.0.0-alpha.2-light-universal.apk",
+      "bytes": 216778084,
+      "sha256": "2a1dbce15b5015ce1fe61f56f5455a50f05725a5b7c1f58ffd954305a0b0c14f",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4,
+      "activity": "org.evoxtv.app.MainActivity"
+    },
+    {
+      "edition": "full",
+      "filename": "dev137-evoxtv-v1.0.0-alpha.2-full-universal.apk",
+      "bytes": 216782180,
+      "sha256": "a46799411da4c7e411cc63074447eb1cd47d0428ffca068d8da08e81182ddb28",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4,
+      "activity": "org.evoxtv.app.MainActivity"
+    }
+  ],
+  "signing": "local development only",
+  "physical": "NOT_RUN"
+}

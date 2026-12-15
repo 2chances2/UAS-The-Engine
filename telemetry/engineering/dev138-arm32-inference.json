@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "memory_mib": {
+    "MemTotal": 2723,
+    "MemAvailable": 1065,
+    "SwapTotal": 895,
+    "SwapFree": 108
+  },
+  "policy": {
+    "agents": 2,
+    "inference": true,
+    "threads": 1,
+    "reason": "conservative"
+  },
+  "agents": {
+    "monitor": {
+      "status": "PASS",
+      "memory_mib": {
+        "MemTotal": 2723,
+        "MemAvailable": 1065,
+        "SwapTotal": 895,
+        "SwapFree": 108
+      }
+    },
+    "device_intelligence": {
+      "status": "PASS",
+      "device": {
+        "ro.product.manufacturer": "TCL",
+        "ro.product.model": "Smart TV Pro",
+        "ro.product.device": "G05",
+        "ro.product.board": "C05",
+        "ro.hardware": "mt5889",
+        "ro.hardware.version_id": "MT9615",
+        "ro.build.version.sdk": "30",
+        "ro.build.version.security_patch": "2025-03-05",
+        "ro.boot.verifiedbootstate": "green",
+        "ro.boot.vbmeta.device_state": "locked"
+      },
+      "catalog_matches": [
+        {
+          "id": "tcl-75q750g-na-reference",
+          "model": "75Q750G",
+          "score": 4,
+          "out_of": 5,
+          "qualification": "reference only"
+        }
+      ]
+    }
+  },
+  "inference": {
+    "status": "PASS",
+    "tokens_per_second": 21.698113,
+    "elapsed_s": 1.18,
+    "scope": "TinyStories compatibility benchmark only"
+  },
+  "memory_after_mib": {
+    "MemTotal": 2723,
+    "MemAvailable": 1063,
+    "SwapTotal": 895,
+    "SwapFree": 108
+  }
+}

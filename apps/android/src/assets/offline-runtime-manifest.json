@@ -1,0 +1,409 @@
+{
+  "architecture": "arm / all",
+  "archive_bytes": 216061516,
+  "archive_sha256": "e4922c06b1add7dbb41ccc7fbe82b1d81a17d46f3a74cf7f48ee89eec6a8fd5c",
+  "execution": "external-authorized-termux-only",
+  "packages": [
+    {
+      "bytes": 2054404,
+      "file": "adwaita-icon-theme-legacy_46.2-1_all.deb",
+      "sha256": "b2fd45b5e2b19d43e23b2fc49bd6a9a21e716e7f5c120c36c02f9e07cece869f"
+    },
+    {
+      "bytes": 454272,
+      "file": "adwaita-icon-theme_51.0_all.deb",
+      "sha256": "e255d956f4c07f0d017f1d0514250115e55aca9369263865643744ad369f7534"
+    },
+    {
+      "bytes": 334608,
+      "file": "at-spi2-core_2.62.2_arm.deb",
+      "sha256": "6c91945cade2709463c5a7cccb627dd5dc37624f6e57c181d111bbf03d5cebd9"
+    },
+    {
+      "bytes": 36440,
+      "file": "desktop-file-utils_0.29_arm.deb",
+      "sha256": "721a4feb14eff2ae27bc42f4fecf30d5133646371ad86fceefd73eb022ba4630"
+    },
+    {
+      "bytes": 12149916,
+      "file": "ffmpeg_9.1_arm.deb",
+      "sha256": "91859fd3db54f347ea803cf99139b0fbd3b057c7645eef98ba19f29940a30969"
+    },
+    {
+      "bytes": 733884,
+      "file": "fftw_3.3.11_arm.deb",
+      "sha256": "2ab56857ff413d755f9822b6675e476e59df3fd47b6550861697982e01dd6db4"
+    },
+    {
+      "bytes": 64900,
+      "file": "fribidi_1.0.18_arm.deb",
+      "sha256": "043a629f83c7c9a6270d634fb3a2c4f756e97c86cae08781229f614abbf78b1e"
+    },
+    {
+      "bytes": 125236,
+      "file": "game-music-emu_0.6.6_arm.deb",
+      "sha256": "1d99efadea0f2ab6e6cfecfdb5047d25bc5148632dc113ea99bbcdfe6c016535"
+    },
+    {
+      "bytes": 145360,
+      "file": "gdk-pixbuf_2.44.8-1_arm.deb",
+      "sha256": "d12f97276b9abbd2c0b519cd386e7db9631794591d375bc74416f5b7361af234"
+    },
+    {
+      "bytes": 42828,
+      "file": "giflib_6.1.3_arm.deb",
+      "sha256": "624d6a3b83f9399a9b4cc71aa423c08788e2352bc53b30eeee1109e0ba0daa84"
+    },
+    {
+      "bytes": 2522500,
+      "file": "glslang_16.6.0_arm.deb",
+      "sha256": "41d67c7b9267a6ee37d1e71e36b766b12eafa088c0b05968a8aaf1d41008d53d"
+    },
+    {
+      "bytes": 38555532,
+      "file": "golang_3%3a1.27.4-1_arm.deb",
+      "sha256": "b8cc0a1869e48a050a971099443c251c131dd6322c34300a3cb77e11d6ce0c4e"
+    },
+    {
+      "bytes": 10804,
+      "file": "gtk-update-icon-cache_3.24.52_arm.deb",
+      "sha256": "08bdac51e7b31f314d583bb8c97cf6a77990ac9c384289a7d5711851a7000c9c"
+    },
+    {
+      "bytes": 5376728,
+      "file": "gtk3_3.24.52_arm.deb",
+      "sha256": "72826c21f53c16282d4b201815cbfd7cedb84e0778bd9c801068179d01f6e706"
+    },
+    {
+      "bytes": 4840,
+      "file": "hicolor-icon-theme_0.18_all.deb",
+      "sha256": "ae90743bc7797f581dd9e156b22eb64c23527a531708952083e53ccbab0b1456"
+    },
+    {
+      "bytes": 799672,
+      "file": "highway_1.4.0-1_arm.deb",
+      "sha256": "65cc3c24513644a6b9c8d28861068a88f6d251e3e31aac7d19e81df3b4258864"
+    },
+    {
+      "bytes": 1960140,
+      "file": "libaom_3.15.3_arm.deb",
+      "sha256": "3f0115efeb5840005e3295afa3829c90069fbef4f52a83c06583f73ac3b31b1a"
+    },
+    {
+      "bytes": 79472,
+      "file": "libass_0.17.5_arm.deb",
+      "sha256": "fe92bf844f5a971863e03ac61c94ead62e09bbc1ad928473a0734c97a23a4392"
+    },
+    {
+      "bytes": 105700,
+      "file": "libbluray_1.5.1_arm.deb",
+      "sha256": "320480bae50bbe528613767b9aed726fd87c701d56f408324dd75dbd1cd97d86"
+    },
+    {
+      "bytes": 12232,
+      "file": "libbs2b_3.1.0-2_arm.deb",
+      "sha256": "606504af7981b476167c56bd429918cb5ac85111e20c0ee2b2fc3548ddca1818"
+    },
+    {
+      "bytes": 245292,
+      "file": "libdav1d_1.5.5_arm.deb",
+      "sha256": "c955aec6a66177b63003eb686e1349b410dfe0701997e34edadde9609944ce1c"
+    },
+    {
+      "bytes": 29784,
+      "file": "libdecor_0.2.5_arm.deb",
+      "sha256": "53774d5d381fbedd4675327212a074df12f259f65328caa7fdc40a07d5b7f08a"
+    },
+    {
+      "bytes": 175016,
+      "file": "libdrm_2.4.134_arm.deb",
+      "sha256": "8b3262d8f1ec3abf13c41ad3d4745e6fc1276cad22af9c44a8e7a260e713c21a"
+    },
+    {
+      "bytes": 47812,
+      "file": "libdvdnav_7.0.0_arm.deb",
+      "sha256": "d4cef29d650ba457c9791bdbe54960c51a9eaad19f0564a73fdb8132b3c11b3b"
+    },
+    {
+      "bytes": 74900,
+      "file": "libdvdread_7.1.1_arm.deb",
+      "sha256": "50478186324388c7df42aaf346c091741aedb9021c574e10f6779f07656f5de1"
+    },
+    {
+      "bytes": 250836,
+      "file": "libepoxy_1.5.10-3_arm.deb",
+      "sha256": "8d3a40d28fe7672f5567c7241c07cc7e3141bd0d379c706eef1c0cb3ef621e1c"
+    },
+    {
+      "bytes": 190176,
+      "file": "libglvnd_1.7.0-1_arm.deb",
+      "sha256": "32fa7053f0a2b36344d1914d5157779137049af389d0e9e5a06b8fab74207a2d"
+    },
+    {
+      "bytes": 907996,
+      "file": "libjxl_0.13.0_arm.deb",
+      "sha256": "3c462dea4cda7627ffeb47ecf505ad612af71cc07655dab9e53289057f87a3cc"
+    },
+    {
+      "bytes": 1153584,
+      "file": "libmysofa_1.3.5_arm.deb",
+      "sha256": "9a7fe65723084c488ea70e8e2878eeb82d076a100cab898d5301c4ca88cdd3c3"
+    },
+    {
+      "bytes": 103300,
+      "file": "libopencore-amr_0.1.6-1_arm.deb",
+      "sha256": "288a0ef5100cec249224108d5aee6598f36c10967d03848ad1d2ad3423ab23a5"
+    },
+    {
+      "bytes": 507432,
+      "file": "libopenmpt_0.8.10_arm.deb",
+      "sha256": "30b021c8143f310c91022b14c27e9b4853ddd401ea4e8434a55c5406a1aa42e5"
+    },
+    {
+      "bytes": 437480,
+      "file": "libplacebo_7.387.0_arm.deb",
+      "sha256": "07ca1546e91457ef972196d46cbbb4054e25d0b7b9877c70f1c92411c6648acc"
+    },
+    {
+      "bytes": 619928,
+      "file": "librav1e_0.8.1_arm.deb",
+      "sha256": "cc7e68f86f006ff62f9224934c71f38512534c0e9ca1aca78c9a69c1a15a6848"
+    },
+    {
+      "bytes": 972636,
+      "file": "libsamplerate_0.2.2-4_arm.deb",
+      "sha256": "6c641c79e0fc3742605b8256d375e06ed5a5f0d4d12671a89724dc9405e999c1"
+    },
+    {
+      "bytes": 177736,
+      "file": "libsodium_1.0.22-1_arm.deb",
+      "sha256": "2427ad5a305756014f41348a863104147adb3f62b54f8242c44fd051d5d5002f"
+    },
+    {
+      "bytes": 273992,
+      "file": "libsrt_1.5.7_arm.deb",
+      "sha256": "e876efc1c06a423bb5cc3e1f5a7cb4fe594e772d9ede10b0972fa9c5dd663afd"
+    },
+    {
+      "bytes": 223800,
+      "file": "libssh_0.12.2_arm.deb",
+      "sha256": "1a2c0e624c287e190e9ac4a682e4ea077f2b3220fa8c9668b606044ba619dbb7"
+    },
+    {
+      "bytes": 124432,
+      "file": "libtheora_1.2.0-1_arm.deb",
+      "sha256": "50d6be7663632f0b0419ea7a0350ec701edc41f0584c3a7b1cc7a3964186340d"
+    },
+    {
+      "bytes": 853732,
+      "file": "libtiff_4.7.2_arm.deb",
+      "sha256": "f08ffd8a85a723f837ed212b377059375741dbd63f8ea939491f15625e3f19d3"
+    },
+    {
+      "bytes": 13160,
+      "file": "libudfread_1.2.0_arm.deb",
+      "sha256": "9cf8a0f58ecba27aaf36ca452d32683ac038d880eb299fb47f64a7f65677ad46"
+    },
+    {
+      "bytes": 54784,
+      "file": "libusb_1.0.30_arm.deb",
+      "sha256": "e54280523f657d4830a8b6efa2c1d19ef9e6566cd88808c3d5431aed7ee951ff"
+    },
+    {
+      "bytes": 86956,
+      "file": "libv4l_1.32.0-1_arm.deb",
+      "sha256": "30b75e4e0355841777ed571a55c183f0fc7aff4617e711f42251881f54e88b83"
+    },
+    {
+      "bytes": 282856,
+      "file": "libvidstab_1.1.2_arm.deb",
+      "sha256": "0d9b9f7bf1694e1ed43a968811911d7b96a92c914d3b2024605a716682050664"
+    },
+    {
+      "bytes": 163284,
+      "file": "libvmaf_3.2.1_arm.deb",
+      "sha256": "082837b00f262f606a6ecdb53f0bb43ac189ec88e12d9381f44c1396aacaaf55"
+    },
+    {
+      "bytes": 49064,
+      "file": "libvo-amrwbenc_0.1.3-2_arm.deb",
+      "sha256": "0ef00d4b35281edd730b020f5846d7dd7a5b129b67f5da2f32e8fa7a6f3a7409"
+    },
+    {
+      "bytes": 910876,
+      "file": "libvpx_1%3a1.17.0_arm.deb",
+      "sha256": "def582735be2f6501f1f7d324f1f47dd9aa9b3867a257e0e7562062aab708413"
+    },
+    {
+      "bytes": 121848,
+      "file": "libwayland_1.26.0_arm.deb",
+      "sha256": "f04d97793c3f66298754ac5d2ffb5bc048e3e75c04f875a81e4c7d16e0bb97a2"
+    },
+    {
+      "bytes": 306200,
+      "file": "libwebp_1.6.0.0.0.1+really1.6.0_arm.deb",
+      "sha256": "d25b86f2f1111b73c667054fcaafbaa5dc75e7685821eb3ffed3a1c8d01ef602"
+    },
+    {
+      "bytes": 365180,
+      "file": "libx264_1%3a0.164.3191-1_arm.deb",
+      "sha256": "c45dcea6b466e74b548ea822dac4696f6f549d0ae84c2ef63006944fc3925cef"
+    },
+    {
+      "bytes": 658684,
+      "file": "libx265_4.3_arm.deb",
+      "sha256": "6eab484f184d1d8f4e4e1ef13786dbb09082c41db0527d49368681fc365e1b02"
+    },
+    {
+      "bytes": 8916,
+      "file": "libxcomposite_0.4.7_arm.deb",
+      "sha256": "6c5f129fb471eec619be966f8ebf59038670d97ff9a2bf9f621c3237bc6f92e0"
+    },
+    {
+      "bytes": 25368,
+      "file": "libxcursor_1.2.3-1_arm.deb",
+      "sha256": "a345cd1102931c0ee8116c06d0597bf464b2c9259baa6378f3885c91dd7970f3"
+    },
+    {
+      "bytes": 4676,
+      "file": "libxdamage_1.1.7_arm.deb",
+      "sha256": "a656baa83a956ab48e987d8b57afb7e882138b543c98e6bb5c60c75c567246c3"
+    },
+    {
+      "bytes": 9752,
+      "file": "libxfixes_6.0.2_arm.deb",
+      "sha256": "27ae9bcb85bc653f0c66c26faafce1ff8f4c140ddd3895e35273686ebc24b822"
+    },
+    {
+      "bytes": 139204,
+      "file": "libxi_1.8.4_arm.deb",
+      "sha256": "f277390236b0874a691f32297f2bb0e3b58324bb4a1913606c7f01b281074078"
+    },
+    {
+      "bytes": 7348,
+      "file": "libxinerama_1.1.6_arm.deb",
+      "sha256": "51e22ccd1187caa43ea2f3594ea89e20c747736b7c9aadec7a2796176862572f"
+    },
+    {
+      "bytes": 237948,
+      "file": "libxkbcommon_1.13.2_arm.deb",
+      "sha256": "e4d76685edd32863a13a60a308259864379cb176c0a6a779e6b17ac1ee19ae1b"
+    },
+    {
+      "bytes": 20108,
+      "file": "libxrandr_1.5.5_arm.deb",
+      "sha256": "3e1a9ef80f105a28899bf2c7c6ff2e92ed2c9078fc0bca33c62a35eefb294102"
+    },
+    {
+      "bytes": 4292,
+      "file": "libxshmfence_1.3.3-1_arm.deb",
+      "sha256": "cd08100669ec5c7a756e71c92dc4f48e387a015b3fd1771c79064ef6187e3761"
+    },
+    {
+      "bytes": 24640,
+      "file": "libxtst_1.2.6_arm.deb",
+      "sha256": "dd5380aa46e4f4cc566b26c937d7eed24d79961a0429798f797042bee66c9f80"
+    },
+    {
+      "bytes": 12644,
+      "file": "libxxf86vm_1.1.7_arm.deb",
+      "sha256": "5af55afe4a6cf43b541f8c491918f5bfa2c66ca4f6d606b5dd40f2e6f9871191"
+    },
+    {
+      "bytes": 88448,
+      "file": "libzimg_3.0.6_arm.deb",
+      "sha256": "056d7890a3d1cd05451fe787411e53ca4a1602b81e0d24a5760e6b59e9b70e86"
+    },
+    {
+      "bytes": 295632,
+      "file": "libzmq_4.3.5-2_arm.deb",
+      "sha256": "43a5d56a210c8565a94582525e31842a71610b1e5295ba980f6b1e13c3d782d5"
+    },
+    {
+      "bytes": 1520032,
+      "file": "mesa-vulkan-icd-swrast_26.3.1_arm.deb",
+      "sha256": "bac233a7baad05f0d024bce057ef8545c57f954ffc8d023d6a61da5791ddb6ba"
+    },
+    {
+      "bytes": 2852032,
+      "file": "mesa_26.3.1_arm.deb",
+      "sha256": "bab12cd2c9eaf1bb5f5013044b39b03103332311fa30969a0e1c4faf4746f458"
+    },
+    {
+      "bytes": 97300,
+      "file": "ocl-icd_2.3.5_arm.deb",
+      "sha256": "43222217494195d2e9fc968e0b6e8d348e101e399d67ab160d5b0cd729d2a58d"
+    },
+    {
+      "bytes": 692,
+      "file": "opengl_4.5_all.deb",
+      "sha256": "dc6db4e3ecc84e31a2ddbd6ed71fe3ca7592a95823a08f099e479ceb77c90d99"
+    },
+    {
+      "bytes": 345092,
+      "file": "pango_1.58.2_arm.deb",
+      "sha256": "064ff94d4d6af8c56738d1aca01afb5d872507c551ad810fa10a109396f94a5f"
+    },
+    {
+      "bytes": 175884,
+      "file": "rubberband_4.0.0-1_arm.deb",
+      "sha256": "ec1778b8d39108e6c25749fdc27c7da616740640c43c72c5ff066c362b496b5a"
+    },
+    {
+      "bytes": 3769012,
+      "file": "rust-std-armv7-linux-androideabi_1.100.0-1_arm.deb",
+      "sha256": "5a260a5c76a0eabc18eb40f5cb2d0fe61c7b673865b1ff9836314866dbb34c6b"
+    },
+    {
+      "bytes": 126409164,
+      "file": "rust_1.100.0-1_arm.deb",
+      "sha256": "cfab6cf4c6a347e0f178202c7fa7eef6915d05270f9ee2e317286b54631048d4"
+    },
+    {
+      "bytes": 823584,
+      "file": "scrcpy_5.0.1-1_arm.deb",
+      "sha256": "85ed89ddd893ca8d1afd3e006fe081137c2ec7f298e7e2ef90b1989ec9baf154"
+    },
+    {
+      "bytes": 1310552,
+      "file": "sdl3_3.4.20_arm.deb",
+      "sha256": "72e56b8b2c408a0981f4a02ed5bfe6da9500cf083210d2c6faf317640d26d06f"
+    },
+    {
+      "bytes": 323428,
+      "file": "shared-mime-info_2.5.1_arm.deb",
+      "sha256": "05a8ef6fe405ad2a93f468420c20566ea5e04b9d90c62f7b1de338463b6a2222"
+    },
+    {
+      "bytes": 948020,
+      "file": "svt-av1_4.3.0_arm.deb",
+      "sha256": "052c19e4858a3daaa7e1bdff84fd2e9ce9394847597f51d75ab5225739a13949"
+    },
+    {
+      "bytes": 740,
+      "file": "vulkan-icd_0.1-1_all.deb",
+      "sha256": "d8d99b23502a3ff5952bc4d1c64375189c6aabce21729a96ccfee64677535329"
+    },
+    {
+      "bytes": 136268,
+      "file": "vulkan-loader-generic_1.4.369_arm.deb",
+      "sha256": "fd3d80fb60bf4ea5428c42d41e1905cc5c2bcf5e42e39530e446dff25ba7c9d7"
+    },
+    {
+      "bytes": 732,
+      "file": "vulkan-loader_0.0.3_all.deb",
+      "sha256": "d290a35afb15217b4da0858bb149d6900f92ee25970b5febd6ea4f2c6d29e2be"
+    },
+    {
+      "bytes": 362516,
+      "file": "xkeyboard-config_2.49_all.deb",
+      "sha256": "9523dbe04fd7fba2218451813041872957dca459d86dfed9c23a3b247e8fa371"
+    },
+    {
+      "bytes": 130564,
+      "file": "xvidcore_1.3.7-1_arm.deb",
+      "sha256": "7ec8782acf26ac484a544afae17344367ddd2d0de8449ec3bf68974877a580ac"
+    }
+  ],
+  "schema": 1
+}
