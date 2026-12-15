@@ -1,0 +1,66 @@
+name: Publish EvoXTV alpha.13
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-dev132.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-dev132
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Retrieve exact merged release assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          for f in dev132-evoxtv-v0.1.0-alpha.13-light-universal.apk dev132-evoxtv-v0.1.0-alpha.13-full-universal.apk dev132-evoxtv-v0.1.0-alpha.13-source.tar.gz SHA256SUMS build-receipt.json; do
+            gh api "repos/$GH_REPO/contents/releases/dev132/distribution/$f?ref=$GITHUB_SHA" --jq .content | base64 --decode > "dist/$f"
+            test -s "dist/$f"
+          done
+          gh api "repos/$GH_REPO/contents/releases/dev132/README.md?ref=$GITHUB_SHA" --jq .content | base64 --decode > release-notes.md
+      - name: Verify immutable distribution and functional build receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum -c SHA256SUMS
+          test "$(sha256sum dev132-evoxtv-v0.1.0-alpha.13-light-universal.apk | cut -d' ' -f1)" = 3ea422d153a7641f4a25ef8d27bc99d62b7fd77c2d37cce79e50523dafa1b54c
+          test "$(sha256sum dev132-evoxtv-v0.1.0-alpha.13-full-universal.apk | cut -d' ' -f1)" = 09fa6bae08eb4f845edb310489bf644c4d8fc8f4e440810d9616a2f49543c5bd
+          test "$(sha256sum dev132-evoxtv-v0.1.0-alpha.13-source.tar.gz | cut -d' ' -f1)" = 200de37a5f0b5be5a4859d3a6b8b430c5e56eefac9a4e6103069133b0ad09af8
+          python3 - <<'PY'
+          import json,zipfile,tarfile
+          r=json.load(open('build-receipt.json'))
+          assert r['build']=='PASS' and r['physical']['install_both']=='PASS'
+          assert r['physical']['arm64']=='NOT_RUN'
+          for a in r['artifacts']:
+              assert a['signature_verified'] and a['alignment_verified']
+              with zipfile.ZipFile(a['filename']) as z:
+                  assert z.testzip() is None and 'classes.dex' in z.namelist()
+                  assert not any(x.startswith('lib/') for x in z.namelist())
+          with tarfile.open('dev132-evoxtv-v0.1.0-alpha.13-source.tar.gz') as t:
+              assert len([m for m in t.getmembers() if m.isfile()])==29
+          PY
+      - name: Publish private experimental prerelease and verify downloaded assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=v0.1.0-alpha.13
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" dist/* --target "$GITHUB_SHA" --title "EvoXTV 0.1.0-alpha.13 | DEV132 Universal" --notes-file release-notes.md --prerelease
+          fi
+          tmp=$(mktemp -d)
+          gh release download "$tag" --dir "$tmp"
+          (cd "$tmp" && sha256sum -c SHA256SUMS)
+          for f in dist/*; do cmp "$f" "$tmp/$(basename "$f")"; done
+          test "$(gh release view "$tag" --json isPrerelease --jq .isPrerelease)" = true
+          gh release view "$tag" --json url,tagName,isPrerelease,assets
