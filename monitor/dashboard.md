@@ -7,7 +7,7 @@ Snapshot: 2026-12-15 | CURRENT-DATE SNAPSHOT | advisory only
 | EvoXTV | DEV145 / 1.0.0-alpha.9 | R2 | HOLD |
 | Live Document OS | 4.3.1-runtime.4 | R1 | HOLD |
 | OSIRIS Windows Recovery | 2.3.0-dev.5 | R3 | HOLD |
-| Message Gateway | 0.1.13 | R3 | HOLD |
+| Message Gateway | 0.1.14 | R1 | HOLD |
 
 ## EvoXTV
 proposed candidate; source and synthetic tests; no current device build
@@ -68,18 +68,22 @@ read-only backup verification; actual restoration not qualified
 - https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md
 
 ## Message Gateway
-local operations and partial provider qualification; no live delivery
+R1 readiness assessment, 2026-12-15 21:17 UTC physical local monitor validation; no production candidate or live provider receipt
 
 ### Recorded metrics
 - connection registry: 3/36 (12 PARTIAL and 21 HOLD retained)
-- development priorities: 3/14 (repository statuses, not new tests)
+- development priorities: 3/14 (whole-assignment registry; 6 PARTIAL and 5 HOLD)
+- local monitor alert fixtures: 4/4 (physical isolated scenarios, v0.1.14)
+- local receipt freshness: 3/3 (manually triggered scheduled run 21:16:46 UTC)
+- full release privacy controls: 0/12 (exact candidate scope unavailable; scoped local proofs retained)
 
 ### Blockers
-- live authorized provider routes
-- workload budgets and fresh recurring health evidence
-- off-device restore, privacy and production acceptance
+- No full candidate manifest, artifact digest or production target
+- Independent recovery, off-device restore and updated monitor automatic recurrence
+- Live provider authorization, scanner-result evidence and transfer
+- Full twelve-control privacy and production acceptance
 
 ### Sources
+- https://github.com/2chances2/UAS-Message-Gateway/blob/main/reports/v0.1.14-r1-readiness.md
 - https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/development-priorities.json
 - https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/connection-qualification.json
-- https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md
