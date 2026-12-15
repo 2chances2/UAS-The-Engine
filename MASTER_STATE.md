@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV136 / 1.0.0-alpha.1
+
+Published major private prerelease; final Full and Lite installed by checksum/certificate-verified terminal controller. Both native five-step workflows passed; embedded 548-ID catalog matched 4/5 TCL reference fields; Lite monitoring wrote SQLite evidence. Current npm validates four files and six selected MCP stdio tests passed, 13 tools enumerated. Canonical entry points install.sh and tools/evoxtv.sh. External runtimes remain Termux, no embedded LLM or root authority. ARM64, private authenticated APK updater, final APK MCP pairing and network-disconnection test remain unqualified. No stable promotion. [Release](releases/dev136/README.md).
+
+---
+
 # Current application checkpoint — DEV135 / alpha.15
 
 Published private prerelease; both APKs installed and native scans verified on ARM32. Full installed APK SHA matches distribution; SQLite history persists across process restart. 80 new Termux dependencies, 14 runtime version checks, four tool workloads verified; 13 MCP tools, four new stdio operations tested. Private 545-file archive and 80 package archives verified locally. ARM64, authenticated updates, new APK MCP pairing and offline clean-install remain unqualified. No stable promotion. [Release evidence](releases/dev135/README.md).

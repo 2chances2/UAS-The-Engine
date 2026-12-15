@@ -8,6 +8,22 @@
 
 > Experimental private prerelease. Not a custom ROM. No stable device certification. Live TV operations require the Android app; website renders repository snapshots.
 
+## EvoXTV 1.0.0-alpha.1 · DEV136
+
+**[Published major prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v1.0.0-alpha.1)** · Full spatial shell and Lite native monitor · Embedded SQLite catalog (548 IDs, 236 brands) · Verified terminal installation and both 5-step workflows · Local monitor and SQLite evidence.
+
+![Actual Lite operations workflow](docs/assets/screenshots/1.0.0-alpha.1/dev136-evoxtv-v1.0.0-alpha.1-lite-workflow.png)
+
+[Install script](install.sh) · [Current shell engine](tools/evoxtv.sh) · [Build catalog](tools/build-catalog.py) · [Qualification](releases/dev136/README.md) · [Release verification](https://github.com/2chances2/UAS-The-Engine/actions/runs/49504744509)
+
+```bash
+bash install.sh --device SERIAL --lite --local ./distribution
+# or after gh auth login:
+bash install.sh --device SERIAL --full --github
+```
+
+Native workflow is self-contained; external compiler/media tools remain in Termux. No embedded LLM, complete device control, or stable certification.
+
 ## DEV135 · Offline engineering
 
 **[EvoXTV alpha.15 — published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.15)** · Both editions installed on ARM32 · Native scan, Full APK hash and SQLite restart verified · 80 local dependencies installed · FFmpeg, scrcpy, Go and Rust workloads passed.
