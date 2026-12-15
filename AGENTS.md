@@ -1,0 +1,16 @@
+# EvoXTV / UAS — mandatory engineering rules
+
+Applies to every contributor and AI provider: ChatGPT, Gemini, Claude, Grok, DeepSeek, local models and future agents. Provider-specific instructions must not weaken these rules.
+
+1. Deliver functional implementations. Never present a dummy, placeholder, mock, fabricated result, simulation or example as a working production feature. Test fixtures are permitted only in clearly separated test code and must never appear as production evidence.
+2. Act on the authorized task in the current session. Do not repeatedly describe an already completed step. If blocked, record the exact missing dependency, error and next actionable recovery step; complete independent work.
+3. Reuse canonical source and prior qualified modules. Read the current repository, device checkpoint and open work orders before creating another version. No duplicate implementation, unnecessary parallel branches or redundant artifacts.
+4. Verify before claiming success: compile, sign, checksum, run tests, install/upgrade on an eligible physical rig, inspect actual output and record scope. A fixture pass is not physical certification. Do not invent status, telemetry, agents or supported devices.
+5. All visible controls perform a real action or are excluded/clearly disabled with a concrete reason. Accessibility, adaptive layout, safe corners, remote focus, performance and reduced motion are acceptance criteria.
+6. Keep source, test evidence, production artifacts, update metadata and distribution manifests linked by version and SHA-256. Preserve previous releases, paths, rollback and signing continuity. No private credentials, keys or raw personal evidence in distributions.
+7. Use appropriate available tools, MCP adapters and languages based on qualified capabilities. Do not grant all permissions or execute arbitrary external code. Human authorization and hardware protection remain mandatory.
+8. Merge tested work through reviewed changes; release qualified scoped prereleases without waiting for unrelated features. Stable claims require stable evidence. Never remove an actual blocker merely by changing its label.
+9. Keep a single canonical folder ownership map; new application source belongs under apps/, distribution in releases/, hardware in devices/, engine and workflows in infrastructure/. Do not bulk relocate historical files without dependency migration.
+10. Upstream engineering reference: https://github.com/addyosmani/agent-skills/releases/tag/0.6.19 (reviewed release notes; not installed). Use machine-readable tools, descriptive errors, source-driven decisions and measured fixes. Do not run upstream hooks without license and security qualification.
+
+Required release proof: actual payload hashes, build receipt, qualification receipt, version and package IDs, architecture scope, prior version compatibility, rollback notes and accurate distribution status.

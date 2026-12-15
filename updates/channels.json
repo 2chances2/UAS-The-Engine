@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "EvoXTV",
-  "candidate_version": "0.1.0-alpha.1",
+  "candidate_version": "0.1.0-alpha.9",
   "channels": {
     "stable": {
       "published": false,
@@ -13,8 +13,25 @@
     },
     "alpha": {
       "published": false,
-      "version": null
+      "version": "0.1.0-alpha.9",
+      "repository_distribution": "releases/dev128/distribution",
+      "release_tag": "v0.1.0-alpha.9",
+      "release_object_status": "check GitHub Releases; do not infer publication from metadata",
+      "artifacts": [
+        {
+          "name": "dev128-uas-tv-light-universal-alpha9.apk",
+          "sha256": "2978b49cfe33ba12ca1bb5e49fdb8f6888986662479cee58ba21a13f5ab3efe3"
+        },
+        {
+          "name": "dev128-uas-tv-full-universal-alpha9.apk",
+          "sha256": "4ccc80664d4912932637fbfa0df98adc654ed6ecf826f434f36f2dd908a7ecfb"
+        },
+        {
+          "name": "dev128-source-alpha9.tar.gz",
+          "sha256": "da309dc0ea17ecf981b657260342b3a0683ef89c7f6da8dea908650b79f51c95"
+        }
+      ]
     }
   },
-  "policy": "Metadata only. No automatic install or stable release."
+  "policy": "Manual verified update only; no automatic install or firmware change."
 }
