@@ -8,10 +8,11 @@
 #include <thread>
 #include <fstream>
 #include <sstream>
-static int choose_threads(){
+#include "resource_budget.h"
+static evoxtv::Budget choose_budget(){
  std::ifstream f("/proc/meminfo"); std::string key; long kb; std::string unit;
- std::string line; while(std::getline(f,line)){std::istringstream row(line); if(row>>key>>kb>>unit && key=="MemAvailable:")return kb>=786432 && std::thread::hardware_concurrency()>=2 ? 2 : 1;}
- return 1;
+ std::string line; while(std::getline(f,line)){std::istringstream row(line); if(row>>key>>kb>>unit && key=="MemAvailable:")return evoxtv::budget(kb,std::thread::hardware_concurrency());}
+ return evoxtv::budget(0,0);
 }
 static std::mutex lock;
 extern "C" JNIEXPORT jint JNICALL Java_org_evoxtv_app_NativeAi_probe(JNIEnv*,jclass){return 145;}
@@ -25,11 +26,12 @@ extern "C" JNIEXPORT jbyteArray JNICALL Java_org_evoxtv_app_NativeAi_infer(JNIEn
  if(input.empty()||input.size()>2048)return nullptr;
  static std::once_flag backend;
  std::call_once(backend, []{llama_backend_init();});
+ const auto budget=choose_budget(); if(!budget.allowed)return nullptr;
  auto mp=llama_model_default_params(); mp.n_gpu_layers=0;
  std::unique_ptr<llama_model,decltype(&llama_model_free)> model(llama_model_load_from_file(file.c_str(),mp),llama_model_free);
  auto* m=model.get();
  if(!m)return nullptr;
- auto cp=llama_context_default_params(); const int threads=choose_threads(); cp.n_ctx=threads==1?256:512; cp.n_batch=128; cp.n_threads=threads; cp.n_threads_batch=threads;
+ auto cp=llama_context_default_params(); cp.n_ctx=budget.context; cp.n_batch=budget.batch; cp.n_threads=budget.threads; cp.n_threads_batch=budget.threads;
  std::unique_ptr<llama_context,decltype(&llama_free)> context(llama_init_from_model(m,cp),llama_free);
  auto* c=context.get(); std::string out;
  if(c){
