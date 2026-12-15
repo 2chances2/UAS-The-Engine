@@ -1,0 +1,32 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:name="android.software.leanback" android:required="true"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <queries>
+        <package android:name="com.termux"/>
+        <package android:name="moe.shizuku.privileged.api"/>
+        <package android:name="dev.koolest"/>
+        <package android:name="org.smarttube.beta"/>
+        <package android:name="com.termux.boot"/>
+        <package android:name="org.xbmc.kodi"/>
+        <package android:name="org.videolan.vlc"/>
+        <package android:name="org.jellyfin.androidtv"/>
+        <package android:name="org.fdroid.fdroid"/>
+        <package android:name="dev.imranr.obtainium"/>
+        <package android:name="com.tvassist"/>
+        <package android:name="dev.vodik7.tvquickactions"/>
+        <package android:name="com.google.android.apps.tv.dreamx"/>
+        <package android:name="com.google.android.apps.tv.launcherx"/>
+    </queries>
+    <application android:label="@string/app_name" android:icon="@drawable/icon" android:banner="@drawable/tv_banner" android:theme="@style/AppTheme" android:allowBackup="false" android:supportsRtl="true" android:usesCleartextTraffic="false" android:networkSecurityConfig="@xml/dev126_network_security">
+        <activity android:name="org.evoxtv.app.MainActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <activity android:name="org.evoxtv.app.MissionActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.MissionGraphActivity" android:exported="false"/>
+        <service android:name="org.evoxtv.app.SampleJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>
+    </application>
+</manifest>
