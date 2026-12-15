@@ -1,0 +1,56 @@
+{
+  "source_revision": "dev135-offline-core-r2",
+  "version": "0.1.0-alpha.15",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "filename": "dev135-evoxtv-v0.1.0-alpha.15-light-universal.apk",
+      "sha256": "82cf401e8181c065b0c2a7ef860a9b38226f73002bb2b1171a6cda8a25cdcf35",
+      "edition": "light",
+      "bytes": 595063,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    },
+    {
+      "filename": "dev135-evoxtv-v0.1.0-alpha.15-full-universal.apk",
+      "sha256": "74562439c96ea924bc196b0fe01ac250e638b90efd09691635f98d15002d8f92",
+      "edition": "full",
+      "bytes": 599159,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    }
+  ],
+  "physical": {
+    "reference": "TCL ARM32 Android 11",
+    "install_both": "PASS",
+    "full_scan": "PASS",
+    "light_scan": "PASS",
+    "full_installed_sha256": "PASS",
+    "full_sqlite_process_restart": "PASS",
+    "arm64": "NOT_RUN",
+    "credential_persistence": "NOT_RUN",
+    "authenticated_update": "NOT_RUN",
+    "new_mcp_apk_pairing": "NOT_RUN"
+  },
+  "local": {
+    "new_packages": 80,
+    "total_packages": 252,
+    "version_checks_pass": 14,
+    "ffmpeg_encode_probe": "PASS",
+    "scrcpy_recording": "PASS",
+    "go_compile_run_offline": "PASS_AFTER_CGO_CONFIGURATION",
+    "rust_compile_run_offline": "PASS",
+    "mcp_stdio_operations": 13,
+    "new_mcp_stdio_tests": "4/4 PASS",
+    "archive_file_count": 545,
+    "private_archive_bytes": 398011288,
+    "private_archive_sha256": "1d2662738a1715f1e412ee8d204919afb692b9c2cd450df441c963fc2ae4205b",
+    "offline_deb_count": 80,
+    "offline_deb_hashes": "80/80 PASS",
+    "offline_clean_install": "NOT_RUN",
+    "shell_bytes": 8802
+  },
+  "signing": "local development only; certificate continuity verified"
+}

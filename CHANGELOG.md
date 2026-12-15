@@ -1,3 +1,9 @@
+# DEV135 — 0.1.0-alpha.15 (2026-12-15)
+
+Offline native Android scanning, installed APK fingerprint and persistent SQLite receipts; local shell engine, FFmpeg/scrcpy/Go/Rust workloads qualified on ARM32. 80 new packages, 14 runtime checks passed; 13 MCP tools (four new stdio tests passed). Both APKs installed and both native scans verified. Full APK SHA matches distribution; SQLite history persists after restart. Private backup of 545 historical files and package archives retained locally. No stable certification or authenticated update claim. [Qualification and source](releases/dev135/README.md).
+
+---
+
 # DEV134 — 0.1.0-alpha.14 (2026-12-15)
 
 Unified Three.js primary shell, live device metrics, MCP action cards and launcher redesign. Both APKs compiled, signed and installed; Full 3D startup and live control verified, native secure pairing dialog opened. Keystore credential storage and saved-token update path implemented; encrypted persistence and authenticated update not tested. Native utility screens remain secondary. Shared website HTML committed, browser hosting not verified.
