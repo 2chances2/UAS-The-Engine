@@ -64,6 +64,9 @@
     "advanced": "FULL_OPT_IN",
     "github_transport": "NOT_CONNECTED",
     "apk": "NOT_BUILT",
-    "tests": "PENDING"
+    "tests": "19/19 JVM checks passed on reference TV Java toolchain",
+    "scheduler_gate": "SOURCE_ENFORCED; Android background execution not tested",
+    "physical": "NOT_RUN",
+    "source_revision": "949ca8d4a0c758dda25d9c137c98c24e693d73093cfbe1f8c33237a4ed28f11d"
   }
 }

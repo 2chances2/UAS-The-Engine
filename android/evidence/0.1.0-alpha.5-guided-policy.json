@@ -1,0 +1,13 @@
+{
+  "version": "0.1.0-alpha.5",
+  "source_revision": "949ca8d4a0c758dda25d9c137c98c24e693d73093cfbe1f8c33237a4ed28f11d",
+  "jvm_tests": {
+    "passed": 19,
+    "total": 19,
+    "scope": "Menu visibility, opt-in, thermal/memory/storage/API gates, firmware HOLD"
+  },
+  "android_build": "NOT_RUN",
+  "physical_ui": "NOT_RUN",
+  "transport": "NOT_CONNECTED",
+  "prior_versions": "Preserved"
+}
