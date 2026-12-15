@@ -33,3 +33,7 @@ Preserve the real interactive 3D workspace with a direct entrypoint and 2D fallb
 ## DEV134 spatial interface supersedes the previous visual freeze
 
 The approved direction is the Three.js engineering workspace as the primary application shell and matching website, not the legacy native button-list landing page. Preserve actual operations and scrolling, not the old appearance. Keep device-only controls explicitly scoped to the Android app; browser snapshots must not imply live device execution. Credentials must remain encrypted using Android Keystore-backed AES-GCM, never embedded in APK assets, JavaScript, SQLite plaintext, source, logs, screenshots or GitHub. Signing private keys remain outside the app. Existing installer verification and Android confirmation remain mandatory.
+
+## Offline-first engineering (DEV135)
+
+Prefer local device APIs, bundled renderers, SQLite evidence, fixed local tool operations and authenticated loopback execution. Repository records remain visibly historical; never substitute snapshots for live device measurements. APK size is not an offline qualification metric. Native packages reside in the qualified Termux host, not duplicated in every APK. Pin and hash offline dependency bundles; preserve prior scripts, raw evidence and credentials locally. Distribute only approved code, artifacts and sanitized receipts; never publish raw historical device logs or private backup archives. Stable requires independent end-to-end verification, not a name change.
