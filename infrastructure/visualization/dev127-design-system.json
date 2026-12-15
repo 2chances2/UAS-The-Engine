@@ -1,0 +1,61 @@
+{
+  "version": "DEV127",
+  "identity": "EvoXTV / UAS engineering command center",
+  "palette": {
+    "background": "#080b19",
+    "surface": "#151b30",
+    "text": "#f4f6ff",
+    "muted": "#aab8d1",
+    "hardware": "#fb923c",
+    "software": "#60a5fa",
+    "memory": "#a78bfa",
+    "integration": "#45e3eb",
+    "workforce": "#f472b6",
+    "production": "#4ade80",
+    "pass": "#4ade80",
+    "partial": "#fbbf24",
+    "hold": "#fb7185",
+    "queued": "#94a3b8"
+  },
+  "tokens": {
+    "radius": [
+      6,
+      10,
+      13,
+      17
+    ],
+    "spacing": [
+      4,
+      8,
+      12,
+      18,
+      24,
+      32
+    ],
+    "focus": {
+      "outline": "3px solid #e0fbff",
+      "offset": 4
+    },
+    "motion": {
+      "enterMs": 230,
+      "progressMs": 750,
+      "activeEdgeMs": 2000,
+      "reducedMotion": "disable"
+    },
+    "tv": {
+      "minTargetDp": 48,
+      "blur": "disabled",
+      "render3D": "on demand",
+      "navigation": "D-pad; explicit focus and return path; test physical remote"
+    },
+    "icon": "single consistent 24-unit outlined SVG family; meaningful text labels; no color-only state"
+  },
+  "gates": [
+    "Every visible action has implementation or explicit disabled reason",
+    "No fabricated telemetry or completion",
+    "Source-linked counts, scope, date",
+    "No forced 3D",
+    "Human approval for protected changes",
+    "Physical remote and accessibility QA before release"
+  ]
+}
