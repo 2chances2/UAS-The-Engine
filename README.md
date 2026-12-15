@@ -1,12 +1,20 @@
-<p align="center"><a href="docs/site/dev127-command-center.html"><img src="docs/assets/dev127-command-center.svg" alt="EvoXTV mission control: real engineering memory graph and progress" width="1200"></a></p>
+<p align="center"><a href="docs/site/dev128-command-center.html"><img src="docs/assets/dev127-command-center.svg" alt="EvoXTV mission control: real engineering memory graph and progress" width="1200"></a></p>
 
 # EvoXTV / Command Center
 
 **Extend the life of Android TV hardware.** Independent modernization, diagnostics, recovery engineering and accessible TV-native control. Developed in the United States for worldwide device research.
 
-[Explore Mission Control](docs/site/dev127-command-center.html) · [Project archive](docs/site/index.html) · [Device database](docs/site/devices.html) · [Engineering system](docs/engineering-system.md) · [Mission](docs/mission.md)
+[Explore Mission Control](docs/site/dev128-command-center.html) · [Project archive](docs/site/index.html) · [Device database](docs/site/devices.html) · [Engineering system](docs/engineering-system.md) · [Mission](docs/mission.md)
 
 > **Experimental, not a custom ROM.** EvoXTV is independent of Evolution X and manufacturers. No device has full stable qualification. Catalog IDs are not supported devices. Hardware calibration, security, media and accessibility take priority.
+
+## DEV128 · Android distribution
+
+**Version 0.1.0-alpha.9** · Universal DEX-only APKs · ARM32 reference physically installed · ARM64 physical test pending.
+
+[Light APK](releases/dev128/distribution/dev128-uas-tv-light-universal-alpha9.apk) · [Full APK](releases/dev128/distribution/dev128-uas-tv-full-universal-alpha9.apk) · [Complete source archive](releases/dev128/distribution/dev128-source-alpha9.tar.gz) · [Checksums](releases/dev128/distribution/SHA256SUMS) · [Release notes](releases/dev128/README.md)
+
+[Canonical Android source](apps/android/) · [Repository atlas](docs/site/repository-atlas.html) · [Folder ownership](docs/repository-map.md) · [Mandatory agent rules](AGENTS.md)
 
 ## Command center workspaces
 

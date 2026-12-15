@@ -1,0 +1,41 @@
+{
+  "source_revision": "dev128-adaptive-universal",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "edition": "light",
+      "filename": "dev128-uas-tv-light-universal-alpha9.apk",
+      "bytes": 512995,
+      "sha256": "2978b49cfe33ba12ca1bb5e49fdb8f6888986662479cee58ba21a13f5ab3efe3",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 3
+    },
+    {
+      "edition": "full",
+      "filename": "dev128-uas-tv-full-universal-alpha9.apk",
+      "bytes": 517091,
+      "sha256": "4ccc80664d4912932637fbfa0df98adc654ed6ecf826f434f36f2dd908a7ecfb",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 3
+    }
+  ],
+  "signing": "local development only",
+  "physical": {
+    "scope": "TCL reference Android 11/API30 ARM32",
+    "install_both": "PASS",
+    "upgrade_signature_continuity": "PASS",
+    "full_cold_launch_ms": 631,
+    "full_overview": "PASS",
+    "full_memory": "PASS",
+    "arm64": "NOT_RUN",
+    "light_navigation": "NOT_RUN",
+    "full_mcp_regression": "NOT_RUN"
+  },
+  "distribution": {
+    "source_archive_sha256": "da309dc0ea17ecf981b657260342b3a0683ef89c7f6da8dea908650b79f51c95",
+    "github_blob_readback": "PASS",
+    "release_object": "not claimed by this receipt"
+  }
+}
