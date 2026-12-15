@@ -8,7 +8,20 @@
 
 > Experimental private prerelease. Not a custom ROM. No stable device certification. Live TV operations require the Android app; website renders repository snapshots.
 
-## EvoXTV 1.0.0-alpha.1 · DEV136
+## Current engineering build · DEV143 / 1.0.0-alpha.7
+
+**Both signed editions are installed on the physical TV.** [Actual source snapshot](releases/dev143/source/dev143-evoxtv-v1.0.0-alpha.7-source.tar.gz) · [DEV143 release inventory and qualification](releases/dev143/README.md) · [Checksums](releases/dev143/SHA256SUMS).
+
+| Distribution | Current state |
+|---|---|
+| DEV143 source (41 files) | Archived in this repository |
+| DEV143 Full and Lite APKs (~207 MiB each) | Built, signed, physically installed; release asset upload pending |
+| ARM runtime (80 package archives) | Verified locally; included in both DEV143 APKs; standalone release upload pending |
+| GitHub Releases | DEV136 / alpha.1 is the last publication established by current evidence |
+
+Native Shizuku connection and request dialog verified on Lite. Grant and full native regression remain unverified. Source/build/release/physical states are tracked separately.
+
+## Historical published prerelease · DEV136 / 1.0.0-alpha.1
 
 **[Published major prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v1.0.0-alpha.1)** · Full spatial shell and Lite native monitor · Embedded SQLite catalog (548 IDs, 236 brands) · Verified terminal installation and both 5-step workflows · Local monitor and SQLite evidence.
 
@@ -110,6 +123,6 @@ DEV126 local engineering receipt: alpha.7 Light and Full installed; Full app pai
 
 [Experimental archive](https://github.com/2chances2/UAS-The-Engine/releases) · [Release channels](docs/release-channels.md) · [Publication readiness](docs/public-release-readiness.md) · [Privacy](docs/privacy.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Credits](CREDITS.md) · [Third-party notices](NOTICE.md)
 
-Stable 1.0.0 **HOLD**. No automatic firmware changes, no general flash instructions, no raw private device logs or correspondence in public exports. All upstream maintainers and contributors retain attribution.
+Stable 1.0.0 has not yet been qualified. No automatic firmware changes, no general flash instructions, no raw private device logs or correspondence in public exports. All upstream maintainers and contributors retain attribution.
 
 <sub>Mission Control uses a pinned repository snapshot; its visualizations are not live telemetry unless explicitly marked. Existing historical documentation remains in the Git history and project archive.</sub>

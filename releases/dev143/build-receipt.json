@@ -1,0 +1,28 @@
+{
+  "source_revision": "dev143-official-shizuku-sdk",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "edition": "light",
+      "filename": "dev143-evoxtv-v1.0.0-alpha.7-light-universal.apk",
+      "bytes": 216884650,
+      "sha256": "e48138441f8c096af9011d13a3ccf351209f3921a4ffb0f70dff96e37d9f638b",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 11,
+      "activity": "org.evoxtv.app.MainActivity"
+    },
+    {
+      "edition": "full",
+      "filename": "dev143-evoxtv-v1.0.0-alpha.7-full-universal.apk",
+      "bytes": 216888746,
+      "sha256": "d5789aab1e37c08a258657089b8da0ce2542e9e68254025a9f877ae0b91985b0",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 11,
+      "activity": "org.evoxtv.app.MainActivity"
+    }
+  ],
+  "signing": "local development only",
+  "physical": "NOT_RUN"
+}

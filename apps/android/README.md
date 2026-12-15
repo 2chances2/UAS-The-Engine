@@ -1,3 +1,9 @@
+# EvoXTV Android · source inventory
+
+Current local engineering snapshot: **DEV143 / 1.0.0-alpha.7**. The actual 41-file application source and build controller are archived in [DEV143 source](../../releases/dev143/source/dev143-evoxtv-v1.0.0-alpha.7-source.tar.gz). See [release inventory](../../releases/dev143/README.md) and [source SHA-256 manifest](../../releases/dev143/source-inventory.json). The separate offline runtime archive and signing material are not in the source tarball. GitHub release asset publication remains pending.
+
+## Historical source layout
+
 # EvoXTV Android · canonical source
 
 Light and Full are built from the same native Java source with edition-specific BuildConfig and package IDs. Universal DEX-only APKs contain no ABI-specific libraries. No claim of 64-bit physical qualification.

@@ -1,0 +1,219 @@
+{
+  "files": 41,
+  "bytes": 587473,
+  "sha256": "c853ab321f2207284ca0bca272918b7d0df613b8b0cf6f15aca52dc1284b32f5",
+  "git_blob_sha1": "f938ebbfd20d668f20cf2f06ca2ff82b1d3598b0",
+  "base64_lines": 66,
+  "excluded_runtime": {
+    "filename": "assets/offline-runtime-arm.zip",
+    "bytes": 216061516,
+    "sha256": "e4922c06b1add7dbb41ccc7fbe82b1d81a17d46f3a74cf7f48ee89eec6a8fd5c"
+  },
+  "files_manifest": [
+    {
+      "path": "AndroidManifest.xml",
+      "bytes": 4225,
+      "sha256": "e2c754b331b61ddd2ceef086102aa5513ee660f385ac60a3ce5e40b1a6b73bea"
+    },
+    {
+      "path": "assets/engineering-catalog.sqlite",
+      "bytes": 421888,
+      "sha256": "e0a9c7f933f7e72c283feea6d3888d810ad84a1f564f05592a2cdf00390c1db1"
+    },
+    {
+      "path": "assets/mission-control.html",
+      "bytes": 234602,
+      "sha256": "868f4463a73f28afa7466a7c686750a5f273214c2d1aab3cd165419d31c29c81"
+    },
+    {
+      "path": "assets/module-index.json",
+      "bytes": 1157,
+      "sha256": "8e83f2ca20975ce7bcf230f08c2c26a1dc06de4fe9887e6e4afffe44515e2394"
+    },
+    {
+      "path": "assets/offline-engine.sh.txt",
+      "bytes": 8846,
+      "sha256": "38af520b8eb826f4a10ec98f73a01248ecce6f478b8af5d6c0bbca52bf0c2e21"
+    },
+    {
+      "path": "assets/offline-runtime-manifest.json",
+      "bytes": 13174,
+      "sha256": "f45d96723c5d4bf4cb8ec296556697220fe231e745ab31ecbc91530866688db1"
+    },
+    {
+      "path": "assets/research-summary.json",
+      "bytes": 28382,
+      "sha256": "e4187fc6d6b2b2db373d003b2e1301c914e9b2316ba667022cfc77eee089c930"
+    },
+    {
+      "path": "assets/resource-catalog.json",
+      "bytes": 5547,
+      "sha256": "e5ae33110606a4558e6733ad66635890708d3f1b36dc0abce1bf05c67565ceb6"
+    },
+    {
+      "path": "assets/vendor/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "path": "assets/vendor/three.core.js",
+      "bytes": 1403455,
+      "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+    },
+    {
+      "path": "assets/vendor/three.module.js",
+      "bytes": 603113,
+      "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    {
+      "path": "java/org/evoxtv/app/AccessInventory.java",
+      "bytes": 2321,
+      "sha256": "2eecff6e8c304bbfb4d5be67ed9dc33df70fdd9a638d1bd041e24ce792d4aadd"
+    },
+    {
+      "path": "java/org/evoxtv/app/AdaptiveLayout.java",
+      "bytes": 1326,
+      "sha256": "8e4dc9bd8bb328be2b7eee3c437c6357a0272de8bdd5e3814f2aa7ef9af81b05"
+    },
+    {
+      "path": "java/org/evoxtv/app/AuthorizationActivity.java",
+      "bytes": 7769,
+      "sha256": "00dcbdaa1ec5fe01c75765dd8636daee33bd1c9768d5b17625a2b8b45cec3061"
+    },
+    {
+      "path": "java/org/evoxtv/app/CredentialVault.java",
+      "bytes": 2183,
+      "sha256": "ebc47c34c9815be1067d7f08c0871276f4272ce851f8a1ab87c29e7dfe7a04eb"
+    },
+    {
+      "path": "java/org/evoxtv/app/DeviceIntelligenceActivity.java",
+      "bytes": 10963,
+      "sha256": "99bb188d8ca9f6d22eb5e812f2db2451891494caeb442ad44561d2443c57f672"
+    },
+    {
+      "path": "java/org/evoxtv/app/Diagnostics.java",
+      "bytes": 2909,
+      "sha256": "e05ee675a71c67ac2fd2b5b5b6dcbd73aef8fc54a70298d2a2f897cb3eb68fb8"
+    },
+    {
+      "path": "java/org/evoxtv/app/EngineeringCatalog.java",
+      "bytes": 3452,
+      "sha256": "cb523478eedb2c8ae1afa7d7c56d07fb67c03f426d4cc2ba5154edd4975fd180"
+    },
+    {
+      "path": "java/org/evoxtv/app/EngineeringConsole.java",
+      "bytes": 12050,
+      "sha256": "95fd09711943a648cd2b1d7921dff0e33b8beb403828ce5b7e4433598b5e19ee"
+    },
+    {
+      "path": "java/org/evoxtv/app/EvidenceStore.java",
+      "bytes": 1597,
+      "sha256": "475825f36acfb44c3e34c5d24e6d48972c7d302c87aa023d869afc9b1c659248"
+    },
+    {
+      "path": "java/org/evoxtv/app/FullscreenActivity.java",
+      "bytes": 891,
+      "sha256": "4c9dbdd99fd3db99438e9a71d201f3c784603e59ab0607accc4b4b17f61882c7"
+    },
+    {
+      "path": "java/org/evoxtv/app/GuidedPolicy.java",
+      "bytes": 1195,
+      "sha256": "6b0bc62287c91a142ac018209c45ab484afe0ae7890d2ff576dc85cb8618e705"
+    },
+    {
+      "path": "java/org/evoxtv/app/HostNotifications.java",
+      "bytes": 2663,
+      "sha256": "43473461d707e31b18ec357cd362e0ba7424a1cea76f186bf092eb97ee690c25"
+    },
+    {
+      "path": "java/org/evoxtv/app/HostPolicy.java",
+      "bytes": 2259,
+      "sha256": "e461090915448adab038f486cced41ac7e49aa5a202a35466e16be4bcefa285e"
+    },
+    {
+      "path": "java/org/evoxtv/app/MainActivity.java",
+      "bytes": 31161,
+      "sha256": "0fb8a08b8daa00d098614b077064b3707c3e46e919ec88aae4f757ecfb7d43a1"
+    },
+    {
+      "path": "java/org/evoxtv/app/MissionActivity.java",
+      "bytes": 11197,
+      "sha256": "294aafbd23b1543f8255a3ca78a526ea3c1868787d73c92010624fca098844cb"
+    },
+    {
+      "path": "java/org/evoxtv/app/MissionGraphActivity.java",
+      "bytes": 12338,
+      "sha256": "c5257229f565ae64b5300fcd3a4eac5993914469ae6b4d20f4756a1f751d4d65"
+    },
+    {
+      "path": "java/org/evoxtv/app/ModuleCenter.java",
+      "bytes": 8191,
+      "sha256": "e24ab222cf45c32a2cdcbc39682f7091a13ae1ae90639a2b2ff878329d97e817"
+    },
+    {
+      "path": "java/org/evoxtv/app/ModuleGate.java",
+      "bytes": 850,
+      "sha256": "b8311e91e0d5f7e1e3daa2162400cb7752c4a0d50a111b75d24b72b4d2f88c60"
+    },
+    {
+      "path": "java/org/evoxtv/app/OfflineEngine.java",
+      "bytes": 4788,
+      "sha256": "b9faf9276f30c5aa642bb489d5106dcb7ce3b41098a832ee31b3bf4512e8cf35"
+    },
+    {
+      "path": "java/org/evoxtv/app/PrivateReceipt.java",
+      "bytes": 8761,
+      "sha256": "309d092382c90e39ae6e16e1dfa1faf77dd6b630701c2721ce5fd8540ebd84c2"
+    },
+    {
+      "path": "java/org/evoxtv/app/RailIcon.java",
+      "bytes": 1675,
+      "sha256": "73ab4e498674708defd36031dfd5451db895d1f76b62a83b50511228a7d28709"
+    },
+    {
+      "path": "java/org/evoxtv/app/ReleaseCheckActivity.java",
+      "bytes": 7969,
+      "sha256": "877b6d29db066d11dba961d00155908ba58e51410dc2b108684e1178b2b56ef1"
+    },
+    {
+      "path": "java/org/evoxtv/app/SampleJob.java",
+      "bytes": 3573,
+      "sha256": "dc7decefa94d96002f69b27e7b223d298d7de8dcef8711798ca281651eca5d2c"
+    },
+    {
+      "path": "java/org/evoxtv/app/ToolSetupActivity.java",
+      "bytes": 11154,
+      "sha256": "d956bb2f97330eeaec869ffa2a6b945d930918e6f9f13089d291af5f007ebb71"
+    },
+    {
+      "path": "java/org/evoxtv/app/VerifiedApkProvider.java",
+      "bytes": 1636,
+      "sha256": "51ff40b82312991b27a69051a25e21e5442af2c93e1ffa7a8c2b0544fe19ad74"
+    },
+    {
+      "path": "res/drawable/icon.xml",
+      "bytes": 1089,
+      "sha256": "5f7479e122b3f32359a3ecbb830adf03edb68240b08735da2ef83e79162ca78a"
+    },
+    {
+      "path": "res/drawable/tv_banner.xml",
+      "bytes": 1074,
+      "sha256": "587d693bc869bcb352560ef2b2cf3ca28e0bb32805215a15dc99c8598263e0ac"
+    },
+    {
+      "path": "res/values/styles.xml",
+      "bytes": 301,
+      "sha256": "496f3dee9560338df330fc483259706ebdc96be94bdee1d8df68610d7404fcc1"
+    },
+    {
+      "path": "res/xml/dev126_network_security.xml",
+      "bytes": 215,
+      "sha256": "ac38d1a54dba1d4183d4381d0077e898fed5691009836c549318e6b8b70bd66d"
+    },
+    {
+      "path": "build-major-alpha7.py",
+      "bytes": 6786,
+      "sha256": "984c272301964eb9c410e3d79349ada2c3ca5682c05b22de08c04f97d55c1b37"
+    }
+  ]
+}
