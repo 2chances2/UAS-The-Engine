@@ -44,14 +44,17 @@
   "adb": "EXTERNAL_AUTHORIZED_SHELL_ONLY",
   "shizuku": "MANAGER_AND_SERVER_OBSERVED; APP_BINDER_NOT_INTEGRATED",
   "next_candidate": {
-    "status": "NATIVE_ADAPTIVE_LAYOUT_SOURCE",
+    "status": "NATIVE_ADAPTIVE_APK_BUILD_PASS",
     "physical_baseline": "0.1.0-alpha.3",
-    "new_apk": "BUILD_PENDING",
+    "new_apk": "TWO_DEVELOPMENT_SIGNED_APKS_VERIFIED",
     "transport": "NOT_CONNECTED",
     "local_host_policy_tests": "19/19",
     "note": "Source ahead of installed alpha.3; preserve prior receipt and APK",
     "version": "0.1.0-alpha.4",
-    "layout_tests": "17/17 JVM checks; 153 geometry combinations in sweep; no native rendered geometry test yet",
-    "screen_policy": "window dp, font scale, TV safe area; stacked or rail; no system changes"
+    "layout_tests": "17/17 JVM checks, 153 geometry combinations; native rendered layout pending",
+    "screen_policy": "window dp, font scale, TV safe area; stacked or rail; no system changes",
+    "receipt": "evidence/0.1.0-alpha.4.json",
+    "physical": "NOT_INSTALLED_OR_LAUNCHED; foreground not EvoXTV",
+    "prior_artifacts": "alpha.2 and alpha.3 verified preserved"
   }
 }

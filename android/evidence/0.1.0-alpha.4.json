@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "version": "0.1.0-alpha.4",
+  "receipt": {
+    "source_revision": "a379eecb5a639c537445ea744798189e2d3ead67a66d9f734909bf46acd78d89",
+    "build": "PASS",
+    "artifacts": [
+      {
+        "edition": "light",
+        "filename": "UAS-TV-Light-0.1.0-alpha.4.apk",
+        "bytes": 53864,
+        "sha256": "b9fc89c1a8e547d4f4f5972dbad3bc387074b52b457cf37ea0e64f4cb195c7b3",
+        "signature_verified": true,
+        "alignment_verified": true,
+        "permissions": 1,
+        "activity": "org.evoxtv.app.MainActivity"
+      },
+      {
+        "edition": "full",
+        "filename": "UAS-TV-Full-0.1.0-alpha.4.apk",
+        "bytes": 57960,
+        "sha256": "0e9a7c9e5c5bfd7bbb633fdd6870e2aad037f859d8b6844a3ef656f60a4f9f22",
+        "signature_verified": true,
+        "alignment_verified": true,
+        "permissions": 1,
+        "activity": "org.evoxtv.app.MainActivity"
+      }
+    ],
+    "signing": "local development only",
+    "physical": "NOT_RUN"
+  },
+  "receipt_sha256": "11ab23418a2b9167992e95c3d99bbcbdf89e1b21d0b922d2b5d85bd442ff92ad",
+  "layout_checks": {
+    "jvm_pass": 17,
+    "geometry_sweep": 153,
+    "native_visual_checks": "NOT_RUN"
+  },
+  "baseline_artifacts_preserved": [
+    "0.1.0-alpha.2",
+    "0.1.0-alpha.3"
+  ],
+  "limits": [
+    "No install or launch; no change to system display configuration",
+    "No live GitHub/MCP transport",
+    "TV-specific manifest unchanged; phone/tablet installation not qualified",
+    "Development signing only, no APK publication"
+  ]
+}
