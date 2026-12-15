@@ -67,6 +67,12 @@
     "tests": "19/19 JVM checks passed on reference TV Java toolchain",
     "scheduler_gate": "SOURCE_ENFORCED; Android background execution not tested",
     "physical": "NOT_RUN",
-    "source_revision": "949ca8d4a0c758dda25d9c137c98c24e693d73093cfbe1f8c33237a4ed28f11d"
+    "source_revision": "949ca8d4a0c758dda25d9c137c98c24e693d73093cfbe1f8c33237a4ed28f11d",
+    "launcher": "DUAL_LAUNCHER_FILTER_SOURCE",
+    "notifications": "THREE_LOCAL_CHANNELS; TEST_ON_REQUEST; Android 13+ runtime permission",
+    "candidate_permissions": [
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.POST_NOTIFICATIONS"
+    ]
   }
 }

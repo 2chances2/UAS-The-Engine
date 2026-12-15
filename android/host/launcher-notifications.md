@@ -1,0 +1,3 @@
+# Launcher and notifications
+
+Alpha.5 candidate registers both MAIN/LAUNCHER and MAIN/LEANBACK_LAUNCHER. It remains a normal application, not a HOME replacement or Google Home smart-home integration. Three native notification channels are registered on opening the app. A local test posts only on explicit button press; remote updates and task alert delivery are not implemented. Android 13+ requests POST_NOTIFICATIONS only on user action. Vendor TV launchers and notification UI vary. Verify actual launcher tiles, settings and test notification delivery on the TV. Do not change the default home app or system settings automatically.

@@ -59,14 +59,14 @@ def main():
         badging=run(['aapt','dump','badging',apk])
         if "package: name='org.evoxtv.app."+edition+"'" not in badging:raise RuntimeError('package mismatch')
         xml=run(['aapt','dump','xmltree',apk,'AndroidManifest.xml'])
-        if 'org.evoxtv.app.MainActivity' not in xml:raise RuntimeError('activity mismatch')
+        if 'org.evoxtv.app.MainActivity' not in xml or 'android.intent.category.LAUNCHER' not in xml or 'android.intent.category.LEANBACK_LAUNCHER' not in xml:raise RuntimeError('activity or launcher mismatch')
         permissions=run(['aapt','dump','permissions',apk])
         declared=[l for l in permissions.splitlines() if 'uses-permission:' in l]
-        if len(declared)!=1 or 'android.permission.RECEIVE_BOOT_COMPLETED' not in declared[0]:raise RuntimeError('unexpected permissions')
+        if len(declared)!=2 or not all(any(p in l for l in declared) for p in ('android.permission.RECEIVE_BOOT_COMPLETED','android.permission.POST_NOTIFICATIONS')):raise RuntimeError('unexpected permissions')
         with zipfile.ZipFile(apk) as z:
             if z.testzip() or 'classes.dex' not in z.namelist():raise RuntimeError('APK structure')
             if any(n.startswith('lib/') or n.endswith('.sh') or n.endswith('.apk') for n in z.namelist()):raise RuntimeError('unexpected payload')
-        result={'edition':edition,'filename':apk.name,'bytes':apk.stat().st_size,'sha256':sha256(apk),'signature_verified':True,'alignment_verified':True,'permissions':1,'activity':'org.evoxtv.app.MainActivity'}
+        result={'edition':edition,'filename':apk.name,'bytes':apk.stat().st_size,'sha256':sha256(apk),'signature_verified':True,'alignment_verified':True,'permissions':2,'activity':'org.evoxtv.app.MainActivity'}
         results.append(result);print(json.dumps(result),flush=True)
     receipt={'source_revision':args.source_revision,'build':'PASS','artifacts':results,'signing':'local development only','physical':'NOT_RUN'}
     (work/'receipt.json').write_text(json.dumps(receipt,indent=2))

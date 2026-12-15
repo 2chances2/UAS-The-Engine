@@ -39,12 +39,13 @@ public final class MainActivity extends Activity {
     private final java.util.Map<String,Button> navButtons=new java.util.LinkedHashMap<>();
     private boolean advanced;
     private String parentOf(String p){
-        if(!advanced){switch(p){case "Packages":case "Firmware":case "Capabilities":return "Device";case "Memory":case "Automation":case "Resources":case "Manufacturers":return "Tasks";case "Privacy":case "Updates":return "Settings";default:return p;}}
-        switch(p){case "Capabilities":return "Device";case "Terminal":case "Firmware":return "Tools";case "Packages":return "Applications";case "Memory":case "Resources":case "Manufacturers":return "Automation";case "Updates":case "Privacy":return "Settings";default:return p;}
+        if(!advanced){switch(p){case "Packages":case "Firmware":case "Capabilities":return "Device";case "Memory":case "Automation":case "Resources":case "Manufacturers":return "Tasks";case "Privacy":case "Updates":case "Notifications":return "Settings";default:return p;}}
+        switch(p){case "Capabilities":return "Device";case "Terminal":case "Firmware":return "Tools";case "Packages":return "Applications";case "Memory":case "Resources":case "Manufacturers":return "Automation";case "Updates":case "Privacy":case "Notifications":return "Settings";default:return p;}
     }
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        HostNotifications.initialize(this);
         try (InputStream in=getAssets().open("research-summary.json"); ByteArrayOutputStream bytes=new ByteArrayOutputStream()) {
             byte[] block=new byte[4096]; int n;
             while((n=in.read(block))!=-1) {
@@ -101,7 +102,7 @@ public final class MainActivity extends Activity {
         root.addView(scroll,layout.stacked?new LinearLayout.LayoutParams(-1,0,1f):new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
         String restored=state==null?"Overview":state.getString("page","Overview");
-        if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy").contains(restored))restored="Overview";
+        if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy","Notifications").contains(restored))restored="Overview";
         show(restored);
         Button selected=navButtons.get(parentOf(restored));
         if(selected!=null)selected.requestFocus();else if(first!=null)first.requestFocus();
@@ -188,6 +189,7 @@ public final class MainActivity extends Activity {
                 body.addView(button("Background monitoring",()->show("Memory")));
                 item("Adaptive display",getResources().getConfiguration().screenWidthDp+" × "+getResources().getConfiguration().screenHeightDp+" dp; "+getResources().getDisplayMetrics().densityDpi+" logical DPI · "+layout.mode+" · font scale "+getResources().getConfiguration().fontScale);
                 body.addView(button("Update channels",()->show("Updates")));
+                body.addView(button("Notifications",()->show("Notifications")));
                 body.addView(button("Privacy",()->show("Privacy")));
                 break;
             case "Device":
@@ -300,9 +302,16 @@ public final class MainActivity extends Activity {
                 item("Update policy","Offline metadata only. Signed update verification and user-approved installation are future work.");
                 item("Weekly notifications","Existing EvoXTV weekly report is delivered through its external scheduled workflow, not by this APK.");
                 break;
+            case "Notifications":
+                item("Android notifications",HostNotifications.status(this));
+                item("Notification categories","Device status · Task progress · Updates. Only the explicit local test sends a notification; remote alerts are not connected.");
+                body.addView(button("Open Android notification settings",()->{try{startActivity(HostNotifications.settings(this));}catch(Exception e){Toast.makeText(this,"Settings unavailable on this device",Toast.LENGTH_SHORT).show();}}));
+                if(Build.VERSION.SDK_INT>=33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS")!=PackageManager.PERMISSION_GRANTED)body.addView(button("Allow notifications",()->requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},4501)));
+                body.addView(button("Send local test notification",()->{boolean ok=HostNotifications.test(this);Toast.makeText(this,ok?"Test submitted to Android":"Notifications disabled or unavailable",Toast.LENGTH_SHORT).show();}));
+                break;
             case "Privacy":
                 item("Local by design","No Internet permission, analytics, advertising ID, device serial, MAC address, IP collection, raw logs, account access, backup or export.");
-                item("Permission","RECEIVE_BOOT_COMPLETED permits Android to restore an explicitly enabled periodic job. No boot receiver or elevated access.");
+                item("Permissions","RECEIVE_BOOT_COMPLETED restores an enabled periodic job. POST_NOTIFICATIONS is requested only by user action on Android 13+. No elevated access.");
                 item("Scope","App uses Android's documented public APIs and narrowly scoped package visibility. No shell execution or privileged commands.");
                 break;
             default: item("Unavailable","Unknown page");
@@ -313,5 +322,6 @@ public final class MainActivity extends Activity {
         for(int i=0;i<a.length();i++){JSONObject o=a.optJSONObject(i);if(o!=null)item(o.optString("title"),o.optString("status").replace('_',' '));}
         if(a.length()==0)item("Unavailable","No bundled research records.");
     }
+    @Override public void onRequestPermissionsResult(int requestCode,String[] permissions,int[] results){super.onRequestPermissionsResult(requestCode,permissions,results);if(requestCode==4501&&"Notifications".equals(page))show("Notifications");}
     @Override public void onBackPressed(){if(!"Overview".equals(page)){String parent=parentOf(page);show(parent.equals(page)?"Overview":parent);Button b=navButtons.get(parentOf(page));if(b!=null)b.requestFocus();}else super.onBackPressed();}
 }
