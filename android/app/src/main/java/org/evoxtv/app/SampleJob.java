@@ -14,6 +14,14 @@ public final class SampleJob extends JobService {
     private final ExecutorService executor=Executors.newSingleThreadExecutor();
     private final Handler main=new Handler(Looper.getMainLooper());
     private volatile JobParameters active;
+    static String lastResult(Context c){
+        android.content.SharedPreferences p=c.getSharedPreferences("local-settings",0);
+        long time=p.getLong("last_sample_job_at",0);
+        return time==0?"No scheduled run recorded":p.getString("last_sample_job_result","UNKNOWN")+" · "+new java.util.Date(time).toString();
+    }
+    private static void result(Context c,String value){
+        c.getSharedPreferences("local-settings",0).edit().putLong("last_sample_job_at",System.currentTimeMillis()).putString("last_sample_job_result",value).apply();
+    }
     static boolean enabled(Context c){return c.getSharedPreferences("local-settings",0).getBoolean("background",false);}
     static String state(Context c){JobScheduler s=(JobScheduler)c.getSystemService(Context.JOB_SCHEDULER_SERVICE);return enabled(c)&&s!=null&&s.getPendingJob(JOB_ID)!=null?"Enabled; OS schedules periodic samples":"Disabled or not scheduled";}
     static boolean enable(Context c){
@@ -28,8 +36,8 @@ public final class SampleJob extends JobService {
     @Override public boolean onStartJob(JobParameters p){
         if(!enabled(this))return false;active=p;
         executor.execute(()->{
-            try{if(active==p&&enabled(this)){try(EvidenceStore db=new EvidenceStore(this)){db.record(this);}}}
-            catch(Exception ignored){}
+            try{if(active==p&&enabled(this)){try(EvidenceStore db=new EvidenceStore(this)){db.record(this);}if(active==p&&enabled(this))result(this,"SAMPLE_RECORDED");}}
+            catch(Exception ignored){if(active==p&&enabled(this))result(this,"SAMPLE_FAILED");}
             main.post(()->{if(active==p){active=null;jobFinished(p,false);}});
         });return true;
     }

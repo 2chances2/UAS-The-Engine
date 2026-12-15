@@ -60,7 +60,7 @@ def main():
         if "package: name='org.evoxtv.app."+edition+"'" not in badging:raise RuntimeError('package mismatch')
         xml=run(['aapt','dump','xmltree',apk,'AndroidManifest.xml'])
         if 'org.evoxtv.app.MainActivity' not in xml:raise RuntimeError('activity mismatch')
-        permissions=run(['aapt','dump','permissions',apk'])
+        permissions=run(['aapt','dump','permissions',apk])
         declared=[l for l in permissions.splitlines() if 'uses-permission:' in l]
         if len(declared)!=1 or 'android.permission.RECEIVE_BOOT_COMPLETED' not in declared[0]:raise RuntimeError('unexpected permissions')
         with zipfile.ZipFile(apk) as z:
@@ -70,6 +70,6 @@ def main():
         results.append(result);print(json.dumps(result),flush=True)
     receipt={'source_revision':args.source_revision,'build':'PASS','artifacts':results,'signing':'local development only','physical':'NOT_RUN'}
     (work/'receipt.json').write_text(json.dumps(receipt,indent=2))
-    (base/'latest-qualified-build').write_text(work.name)
+    (base/'latest-alpha3-build').write_text(work.name)
     print(json.dumps(receipt),flush=True)
 if __name__=='__main__':main()

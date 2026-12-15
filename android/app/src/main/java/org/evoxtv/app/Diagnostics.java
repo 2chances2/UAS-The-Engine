@@ -32,7 +32,7 @@ final class Diagnostics {
         if(request==null||request.length()>80)return "Unsupported command";
         switch(request.trim().toLowerCase(Locale.ROOT)){
             case "help":return "help | status | memory | storage | cpu | thermal | adb | root | shizuku | kernel";
-            case "status":return "App sandbox UID (local only): "+Process.myUid()+"; Android API "+Build.VERSION.SDK_INT;
+            case "status":return "Application sandbox; Android API "+Build.VERSION.SDK_INT;
             case "memory":long[] m=memory(c);return m[0]+" MiB total / "+m[1]+" MiB available";
             case "storage":return freeMiB(c)+" MiB available";
             case "cpu":return Runtime.getRuntime().availableProcessors()+" available cores; own process CPU "+Process.getElapsedCpuTime()+" ms; system utilization not measured";

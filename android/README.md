@@ -27,3 +27,7 @@ Snapshot source revision: c2d9ff383f79dec7c8abe9c34a7605969f0069f5663b1a75d10e93
 ## Physical checkpoint — 0.1.0-alpha.2
 
 Two locally development-signed APKs compiled with Java/D8/AAPT, verified, installed and launched on the reference TCL. Both are 33,384 bytes. Full passed ten scoped D-pad/focus/page-heading checks. See [qualification](qualification.json) and [sanitized receipt](evidence/0.1.0-alpha.2.json). The initial resource package used a relative activity name; corrected packaging reused the identical compiled DEX with a fully qualified activity class and was independently signed and checked before installation. No APK or private signing material is uploaded. The existing controller remains active. Full feature parity, external AI, Gradle and release qualification remain pending.
+
+## Alpha.3 polish
+
+Adds native diagnostics, SQLite sample history (168 entries), an opt-in persisted hourly job and a local job outcome indicator. The job records no network or unique hardware IDs. Only RECEIVE_BOOT_COMPLETED is requested. CPU time is process-local, GPU utilization and actual sensor temperatures are not qualified. The corrected development runner writes a separate alpha.3 build pointer, preserving the alpha.2 build pointer. Neither job scheduling nor installation implies always-on execution. See qualification and receipts for observed results.

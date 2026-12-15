@@ -54,6 +54,7 @@ public final class MainActivity extends Activity {
         LinearLayout nav=new LinearLayout(this);
         nav.setOrientation(LinearLayout.VERTICAL);
         nav.addView(label("EvoXTV",27,blue,true));
+        nav.addView(label("PRESERVE · EVOLVE",11,Color.rgb(251,118,195),true));
         nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",14,muted,false));
         String[] pages=BuildConfig.FULL?
             new String[]{"Home","Device","Capabilities","Packages","Firmware","Terminal","Automation","Memory","Resources","Manufacturers","Updates","Privacy"}:
@@ -88,7 +89,7 @@ public final class MainActivity extends Activity {
     }
     private Button button(String title,Runnable action){
         Button b=new Button(this);b.setText(title);b.setAllCaps(false);b.setTextColor(ink);
-        b.setFocusable(true);b.setMinHeight(dp(48));
+        b.setFocusable(true);b.setMinHeight(dp(48));b.setTextSize(15);
         StateListDrawable states=new StateListDrawable();
         states.addState(new int[]{android.R.attr.state_focused},shape(Color.rgb(37,57,91),true));
         states.addState(new int[]{},shape(card,false));b.setBackground(states);
@@ -105,7 +106,7 @@ public final class MainActivity extends Activity {
     private JSONObject obj(String key){JSONObject o=snapshot.optJSONObject(key);return o==null?new JSONObject():o;}
     private JSONArray arr(String key){JSONArray a=snapshot.optJSONArray(key);return a==null?new JSONArray():a;}
     private void show(String selected){
-        page=selected;body.removeAllViews();scroll.scrollTo(0,0);body.setAlpha(0.88f);body.animate().alpha(1f).setDuration(140).start();
+        page=selected;body.animate().cancel();body.removeAllViews();scroll.scrollTo(0,0);body.setAlpha(0.88f);body.animate().alpha(1f).setDuration(140).start();
         body.addView(label(selected,30,ink,true));
         switch(selected){
             case "Home":
@@ -113,6 +114,10 @@ public final class MainActivity extends Activity {
                 JSONObject summary=obj("summary");
                 item("Research catalog",summary.optString("catalog_ids","Unknown")+" catalog IDs; "+summary.optString("stable_supported_devices","Unknown")+" stable qualified devices. Historical snapshot only.");
                 item("Engineering mission","Preserve native applications, vendor security, DRM, display and audio functionality.");
+                long[] ram=Diagnostics.memory(this);
+                item("Local device health",ram[1]+" MiB RAM available · "+Diagnostics.freeMiB(this)+" MiB free storage");
+                item("Background sampling",SampleJob.state(this));
+                body.addView(button("Open local memory",()->show("Memory")));
                 break;
             case "Device":
                 PackageManager pm=getPackageManager();
@@ -142,6 +147,7 @@ public final class MainActivity extends Activity {
                 item("CPU cores","Runtime available processors: "+Runtime.getRuntime().availableProcessors());
                 item("Thermal state",Diagnostics.command(this,"thermal"));
                 item("Own process CPU",Diagnostics.command(this,"cpu"));
+                item("GPU utilization / sensor temperatures","Unavailable through qualified public APIs; GLES declaration and thermal severity are not utilization or degrees.");
                 body.addView(button("Refresh hardware sample",()->show("Device")));
                 if(Build.VERSION.SDK_INT>=31)item("SoC",Build.SOC_MANUFACTURER+" / "+Build.SOC_MODEL);
                 item("Hardware identity","Exact PCB, panel and firmware qualification require independent evidence. No unique ID or raw log collection.");
@@ -170,6 +176,7 @@ public final class MainActivity extends Activity {
                 body.addView(button("Record local sample",()->{try(EvidenceStore db=new EvidenceStore(this)){db.record(this);}catch(Exception e){Toast.makeText(this,"Sample unavailable",Toast.LENGTH_SHORT).show();}show("Memory");}));
                 body.addView(button("Clear sample history",()->new android.app.AlertDialog.Builder(this).setTitle("Delete local samples?").setNegativeButton("Cancel",null).setPositiveButton("Delete",(d,w)->{try(EvidenceStore db=new EvidenceStore(this)){db.clear();}show("Memory");}).show()));
                 item("Background worker",SampleJob.state(this));
+                item("Last scheduled run",SampleJob.lastResult(this));
                 body.addView(button("Enable hourly samples",()->{boolean ok=SampleJob.enable(this);Toast.makeText(this,ok?"Background sampling enabled":"Unable to schedule",Toast.LENGTH_SHORT).show();show("Memory");}));
                 body.addView(button("Stop background samples",()->{SampleJob.disable(this);show("Memory");}));
                 item("Scheduling limits","Android may defer work, especially during standby or force-stop. No continuous CPU loop, network or automatic elevated commands.");
@@ -181,7 +188,7 @@ public final class MainActivity extends Activity {
                         JSONObject m=modules.optJSONObject(i);if(m==null)continue;
                         item(m.optString("title"),ModuleGate.evaluate(m.optString("kind"),m.optJSONArray("requires"),new String[]{"privacy_review"})+" • "+m.optString("status"));
                     }
-                    item("Hermes","External integration remains a candidate. No model, shell, tool execution or background service.");
+                    item("Hermes","External integration remains a candidate. No external model, shell or privileged tool execution. Local sampling is separate.");
                     item("Memory","Local bounded SQLite sample history and opt-in hourly scheduling. No external AI uploads.");
                     item("Rigs","Offline/physical/cloud qualifications are separate.");showRecords("rigs");
                 }break;
