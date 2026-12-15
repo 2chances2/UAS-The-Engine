@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "monitor_version": "0.1.0",
+  "recorded_date": "2026-12-15",
+  "freshness": "repository records read during this session; physical evidence is historical unless explicitly labeled",
+  "projects": [
+    {
+      "id": "evoxtv",
+      "name": "EvoXTV",
+      "repository": "UAS-The-Engine",
+      "version": "DEV145 / 1.0.0-alpha.9",
+      "stage": "R2",
+      "release": "HOLD",
+      "evidence_scope": "proposed candidate; source and synthetic tests; no current device build",
+      "metrics": [
+        {
+          "name": "stock TV gates",
+          "passed": 0,
+          "total": 15,
+          "scope": "physical registry"
+        },
+        {
+          "name": "native ELF validation",
+          "passed": 15,
+          "total": 15,
+          "scope": "draft PR synthetic regression"
+        }
+      ],
+      "blockers": [
+        "Android offline; current PIC build lock unknown",
+        "actual ARM32 library, signing, install and inference",
+        "stock acceptance and privacy release gates"
+      ],
+      "sources": [
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/releases/dev145/VERSION.json",
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/infrastructure/workflows/stock-tv-qualification.json",
+        "https://github.com/2chances2/UAS-The-Engine/pull/19",
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+      ]
+    },
+    {
+      "id": "live-os",
+      "name": "Live Document OS",
+      "repository": "UAS-Live-Document-OS",
+      "version": "4.3.1-runtime.3",
+      "stage": "R1",
+      "release": "HOLD",
+      "evidence_scope": "scoped offline controller patch; mocked GPU/PDF; full browser/export unqualified",
+      "metrics": [
+        {
+          "name": "dock replacements",
+          "passed": 50,
+          "total": 50,
+          "scope": "scoped DOM test per current state"
+        },
+        {
+          "name": "native export adapter",
+          "passed": 4,
+          "total": 4,
+          "scope": "mocked PDF dependency"
+        },
+        {
+          "name": "official acceptance promotions",
+          "count": 0,
+          "scope": "provisional ledger"
+        }
+      ],
+      "blockers": [
+        "native runtime and effective controller integration",
+        "real HTML/PDF parity and authoritative acceptance ledger",
+        "privacy and cloud recovery"
+      ],
+      "sources": [
+        "https://github.com/2chances2/UAS-Live-Document-OS/blob/main/CURRENT_STATE.json",
+        "https://github.com/2chances2/UAS-Live-Document-OS/blob/main/registry/acceptance-ledger.json",
+        "https://github.com/2chances2/UAS-Live-Document-OS/pull/1",
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+      ]
+    },
+    {
+      "id": "osiris",
+      "name": "OSIRIS Windows Recovery",
+      "repository": "UAS-OSIRIS-Windows-Recovery",
+      "version": "2.3.0-dev.5",
+      "stage": "R3",
+      "release": "HOLD",
+      "evidence_scope": "read-only backup verification; actual restoration not qualified",
+      "metrics": [
+        {
+          "name": "driver manifest files",
+          "passed": 14,
+          "total": 14,
+          "scope": "cycle04 verified file read-back"
+        },
+        {
+          "name": "native runner regressions",
+          "passed": 35,
+          "total": 35,
+          "scope": "previous dev.5 native suite"
+        }
+      ],
+      "blockers": [
+        "isolated actual restore and supported rollback eligibility",
+        "physical audio and USB-C tests",
+        "complete independent privacy gates"
+      ],
+      "sources": [
+        "https://github.com/2chances2/UAS-OSIRIS-Windows-Recovery/blob/main/docs/agent/OSIRIS-v2.3.0-dev.5.md",
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+      ]
+    },
+    {
+      "id": "gateway",
+      "name": "Message Gateway",
+      "repository": "UAS-Message-Gateway",
+      "version": "0.1.13",
+      "stage": "R3",
+      "release": "HOLD",
+      "evidence_scope": "local operations and partial provider qualification; no live delivery",
+      "metrics": [
+        {
+          "name": "connection registry",
+          "passed": 3,
+          "total": 36,
+          "scope": "12 PARTIAL and 21 HOLD retained"
+        },
+        {
+          "name": "development priorities",
+          "passed": 3,
+          "total": 14,
+          "scope": "repository statuses, not new tests"
+        }
+      ],
+      "blockers": [
+        "live authorized provider routes",
+        "workload budgets and fresh recurring health evidence",
+        "off-device restore, privacy and production acceptance"
+      ],
+      "sources": [
+        "https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/development-priorities.json",
+        "https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/connection-qualification.json",
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+      ]
+    }
+  ],
+  "governance": {
+    "engineering_policy": "1.3.0",
+    "release_workflow": "1.0.0",
+    "planner_tests": {
+      "passed": 19,
+      "total": 19,
+      "scope": "prior synthetic Windows regression"
+    },
+    "automations": [
+      {
+        "name": "Universal Memory Sync",
+        "enabled": true,
+        "cadence": "hourly",
+        "last_run": null
+      },
+      {
+        "name": "EvoXTV Development Loop",
+        "enabled": true,
+        "cadence": "hourly",
+        "last_run": "2026-12-15T20:48:37.628375+00:00"
+      }
+    ],
+    "device_connections": {
+      "windows": "online",
+      "android": "offline"
+    },
+    "sync_scope": "cycle04 receipt: GitHub, Basic Memory, Windows verified; Android pending",
+    "sources": [
+      "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/engineering-followup-format.md",
+      "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/vibe-planner-adoption-v1.3.0.md",
+      "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+    ]
+  },
+  "execution_authorized": false,
+  "release_authorized": false
+}
