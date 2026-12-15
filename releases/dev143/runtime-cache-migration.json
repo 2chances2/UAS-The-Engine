@@ -1,0 +1,12 @@
+{
+  "source": "physical TV receipt",
+  "archive_sha256": "e4922c06b1add7dbb41ccc7fbe82b1d81a17d46f3a74cf7f48ee89eec6a8fd5c",
+  "archive_bytes": 216061516,
+  "source_versions_preserved": 6,
+  "reclaimed_allocated_bytes": 1080356864,
+  "method": "content-addressed immutable archive and relative symbolic references",
+  "fixture_aapt": "PASS",
+  "installed_apks_modified": false,
+  "usb_modified": false,
+  "policy": "New source trees must preserve relative references or intentionally materialize verified archives; never modify shared archive in place."
+}
