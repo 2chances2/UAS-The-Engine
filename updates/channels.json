@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "EvoXTV",
-  "candidate_version": "0.1.0-alpha.10",
+  "candidate_version": "0.1.0-alpha.11",
   "channels": {
     "stable": {
       "published": false,
@@ -12,28 +12,26 @@
       "version": null
     },
     "alpha": {
-      "version": "0.1.0-alpha.10",
-      "repository_distribution": "releases/dev129/distribution",
-      "release_tag": "v0.1.0-alpha.10",
+      "version": "0.1.0-alpha.11",
       "published": true,
+      "release_object_status": "PUBLISHED_PRERELEASE",
+      "release_tag": "v0.1.0-alpha.11",
+      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.11",
+      "repository_distribution": "releases/dev130/distribution",
       "artifacts": [
         {
-          "name": "dev129-uas-tv-light-universal-alpha10.apk",
-          "sha256": "678ea8b5a849d65f271971a0c272708c5ad175b8450cc7225dfa87781ae2c0f6"
+          "name": "dev130-evoxtv-v0.1.0-alpha.11-light-universal.apk",
+          "sha256": "a747ced005d64379e2654355db6b39acc175a8cb8cad3586d1c2a4a69cc80b48"
         },
         {
-          "name": "dev129-uas-tv-full-universal-alpha10.apk",
-          "sha256": "02d65401e276f27e4d926f7eb9c985420d0cc6a906fd6b7216d9f8ef3b9e9b80"
+          "name": "dev130-evoxtv-v0.1.0-alpha.11-full-universal.apk",
+          "sha256": "902cfbcab6a8f310586c52c08338144e1118189d8587e7dea244462d28bf1cb0"
         },
         {
-          "name": "dev129-source-alpha10.tar.gz",
-          "sha256": "d92be34000a77732a153cd3d1028139d1bf964cf7a4f868239ad59551ca63acf"
+          "name": "dev130-evoxtv-v0.1.0-alpha.11-source.tar.gz",
+          "sha256": "85253b949713bc1e6f8c8326000f7a26a75d12e98afc1912f981efdc88ef77ff"
         }
-      ],
-      "release_object_status": "PUBLISHED_PRERELEASE",
-      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10",
-      "verification_workflow": "https://github.com/2chances2/UAS-The-Engine/actions/runs/49483709219",
-      "release_commit": "18f71c531a2cc39f079f11c9cb4a98b05da1639b5b52fd136626e66b0a785631"
+      ]
     }
   },
   "policy": "Manual verified update only; no automatic install or firmware change."
