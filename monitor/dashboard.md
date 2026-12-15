@@ -1,0 +1,80 @@
+# UAS Portfolio Monitor
+
+Snapshot: 2026-12-15 | CURRENT-DATE SNAPSHOT | advisory only
+
+| Project | Candidate | Stage | Release |
+|---|---|---|---|
+| EvoXTV | DEV145 / 1.0.0-alpha.9 | R2 | HOLD |
+| Live Document OS | 4.3.1-runtime.3 | R1 | HOLD |
+| OSIRIS Windows Recovery | 2.3.0-dev.5 | R3 | HOLD |
+| Message Gateway | 0.1.13 | R3 | HOLD |
+
+## EvoXTV
+proposed candidate; source and synthetic tests; no current device build
+
+### Recorded metrics
+- stock TV gates: 0/15 (physical registry)
+- native ELF validation: 15/15 (draft PR synthetic regression)
+
+### Blockers
+- Android offline; current PIC build lock unknown
+- actual ARM32 library, signing, install and inference
+- stock acceptance and privacy release gates
+
+### Sources
+- https://github.com/2chances2/UAS-The-Engine/blob/main/releases/dev145/VERSION.json
+- https://github.com/2chances2/UAS-The-Engine/blob/main/infrastructure/workflows/stock-tv-qualification.json
+- https://github.com/2chances2/UAS-The-Engine/pull/19
+- https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md
+
+## Live Document OS
+scoped offline controller patch; mocked GPU/PDF; full browser/export unqualified
+
+### Recorded metrics
+- dock replacements: 50/50 (scoped DOM test per current state)
+- native export adapter: 4/4 (mocked PDF dependency)
+- official acceptance promotions: 0 (provisional ledger)
+
+### Blockers
+- native runtime and effective controller integration
+- real HTML/PDF parity and authoritative acceptance ledger
+- privacy and cloud recovery
+
+### Sources
+- https://github.com/2chances2/UAS-Live-Document-OS/blob/main/CURRENT_STATE.json
+- https://github.com/2chances2/UAS-Live-Document-OS/blob/main/registry/acceptance-ledger.json
+- https://github.com/2chances2/UAS-Live-Document-OS/pull/1
+- https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md
+
+## OSIRIS Windows Recovery
+read-only backup verification; actual restoration not qualified
+
+### Recorded metrics
+- driver manifest files: 14/14 (cycle04 verified file read-back)
+- native runner regressions: 35/35 (previous dev.5 native suite)
+
+### Blockers
+- isolated actual restore and supported rollback eligibility
+- physical audio and USB-C tests
+- complete independent privacy gates
+
+### Sources
+- https://github.com/2chances2/UAS-OSIRIS-Windows-Recovery/blob/main/docs/agent/OSIRIS-v2.3.0-dev.5.md
+- https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md
+
+## Message Gateway
+local operations and partial provider qualification; no live delivery
+
+### Recorded metrics
+- connection registry: 3/36 (12 PARTIAL and 21 HOLD retained)
+- development priorities: 3/14 (repository statuses, not new tests)
+
+### Blockers
+- live authorized provider routes
+- workload budgets and fresh recurring health evidence
+- off-device restore, privacy and production acceptance
+
+### Sources
+- https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/development-priorities.json
+- https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/connection-qualification.json
+- https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md
