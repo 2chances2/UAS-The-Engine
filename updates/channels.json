@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "EvoXTV",
-  "candidate_version": "0.1.0-alpha.11",
+  "candidate_version": "0.1.0-alpha.12",
   "channels": {
     "stable": {
       "published": false,
@@ -12,24 +12,26 @@
       "version": null
     },
     "alpha": {
-      "version": "0.1.0-alpha.11",
+      "version": "0.1.0-alpha.12",
       "published": true,
       "release_object_status": "PUBLISHED_PRERELEASE",
-      "release_tag": "v0.1.0-alpha.11",
-      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.11",
-      "repository_distribution": "releases/dev130/distribution",
+      "release_tag": "v0.1.0-alpha.12",
+      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12",
+      "repository_distribution": "releases/dev131/distribution",
+      "verification_workflow": "https://github.com/2chances2/UAS-The-Engine/actions/runs/49489613972",
+      "release_commit": "e018ad994fbfed4ae2e925d24d74693d3a79759ab1163687cf3c7c122b2a286a",
       "artifacts": [
         {
-          "name": "dev130-evoxtv-v0.1.0-alpha.11-light-universal.apk",
-          "sha256": "a747ced005d64379e2654355db6b39acc175a8cb8cad3586d1c2a4a69cc80b48"
+          "name": "dev131-evoxtv-v0.1.0-alpha.12-light-universal.apk",
+          "sha256": "aa7de1ffd3b79011bad81eb2c41bc1112da94a0092ee02fb5b5be45b14a60426"
         },
         {
-          "name": "dev130-evoxtv-v0.1.0-alpha.11-full-universal.apk",
-          "sha256": "902cfbcab6a8f310586c52c08338144e1118189d8587e7dea244462d28bf1cb0"
+          "name": "dev131-evoxtv-v0.1.0-alpha.12-full-universal.apk",
+          "sha256": "3c789889a60d0ae6512d8aee6fc2c8cac14595c45feff46c723f0a82073cd210"
         },
         {
-          "name": "dev130-evoxtv-v0.1.0-alpha.11-source.tar.gz",
-          "sha256": "85253b949713bc1e6f8c8326000f7a26a75d12e98afc1912f981efdc88ef77ff"
+          "name": "dev131-evoxtv-v0.1.0-alpha.12-source.tar.gz",
+          "sha256": "6f92c817d7d06209cf5132f2b72672a8631decf67c9ed4a515731aee552b0ca8"
         }
       ]
     }

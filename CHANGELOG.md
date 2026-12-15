@@ -1,3 +1,9 @@
+# DEV131 — 0.1.0-alpha.12 (2026-12-15)
+
+Published private universal prerelease; direct 3D workspace, verified HTTPS APK staging, private GitHub update acquisition and Android installation authorization gate. Both editions installed; real TV Bro staging passed on Full. Final in-app installation and authenticated update remain untested. [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12).
+
+---
+
 # DEV129 — 0.1.0-alpha.10 (2026-12-15)
 
 Live scan and scan-driven recommendations; package-aware tool combinations; adaptive icon rail; on-demand GitHub release check and notification support. Both editions built and installed; private prerelease published and checked. Authenticated private API and delivery not yet verified. [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10).

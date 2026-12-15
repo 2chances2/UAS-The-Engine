@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV131 / alpha.12
+
+[Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12), PR #15 merged; publication and download verification passed. Both APKs installed on ARM32 reference TCL; Full direct Three.js entry and verified TV Bro staging passed. Android per-source installation permission still required; actual in-app installation and authenticated update not verified. DEV128 visual foundation preserved. No firmware changes or stable promotion. [Qualification](releases/dev131/README.md).
+
+---
+
 # Current application checkpoint — DEV129 / alpha.10
 
 [Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10), PR #13 merged, GitHub publication and asset download verification passed. Both editions upgraded and live device scans verified on ARM32 reference TCL; 13/17 targeted packages, 19 visible TV launcher apps. Native icon rail focus transitions passed via ADB. Release API returned HTTP 404 without a private credential; authenticated update check and notification delivery pending. No automatic debloat, firmware change, new certification or stable promotion. [Qualification](releases/dev129/README.md). Prior queues remain unchanged.
