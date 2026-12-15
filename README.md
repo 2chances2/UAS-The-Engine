@@ -1,12 +1,20 @@
-<p align="center"><a href="docs/site/mission-control.html"><img src="docs/assets/dev126-mission-control.svg" alt="EvoXTV mission control: real engineering memory graph and progress" width="1200"></a></p>
+<p align="center"><a href="docs/site/dev127-command-center.html"><img src="docs/assets/dev127-command-center.svg" alt="EvoXTV mission control: real engineering memory graph and progress" width="1200"></a></p>
 
-# EvoXTV / Mission Control
+# EvoXTV / Command Center
 
 **Extend the life of Android TV hardware.** Independent modernization, diagnostics, recovery engineering and accessible TV-native control. Developed in the United States for worldwide device research.
 
-[Explore Mission Control](docs/site/mission-control.html) · [Project archive](docs/site/index.html) · [Device database](docs/site/devices.html) · [Engineering system](docs/engineering-system.md) · [Mission](docs/mission.md)
+[Explore Mission Control](docs/site/dev127-command-center.html) · [Project archive](docs/site/index.html) · [Device database](docs/site/devices.html) · [Engineering system](docs/engineering-system.md) · [Mission](docs/mission.md)
 
 > **Experimental, not a custom ROM.** EvoXTV is independent of Evolution X and manufacturers. No device has full stable qualification. Catalog IDs are not supported devices. Hardware calibration, security, media and accessibility take priority.
+
+## Command center workspaces
+
+**Overview · Work orders · Memory map · Hardware · Tools & MCP · Agents & humans · Production & logistics · Evidence & release.**
+
+[Design system](infrastructure/visualization/dev127-design-system.json) · [Human and AI workforce](infrastructure/workflows/dev127-workforce.md) · [Previous Mission Control](docs/site/mission-control.html)
+
+The new control center provides status charts, individual queue filters, a review-only plan builder, named 2D/3D memory nodes, color-coded capability states and rig readiness. GitHub renders this README and its SVG banner; the interactive HTML requires a browser or the Android app.
 
 ## A connected engineering system
 
