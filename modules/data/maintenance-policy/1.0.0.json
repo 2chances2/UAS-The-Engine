@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "maintenance-policy",
+  "version": "1.0.0",
+  "description": "Informational maintenance guidance; no executable commands",
+  "rules": [
+    "Protect OEM, verified boot, security and authorization services",
+    "Inspect only EvoXTV-owned cache and explicitly selected files",
+    "Keep credentials, models, local database, recovery and release artifacts",
+    "Use exact hash matches to qualify redundant transport files",
+    "Respect Android permission dialogs; no automatic security bypass"
+  ],
+  "resource_policy": {
+    "minimum_inference_ram_mib": 650,
+    "emergency_reserve_mib": 350,
+    "max_concurrent_inference": 1
+  }
+}
