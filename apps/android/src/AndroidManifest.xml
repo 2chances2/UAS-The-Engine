@@ -4,7 +4,9 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
     <queries>
+        <intent><action android:name="android.intent.action.VIEW"/><data android:mimeType="application/vnd.android.package-archive"/></intent>
         <package android:name="com.phlox.tvwebbrowser"/>
         <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/></intent>
         <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/></intent>
@@ -33,6 +35,8 @@
         </activity>
         <activity android:name="org.evoxtv.app.DeviceIntelligenceActivity" android:exported="false"/>
         <activity android:name="org.evoxtv.app.ReleaseCheckActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.ToolSetupActivity" android:exported="false"/>
+        <provider android:name="org.evoxtv.app.VerifiedApkProvider" android:authorities="EVOXTV_PACKAGE.verified" android:exported="false" android:grantUriPermissions="true"/>
         <activity android:name="org.evoxtv.app.MissionActivity" android:exported="false"/>
         <activity android:name="org.evoxtv.app.MissionGraphActivity" android:exported="false"/>
         <service android:name="org.evoxtv.app.SampleJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>

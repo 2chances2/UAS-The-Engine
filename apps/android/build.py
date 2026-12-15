@@ -27,7 +27,7 @@ def main():
     work=base/('build-'+str(time.time_ns()));work.mkdir(mode=0o700)
     def run(cmd,env=None,timeout=120):
         r=subprocess.run([str(x) for x in cmd],capture_output=True,text=True,env=env,timeout=timeout)
-        if r.returncode:raise RuntimeError(pathlib.Path(str(cmd[0])).name+' failed: '+str(r.returncode))
+        if r.returncode:raise RuntimeError(pathlib.Path(str(cmd[0])).name+' failed: '+str(r.returncode)+' '+r.stderr[:2500])
         return r.stdout
     keys=base/'development-signing';keys.mkdir(mode=0o700,exist_ok=True)
     ks=keys/'development.p12';pf=keys/'local-pass'
@@ -42,10 +42,10 @@ def main():
     for edition in ('light','full'):
         d=work/edition;d.mkdir();shutil.copytree(src/'res',d/'res')
         (d/'res/values/name.xml').write_text('<resources><string name="app_name">UAS TV '+edition.title()+'</string></resources>')
-        (d/'AndroidManifest.xml').write_text((src/'AndroidManifest.xml').read_text().replace('<manifest ','<manifest package="org.evoxtv.app.'+edition+'" ',1))
+        (d/'AndroidManifest.xml').write_text((src/'AndroidManifest.xml').read_text().replace('<manifest ','<manifest package="org.evoxtv.app.'+edition+'" ',1).replace('EVOXTV_PACKAGE','org.evoxtv.app.'+edition))
         (d/'classes').mkdir();(d/'dex').mkdir()
-        (d/'BuildConfig.java').write_text('package org.evoxtv.app; public final class BuildConfig { public static final boolean FULL='+str(edition=='full').lower()+'; public static final String VERSION_NAME="0.1.0-alpha.11"; }')
-        run(['aapt','package','-f','-M',d/'AndroidManifest.xml','-S',d/'res','-A',src/'assets','-I',args.sdk,'-F',d/'base.apk','--min-sdk-version','26','--target-sdk-version','35','--version-code','11','--version-name','0.1.0-alpha.11'])
+        (d/'BuildConfig.java').write_text('package org.evoxtv.app; public final class BuildConfig { public static final boolean FULL='+str(edition=='full').lower()+'; public static final String VERSION_NAME="0.1.0-alpha.12"; }')
+        run(['aapt','package','-f','-M',d/'AndroidManifest.xml','-S',d/'res','-A',src/'assets','-I',args.sdk,'-F',d/'base.apk','--min-sdk-version','26','--target-sdk-version','35','--version-code','12','--version-name','0.1.0-alpha.12'])
         run(['javac','--release','8','-cp',args.sdk,'-d',d/'classes',d/'BuildConfig.java',*list((src/'java').rglob('*.java'))])
         with zipfile.ZipFile(d/'classes.jar','w',zipfile.ZIP_DEFLATED) as z:
             for f in (d/'classes').rglob('*.class'):z.write(f,f.relative_to(d/'classes'))
@@ -53,7 +53,7 @@ def main():
         with zipfile.ZipFile(d/'base.apk','a',zipfile.ZIP_STORED) as z:
             for f in (d/'dex').glob('classes*.dex'):z.write(f,f.name)
         run(['zipalign','-f','4',d/'base.apk',d/'aligned.apk'])
-        apk=work/('UAS-TV-'+edition.title()+'-0.1.0-alpha.11.apk')
+        apk=work/('dev131-evoxtv-v0.1.0-alpha.12-'+edition+'-universal.apk')
         run(['apksigner','sign','--ks',ks,'--ks-key-alias','evoxtv-development','--ks-pass','env:UAS_BUILD_KS_PASS','--key-pass','env:UAS_BUILD_KS_PASS','--out',apk,d/'aligned.apk'],env)
         run(['apksigner','verify','--verbose',apk]);run(['zipalign','-c','4',apk])
         badging=run(['aapt','dump','badging',apk])
@@ -62,14 +62,14 @@ def main():
         if 'org.evoxtv.app.MainActivity' not in xml or 'android.intent.category.LAUNCHER' not in xml or 'android.intent.category.LEANBACK_LAUNCHER' not in xml:raise RuntimeError('activity or launcher mismatch')
         permissions=run(['aapt','dump','permissions',apk])
         declared=[l for l in permissions.splitlines() if 'uses-permission:' in l]
-        if len(declared)!=3 or not all(any(p in l for l in declared) for p in ('android.permission.RECEIVE_BOOT_COMPLETED','android.permission.POST_NOTIFICATIONS','android.permission.INTERNET')):raise RuntimeError('unexpected permissions')
+        if len(declared)!=4 or not all(any(p in l for l in declared) for p in ('android.permission.RECEIVE_BOOT_COMPLETED','android.permission.POST_NOTIFICATIONS','android.permission.INTERNET','android.permission.REQUEST_INSTALL_PACKAGES')):raise RuntimeError('unexpected permissions')
         with zipfile.ZipFile(apk) as z:
             if z.testzip() or 'classes.dex' not in z.namelist():raise RuntimeError('APK structure')
             if any(n.startswith('lib/') or n.endswith('.sh') or n.endswith('.apk') for n in z.namelist()):raise RuntimeError('unexpected payload')
-        result={'edition':edition,'filename':apk.name,'bytes':apk.stat().st_size,'sha256':sha256(apk),'signature_verified':True,'alignment_verified':True,'permissions':3,'activity':'org.evoxtv.app.MainActivity'}
+        result={'edition':edition,'filename':apk.name,'bytes':apk.stat().st_size,'sha256':sha256(apk),'signature_verified':True,'alignment_verified':True,'permissions':4,'activity':'org.evoxtv.app.MainActivity'}
         results.append(result);print(json.dumps(result),flush=True)
     receipt={'source_revision':args.source_revision,'build':'PASS','artifacts':results,'signing':'local development only','physical':'NOT_RUN'}
     (work/'receipt.json').write_text(json.dumps(receipt,indent=2))
-    (base/'latest-alpha11-build').write_text(work.name)
+    (base/'latest-alpha12-build').write_text(work.name)
     print(json.dumps(receipt),flush=True)
 if __name__=='__main__':main()
