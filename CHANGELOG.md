@@ -1,3 +1,11 @@
+# DEV136 — 1.0.0-alpha.1 (2026-12-15)
+
+Major prerelease: conventional terminal installer, Full spatial and Lite monitor, embedded verified SQLite catalog, native five-step workflows with progress, scoped permission inventory, persistent SQLite evidence and periodic local monitoring. Both final builds installed and both workflows passed; Lite scheduled evidence verified. Local npm and selected MCP operations updated to the current release. No full toolchain inside APK, no embedded LLM, no stable claim. [Qualification](releases/dev136/README.md).
+
+![Actual final Lite workflow](docs/assets/screenshots/1.0.0-alpha.1/dev136-evoxtv-v1.0.0-alpha.1-lite-workflow.png)
+
+---
+
 # DEV135 — 0.1.0-alpha.15 (2026-12-15)
 
 Offline native Android scanning, installed APK fingerprint and persistent SQLite receipts; local shell engine, FFmpeg/scrcpy/Go/Rust workloads qualified on ARM32. 80 new packages, 14 runtime checks passed; 13 MCP tools (four new stdio tests passed). Both APKs installed and both native scans verified. Full APK SHA matches distribution; SQLite history persists after restart. Private backup of 545 historical files and package archives retained locally. No stable certification or authenticated update claim. [Qualification and source](releases/dev135/README.md).

@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0-alpha.1",
+  "source_revision": "dev136-embedded-catalog-r2",
+  "build": "PASS",
+  "version_code": 16,
+  "artifacts": [
+    {
+      "filename": "dev136-evoxtv-v1.0.0-alpha.1-light-universal.apk",
+      "sha256": "9770ef0329f087870dd26186022ce0cf43b5c5396cb3100bb112f4e96ac8d1dd",
+      "edition": "light",
+      "bytes": 697542,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    },
+    {
+      "filename": "dev136-evoxtv-v1.0.0-alpha.1-full-universal.apk",
+      "sha256": "255a48f0a4a1fca63fd9afe2b63fa65643f227e10aa41166cf779a0e2e0c016a",
+      "edition": "full",
+      "bytes": 697542,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    }
+  ],
+  "physical": {
+    "reference": "TCL Android 11 ARM32",
+    "install_both": "PASS",
+    "terminal_installer_both": "PASS",
+    "lite_workflow": "5/5 PASS",
+    "full_workflow": "5/5 PASS",
+    "installed_fingerprints": "2/2 PASS",
+    "lite_monitor_job": "PASS",
+    "lite_monitor_sqlite": "PASS",
+    "lite_evidence_count": 19,
+    "full_spatial_startup": "PASS",
+    "lite_launch_ms": 765,
+    "full_launch_ms": 742,
+    "permission_dialog": "PASS initial revision",
+    "arm64": "NOT_RUN",
+    "authenticated_update": "NOT_RUN",
+    "apk_mcp_pairing": "NOT_RUN",
+    "network_disconnection": "NOT_RUN"
+  },
+  "catalog": {
+    "source_commit": "33ba37075a03584bbe886b5a538f74f7390838d391388f3076be523b9d3b07bc",
+    "records": 548,
+    "brands": 236,
+    "documents": 11,
+    "bytes": 421888,
+    "sha256": "e0a9c7f933f7e72c283feea6d3888d810ad84a1f564f05592a2cdf00390c1db1",
+    "reference_match": "4/5; candidate not certified"
+  },
+  "host": {
+    "tools": 13,
+    "npm_current_artifacts": "4/4 PASS",
+    "mcp_stdio_selected": "6/6 PASS",
+    "external_runtimes": "Termux; not embedded"
+  },
+  "signing": "development certificate continuity; not production certification"
+}
