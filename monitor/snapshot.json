@@ -2,7 +2,7 @@
   "schema": 1,
   "monitor_version": "0.1.0",
   "recorded_date": "2026-12-15",
-  "freshness": "repository records read during this session; physical evidence is historical unless explicitly labeled",
+  "freshness": "UMG R1 evidence refreshed 2026-12-15; other project and governance observations retained from prior snapshot, not revalidated",
   "projects": [
     {
       "id": "evoxtv",
@@ -133,10 +133,10 @@
       "id": "gateway",
       "name": "Message Gateway",
       "repository": "UAS-Message-Gateway",
-      "version": "0.1.13",
-      "stage": "R3",
+      "version": "0.1.14",
+      "stage": "R1",
       "release": "HOLD",
-      "evidence_scope": "local operations and partial provider qualification; no live delivery",
+      "evidence_scope": "R1 readiness assessment, 2026-12-15 21:17 UTC physical local monitor validation; no production candidate or live provider receipt",
       "metrics": [
         {
           "name": "connection registry",
@@ -148,18 +148,37 @@
           "name": "development priorities",
           "passed": 3,
           "total": 14,
-          "scope": "repository statuses, not new tests"
+          "scope": "whole-assignment registry; 6 PARTIAL and 5 HOLD"
+        },
+        {
+          "name": "local monitor alert fixtures",
+          "passed": 4,
+          "total": 4,
+          "scope": "physical isolated scenarios, v0.1.14"
+        },
+        {
+          "name": "local receipt freshness",
+          "passed": 3,
+          "total": 3,
+          "scope": "manually triggered scheduled run 21:16:46 UTC"
+        },
+        {
+          "name": "full release privacy controls",
+          "passed": 0,
+          "total": 12,
+          "scope": "exact candidate scope unavailable; scoped local proofs retained"
         }
       ],
       "blockers": [
-        "live authorized provider routes",
-        "workload budgets and fresh recurring health evidence",
-        "off-device restore, privacy and production acceptance"
+        "No full candidate manifest, artifact digest or production target",
+        "Independent recovery, off-device restore and updated monitor automatic recurrence",
+        "Live provider authorization, scanner-result evidence and transfer",
+        "Full twelve-control privacy and production acceptance"
       ],
       "sources": [
+        "https://github.com/2chances2/UAS-Message-Gateway/blob/main/reports/v0.1.14-r1-readiness.md",
         "https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/development-priorities.json",
-        "https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/connection-qualification.json",
-        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+        "https://github.com/2chances2/UAS-Message-Gateway/blob/main/registry/connection-qualification.json"
       ]
     }
   ],
