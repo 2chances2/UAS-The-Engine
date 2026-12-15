@@ -8,6 +8,10 @@
 
 > **Experimental, not a custom ROM.** EvoXTV is independent of Evolution X and manufacturers. No device has full stable qualification. Catalog IDs are not supported devices. Hardware calibration, security, media and accessibility take priority.
 
+## DEV130 · Alpha.11
+
+[Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.11) · [Distribution](releases/dev130/) · DEV128 visual foundation, live scanner and browser integration. Publication verified separately through GitHub Actions.
+
 ## DEV129 · Device intelligence
 
 **[Alpha.10 — published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10)** — Live device scans, package-aware recommendations, collapsible icon navigation and real GitHub release checks. Both editions installed on the ARM32 reference. Private GitHub authentication and full notification delivery remain unqualified.
