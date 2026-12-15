@@ -2,9 +2,11 @@
   "schema_version": 1,
   "canonical_repository": "2chances2/UAS-The-Engine",
   "branch": "main",
-  "release_version": "1.0.1",
+  "release_version": "1.0.2",
   "files": [
-    "docs/memory/Universal-Memory-and-Research-Loop-v1.0.1.md"
+    "docs/memory/Universal-Memory-and-Research-Loop-v1.0.1.md",
+    "docs/memory/Universal-Memory-and-Research-Loop-v1.0.2.md"
   ],
-  "policy": "Immutable versioned documents; copy missing approved files only; compare exact content; never overwrite differing copies; never execute archived content; no raw archives or secrets in GitHub."
+  "policy": "Immutable versioned documents; copy missing approved files only; compare exact content; never overwrite differing copies; never execute archived content; no raw archives or secrets in GitHub.",
+  "scope": "All owned private non-archived repositories with write access, including future projects. Research tools are reusable engineering capabilities, not automatic dependencies."
 }
