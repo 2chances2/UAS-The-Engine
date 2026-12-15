@@ -37,8 +37,10 @@ public final class MainActivity extends Activity {
     private String page="Overview";
     private AdaptiveLayout layout;
     private final java.util.Map<String,Button> navButtons=new java.util.LinkedHashMap<>();
-    private static String parentOf(String p){
-        switch(p){case "Device":case "Capabilities":case "Terminal":return "Device & tools";case "Packages":case "Firmware":case "Manufacturers":return "Apps & firmware";case "Memory":case "Automation":case "Resources":return "Automation hub";case "Updates":case "Privacy":return "Settings";default:return p;}
+    private boolean advanced;
+    private String parentOf(String p){
+        if(!advanced){switch(p){case "Packages":case "Firmware":case "Capabilities":return "Device";case "Memory":case "Automation":case "Resources":case "Manufacturers":return "Tasks";case "Privacy":case "Updates":return "Settings";default:return p;}}
+        switch(p){case "Capabilities":return "Device";case "Terminal":case "Firmware":return "Tools";case "Packages":return "Applications";case "Memory":case "Resources":case "Manufacturers":return "Automation";case "Updates":case "Privacy":return "Settings";default:return p;}
     }
 
     @Override public void onCreate(Bundle state) {
@@ -70,7 +72,8 @@ public final class MainActivity extends Activity {
         }else{
             root.addView(label("EvoXTV  •  "+(BuildConfig.FULL?"Full":"Light"),layout.title,blue,true));
         }
-        String[] pages={"Overview","Device & tools","Apps & firmware","Automation hub","Settings"};
+        advanced=GuidedPolicy.advanced(BuildConfig.FULL,getPreferences(MODE_PRIVATE).getBoolean("advanced",false));
+        String[] pages=GuidedPolicy.menus(advanced);
         Button first=null;
         for(String p:pages){
             Button btn=button(p,()->show(p));
@@ -98,7 +101,7 @@ public final class MainActivity extends Activity {
         root.addView(scroll,layout.stacked?new LinearLayout.LayoutParams(-1,0,1f):new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
         String restored=state==null?"Overview":state.getString("page","Overview");
-        if(!BuildConfig.FULL && !java.util.Arrays.asList(pages).contains(restored) && !java.util.Arrays.asList("Device","Packages","Memory","Updates","Privacy").contains(restored))restored="Overview";
+        if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy").contains(restored))restored="Overview";
         show(restored);
         Button selected=navButtons.get(parentOf(restored));
         if(selected!=null)selected.requestFocus();else if(first!=null)first.requestFocus();
@@ -141,43 +144,54 @@ public final class MainActivity extends Activity {
                 item("EvoXTV • "+BuildConfig.VERSION_NAME,"Experimental native app. No firmware changes, external AI or automated installation.");
                 JSONObject summary=obj("summary");
                 item("Research catalog",summary.optString("catalog_ids","Unknown")+" catalog IDs; "+summary.optString("stable_supported_devices","Unknown")+" stable qualified devices. Historical snapshot only.");
-                item("Engineering mission","Preserve native applications, vendor security, DRM, display and audio functionality.");
+                item("Guided operation","EvoXTV selects relevant checks from device state. Tools are managed separately; no manual commands are needed for basic checks.");
+                body.addView(button("Check my device",()->show("Device")));
+                body.addView(button("Review recommended tasks",()->show(advanced?"Automation":"Tasks")));
                 long[] ram=Diagnostics.memory(this);
                 item("Local device health",ram[1]+" MiB RAM available · "+Diagnostics.freeMiB(this)+" MiB free storage");
                 item("Background sampling",SampleJob.state(this));
                 body.addView(button("Open local memory",()->show("Memory")));
                 break;
-            case "Device & tools":
+            case "Tools":
                 item("Device detection","Live Android API and local resource observations; no privilege assumed.");
                 item("Host control plane","Offline. Signed plan policy candidate exists; no provisioned trust key or GitHub transport.");
                 body.addView(button("Device and display metrics",()->show("Device")));
+                item("Firmware changes",GuidedPolicy.firmware());
+                body.addView(button("Firmware catalog",()->show("Firmware")));
                 if(BuildConfig.FULL){
                     body.addView(button("Capabilities",()->show("Capabilities")));
                     body.addView(button("Diagnostic terminal",()->show("Terminal")));
                 }
                 break;
-            case "Apps & firmware":
+            case "Applications":
                 body.addView(button("Optional packages",()->show("Packages")));
                 if(BuildConfig.FULL){
                     body.addView(button("Firmware catalog",()->show("Firmware")));
                     body.addView(button("Manufacturers",()->show("Manufacturers")));
                 }
                 break;
-            case "Automation hub":
+            case "Tasks":
+                item("Control connection","Offline — GitHub instructions are not connected yet.");
+                item("Recommended monitoring",GuidedPolicy.sampling(Build.VERSION.SDK_INT,Diagnostics.thermal(this),Diagnostics.memory(this)[1],Diagnostics.freeMiB(this),SampleJob.enabled(this)));
+                item("Firmware changes",GuidedPolicy.firmware());
                 item("Background host",SampleJob.state(this));
                 item("Last job",SampleJob.lastResult(this));
                 body.addView(button("Local memory and schedule",()->show("Memory")));
-                if(BuildConfig.FULL){
+                if(advanced){
                     body.addView(button("AI workflows and rigs",()->show("Automation")));
                     body.addView(button("Resources",()->show("Resources")));
                 }
                 break;
             case "Settings":
+                item("Workspace",advanced?"Advanced — tools visible":"Guided — technical tools hidden");
+                if(BuildConfig.FULL)body.addView(button(advanced?"Return to guided mode":"Show advanced workspace",()->{getPreferences(MODE_PRIVATE).edit().putBoolean("advanced",!advanced).apply();recreate();}));
+                body.addView(button("Background monitoring",()->show("Memory")));
                 item("Adaptive display",getResources().getConfiguration().screenWidthDp+" × "+getResources().getConfiguration().screenHeightDp+" dp; "+getResources().getDisplayMetrics().densityDpi+" logical DPI · "+layout.mode+" · font scale "+getResources().getConfiguration().fontScale);
                 body.addView(button("Update channels",()->show("Updates")));
                 body.addView(button("Privacy",()->show("Privacy")));
                 break;
             case "Device":
+                if(!advanced)body.addView(button("Review compatible applications",()->show("Packages")));
                 PackageManager pm=getPackageManager();
                 item("Android","Version "+Build.VERSION.RELEASE+" • API "+Build.VERSION.SDK_INT);
                 item("Application ABI",Arrays.toString(Build.SUPPORTED_ABIS));
@@ -211,7 +225,7 @@ public final class MainActivity extends Activity {
                 item("Hardware identity","Exact PCB, panel and firmware qualification require independent evidence. No unique ID or raw log collection.");
                 break;
             case "Capabilities":
-                if(BuildConfig.FULL) showRecords("capabilities");break;
+                if(advanced) showRecords("capabilities");break;
             case "Firmware":
                 if(BuildConfig.FULL){
                     JSONArray fw=arr("firmware");
@@ -240,7 +254,12 @@ public final class MainActivity extends Activity {
                 item("Scheduling limits","Android may defer work, especially during standby or force-stop. No continuous CPU loop, network or automatic elevated commands.");
                 break;
             case "Automation":
-                if(BuildConfig.FULL){
+                if(advanced){
+                    item("Control connection","Offline — GitHub workflow transport not connected.");
+                    item("Background monitoring",SampleJob.state(this));
+                    body.addView(button("Memory and scheduler",()->show("Memory")));
+                    body.addView(button("Manufacturer intelligence",()->show("Manufacturers")));
+                    body.addView(button("Engineering resources",()->show("Resources")));
                     JSONArray modules=arr("agent_modules");
                     for(int i=0;i<modules.length();i++){
                         JSONObject m=modules.optJSONObject(i);if(m==null)continue;

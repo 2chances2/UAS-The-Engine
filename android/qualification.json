@@ -56,5 +56,14 @@
     "receipt": "evidence/0.1.0-alpha.4.json",
     "physical": "NOT_INSTALLED_OR_LAUNCHED; foreground not EvoXTV",
     "prior_artifacts": "alpha.2 and alpha.3 verified preserved"
+  },
+  "guided_candidate": {
+    "version": "0.1.0-alpha.5",
+    "status": "SOURCE_CANDIDATE",
+    "default": "GUIDED",
+    "advanced": "FULL_OPT_IN",
+    "github_transport": "NOT_CONNECTED",
+    "apk": "NOT_BUILT",
+    "tests": "PENDING"
   }
 }

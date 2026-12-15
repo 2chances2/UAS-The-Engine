@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "version": "0.1.0-alpha.5",
+  "default_workspace": "GUIDED",
+  "guided_menus": [
+    "Overview",
+    "Device",
+    "Tasks",
+    "Settings"
+  ],
+  "advanced_full_menus": [
+    "Overview",
+    "Device",
+    "Applications",
+    "Tools",
+    "Automation",
+    "Settings"
+  ],
+  "workflow_lifecycle": [
+    "detect non-identifying state",
+    "select exact compatible workflow or generic read-only fallback",
+    "verify signed approved plan",
+    "evaluate current local permissions and resource gates",
+    "display plain-language purpose and obtain consent when required",
+    "dispatch typed qualified adapter",
+    "record sanitized outcome",
+    "reevaluate"
+  ],
+  "github_status": "design only; transport not implemented",
+  "example_workflows": [
+    {
+      "id": "device-baseline",
+      "match": "generic Android TV",
+      "operations": [
+        "READ_STATUS",
+        "READ_DISPLAY",
+        "READ_CAPABILITIES"
+      ],
+      "visibility": "one guided task"
+    },
+    {
+      "id": "optional-monitoring",
+      "match": "local consent and adequate resources",
+      "operations": [
+        "SAMPLE_LOCAL"
+      ],
+      "visibility": "optional guided task"
+    }
+  ],
+  "blocked": [
+    "firmware modification",
+    "arbitrary shell",
+    "root acquisition",
+    "unqualified privileged actions"
+  ],
+  "privacy": "No unique device identifiers or raw private logs. Advanced visibility never grants permission. Show action purpose, reason, approval and outcome in both modes."
+}

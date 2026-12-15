@@ -1,0 +1,3 @@
+# Guided device operation
+
+Default guided mode shows four primary menus. Full advanced workspace exposes six only after user selection. Technical tools are hidden from the default navigation, not from authorization or audit. The GitHub control plane is intended to provide signed declarative device-specific task plans via an authenticated bridge; no remote transport or dispatch is implemented yet. Local policy determines eligibility independently. Background sampling remains optional; firmware changes remain HOLD. Never interpret an advanced workspace toggle as a privilege grant. Preserve native adaptive layout and historical artifacts.
