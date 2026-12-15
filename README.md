@@ -1,26 +1,26 @@
-## DEV134 · Spatial engineering
+<p align="center"><a href="docs/site/index.html"><img src="docs/assets/evoxtv-spatial-banner.svg" alt="EvoXTV spatial engineering" width="1200"></a></p>
 
-**EvoXTV 0.1.0-alpha.14** — unified 3D startup, live device cards, encrypted access vault and new launcher icon. Both universal APKs installed on ARM32 reference; private update authorization and persistence qualification pending.
+# EvoXTV · Spatial Engineering
 
-![Physical TV spatial startup](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-spatial.png)
+**Independent Android TV modernization, diagnostics and recovery engineering.** Unified 3D memory, device intelligence, tools and production control.
 
-[Unified website](docs/site/index.html) · [Light APK](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk) · [Full APK](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk) · [Release qualification](releases/dev134/README.md)
+[Spatial command center](docs/site/index.html) · [Published alpha.14](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.14) · [Device database](docs/site/devices.html) · [Changelog](CHANGELOG.md) · [Engineering system](docs/engineering-system.md)
 
-## DEV132 · Resource hub
+> Experimental private prerelease. Not a custom ROM. No stable device certification. Live TV operations require the Android app; website renders repository snapshots.
 
-[Alpha.13 distribution](releases/dev132/) · [Local tools](tools/local-runtime/) · [Physical screenshots and changelog](CHANGELOG.md)
+## DEV134 · Alpha.14
 
-![Actual EvoXTV Three.js workspace](docs/assets/screenshots/alpha.12/dev132-evoxtv-v0.1.0-alpha.12-3d.png)
+![Actual physical TV spatial startup](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-spatial.png)
 
-<p align="center"><a href="docs/site/dev128-command-center.html"><img src="docs/assets/dev127-command-center.svg" alt="EvoXTV mission control: real engineering memory graph and progress" width="1200"></a></p>
+![Actual live device control](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-live-control.png)
 
-# EvoXTV / Command Center
+[Full APK](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk) · [Light APK](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk) · [Complete source](releases/dev134/distribution/dev134-evoxtv-v0.1.0-alpha.14-source.tar.gz) · [Checksums](releases/dev134/distribution/SHA256SUMS) · [Qualification](releases/dev134/README.md)
 
-**Extend the life of Android TV hardware.** Independent modernization, diagnostics, recovery engineering and accessible TV-native control. Developed in the United States for worldwide device research.
+3D startup and live device cards verified on the TCL ARM32 reference. Both editions installed. Android Keystore credential vault and saved-token updater implemented; persistence and authenticated installation remain untested.
 
-[Explore Mission Control](docs/site/dev128-command-center.html) · [Project archive](docs/site/index.html) · [Device database](docs/site/devices.html) · [Engineering system](docs/engineering-system.md) · [Mission](docs/mission.md)
+## DEV132 / DEV133 · Resource hub and local engine
 
-> **Experimental, not a custom ROM.** EvoXTV is independent of Evolution X and manufacturers. No device has full stable qualification. Catalog IDs are not supported devices. Hardware calibration, security, media and accessibility take priority.
+[Alpha.13 distribution](releases/dev132/) · [Local tools](tools/local-runtime/) · [Historical physical evidence](CHANGELOG.md)
 
 ## DEV131 · 3D and installation center
 

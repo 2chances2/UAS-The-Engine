@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV134 / alpha.14
+
+[Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.14). Both APKs compiled and installed; Full spatial startup and live device cards verified on ARM32. New icon and shared website source committed; browser hosting not verified. Encrypted vault implemented, secure pairing dialog opened; persisted session and authenticated update not tested. Native utility fallback retained, no firmware changes, no queue promotions. [Qualification](releases/dev134/README.md).
+
+---
+
 # Current application checkpoint — DEV133 / alpha.13
 
 [Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.13); download verification passed. Both APKs installed on ARM32 reference. DEV133 host extension verified Full native pairing (9 tools), runtime scan and actual npm release validation (3 artifacts), with locked semver 7.7.3. No APK rebuild. ARM64, Light UI, authenticated GitHub update and in-app installation remain unqualified. [Changelog](CHANGELOG.md) · [Local runtime](tools/local-runtime/). No firmware changes or queue promotions.
