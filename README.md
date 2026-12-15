@@ -36,7 +36,7 @@ flowchart LR
 
 The canonical registry snapshot records **548 catalog IDs**, 441 provisional brand mappings, 107 unresolved, 44 scoped capability records and 1 scoped physical reference. The parent queue is 60/130 evaluated (21 PASS, 37 PARTIAL, 2 HOLD, 70 QUEUED). The separate DEV124 overlay is 3 PASS / 12 PARTIAL / 5 HOLD; do not add it to parent counts without reconciliation.
 
-DEV125 local engineering receipt: both alpha.6 APKs installed on the reference TV; Google Home and tvQuickActions actions verified via ADB, Full cold launch reported 814 ms. DEV126 local MCP stdio device read and cached registry tools tested. Direct authenticated GitHub transport, Android app-to-MCP pairing, full regression and stable qualification remain incomplete.
+DEV126 local engineering receipt: alpha.7 Light and Full installed; Full app paired with the local MCP engine, live hardware and cached GitHub project status read through the application, and Three.js memory graph rendered on the physical TCL. Direct authenticated GitHub transport, full physical remote and regression qualification remain incomplete. [Scoped qualification](releases/dev126/qualification.md).
 
 ## Releases & stewardship
 
