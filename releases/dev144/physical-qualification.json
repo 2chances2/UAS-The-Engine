@@ -1,0 +1,54 @@
+{
+  "checkpoint": "DEV144 / 1.0.0-alpha.8",
+  "source_commit": "e03731f8f210afd154a41a65f96e96274f6da16dcd576d32506b96699d259f18",
+  "java_compile": "PASS",
+  "manifest_permissions_unchanged": true,
+  "artifacts": [
+    {
+      "edition": "lite",
+      "bytes": 216892842,
+      "sha256": "b606c8a492cf490ce0ec44caf8ebad12eeb5ff51a8672b9cb9845d863234a169",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "installed_version_code": 23,
+      "installed_version_name": "1.0.0-alpha.8"
+    },
+    {
+      "edition": "full",
+      "bytes": 216896938,
+      "sha256": "df0395e3291ceb3f5aeea089778f318049bcb8909656db51d642f32677c80769",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "installed_version_code": 23,
+      "installed_version_name": "1.0.0-alpha.8"
+    }
+  ],
+  "physical_reference": {
+    "lite_first_launch_screen": "PASS",
+    "developer_options_observed": "ON",
+    "adb_setting_observed": "ON",
+    "lite_continue_without_new_grants": "PASS",
+    "lite_workflow": {
+      "completed": 5,
+      "errors": 0,
+      "scan": "PASS",
+      "catalog": "PASS; candidate not certified",
+      "access": "PASS",
+      "fingerprint": "RECORDED, matches signed APK hash",
+      "storage": "PASS"
+    },
+    "full_first_launch_activity": "observed",
+    "monitor_preference": "preserved",
+    "development_transport": "preserved",
+    "shizuku_server": "running"
+  },
+  "scope": "Existing prepared TCL reference, not clean stock. Continuation preference does not itself disable already-authorized access. No new grant, reboot, clean-device installation, physical stock certification or release publication claimed.",
+  "stock_qualification": "0/15 physically verified on clean stock TV; all 15 mandatory, retained",
+  "unverified": [
+    "native local AI without Termux",
+    "local update picker end-to-end",
+    "boot recovery after real reboot",
+    "full edition continuation and regression",
+    "clean stock device tests"
+  ]
+}
