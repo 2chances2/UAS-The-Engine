@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "checkpoint": "DEV144 / 1.0.0-alpha.8 candidate",
+  "policy": "Additive mandatory stock-device acceptance gate. Preserve all engineering controls. No forced permission grants, debugging changes, app removal, factory reset, or weakening existing security. Test clean state on a separate stock TV or equivalent isolated fixture; physical stock-TV qualification is separate from source and fixture evidence.",
+  "tests": [
+    {
+      "id": "STOCK-01",
+      "name": "Clean APK installation without ADB",
+      "acceptance": "Use Android package installer with verified same-edition artifact on stock rig",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-02",
+      "name": "Developer Options disabled",
+      "acceptance": "Observe disabled state and launch stock features",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-03",
+      "name": "USB and wireless debugging disabled",
+      "acceptance": "Observe disabled settings; confirm no ADB dependence",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-04",
+      "name": "Shizuku and Termux absent",
+      "acceptance": "Test clean stock rig without either package",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-05",
+      "name": "First launch without internet",
+      "acceptance": "Open app and complete local workflow with network unavailable",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-06",
+      "name": "Automatic hardware detection",
+      "acceptance": "Compare public Android measurements with reference",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-07",
+      "name": "Offline database functionality",
+      "acceptance": "Match device and write/read local receipts offline",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-08",
+      "name": "Native local AI inference",
+      "acceptance": "Run on-device sandbox inference without Termux, ADB or network",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-09",
+      "name": "Permission-denial recovery",
+      "acceptance": "Decline optional permissions, verify core workflow and reopen setup",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-10",
+      "name": "Background monitoring",
+      "acceptance": "Enable supported local job; observe resource-gated receipt",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-11",
+      "name": "Reboot and state restoration",
+      "acceptance": "Verify boot receipt and prior monitoring preference on stock rig",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-12",
+      "name": "Remote-control navigation",
+      "acceptance": "Exercise every setup and core control with D-pad",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-13",
+      "name": "APK update without ADB",
+      "acceptance": "Select trusted local newer APK, verify hash/package/signer/version, confirm native installer",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-14",
+      "name": "Adaptive performance testing",
+      "acceptance": "Measure latency, memory and thermal response",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    },
+    {
+      "id": "STOCK-15",
+      "name": "No crashes when advanced services are missing",
+      "acceptance": "Verify graceful degradation across core workflow and reboot",
+      "physical_stock_status": "NOT_RUN",
+      "evidence": null
+    }
+  ],
+  "startup": {
+    "profiles": [
+      "stock",
+      "guided engineering"
+    ],
+    "first_launch": "Review observed developer/debug/permission states, explain optional supported settings, allow continue in stock mode",
+    "on_resume": "Re-read states and local authorization receipts; distinguish settings enabled from actual connection",
+    "on_boot": "Restore previously enabled monitor only; no forced settings screens",
+    "required": "Respect denial and revocation; never treat unknown OEM settings as disabled or authorized"
+  }
+}
