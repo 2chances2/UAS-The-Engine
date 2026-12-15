@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "candidate": {
+    "revision": "DEV145",
+    "version": "1.0.0-alpha.9",
+    "versionCode": 24,
+    "status": "unqualified"
+  },
+  "baseline": {
+    "revision": "DEV144",
+    "version": "1.0.0-alpha.8",
+    "versionCode": 23,
+    "artifacts": [
+      {
+        "edition": "lite",
+        "sha256": "b606c8a492cf490ce0ec44caf8ebad12eeb5ff51a8672b9cb9845d863234a169"
+      },
+      {
+        "edition": "full",
+        "sha256": "df0395e3291ceb3f5aeea089778f318049bcb8909656db51d642f32677c80769"
+      }
+    ],
+    "hashEvidence": "prior build log; reverify bytes before use"
+  },
+  "rollback": {
+    "automatic": false,
+    "status": "HOLD",
+    "requirements": [
+      "verify artifact bytes and signer",
+      "verify package identity and data backup",
+      "use supported Android downgrade or user-approved recovery path",
+      "no uninstall or data loss without explicit approval"
+    ]
+  }
+}
