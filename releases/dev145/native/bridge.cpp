@@ -7,9 +7,10 @@
 #include <algorithm>
 #include <thread>
 #include <fstream>
+#include <sstream>
 static int choose_threads(){
  std::ifstream f("/proc/meminfo"); std::string key; long kb; std::string unit;
- while(f>>key>>kb>>unit){if(key=="MemAvailable:")return kb>=786432 && std::thread::hardware_concurrency()>=2 ? 2 : 1;}
+ std::string line; while(std::getline(f,line)){std::istringstream row(line); if(row>>key>>kb>>unit && key=="MemAvailable:")return kb>=786432 && std::thread::hardware_concurrency()>=2 ? 2 : 1;}
  return 1;
 }
 static std::mutex lock;
@@ -32,10 +33,10 @@ extern "C" JNIEXPORT jbyteArray JNICALL Java_org_evoxtv_app_NativeAi_infer(JNIEn
  std::unique_ptr<llama_context,decltype(&llama_free)> context(llama_init_from_model(m,cp),llama_free);
  auto* c=context.get(); std::string out;
  if(c){
- auto* v=llama_model_get_vocab(m); std::vector<llama_token> t(cp.n_ctx-32);
+ auto* v=llama_model_get_vocab(m); std::vector<llama_token> t(128);
  int n=llama_tokenize(v,input.data(),input.size(),t.data(),t.size(),true,false);
  if(n>0&&n<=static_cast<int>(t.size())){
- bool decoded=true; for(int off=0;off<n;off+=128){if(llama_decode(c,llama_batch_get_one(t.data()+off,std::min(128,n-off)))!=0){decoded=false;break;}}
+ bool decoded=llama_decode(c,llama_batch_get_one(t.data(),n))==0;
  std::unique_ptr<llama_sampler,decltype(&llama_sampler_free)> sampler(decoded?llama_sampler_init_greedy():nullptr,llama_sampler_free);
  auto* s=sampler.get();
  if(s){for(int i=0;i<32;i++){auto id=llama_sampler_sample(s,c,-1);if(llama_vocab_is_eog(v,id))break;char b[256];int k=llama_token_to_piece(v,id,b,sizeof(b),0,false);if(k>0)out.append(b,k);if(llama_decode(c,llama_batch_get_one(&id,1)))break;}}
