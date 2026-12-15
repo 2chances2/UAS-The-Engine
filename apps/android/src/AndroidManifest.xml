@@ -5,6 +5,11 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <uses-permission android:name="android.permission.INTERNET"/>
     <queries>
+        <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/></intent>
+        <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/></intent>
+        <package android:name="com.lonelycatgames.Xplore"/>
+        <package android:name="de.cyberdream.androidtv.notifications.google"/>
+        <package android:name="github.daisukikaffuchino.rebootnya"/>
         <package android:name="com.termux"/>
         <package android:name="moe.shizuku.privileged.api"/>
         <package android:name="dev.koolest"/>
@@ -25,6 +30,8 @@
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/></intent-filter>
             <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
         </activity>
+        <activity android:name="org.evoxtv.app.DeviceIntelligenceActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.ReleaseCheckActivity" android:exported="false"/>
         <activity android:name="org.evoxtv.app.MissionActivity" android:exported="false"/>
         <activity android:name="org.evoxtv.app.MissionGraphActivity" android:exported="false"/>
         <service android:name="org.evoxtv.app.SampleJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>

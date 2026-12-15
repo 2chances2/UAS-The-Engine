@@ -14,3 +14,7 @@ Applies to every contributor and AI provider: ChatGPT, Gemini, Claude, Grok, Dee
 10. Upstream engineering reference: https://github.com/addyosmani/agent-skills/releases/tag/0.6.19 (reviewed release notes; not installed). Use machine-readable tools, descriptive errors, source-driven decisions and measured fixes. Do not run upstream hooks without license and security qualification.
 
 Required release proof: actual payload hashes, build receipt, qualification receipt, version and package IDs, architecture scope, prior version compatibility, rollback notes and accurate distribution status.
+
+## Device-first operation
+
+Every device-facing recommendation must be derived from a fresh, scoped scan, show the observed facts, distinguish installed from enabled/authorized/working, and provide a real next action. No recommendation may imply a device is unlocked or an app is operational solely because a package exists. Preserve stock recovery, DRM and security. Query only required app visibility; do not collect identifiers or upload inventories without consent. Updates must check actual release metadata, report authentication/network failures and never equate a stale snapshot with a live check. Navigation rails expand on focus and collapse to accessible icons during content interaction.
