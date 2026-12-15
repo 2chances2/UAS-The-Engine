@@ -20,8 +20,9 @@ def adb(*args):
 def device():
     model=adb("getprop","ro.product.model")
     expected=os.environ.get("EVOXTV_EXPECTED_MODEL")
-    if not expected or model!=expected: raise RuntimeError("Device identity gate not satisfied")
-    return {"source":"ADB live read-only","model":model,"android":adb("getprop","ro.build.version.release"),"api":adb("getprop","ro.build.version.sdk"),"hardware":adb("getprop","ro.hardware.version_id"),"firmware_family":adb("getprop","ro.software.version_id"),"gles":adb("getprop","ro.opengles.version")}
+    hardware=adb("getprop","ro.hardware.version_id")
+    if not expected or model!=expected or not os.environ.get("EVOXTV_EXPECTED_HARDWARE") or hardware!=os.environ["EVOXTV_EXPECTED_HARDWARE"]: raise RuntimeError("Device identity gate not satisfied")
+    return {"source":"ADB live read-only","model":model,"android":adb("getprop","ro.build.version.release"),"api":adb("getprop","ro.build.version.sdk"),"hardware":hardware,"firmware_family":adb("getprop","ro.software.version_id"),"gles":adb("getprop","ro.opengles.version")}
 def github():
     token=os.environ.get("EVOXTV_GITHUB_READ_TOKEN")
     if not token: raise RuntimeError("Repository-scoped read credential not provisioned")
