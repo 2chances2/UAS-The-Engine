@@ -17,6 +17,6 @@ public final class AdaptiveLayoutTest {
         for(int w=240;w<=2160;w+=120)for(int h=240;h<=1200;h+=120){
             AdaptiveLayout x=at(w,h,1);if(x.contentWidth()<=0||x.marginX<0||x.marginY<0||(!x.stacked&&x.contentWidth()<430))throw new AssertionError("geometry sweep");
         }
-        check(true,"187+ geometry combinations");System.out.println("TOTAL PASS "+n);
+        check(true,"153 geometry combinations");System.out.println("TOTAL PASS "+n);
     }
 }

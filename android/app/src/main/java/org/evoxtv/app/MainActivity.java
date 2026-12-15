@@ -53,7 +53,10 @@ public final class MainActivity extends Activity {
         } catch(Exception e) { snapshot=new JSONObject(); }
         android.content.res.Configuration config=getResources().getConfiguration();
         boolean tv=(config.uiMode & android.content.res.Configuration.UI_MODE_TYPE_MASK)==android.content.res.Configuration.UI_MODE_TYPE_TELEVISION || getPackageManager().hasSystemFeature(PackageManager.FEATURE_LEANBACK);
-        layout=AdaptiveLayout.of(config.screenWidthDp,config.screenHeightDp,config.fontScale,tv);
+        android.util.DisplayMetrics metrics=getResources().getDisplayMetrics();
+        int w=config.screenWidthDp>0?config.screenWidthDp:Math.round(metrics.widthPixels/Math.max(0.1f,metrics.density));
+        int h=config.screenHeightDp>0?config.screenHeightDp:Math.round(metrics.heightPixels/Math.max(0.1f,metrics.density));
+        layout=AdaptiveLayout.of(w,h,config.fontScale,tv);
         LinearLayout root=new LinearLayout(this);
         root.setOrientation(layout.stacked?LinearLayout.VERTICAL:LinearLayout.HORIZONTAL);
         root.setPadding(dp(layout.marginX),dp(layout.marginY),dp(layout.marginX),dp(layout.marginY));
@@ -74,7 +77,7 @@ public final class MainActivity extends Activity {
             btn.setId(View.generateViewId());
             if(layout.stacked){
                 LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-2,-2);
-                lp.rightMargin=dp(8);btn.setLayoutParams(lp);btn.setPadding(dp(14),dp(8),dp(14),dp(8));
+                lp.rightMargin=dp(8);btn.setLayoutParams(lp);btn.setSingleLine(true);btn.setPadding(dp(14),dp(8),dp(14),dp(8));
             }
             nav.addView(btn);navButtons.put(p,btn);
             if(first==null)first=btn;

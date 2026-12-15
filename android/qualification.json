@@ -46,12 +46,12 @@
   "next_candidate": {
     "status": "NATIVE_ADAPTIVE_LAYOUT_SOURCE",
     "physical_baseline": "0.1.0-alpha.3",
-    "new_apk": "NOT_BUILT",
+    "new_apk": "BUILD_PENDING",
     "transport": "NOT_CONNECTED",
     "local_host_policy_tests": "19/19",
     "note": "Source ahead of installed alpha.3; preserve prior receipt and APK",
     "version": "0.1.0-alpha.4",
-    "layout_tests": "PENDING",
+    "layout_tests": "17/17 JVM checks; 153 geometry combinations in sweep; no native rendered geometry test yet",
     "screen_policy": "window dp, font scale, TV safe area; stacked or rail; no system changes"
   }
 }
