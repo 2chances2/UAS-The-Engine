@@ -45,6 +45,7 @@ public final class MainActivity extends FullscreenActivity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
+        if(!getIntent().getBooleanExtra("legacy",false)){startActivity(new Intent(this,MissionGraphActivity.class));finish();return;}
         HostNotifications.initialize(this);
         try (InputStream in=getAssets().open("research-summary.json"); ByteArrayOutputStream bytes=new ByteArrayOutputStream()) {
             byte[] block=new byte[4096]; int n;
@@ -101,6 +102,7 @@ public final class MainActivity extends FullscreenActivity {
         scroll.addView(body);
         root.addView(scroll,layout.stacked?new LinearLayout.LayoutParams(-1,0,1f):new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
+        String requested=getIntent().getStringExtra("page");if(requested!=null)root.post(()->show(requested));
         String restored=state==null?"Overview":state.getString("page","Overview");
         if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy","Notifications","Resources").contains(restored))restored="Overview";
         show(restored);

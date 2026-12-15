@@ -29,3 +29,7 @@ All newly distributed APKs, scripts, source archives, reports, receipts, screens
 ## Installation and 3D workspace
 
 Preserve the real interactive 3D workspace with a direct entrypoint and 2D fallback. APK acquisition must use a trusted upstream HTTPS source, expected SHA-256 and package identity; existing packages require matching signer and an eligible version. Private GitHub credentials are scoped, temporary and never included in APKs or logs. Installation requires Android's native approval, not silent grants or permission bypass. Record staged, installed and configured as separate states; opening settings is not proof of configuration.
+
+## DEV134 spatial interface supersedes the previous visual freeze
+
+The approved direction is the Three.js engineering workspace as the primary application shell and matching website, not the legacy native button-list landing page. Preserve actual operations and scrolling, not the old appearance. Keep device-only controls explicitly scoped to the Android app; browser snapshots must not imply live device execution. Credentials must remain encrypted using Android Keystore-backed AES-GCM, never embedded in APK assets, JavaScript, SQLite plaintext, source, logs, screenshots or GitHub. Signing private keys remain outside the app. Existing installer verification and Android confirmation remain mandatory.
