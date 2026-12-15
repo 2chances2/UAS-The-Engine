@@ -57,3 +57,6 @@ Read [engineering-followup-format.md](docs/engineering-followup-format.md) at th
 Use the canonical context-aware Vibe planner: rank eligible assignments by dependencies, criticality, actual evidence, resources and project limits. Preselect only a bounded READY batch; show blocked/conditional/running work separately and retain all queues. Mandatory safeguards cannot be disabled. Automated cycles must load current policy before planning.
 
 Use the approved [Vibe control panel](docs/vibe-control-panel.md) and its shared tested advisory planner for each follow-up. Load current project queues and independently verified readiness, not example selections. The planner does not authorize execution or release.
+
+## Portfolio monitor and status records
+After each bounded engineering cycle, record sanitized evidence and update the [central portfolio monitor](https://github.com/2chances2/UAS-The-Engine/tree/main/monitor) according to its refresh contract. Preserve native queues, original receipts and independent release gates; do not treat the monitor as live telemetry or execution authority. Verify GitHub read-back and synchronize approved Basic Memory and local records; record unavailable destinations. The monitor is a private central workspace until standalone repository creation is available.
