@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "EvoXTV",
-  "candidate_version": "0.1.0-alpha.14",
+  "candidate_version": "0.1.0-alpha.15",
   "channels": {
     "stable": {
       "published": false,
@@ -12,26 +12,26 @@
       "version": null
     },
     "alpha": {
-      "version": "0.1.0-alpha.14",
+      "version": "0.1.0-alpha.15",
       "published": true,
       "release_object_status": "PUBLISHED_PRERELEASE",
-      "release_tag": "v0.1.0-alpha.14",
-      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.14",
-      "repository_distribution": "releases/dev134/distribution",
-      "verification_workflow": "https://github.com/2chances2/UAS-The-Engine/actions/runs/49497495913",
-      "release_commit": "f100f98dd95a8a88e0dce5672d965c74f268eb1fecbebce1c8a95a7c72bda008",
+      "release_tag": "v0.1.0-alpha.15",
+      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.15",
+      "repository_distribution": "releases/dev135/distribution",
+      "verification_workflow": "https://github.com/2chances2/UAS-The-Engine/actions/runs/49501366174",
+      "release_commit": "b2e4fbbd773c5b91d7ec65c8fd60dfc9b0986f5a35ff644e1132f68b87a39be8",
       "artifacts": [
         {
-          "name": "dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk",
-          "sha256": "af11f2aaa567915c3e131e655dba4f231561065b60e8742d69a188e050910529"
+          "name": "dev135-evoxtv-v0.1.0-alpha.15-light-universal.apk",
+          "sha256": "82cf401e8181c065b0c2a7ef860a9b38226f73002bb2b1171a6cda8a25cdcf35"
         },
         {
-          "name": "dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk",
-          "sha256": "d98f983538a863dbe6a5986f606d4e342b86f90e4c6fcba00a151390d978a70d"
+          "name": "dev135-evoxtv-v0.1.0-alpha.15-full-universal.apk",
+          "sha256": "74562439c96ea924bc196b0fe01ac250e638b90efd09691635f98d15002d8f92"
         },
         {
-          "name": "dev134-evoxtv-v0.1.0-alpha.14-source.tar.gz",
-          "sha256": "422f6403a400fbabe739bcf19632e131722c4e066b680977e07378dadd30f4a7"
+          "name": "dev135-evoxtv-v0.1.0-alpha.15-source.tar.gz",
+          "sha256": "609827adf267a0be58b06224489a0f86184831adbb1399d062f5d10cd35d829b"
         }
       ]
     }

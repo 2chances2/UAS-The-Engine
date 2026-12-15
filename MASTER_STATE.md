@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV135 / alpha.15
+
+Published private prerelease; both APKs installed and native scans verified on ARM32. Full installed APK SHA matches distribution; SQLite history persists across process restart. 80 new Termux dependencies, 14 runtime version checks, four tool workloads verified; 13 MCP tools, four new stdio operations tested. Private 545-file archive and 80 package archives verified locally. ARM64, authenticated updates, new APK MCP pairing and offline clean-install remain unqualified. No stable promotion. [Release evidence](releases/dev135/README.md).
+
+---
+
 # Current application checkpoint — DEV134 / alpha.14
 
 [Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.14). Both APKs compiled and installed; Full spatial startup and live device cards verified on ARM32. New icon and shared website source committed; browser hosting not verified. Encrypted vault implemented, secure pairing dialog opened; persisted session and authenticated update not tested. Native utility fallback retained, no firmware changes, no queue promotions. [Qualification](releases/dev134/README.md).

@@ -164,20 +164,22 @@
     "visibility": "PRIVATE"
   },
   "application_release": {
-    "version": "0.1.0-alpha.14",
-    "checkpoint": "DEV134",
+    "version": "0.1.0-alpha.15",
+    "checkpoint": "DEV135",
     "published": true,
     "channel": "private_prerelease",
-    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.14",
+    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.15",
     "reference_abi": "armeabi-v7a",
-    "three_js_startup": "PASS",
-    "live_device_cards": "PASS",
-    "secure_pair_dialog": "PASS",
-    "credential_persistence": "NOT_RUN",
-    "github_authenticated_update": "NOT_RUN",
+    "native_scan_both": "PASS",
+    "full_fingerprint": "PASS",
+    "full_sqlite_restart": "PASS",
+    "termux_packages": 252,
+    "new_packages": 80,
+    "local_runtime_checks": "14/14",
+    "mcp_stdio_tools": 13,
+    "new_mcp_ui": "NOT_RUN",
     "arm64_physical": "NOT_RUN",
-    "website_source_identical": true,
-    "website_hosting": "NOT_VERIFIED",
+    "github_authenticated_update": "NOT_RUN",
     "queue_unchanged": true
   }
 }

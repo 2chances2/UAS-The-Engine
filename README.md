@@ -8,6 +8,14 @@
 
 > Experimental private prerelease. Not a custom ROM. No stable device certification. Live TV operations require the Android app; website renders repository snapshots.
 
+## DEV135 · Offline engineering
+
+**[EvoXTV alpha.15 — published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.15)** · Both editions installed on ARM32 · Native scan, Full APK hash and SQLite restart verified · 80 local dependencies installed · FFmpeg, scrcpy, Go and Rust workloads passed.
+
+[Offline shell engine](tools/evoxtv-offline.sh) · [ARM package lock](tools/local-runtime/dev135-arm-packages.json) · [Local MCP adapter](infrastructure/mcp/dev135-server.py) · [Release evidence](releases/dev135/README.md) · [Production verification](https://github.com/2chances2/UAS-The-Engine/actions/runs/49501366174)
+
+Raw historical backup and local dependency binaries stay private on the reference device. Stable and authenticated updates are not qualified.
+
 ## DEV134 · Alpha.14
 
 ![Actual physical TV spatial startup](docs/assets/screenshots/alpha.14/dev134-evoxtv-v0.1.0-alpha.14-spatial.png)
