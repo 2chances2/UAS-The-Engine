@@ -42,10 +42,10 @@
       "id": "live-os",
       "name": "Live Document OS",
       "repository": "UAS-Live-Document-OS",
-      "version": "4.3.1-runtime.3",
+      "version": "4.3.1-runtime.4",
       "stage": "R1",
       "release": "HOLD",
-      "evidence_scope": "scoped offline controller patch; mocked GPU/PDF; full browser/export unqualified",
+      "evidence_scope": "Scoped digest-pinned offline scheduler repair; actual isolated DOM/controller tests, instrumented timer callbacks; full secure-origin runtime and export unqualified",
       "metrics": [
         {
           "name": "dock replacements",
@@ -63,18 +63,38 @@
           "name": "official acceptance promotions",
           "count": 0,
           "scope": "provisional ledger"
+        },
+        {
+          "name": "legacy version timers suppressed",
+          "passed": 7,
+          "total": 7,
+          "scope": "canonical core present, isolated full v189 load and instrumented callbacks"
+        },
+        {
+          "name": "panel close/removal cases",
+          "passed": 4,
+          "total": 4,
+          "scope": "v189 native functions with instrumented interval callbacks"
+        },
+        {
+          "name": "modified script syntax checks",
+          "passed": 18,
+          "total": 18,
+          "scope": "both recovered inputs"
         }
       ],
       "blockers": [
-        "native runtime and effective controller integration",
+        "full secure-origin native runtime, remaining event/scheduler ownership, sustained performance",
         "real HTML/PDF parity and authoritative acceptance ledger",
-        "privacy and cloud recovery"
+        "privacy, authenticated cloud recovery and actual GPU qualification"
       ],
       "sources": [
         "https://github.com/2chances2/UAS-Live-Document-OS/blob/main/CURRENT_STATE.json",
         "https://github.com/2chances2/UAS-Live-Document-OS/blob/main/registry/acceptance-ledger.json",
         "https://github.com/2chances2/UAS-Live-Document-OS/pull/1",
-        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md"
+        "https://github.com/2chances2/UAS-The-Engine/blob/main/docs/universal-release-advancement-20261215-cycle04.md",
+        "https://github.com/2chances2/UAS-Live-Document-OS/blob/8930ca0d73b8782d6310c1dfce6a0d3c988fbf90401d8d218982ffc14d2ee7b6/CURRENT_STATE.json",
+        "https://github.com/2chances2/UAS-Live-Document-OS/actions/runs/49649496049"
       ]
     },
     {
