@@ -73,6 +73,7 @@
     "candidate_permissions": [
       "android.permission.RECEIVE_BOOT_COMPLETED",
       "android.permission.POST_NOTIFICATIONS"
-    ]
+    ],
+    "notification_settings": "Native action with per-app details fallback; physical resolver check: direct unavailable, details available"
   }
 }

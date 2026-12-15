@@ -305,7 +305,7 @@ public final class MainActivity extends Activity {
             case "Notifications":
                 item("Android notifications",HostNotifications.status(this));
                 item("Notification categories","Device status · Task progress · Updates. Only the explicit local test sends a notification; remote alerts are not connected.");
-                body.addView(button("Open Android notification settings",()->{try{startActivity(HostNotifications.settings(this));}catch(Exception e){Toast.makeText(this,"Settings unavailable on this device",Toast.LENGTH_SHORT).show();}}));
+                body.addView(button("Open Android notification settings",()->{try{startActivity(HostNotifications.settings(this));}catch(android.content.ActivityNotFoundException|SecurityException e){try{startActivity(new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS,android.net.Uri.parse("package:"+getPackageName())));}catch(Exception ex){Toast.makeText(this,"Use Android Settings > Apps > EvoXTV",Toast.LENGTH_SHORT).show();}}}));
                 if(Build.VERSION.SDK_INT>=33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS")!=PackageManager.PERMISSION_GRANTED)body.addView(button("Allow notifications",()->requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},4501)));
                 body.addView(button("Send local test notification",()->{boolean ok=HostNotifications.test(this);Toast.makeText(this,ok?"Test submitted to Android":"Notifications disabled or unavailable",Toast.LENGTH_SHORT).show();}));
                 break;
