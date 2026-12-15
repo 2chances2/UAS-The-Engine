@@ -1,0 +1,9 @@
+{
+  "name": "evoxtv-local-tools",
+  "version": "0.1.0-alpha.13",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "diagnostic": "node diagnostic.mjs"
+  }
+}

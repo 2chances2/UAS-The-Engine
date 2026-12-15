@@ -102,7 +102,7 @@ public final class MainActivity extends FullscreenActivity {
         root.addView(scroll,layout.stacked?new LinearLayout.LayoutParams(-1,0,1f):new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
         String restored=state==null?"Overview":state.getString("page","Overview");
-        if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy","Notifications").contains(restored))restored="Overview";
+        if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy","Notifications","Resources").contains(restored))restored="Overview";
         show(restored);
         Button selected=navButtons.get(parentOf(restored));
         if(selected!=null)selected.requestFocus();else if(first!=null)first.requestFocus();
@@ -158,6 +158,7 @@ public final class MainActivity extends FullscreenActivity {
         body.addView(button("Mission Control  /  Engine & command center",()->startActivity(new Intent(this,MissionActivity.class))));
         body.addView(button("3D engineering memory",()->startActivity(new Intent(this,MissionGraphActivity.class).putExtra("memory3d",true))));
         body.addView(button("Install / update tools and APKs",()->startActivity(new Intent(this,ToolSetupActivity.class))));
+        body.addView(button("Resource hub / local runtimes",()->show("Resources")));
         long[] ram=Diagnostics.memory(this);
         item("Device status", "Android "+Build.VERSION.RELEASE+"  •  "+ram[1]+" MiB available RAM  •  "+Diagnostics.freeMiB(this)+" MiB free storage");
         body.addView(label("Home & notifications",18,ink,true));
@@ -305,7 +306,22 @@ public final class MainActivity extends FullscreenActivity {
                     item("Rigs","Offline/physical/cloud qualifications are separate.");showRecords("rigs");
                 }break;
             case "Resources":
-                if(BuildConfig.FULL) {showRecords("resources");item("Registered integrations","Historical catalog; availability and runtime compatibility are unqualified.");showRecords("integration_catalog");}break;
+                body.addView(button("Local runtimes and npm diagnostic",()->startActivity(new Intent(this,MissionActivity.class).putExtra("runtime",true))));
+                body.addView(button("Install / update APKs",()->startActivity(new Intent(this,ToolSetupActivity.class))));
+                body.addView(button("Open Termux",()->launchPackage("com.termux")));
+                try(InputStream in=getAssets().open("resource-catalog.json");ByteArrayOutputStream out=new ByteArrayOutputStream()){
+                    byte[] buf=new byte[4096];int n;while((n=in.read(buf))!=-1){if(out.size()+n>131072)throw new java.io.IOException("Catalog limit");out.write(buf,0,n);}
+                    JSONArray list=new JSONObject(new String(out.toByteArray(),StandardCharsets.UTF_8)).getJSONArray("resources");
+                    for(int k=0;k<list.length();k++){
+                        JSONObject x=list.getJSONObject(k);String name=x.getString("name"),pkg=x.optString("pkg"),url=x.getString("url");
+                        String state="Research candidate / not installed by EvoXTV";
+                        if(!pkg.isEmpty())try{android.content.pm.PackageInfo pi=getPackageManager().getPackageInfo(pkg,0);state=(pi.applicationInfo.enabled?"Installed / enabled":"Installed / disabled")+" · "+pi.versionName;}catch(PackageManager.NameNotFoundException e){state="Absent or not visible";}
+                        item(name,x.getString("scope")+" · "+state+"\n"+x.getString("note"));
+                        if(!pkg.isEmpty() && (getPackageManager().getLeanbackLaunchIntentForPackage(pkg)!=null||getPackageManager().getLaunchIntentForPackage(pkg)!=null))body.addView(button("Open "+name,()->launchPackage(pkg)));
+                        body.addView(button("Upstream: "+name,()->openIntent(new Intent(Intent.ACTION_VIEW,android.net.Uri.parse(url)))));
+                    }
+                }catch(Exception e){item("Resource catalog","Unavailable: "+e.getClass().getSimpleName());}
+                break;
             case "Manufacturers":
                 if(BuildConfig.FULL){
                     JSONObject m=obj("manufacturer_summary");

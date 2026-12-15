@@ -44,11 +44,13 @@ public final class MissionActivity extends FullscreenActivity {
         actions.addView(button("Engineering rigs",()->run("rig_registry","Engineering rigs")));
         actions.addView(button("Tool registry",()->run("resource_registry","Tool registry")));
         actions.addView(button("GitHub / main",()->run("github_head","GitHub / main")));
+        actions.addView(button("Local runtime scan",()->run("runtime_inventory","Local runtime scan")));
+        actions.addView(button("Run local npm diagnostic",()->run("npm_diagnostic","Local npm diagnostic")));
         LinearLayout detail=new LinearLayout(this);detail.setOrientation(LinearLayout.VERTICAL);detail.setPadding(dp(18),0,0,0);
         heading=text("Connect local engine",25,ink,true);detail.addView(heading);
         LinearLayout connect=new LinearLayout(this);connect.setOrientation(LinearLayout.HORIZONTAL);code=new EditText(this);code.setHint("8-digit pairing code");code.setTextColor(ink);code.setHintTextColor(muted);code.setInputType(InputType.TYPE_CLASS_NUMBER|InputType.TYPE_NUMBER_VARIATION_PASSWORD);code.setSingleLine(true);connect.addView(code,new LinearLayout.LayoutParams(0,-2,1));pair=button("Pair",()->pair());connect.addView(pair,new LinearLayout.LayoutParams(dp(100),-2));detail.addView(connect);
         ScrollView outScroll=new ScrollView(this);output=text("Generate a one-time code in the private EvoXTV Termux workspace. No GitHub credential is entered here. The bridge only permits approved read tools.",17,ink,false);output.setTextIsSelectable(false);outScroll.addView(output);detail.addView(outScroll,new LinearLayout.LayoutParams(-1,0,1));content.addView(detail,new LinearLayout.LayoutParams(0,-1,1));
-        root.addView(content,new LinearLayout.LayoutParams(-1,0,1));setContentView(root);if(!session.isEmpty()){run("device_status","Device / live");}else actions.getChildAt(0).requestFocus();
+        root.addView(content,new LinearLayout.LayoutParams(-1,0,1));setContentView(root);if(!session.isEmpty()){if(getIntent().getBooleanExtra("runtime",false))run("runtime_inventory","Local runtime scan");else run("device_status","Device / live");}else if(getIntent().getBooleanExtra("runtime",false))pairForm();else actions.getChildAt(0).requestFocus();
     }
     void pairForm(){heading.setText("Connect local engine");code.setVisibility(View.VISIBLE);pair.setVisibility(View.VISIBLE);output.setText("Enter the one-time local code. Pairing is only valid on this TV. The session is temporary.");code.requestFocus();}
     JSONObject post(String path,JSONObject body,String token)throws Exception{

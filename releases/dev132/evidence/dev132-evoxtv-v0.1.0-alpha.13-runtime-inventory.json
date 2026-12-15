@@ -1,0 +1,77 @@
+{
+  "scope": "Termux local runtime, not Android APK sandbox",
+  "time": 1797320796,
+  "tools": {
+    "node": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "v24.24.0"
+      ]
+    },
+    "npm": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "12.2.3"
+      ]
+    },
+    "python": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "Python 3.14.10"
+      ]
+    },
+    "pip": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "pip 26.3.1 from /data/data/com.termux/files/usr/lib/python3.14/site-packages/pip (python 3.14)"
+      ]
+    },
+    "git": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "git version 2.56.1"
+      ]
+    },
+    "curl": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "curl 8.24.0 (arm-unknown-linux-androideabi) libcurl/8.24.0 OpenSSL/4.1.1 zlib/1.4 zstd/1.6.0 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0",
+        "Release-Date: 2026-12-09"
+      ]
+    },
+    "adb": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "Android Debug Bridge version 1.0.41",
+        "Version 37.0.1-android-tools"
+      ]
+    },
+    "clang": {
+      "state": "PASS",
+      "exit": 0,
+      "output": [
+        "clang version 21.1.8",
+        "Target: armv7a-unknown-linux-android24"
+      ]
+    },
+    "scrcpy": {
+      "state": "NOT_INSTALLED"
+    },
+    "ffmpeg": {
+      "state": "NOT_INSTALLED"
+    },
+    "go": {
+      "state": "NOT_INSTALLED"
+    },
+    "rustc": {
+      "state": "NOT_INSTALLED"
+    }
+  }
+}

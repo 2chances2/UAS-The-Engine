@@ -1,0 +1,10 @@
+{
+  "scope": "Local project npm script; no package download",
+  "result": {
+    "state": "PASS",
+    "exit": 0,
+    "output": [
+      "{\"status\":\"PASS\",\"node\":\"v24.24.0\",\"platform\":\"android\",\"arch\":\"arm\",\"sha256\":\"731fbecd26a711834bd3f97c49bf77163a32a714ad0c3f068adb8e3fbfb159c7\"}"
+    ]
+  }
+}

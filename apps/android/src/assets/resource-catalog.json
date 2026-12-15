@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "checkpoint": "DEV132",
+  "resources": [
+    {
+      "name": "SmartTube",
+      "repo": "yuliskov/SmartTube",
+      "scope": "Android TV app",
+      "pkg": "org.smarttube.beta",
+      "note": "Launch installed player; verify upstream before updating",
+      "url": "https://github.com/yuliskov/SmartTube"
+    },
+    {
+      "name": "TV Bro",
+      "repo": "truefedex/tv-bro",
+      "scope": "Android TV app",
+      "pkg": "com.phlox.tvwebbrowser",
+      "note": "Browser; existing verified installer",
+      "url": "https://github.com/truefedex/tv-bro"
+    },
+    {
+      "name": "Termux",
+      "repo": "termux/termux-app",
+      "scope": "Android runtime",
+      "pkg": "com.termux",
+      "note": "Local npm, Python, Git and ADB",
+      "url": "https://github.com/termux/termux-app"
+    },
+    {
+      "name": "Shizuku",
+      "repo": "RikkaApps/Shizuku",
+      "scope": "Android service",
+      "pkg": "moe.shizuku.privileged.api",
+      "note": "Explicit authorization; package presence is not a grant",
+      "url": "https://github.com/RikkaApps/Shizuku"
+    },
+    {
+      "name": "Hermes Agent",
+      "repo": "NousResearch/hermes-agent",
+      "scope": "Agent runtime",
+      "pkg": "",
+      "note": "Termux candidate or external host; model and dependency qualification required",
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "name": "scrcpy",
+      "repo": "Genymobile/scrcpy",
+      "scope": "External workstation",
+      "pkg": "",
+      "note": "ADB screen mirroring and remote input; host display required",
+      "url": "https://github.com/Genymobile/scrcpy"
+    },
+    {
+      "name": "qBittorrent",
+      "repo": "qbittorrent/qBittorrent",
+      "scope": "External workstation",
+      "pkg": "",
+      "note": "Optional file distribution of authorized content; not an Android APK",
+      "url": "https://github.com/qbittorrent/qBittorrent"
+    },
+    {
+      "name": "Stitch skills",
+      "repo": "google-labs-code/stitch-skills",
+      "scope": "Design rig",
+      "pkg": "",
+      "note": "MCP design workflow; service authorization required",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "name": "Blender skills",
+      "repo": "EL4CTEO/blender-skills",
+      "scope": "3D design rig",
+      "pkg": "",
+      "note": "Blender workstation and license review",
+      "url": "https://github.com/EL4CTEO/blender-skills"
+    },
+    {
+      "name": "Blender skills (alternate)",
+      "repo": "arjun988/blender-skills",
+      "scope": "3D design rig",
+      "pkg": "",
+      "note": "Evaluate separately; do not duplicate pipelines",
+      "url": "https://github.com/arjun988/blender-skills"
+    },
+    {
+      "name": "CLI-Anything",
+      "repo": "HKUDS/CLI-Anything",
+      "scope": "Tool adapter research",
+      "pkg": "",
+      "note": "Review generated CLI interfaces before execution",
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "name": "t3code",
+      "repo": "pingdotgg/t3code",
+      "scope": "Agent operations rig",
+      "pkg": "",
+      "note": "External agent control candidate",
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "name": "FFmpeg skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "scope": "Media QA rig",
+      "pkg": "",
+      "note": "FFmpeg and tool contract qualification",
+      "url": "https://github.com/kajisho5/ffmpeg-skill"
+    },
+    {
+      "name": "Cursor plugins",
+      "repo": "cursor/plugins",
+      "scope": "Coding rig",
+      "pkg": "",
+      "note": "Plugin manifests and permission review",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "name": "Anthropic skills",
+      "repo": "anthropics/skills",
+      "scope": "Coding rig",
+      "pkg": "",
+      "note": "Review licenses and executable hooks",
+      "url": "https://github.com/anthropics/skills"
+    },
+    {
+      "name": "Superpowers",
+      "repo": "obra/superpowers",
+      "scope": "Coding rig",
+      "pkg": "",
+      "note": "Engineering workflow candidate",
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "Last30days",
+      "repo": "mvanhorn/last30days-skill",
+      "scope": "Research rig",
+      "pkg": "",
+      "note": "Network and source qualification",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "name": "Orca",
+      "repo": "stablyai/orca",
+      "scope": "Agent operations rig",
+      "pkg": "",
+      "note": "External fleet management candidate",
+      "url": "https://github.com/stablyai/orca"
+    },
+    {
+      "name": "Ladybird",
+      "repo": "LadybirdBrowser/ladybird",
+      "scope": "Browser research",
+      "pkg": "",
+      "note": "Desktop browser research; no TV APK qualified",
+      "url": "https://github.com/LadybirdBrowser/ladybird"
+    },
+    {
+      "name": "MiniMind",
+      "repo": "jingyaogong/minimind",
+      "scope": "ML research rig",
+      "pkg": "",
+      "note": "Training research; not a TV runtime",
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "name": "Agent Skills",
+      "repo": "addyosmani/agent-skills",
+      "scope": "Coding rig",
+      "pkg": "",
+      "note": "Engineering reference; no automatic installation",
+      "url": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "name": "GitHub Trending",
+      "repo": "",
+      "scope": "Research",
+      "pkg": "",
+      "note": "Discovery only; popularity is not qualification",
+      "url": "https://github.com/trending"
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+## DEV132 · Resource hub
+
+[Alpha.13 distribution](releases/dev132/) · [Local tools](tools/local-runtime/) · [Physical screenshots and changelog](CHANGELOG.md)
+
+![Actual EvoXTV Three.js workspace](docs/assets/screenshots/alpha.12/dev132-evoxtv-v0.1.0-alpha.12-3d.png)
+
 <p align="center"><a href="docs/site/dev128-command-center.html"><img src="docs/assets/dev127-command-center.svg" alt="EvoXTV mission control: real engineering memory graph and progress" width="1200"></a></p>
 
 # EvoXTV / Command Center
