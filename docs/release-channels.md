@@ -5,7 +5,7 @@ New public-facing naming uses Semantic Versioning (https://semver.org/). Existin
 | Channel | Version/name | Status |
 |---|---|---|
 | Experimental archive | v0.0.120-light and v0.0.120-full | Existing prereleases; not stable or flashable ROM |
-| Alpha | 0.1.0-alpha.1 | Proposed first professional release; not published or approved |
+| Alpha | [0.1.0-alpha.9](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9) | Published private prerelease; Light/Full universal APKs, ARM32 reference installation; ARM64 not physically tested |
 | Beta | 0.x.y-beta.N | Future tested-device candidate |
 | Stable | 1.0.0 | HOLD pending release acceptance |
 

@@ -162,5 +162,17 @@
     "scanner": "tools/privacy-gate.py",
     "full_history_review": "PENDING",
     "visibility": "PRIVATE"
+  },
+  "application_release": {
+    "version": "0.1.0-alpha.9",
+    "checkpoint": "DEV128",
+    "published": true,
+    "channel": "private_prerelease",
+    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9",
+    "reference_abi": "armeabi-v7a",
+    "arm64_physical": "NOT_RUN",
+    "full_launch_ms": 631,
+    "source": "releases/dev128/distribution/build-receipt.json",
+    "queue_unchanged": true
   }
 }

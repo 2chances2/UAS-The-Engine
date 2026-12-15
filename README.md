@@ -10,7 +10,7 @@
 
 ## DEV128 · Android distribution
 
-**Version 0.1.0-alpha.9** · Universal DEX-only APKs · ARM32 reference physically installed · ARM64 physical test pending.
+**[Version 0.1.0-alpha.9 — published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9)** · Universal DEX-only APKs · ARM32 reference physically installed · ARM64 physical test pending.
 
 [Light APK](releases/dev128/distribution/dev128-uas-tv-light-universal-alpha9.apk) · [Full APK](releases/dev128/distribution/dev128-uas-tv-full-universal-alpha9.apk) · [Complete source archive](releases/dev128/distribution/dev128-source-alpha9.tar.gz) · [Checksums](releases/dev128/distribution/SHA256SUMS) · [Release notes](releases/dev128/README.md)
 

@@ -12,11 +12,11 @@
       "version": null
     },
     "alpha": {
-      "published": false,
+      "published": true,
       "version": "0.1.0-alpha.9",
       "repository_distribution": "releases/dev128/distribution",
       "release_tag": "v0.1.0-alpha.9",
-      "release_object_status": "check GitHub Releases; do not infer publication from metadata",
+      "release_object_status": "PUBLISHED_PRERELEASE",
       "artifacts": [
         {
           "name": "dev128-uas-tv-light-universal-alpha9.apk",
@@ -30,7 +30,10 @@
           "name": "dev128-source-alpha9.tar.gz",
           "sha256": "da309dc0ea17ecf981b657260342b3a0683ef89c7f6da8dea908650b79f51c95"
         }
-      ]
+      ],
+      "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9",
+      "verification_workflow": "https://github.com/2chances2/UAS-The-Engine/actions/runs/49481387561",
+      "release_commit": "9860ad313fffb3fdb54acf63bb6f6263f1aa0b4b0cd815317290d5e7c85a357b"
     }
   },
   "policy": "Manual verified update only; no automatic install or firmware change."

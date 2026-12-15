@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV128 / alpha.9
+
+Published private prerelease: [EvoXTV v0.1.0-alpha.9](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9). [PR #11](https://github.com/2chances2/UAS-The-Engine/pull/11) merged, publication and download verification passed. Both universal APKs installed on ARM32 reference TV; Full immersive overview and memory workspace rendered; cold launch 631 ms. ARM64 physical test and full regression pending. No new hardware certification. [Canonical source](apps/android/) · [Release receipt](releases/dev128/README.md) · [Repository atlas](docs/site/repository-atlas.html). Parent work queue and historical overlays unchanged. Stable 1.0.0 remains unqualified.
+
+---
+
 # Current UAS checkpoint — DEV123
 
 60/130 evaluated: 21 PASS, 37 PARTIAL, 2 HOLD, 70 queued. DEV120 Light and Full published prereleases preserved; stable HOLD. No new numbered wave completed.

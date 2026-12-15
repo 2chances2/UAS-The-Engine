@@ -1,3 +1,9 @@
+# DEV128 — 0.1.0-alpha.9 (2026-12-15)
+
+Published private prerelease with universal Light and Full APKs, complete source archive, SHA-256 and build receipt. Adaptive fullscreen, compact command center, canonical Android source layout, folder atlas, and provider-neutral mandatory agent rules. Both packages upgraded on the ARM32 reference TV. No claim of ARM64 physical certification, stable qualification or new agent deployment. [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9) · [Evidence](releases/dev128/README.md).
+
+---
+
 # EvoXTV changelog
 
 ## Unreleased — professional project identity
