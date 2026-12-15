@@ -1,0 +1,40 @@
+{
+  "source_revision": "dev132-resource-hub",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "edition": "light",
+      "filename": "dev132-evoxtv-v0.1.0-alpha.13-light-universal.apk",
+      "bytes": 566317,
+      "sha256": "3ea422d153a7641f4a25ef8d27bc99d62b7fd77c2d37cce79e50523dafa1b54c",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4,
+      "activity": "org.evoxtv.app.MainActivity"
+    },
+    {
+      "edition": "full",
+      "filename": "dev132-evoxtv-v0.1.0-alpha.13-full-universal.apk",
+      "bytes": 566317,
+      "sha256": "09fa6bae08eb4f845edb310489bf644c4d8fc8f4e440810d9616a2f49543c5bd",
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4,
+      "activity": "org.evoxtv.app.MainActivity"
+    }
+  ],
+  "signing": "local development only",
+  "physical": {
+    "install_both": "PASS",
+    "reference": "TCL ARM32 Android 11",
+    "full_resource_menu": "PASS",
+    "smarttube_version": "32.97",
+    "runtime_cli": "PASS",
+    "npm_cli": "PASS",
+    "authenticated_loopback_runtime": "PASS",
+    "authenticated_loopback_npm": "PASS",
+    "apk_pairing": "NOT_VERIFIED",
+    "arm64": "NOT_RUN",
+    "light_ui": "NOT_RUN"
+  }
+}

@@ -44,8 +44,8 @@ def main():
         (d/'res/values/name.xml').write_text('<resources><string name="app_name">UAS TV '+edition.title()+'</string></resources>')
         (d/'AndroidManifest.xml').write_text((src/'AndroidManifest.xml').read_text().replace('<manifest ','<manifest package="org.evoxtv.app.'+edition+'" ',1).replace('EVOXTV_PACKAGE','org.evoxtv.app.'+edition))
         (d/'classes').mkdir();(d/'dex').mkdir()
-        (d/'BuildConfig.java').write_text('package org.evoxtv.app; public final class BuildConfig { public static final boolean FULL='+str(edition=='full').lower()+'; public static final String VERSION_NAME="0.1.0-alpha.12"; }')
-        run(['aapt','package','-f','-M',d/'AndroidManifest.xml','-S',d/'res','-A',src/'assets','-I',args.sdk,'-F',d/'base.apk','--min-sdk-version','26','--target-sdk-version','35','--version-code','12','--version-name','0.1.0-alpha.12'])
+        (d/'BuildConfig.java').write_text('package org.evoxtv.app; public final class BuildConfig { public static final boolean FULL='+str(edition=='full').lower()+'; public static final String VERSION_NAME="0.1.0-alpha.13"; }')
+        run(['aapt','package','-f','-M',d/'AndroidManifest.xml','-S',d/'res','-A',src/'assets','-I',args.sdk,'-F',d/'base.apk','--min-sdk-version','26','--target-sdk-version','35','--version-code','13','--version-name','0.1.0-alpha.13'])
         run(['javac','--release','8','-cp',args.sdk,'-d',d/'classes',d/'BuildConfig.java',*list((src/'java').rglob('*.java'))])
         with zipfile.ZipFile(d/'classes.jar','w',zipfile.ZIP_DEFLATED) as z:
             for f in (d/'classes').rglob('*.class'):z.write(f,f.relative_to(d/'classes'))
@@ -53,7 +53,7 @@ def main():
         with zipfile.ZipFile(d/'base.apk','a',zipfile.ZIP_STORED) as z:
             for f in (d/'dex').glob('classes*.dex'):z.write(f,f.name)
         run(['zipalign','-f','4',d/'base.apk',d/'aligned.apk'])
-        apk=work/('dev131-evoxtv-v0.1.0-alpha.12-'+edition+'-universal.apk')
+        apk=work/('dev132-evoxtv-v0.1.0-alpha.13-'+edition+'-universal.apk')
         run(['apksigner','sign','--ks',ks,'--ks-key-alias','evoxtv-development','--ks-pass','env:UAS_BUILD_KS_PASS','--key-pass','env:UAS_BUILD_KS_PASS','--out',apk,d/'aligned.apk'],env)
         run(['apksigner','verify','--verbose',apk]);run(['zipalign','-c','4',apk])
         badging=run(['aapt','dump','badging',apk])
@@ -70,6 +70,6 @@ def main():
         results.append(result);print(json.dumps(result),flush=True)
     receipt={'source_revision':args.source_revision,'build':'PASS','artifacts':results,'signing':'local development only','physical':'NOT_RUN'}
     (work/'receipt.json').write_text(json.dumps(receipt,indent=2))
-    (base/'latest-alpha12-build').write_text(work.name)
+    (base/'latest-alpha13-build').write_text(work.name)
     print(json.dumps(receipt),flush=True)
 if __name__=='__main__':main()

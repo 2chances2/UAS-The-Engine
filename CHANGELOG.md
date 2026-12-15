@@ -1,3 +1,25 @@
+# DEV132 — 0.1.0-alpha.13 (2026-12-15)
+
+Compiled, signed and installed both universal APKs on the TCL ARM32. Added 22 resource records, installed package checks, upstream links, local npm and runtime commands through the existing paired read-only MCP bridge. Both operations passed via authenticated loopback HTTP from Termux. Full native resource UI verified; APK-side pairing not completed during injected input; Light UI and ARM64 not tested. No new upstream agent or SDK installed. Distribution in repository; release object not claimed.
+
+### Native overview / menu (alpha.12)
+
+![Native overview / menu](docs/assets/screenshots/alpha.12/dev132-evoxtv-v0.1.0-alpha.12-menu.png)
+
+### Three.js memory workspace (alpha.12)
+
+![Three.js memory workspace](docs/assets/screenshots/alpha.12/dev132-evoxtv-v0.1.0-alpha.12-3d.png)
+
+### Verified TV Bro staging / installation confirmation required (alpha.12)
+
+![Verified TV Bro staging / installation confirmation required](docs/assets/screenshots/alpha.12/dev132-evoxtv-v0.1.0-alpha.12-installer.png)
+
+### Live package detection in Resources (alpha.13)
+
+![Live package detection in Resources](docs/assets/screenshots/alpha.13/dev132-evoxtv-v0.1.0-alpha.13-resources.png)
+
+---
+
 # DEV131 — 0.1.0-alpha.12 (2026-12-15)
 
 Published private universal prerelease; direct 3D workspace, verified HTTPS APK staging, private GitHub update acquisition and Android installation authorization gate. Both editions installed; real TV Bro staging passed on Full. Final in-app installation and authenticated update remain untested. [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12).

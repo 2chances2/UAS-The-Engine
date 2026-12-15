@@ -1,0 +1,1 @@
+import {createHash} from "node:crypto";import {strict as assert} from "node:assert"; const result=createHash("sha256").update("EvoXTV").digest("hex");assert.equal(result,"731fbecd26a711834bd3f97c49bf77163a32a714ad0c3f068adb8e3fbfb159c7");console.log(JSON.stringify({status:"PASS",node:process.version,platform:process.platform,arch:process.arch,sha256:result}));
