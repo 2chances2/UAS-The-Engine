@@ -20,11 +20,13 @@
       "url": "https://github.com/iBotPeaches/Apktool",
       "execution": "host-or-TV",
       "goal": "manifest/resources",
-      "state": "DISCOVERED",
+      "state": "QUALIFIED_SCOPED",
       "license": "UNVERIFIED",
-      "version": "UNPINNED",
-      "runtime": "UNQUALIFIED",
-      "physical": "NOT_TESTED"
+      "version": "2.12.1",
+      "runtime": "PASS_TERMUX_JAVA21",
+      "physical": "PASS_MANIFEST_ONLY_BOTH_DEV143_EDITIONS",
+      "publisher_sha256": "66cf4524a4a45a7f56567d08b2c9b6ec237bcdd78cee69fd4a59c8a0243aeafa",
+      "evidence": "Both decoded APK manifests matched expected package, 11 permissions, disabled backup and disabled cleartext. Not full security assessment; resource references unresolved in manifest-only mode. In-app adapter pending."
     },
     {
       "id": "SEC-03",
