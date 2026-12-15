@@ -17,3 +17,6 @@ Apply the canonical v1.3.0 eligibility and ranking contract. Separate READY, CON
 
 ## Shared advisory implementation
 Use [vibe_planner.py](vibe_planner.py) and [test_vibe_planner.py](test_vibe_planner.py) for bounded recommendation calculations from verified context. See [control panel](../../docs/vibe-control-panel.md). This pure planner has no command execution or release authority. Keep actual project queues and safeguards independent. Run the synthetic regression before material changes; verify actual runtime adoption separately.
+
+## Release progression
+Render the canonical release pathway selector R0-R7 in every Vibe panel, separate from development mode. Recommend the earliest actionable prerequisite from verified project-specific evidence. Never default to production; R5 requests exact candidate/target and applicable approvals, not automatic promotion. Unknown or failed gates HOLD. Preserve rollback, privacy, resource and authorization protections. The advisory planner remains v1.3.0.
