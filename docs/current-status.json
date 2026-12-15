@@ -164,15 +164,21 @@
     "visibility": "PRIVATE"
   },
   "application_release": {
-    "version": "0.1.0-alpha.9",
-    "checkpoint": "DEV128",
+    "version": "0.1.0-alpha.10",
+    "checkpoint": "DEV129",
     "published": true,
     "channel": "private_prerelease",
-    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9",
+    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10",
     "reference_abi": "armeabi-v7a",
     "arm64_physical": "NOT_RUN",
-    "full_launch_ms": 631,
-    "source": "releases/dev128/distribution/build-receipt.json",
+    "full_launch_ms": 630,
+    "light_launch_ms": 505,
+    "scan_both": "PASS",
+    "targeted_detected": 13,
+    "targeted_count": 17,
+    "visible_tv_apps": 19,
+    "github_auth": "NOT_RUN",
+    "source": "releases/dev129/distribution/build-receipt.json",
     "queue_unchanged": true
   }
 }

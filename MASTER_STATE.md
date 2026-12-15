@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV129 / alpha.10
+
+[Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10), PR #13 merged, GitHub publication and asset download verification passed. Both editions upgraded and live device scans verified on ARM32 reference TCL; 13/17 targeted packages, 19 visible TV launcher apps. Native icon rail focus transitions passed via ADB. Release API returned HTTP 404 without a private credential; authenticated update check and notification delivery pending. No automatic debloat, firmware change, new certification or stable promotion. [Qualification](releases/dev129/README.md). Prior queues remain unchanged.
+
+---
+
 # Current application checkpoint — DEV128 / alpha.9
 
 Published private prerelease: [EvoXTV v0.1.0-alpha.9](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9). [PR #11](https://github.com/2chances2/UAS-The-Engine/pull/11) merged, publication and download verification passed. Both universal APKs installed on ARM32 reference TV; Full immersive overview and memory workspace rendered; cold launch 631 ms. ARM64 physical test and full regression pending. No new hardware certification. [Canonical source](apps/android/) · [Release receipt](releases/dev128/README.md) · [Repository atlas](docs/site/repository-atlas.html). Parent work queue and historical overlays unchanged. Stable 1.0.0 remains unqualified.

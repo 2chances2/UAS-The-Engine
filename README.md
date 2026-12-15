@@ -10,7 +10,7 @@
 
 ## DEV129 · Device intelligence
 
-**Alpha.10** — Live device scans, package-aware recommendations, collapsible icon navigation and real GitHub release checks. Both editions installed on the ARM32 reference. Private GitHub authentication and full notification delivery remain unqualified.
+**[Alpha.10 — published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10)** — Live device scans, package-aware recommendations, collapsible icon navigation and real GitHub release checks. Both editions installed on the ARM32 reference. Private GitHub authentication and full notification delivery remain unqualified.
 
 [Light APK](releases/dev129/distribution/dev129-uas-tv-light-universal-alpha10.apk) · [Full APK](releases/dev129/distribution/dev129-uas-tv-full-universal-alpha10.apk) · [Complete source](releases/dev129/distribution/dev129-source-alpha10.tar.gz) · [Checksums](releases/dev129/distribution/SHA256SUMS) · [Qualification](releases/dev129/README.md) · [Registry strategy](docs/registry/package-strategy.md)
 

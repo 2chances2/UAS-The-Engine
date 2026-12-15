@@ -1,3 +1,9 @@
+# DEV129 — 0.1.0-alpha.10 (2026-12-15)
+
+Live scan and scan-driven recommendations; package-aware tool combinations; adaptive icon rail; on-demand GitHub release check and notification support. Both editions built and installed; private prerelease published and checked. Authenticated private API and delivery not yet verified. [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.10).
+
+---
+
 # DEV128 — 0.1.0-alpha.9 (2026-12-15)
 
 Published private prerelease with universal Light and Full APKs, complete source archive, SHA-256 and build receipt. Adaptive fullscreen, compact command center, canonical Android source layout, folder atlas, and provider-neutral mandatory agent rules. Both packages upgraded on the ARM32 reference TV. No claim of ARM64 physical certification, stable qualification or new agent deployment. [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.9) · [Evidence](releases/dev128/README.md).
