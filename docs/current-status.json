@@ -164,20 +164,18 @@
     "visibility": "PRIVATE"
   },
   "application_release": {
-    "version": "0.1.0-alpha.12",
-    "checkpoint": "DEV131",
+    "version": "0.1.0-alpha.13",
+    "checkpoint": "DEV132",
+    "host_extension": "DEV133",
     "published": true,
     "channel": "private_prerelease",
-    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12",
+    "release_url": "https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.13",
+    "full_pairing": "PASS",
+    "mcp_tools": 9,
+    "local_runtime_ui": "PASS",
+    "local_npm_artifacts_verified": 3,
     "reference_abi": "armeabi-v7a",
     "arm64_physical": "NOT_RUN",
-    "full_launch_ms": 658,
-    "direct_3d": "PASS",
-    "trusted_apk_staging": "PASS",
-    "install_authorization_gate": "PASS",
-    "native_install_confirmation": "NOT_RUN",
-    "authenticated_update": "NOT_RUN",
-    "source": "releases/dev131/distribution/build-receipt.json",
     "queue_unchanged": true
   }
 }

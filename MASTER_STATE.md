@@ -1,3 +1,9 @@
+# Current application checkpoint — DEV133 / alpha.13
+
+[Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.13); download verification passed. Both APKs installed on ARM32 reference. DEV133 host extension verified Full native pairing (9 tools), runtime scan and actual npm release validation (3 artifacts), with locked semver 7.7.3. No APK rebuild. ARM64, Light UI, authenticated GitHub update and in-app installation remain unqualified. [Changelog](CHANGELOG.md) · [Local runtime](tools/local-runtime/). No firmware changes or queue promotions.
+
+---
+
 # Current application checkpoint — DEV131 / alpha.12
 
 [Published private prerelease](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12), PR #15 merged; publication and download verification passed. Both APKs installed on ARM32 reference TCL; Full direct Three.js entry and verified TV Bro staging passed. Android per-source installation permission still required; actual in-app installation and authenticated update not verified. DEV128 visual foundation preserved. No firmware changes or stable promotion. [Qualification](releases/dev131/README.md).
