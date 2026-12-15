@@ -6,7 +6,11 @@ class MonitorTests(unittest.TestCase):
     def setUp(self):
         self.s=json.loads(Path("snapshot.json").read_text(encoding="utf-8"))
     def test_valid(self): self.assertEqual(str(validate(self.s)),"2026-12-15")
-    def test_dashboard(self): self.assertIn("4.3.1-runtime.3",render(self.s,dt.date(2026,12,15)))
+    def test_dashboard(self):
+        dashboard=render(self.s,dt.date(2026,12,15))
+        for project in self.s["projects"]:
+            row=f"| {project['name']} | {project['version']} | {project['stage']} | {project['release']} |"
+            self.assertIn(row,dashboard)
     def test_stale(self): self.assertIn("STALE",render(self.s,dt.date(2026,12,16)))
     def test_future(self): self.assertIn("FUTURE DATE",render(self.s,dt.date(2026,12,14)))
     def test_duplicate(self):
