@@ -1,3 +1,19 @@
+# DEV133 — local tool extension for 0.1.0-alpha.13 (2026-12-15)
+
+Full APK pairing completed on actual TCL ARM32 via existing loopback bridge, nine tools negotiated. Live runtime scan and the fixed npm action completed from the native UI. The project-local npm dependency semver 7.7.3 was installed with lifecycle scripts disabled and pinned by package-lock.json. The npm action now validates actual Light/Full APK and source SHA-256 against the local release manifest (3/3), not a constant-string fixture. APK binaries unchanged; host tool extension only. Captures are physical device evidence using injected D-pad navigation and ADB screencap, not mockups. No credential/pairing screen included. Hermes, scrcpy and other candidate tools are not newly installed; ARM64, Light UI and authenticated GitHub update remain untested.
+
+### Live runtime scan, Full alpha.13
+
+![Actual TV runtime scan](docs/assets/screenshots/alpha.13/dev133-evoxtv-v0.1.0-alpha.13%2Bdev133-runtime.png)
+
+### npm validates three actual release artifacts
+
+![Actual TV npm release verification](docs/assets/screenshots/alpha.13/dev133-evoxtv-v0.1.0-alpha.13%2Bdev133-npm.png)
+
+[Runtime scripts and setup](tools/local-runtime/) · [DEV133 receipt](releases/dev133/evidence/dev133-evoxtv-v0.1.0-alpha.13%2Bdev133-npm-artifact-receipt.json)
+
+---
+
 # DEV132 — 0.1.0-alpha.13 (2026-12-15)
 
 Compiled, signed and installed both universal APKs on the TCL ARM32. Added 22 resource records, installed package checks, upstream links, local npm and runtime commands through the existing paired read-only MCP bridge. Both operations passed via authenticated loopback HTTP from Termux. Full native resource UI verified; APK-side pairing not completed during injected input; Light UI and ARM64 not tested. No new upstream agent or SDK installed. Distribution in repository; release object not claimed.
