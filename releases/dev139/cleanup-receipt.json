@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "observed": 1797327444,
+  "scope": "EvoXTV owned exact base64 duplicates only",
+  "mode": "apply",
+  "files": [
+    {
+      "relative_path": "dev128/dev128-source-alpha9.tar.gz.b64",
+      "bytes": 610335,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev128/dev128-uas-tv-full-universal-alpha9.apk.b64",
+      "bytes": 698528,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev128/dev128-uas-tv-light-universal-alpha9.apk.b64",
+      "bytes": 692996,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev129/dev129-source-alpha10.tar.gz.b64",
+      "bytes": 620211,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev129/dev129-uas-tv-full-universal-alpha10.apk.b64",
+      "bytes": 742795,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev129/dev129-uas-tv-light-universal-alpha10.apk.b64",
+      "bytes": 737259,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev131/dev131-evoxtv-v0.1.0-alpha.12-full-universal.apk.b64",
+      "bytes": 759395,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev131/dev131-evoxtv-v0.1.0-alpha.12-light-universal.apk.b64",
+      "bytes": 753859,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev131/dev131-evoxtv-v0.1.0-alpha.12-source.tar.gz.b64",
+      "bytes": 623948,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.12-3d.png.b64",
+      "bytes": 1075763,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.12-installer.png.b64",
+      "bytes": 178126,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.12-menu.png.b64",
+      "bytes": 207799,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.13-full-universal.apk.b64",
+      "bytes": 765028,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.13-light-universal.apk.b64",
+      "bytes": 765028,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.13-resources.png.b64",
+      "bytes": 186774,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev132-evoxtv-v0.1.0-alpha.13-source.tar.gz.b64",
+      "bytes": 624102,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev133-evoxtv-v0.1.0-alpha.13+dev133-npm-clean.png.b64",
+      "bytes": 323948,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev133-evoxtv-v0.1.0-alpha.13+dev133-npm.png.b64",
+      "bytes": 342569,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev133-evoxtv-v0.1.0-alpha.13+dev133-runtime-clean.png.b64",
+      "bytes": 205047,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev132/dev133-evoxtv-v0.1.0-alpha.13+dev133-runtime.png.b64",
+      "bytes": 229590,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev134/dev134-evoxtv-v0.1.0-alpha.14-full-universal.apk.b64",
+      "bytes": 792691,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev134/dev134-evoxtv-v0.1.0-alpha.14-light-universal.apk.b64",
+      "bytes": 792691,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev134/dev134-evoxtv-v0.1.0-alpha.14-live-control.png.b64",
+      "bytes": 898817,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev134/dev134-evoxtv-v0.1.0-alpha.14-source.tar.gz.b64",
+      "bytes": 633783,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev134/dev134-evoxtv-v0.1.0-alpha.14-spatial.png.b64",
+      "bytes": 1140269,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev135/dev135-evoxtv-v0.1.0-alpha.15-fingerprint.png.b64",
+      "bytes": 1041973,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev135/dev135-evoxtv-v0.1.0-alpha.15-full-universal.apk.b64",
+      "bytes": 809392,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev135/dev135-evoxtv-v0.1.0-alpha.15-history.png.b64",
+      "bytes": 1043865,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev135/dev135-evoxtv-v0.1.0-alpha.15-light-universal.apk.b64",
+      "bytes": 803860,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev135/dev135-evoxtv-v0.1.0-alpha.15-native-scan.png.b64",
+      "bytes": 1043954,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev135/dev135-evoxtv-v0.1.0-alpha.15-source.tar.gz.b64",
+      "bytes": 641240,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev136/dev136-evoxtv-v1.0.0-alpha.1-full-universal.apk.b64",
+      "bytes": 942294,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev136/dev136-evoxtv-v1.0.0-alpha.1-light-universal.apk.b64",
+      "bytes": 942294,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev136/dev136-evoxtv-v1.0.0-alpha.1-lite-workflow.png.b64",
+      "bytes": 206198,
+      "action": "removed_duplicate"
+    },
+    {
+      "relative_path": "dev136/dev136-evoxtv-v1.0.0-alpha.1-source.tar.gz.b64",
+      "bytes": 760428,
+      "action": "removed_duplicate"
+    }
+  ],
+  "bytes": 23636849,
+  "protected": [
+    "original files",
+    "release archives",
+    "offline packages",
+    "models",
+    "keys",
+    "other apps",
+    "OEM/security services"
+  ]
+}
