@@ -45,7 +45,7 @@ public final class MainActivity extends FullscreenActivity {
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
-        if(!getIntent().getBooleanExtra("legacy",false)){startActivity(new Intent(this,MissionGraphActivity.class));finish();return;}
+        if(!getIntent().getBooleanExtra("legacy",false)){startActivity(new Intent(this,BuildConfig.FULL?MissionGraphActivity.class:EngineeringConsole.class));finish();return;}
         HostNotifications.initialize(this);
         try (InputStream in=getAssets().open("research-summary.json"); ByteArrayOutputStream bytes=new ByteArrayOutputStream()) {
             byte[] block=new byte[4096]; int n;

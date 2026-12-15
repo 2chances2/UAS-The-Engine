@@ -36,7 +36,7 @@ public final class MissionGraphActivity extends FullscreenActivity {
  class Bridge {
  @JavascriptInterface public void ready(){runOnUiThread(()->send("identity",identity()));}
  @JavascriptInterface public void action(String key){runOnUiThread(()->{switch(key){
- case "native_scan":case "native_fingerprint":case "native_history":nativeOp(key);break;case "pair":pairDialog();break;case "credential":credentialDialog();break;
+ case "native_scan":case "native_fingerprint":case "native_history":nativeOp(key);break;case "engineering_console":launch(EngineeringConsole.class);break;case "pair":pairDialog();break;case "credential":credentialDialog();break;
  case "forget":new AlertDialog.Builder(MissionGraphActivity.this).setTitle("Clear saved GitHub credential?").setNegativeButton("Cancel",null).setPositiveButton("Clear",(a,b)->{vault.clear("github_read");send("identity",identity());}).show();break;
  case "disconnect":vault.clear("bridge_session");session="";send("identity",identity());break;
  case "scan":launch(DeviceIntelligenceActivity.class);break;

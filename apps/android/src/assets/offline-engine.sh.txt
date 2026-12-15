@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# EvoXTV local engineering engine / 0.1.0-alpha.15 / DEV135
+# EvoXTV local engineering engine / 1.0.0-alpha.1 / DEV136
 # No cloud required for core operations. No arbitrary shell or firmware writes.
 set -eu
 umask 077
@@ -7,8 +7,8 @@ PY=$(command -v python3 || command -v python || true)
 [ -n "$PY" ] || { echo "Python required in Termux" >&2; exit 69; }
 exec "$PY" - "$@" <<'PY'
 import argparse, datetime, hashlib, json, os, pathlib, shutil, sqlite3, subprocess, sys, tempfile, time
-V="0.1.0-alpha.15"
-CP="DEV135"
+V="1.0.0-alpha.1"
+CP="DEV136"
 BASE=pathlib.Path.home()/"EvoXTV"/"DEV"/"dev135"
 BASE.mkdir(mode=0o700,parents=True,exist_ok=True)
 DB=BASE/"dev135-evoxtv-v0.1.0-alpha.15-engine.sqlite"
@@ -48,8 +48,8 @@ def device():
             fields[l.split(":")[0]]=int(l.split()[1])//1024
     return {"scope":"Live local ADB read","properties":props,"memory_mib":fields,"storage_free_mib":shutil.disk_usage(BASE).free//1048576,"status":"PASS" if props["sdk"] else "UNAVAILABLE"}
 def checkfiles():
-    root=BASE
-    mf=root/"dev135-evoxtv-v0.1.0-alpha.15-distribution.sha256"
+    root=pathlib.Path.home()/"EvoXTV/DEV/dev136"
+    mf=root/"SHA256SUMS"
     if not mf.exists():
         root=pathlib.Path.home()/"EvoXTV/DEV/dev134"
         mf=root/"dev134-evoxtv-v0.1.0-alpha.14-distribution.sha256"
@@ -89,11 +89,11 @@ def packages():
     return {"scope":"Installed Termux package database","status":p["state"],"count":len(rows),"packages":rows}
 def archive():
     # ADB reads existing shared files in place. Hash privately; never upload names or contents.
-    script="cd /sdcard/Download/TCL && find . -type f ! -path './DEV/dev135/*' -print0 | sort -z | xargs -0 -r sha256sum"
+    script="cd /sdcard/Download/TCL && find . -type f ! -path './DEV/dev135/*' ! -path './DEV/dev136/*' -print0 | sort -z | xargs -0 -r sha256sum"
     r=call(ADB+[script],240)
     if r["state"]!="PASS":return {"status":r["state"],"scope":"Shared archive","error":r.get("error","")}
     # For this bounded tree the output fits the command cap; verify against independent count.
-    expected=read("cd /sdcard/Download/TCL && find . -type f ! -path './DEV/dev135/*' | wc -l")
+    expected=read("cd /sdcard/Download/TCL && find . -type f ! -path './DEV/dev135/*' ! -path './DEV/dev136/*' | wc -l")
     lines=r["output"].splitlines()
     if expected is None or len(lines)!=int(expected):return {"status":"FAILED","reason":"Incomplete or changing inventory","count":len(lines),"expected":expected}
     path=BASE/"dev135-evoxtv-v0.1.0-alpha.15-shared-archive.sha256"

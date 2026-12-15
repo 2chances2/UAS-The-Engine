@@ -30,7 +30,7 @@ final class OfflineEngine extends SQLiteOpenHelper {
   StringBuilder hex=new StringBuilder();for(byte b:md.digest())hex.append(String.format(Locale.ROOT,"%02x",b&255));
   JSONObject j=new JSONObject().put("status","RECORDED").put("source","Installed APK bytes · offline").put("package",c.getPackageName()).put("version",BuildConfig.VERSION_NAME).put("bytes",f.length()).put("sha256",hex.toString()).put("qualification","Fingerprint only; compare against trusted release manifest.");save("native_fingerprint",j);return j;
  }
- private void save(String name,JSONObject j)throws Exception{
+ void save(String name,JSONObject j)throws Exception{
   ContentValues v=new ContentValues();v.put("observed",System.currentTimeMillis());v.put("version",BuildConfig.VERSION_NAME);v.put("operation",name);v.put("payload",j.toString());getWritableDatabase().insertOrThrow("receipts",null,v);
  }
  JSONObject history()throws Exception{

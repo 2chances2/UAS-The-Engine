@@ -39,7 +39,7 @@ public final class SampleJob extends JobService {
             try{if(active==p&&enabled(this)){
                 boolean safe=GuidedPolicy.canSample(android.os.Build.VERSION.SDK_INT,Diagnostics.thermal(this),Diagnostics.memory(this)[1],Diagnostics.freeMiB(this),enabled(this));
                 if(!safe){if(active==p&&enabled(this))result(this,"SAMPLE_DEFERRED_RESOURCES");}
-                else if(active==p&&enabled(this)){try(EvidenceStore db=new EvidenceStore(this)){db.record(this);}if(active==p&&enabled(this))result(this,"SAMPLE_RECORDED");}
+                else if(active==p&&enabled(this)){try(EvidenceStore db=new EvidenceStore(this)){db.record(this);}if(active==p&&enabled(this)){try(OfflineEngine local=new OfflineEngine(this)){local.scan();local.save("monitor_catalog",EngineeringCatalog.match(this));}result(this,"SAMPLE_RECORDED");}}
             }}
             catch(Exception ignored){if(active==p&&enabled(this))result(this,"SAMPLE_FAILED");}
             main.post(()->{if(active==p){active=null;jobFinished(p,false);}});
