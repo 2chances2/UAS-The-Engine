@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0-alpha.11",
+  "source_revision": "dev130-preserve-dev128-layout",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "filename": "dev130-evoxtv-v0.1.0-alpha.11-light-universal.apk",
+      "sha256": "a747ced005d64379e2654355db6b39acc175a8cb8cad3586d1c2a4a69cc80b48",
+      "edition": "light",
+      "bytes": 541667,
+      "signature_verified": true,
+      "alignment_verified": true
+    },
+    {
+      "filename": "dev130-evoxtv-v0.1.0-alpha.11-full-universal.apk",
+      "sha256": "902cfbcab6a8f310586c52c08338144e1118189d8587e7dea244462d28bf1cb0",
+      "edition": "full",
+      "bytes": 545763,
+      "signature_verified": true,
+      "alignment_verified": true
+    }
+  ],
+  "physical": {
+    "install_both": "PASS",
+    "arm64": "NOT_RUN",
+    "scope": "TCL ARM32; prior DEV130 scan, scrolling and browser launch verified",
+    "three_dimensional_regression": "NOT_RUN",
+    "authenticated_update": "NOT_RUN"
+  },
+  "distribution": {
+    "github_blob_readback": "PASS"
+  }
+}

@@ -1,0 +1,4 @@
+# EvoXTV 0.1.0-alpha.11 / DEV130
+Private experimental prerelease. Both universal APKs were compiled, signed, upgraded on the ARM32 TCL, and verified by byte-for-byte GitHub readback. Restores DEV128 scrollable layout and existing Three.js workspace, preserves device scanner and release checker, adds TV Bro browser shortcut. The 3D renderer is bundled; alpha.11 3D regression and ARM64 physical testing are not claimed. Private repository update authentication remains unverified. No automatic installer in this version. Manual Android installation, matching signature and checksum required. No firmware changes.
+
+[Light](distribution/dev130-evoxtv-v0.1.0-alpha.11-light-universal.apk) · [Full](distribution/dev130-evoxtv-v0.1.0-alpha.11-full-universal.apk) · [Source](distribution/dev130-evoxtv-v0.1.0-alpha.11-source.tar.gz) · [SHA256SUMS](distribution/SHA256SUMS)

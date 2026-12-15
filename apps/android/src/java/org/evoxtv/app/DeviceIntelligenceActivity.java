@@ -22,6 +22,7 @@ public final class DeviceIntelligenceActivity extends FullscreenActivity {
     private LinearLayout result; private Button scan; private TextView status;
     private static final String[][] CATALOG={
         {"dev.koolest","Koolest","Launcher"},
+        {"com.phlox.tvwebbrowser","TV Bro","TV web browser"},
         {"dev.vodik7.tvquickactions","tvQuickActions","Remote and shortcuts"},
         {"com.tvassist","TV Assist","Smart-home interface"},
         {"com.termux","Termux","Terminal"},
