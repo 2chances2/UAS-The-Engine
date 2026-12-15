@@ -38,6 +38,7 @@ public final class MainActivity extends FullscreenActivity {
     private AdaptiveLayout layout;
     private final java.util.Map<String,Button> navButtons=new java.util.LinkedHashMap<>();
     private boolean advanced;
+    private ScrollView sideRail; private LinearLayout navColumn; private boolean compactRail; private int headerCount;
     private String parentOf(String p){
         if(!advanced){switch(p){case "Packages":case "Firmware":case "Capabilities":return "Device";case "Memory":case "Automation":case "Resources":case "Manufacturers":return "Tasks";case "Privacy":case "Updates":case "Notifications":return "Settings";default:return p;}}
         switch(p){case "Capabilities":return "Device";case "Terminal":case "Firmware":return "Tools";case "Packages":return "Applications";case "Memory":case "Resources":case "Manufacturers":return "Automation";case "Updates":case "Privacy":case "Notifications":return "Settings";default:return p;}
@@ -70,6 +71,7 @@ public final class MainActivity extends FullscreenActivity {
             nav.addView(label("EvoXTV",27,blue,true));
             nav.addView(label("PRESERVE · EVOLVE",12,Color.rgb(251,118,195),true));
             nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",15,muted,false));
+            headerCount=3;
         }else{
             root.addView(label("EvoXTV  •  "+(BuildConfig.FULL?"Full":"Light"),layout.title,blue,true));
         }
@@ -79,6 +81,7 @@ public final class MainActivity extends FullscreenActivity {
         for(String p:pages){
             Button btn=button(p,()->show(p));
             btn.setId(View.generateViewId());
+            btn.setContentDescription(p);
             if(layout.stacked){
                 LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-2,-2);
                 lp.rightMargin=dp(8);btn.setLayoutParams(lp);btn.setSingleLine(true);btn.setPadding(dp(14),dp(8),dp(14),dp(8));
@@ -93,6 +96,7 @@ public final class MainActivity extends FullscreenActivity {
         }else{
             ScrollView rail=new ScrollView(this);rail.setFillViewport(true);rail.addView(nav);
             root.addView(rail,new LinearLayout.LayoutParams(dp(layout.rail),-1));
+            sideRail=rail;navColumn=nav;
         }
         scroll=new ScrollView(this);scroll.setFillViewport(true);scroll.setFocusable(true);
         scroll.setDescendantFocusability(ViewGroup.FOCUS_AFTER_DESCENDANTS);
@@ -101,6 +105,7 @@ public final class MainActivity extends FullscreenActivity {
         scroll.addView(body);
         root.addView(scroll,layout.stacked?new LinearLayout.LayoutParams(-1,0,1f):new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
+        if(sideRail!=null)root.getViewTreeObserver().addOnGlobalFocusChangeListener((oldFocus,newFocus)->{if(newFocus==null)return;boolean onRail=false;android.view.ViewParent parent=newFocus.getParent();while(parent!=null){if(parent==sideRail){onRail=true;break;}parent=parent.getParent();}if(newFocus==sideRail)onRail=true;setRailCompact(!onRail);});
         String restored=state==null?"Overview":state.getString("page","Overview");
         if(!advanced && !java.util.Arrays.asList("Overview","Device","Tasks","Settings","Packages","Memory","Updates","Privacy","Notifications").contains(restored))restored="Overview";
         show(restored);
@@ -108,6 +113,12 @@ public final class MainActivity extends FullscreenActivity {
         if(selected!=null)selected.requestFocus();else if(first!=null)first.requestFocus();
     }
     @Override protected void onSaveInstanceState(Bundle out){out.putString("page",page);super.onSaveInstanceState(out);}
+    private void setRailCompact(boolean compact){
+        if(sideRail==null||compact==compactRail)return;compactRail=compact;
+        android.view.ViewGroup.LayoutParams lp=sideRail.getLayoutParams();lp.width=dp(compact?60:layout.rail);sideRail.setLayoutParams(lp);
+        for(int i=0;i<headerCount;i++)navColumn.getChildAt(i).setVisibility(compact?View.GONE:View.VISIBLE);
+        for(java.util.Map.Entry<String,Button> e:navButtons.entrySet()){Button b=e.getValue();b.setText(compact?"":e.getKey());RailIcon icon=new RailIcon(e.getKey());icon.setBounds(0,0,dp(24),dp(24));if(compact){b.setPadding(dp(12),0,dp(12),0);b.setCompoundDrawables(icon,null,null,null);}else{b.setPadding(dp(12),dp(5),dp(12),dp(5));b.setCompoundDrawables(null,null,null,null);}}
+    }
     private int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
     private TextView label(String s,int size,int color,boolean bold){
         TextView t=new TextView(this);t.setText(s);t.setTextSize(size>=28?layout.title:size>=15?Math.max(size,layout.body):size);t.setTextColor(color);
@@ -155,6 +166,8 @@ public final class MainActivity extends FullscreenActivity {
         body.addView(row,new LinearLayout.LayoutParams(-1,-2));
     }
     private void dashboard(){
+        body.addView(button("Scan device and recommend tools",()->startActivity(new Intent(this,DeviceIntelligenceActivity.class))));
+        body.addView(button("Check for EvoXTV updates",()->startActivity(new Intent(this,ReleaseCheckActivity.class))));
         body.addView(button("Mission Control  /  Engine & command center",()->startActivity(new Intent(this,MissionActivity.class))));
         long[] ram=Diagnostics.memory(this);
         item("Device status", "Android "+Build.VERSION.RELEASE+"  •  "+ram[1]+" MiB available RAM  •  "+Diagnostics.freeMiB(this)+" MiB free storage");
@@ -180,6 +193,7 @@ public final class MainActivity extends FullscreenActivity {
                 dashboard();
                 break;
             case "Tools":
+                body.addView(button("Scan and recommend device tools",()->startActivity(new Intent(this,DeviceIntelligenceActivity.class))));
                 item("Device detection","Live Android API and local resource observations; no privilege assumed.");
                 item("Host control plane","Offline. Signed plan policy candidate exists; no provisioned trust key or GitHub transport.");
                 body.addView(button("Device and display metrics",()->show("Device")));
@@ -214,11 +228,13 @@ public final class MainActivity extends FullscreenActivity {
                 if(BuildConfig.FULL)body.addView(button(advanced?"Return to guided mode":"Show advanced workspace",()->{getPreferences(MODE_PRIVATE).edit().putBoolean("advanced",!advanced).apply();recreate();}));
                 body.addView(button("Background monitoring",()->show("Memory")));
                 item("Adaptive display",getResources().getConfiguration().screenWidthDp+" × "+getResources().getConfiguration().screenHeightDp+" dp; "+getResources().getDisplayMetrics().densityDpi+" logical DPI · "+layout.mode+" · font scale "+getResources().getConfiguration().fontScale);
+                body.addView(button("Check for updates",()->startActivity(new Intent(this,ReleaseCheckActivity.class))));
                 body.addView(button("Update channels",()->show("Updates")));
                 body.addView(button("Notifications",()->show("Notifications")));
                 body.addView(button("Privacy",()->show("Privacy")));
                 break;
             case "Device":
+                body.addView(button("Live device scan and recommendations",()->startActivity(new Intent(this,DeviceIntelligenceActivity.class))));
                 if(!advanced)body.addView(button("Review compatible applications",()->show("Packages")));
                 PackageManager pm=getPackageManager();
                 item("Android","Version "+Build.VERSION.RELEASE+" • API "+Build.VERSION.SDK_INT);
@@ -306,6 +322,7 @@ public final class MainActivity extends FullscreenActivity {
                     item("Snapshot",m.optString("snapshot","Unknown")+" — no live mailbox access.");
                 }break;
             case "Packages":
+                body.addView(button("Scan installed tools and recommended combinations",()->startActivity(new Intent(this,DeviceIntelligenceActivity.class))));
                 JSONArray apps=arr("optional_apps");
                 for(int i=0;i<apps.length();i++){
                     JSONObject a=apps.optJSONObject(i);if(a==null)continue;
@@ -321,22 +338,19 @@ public final class MainActivity extends FullscreenActivity {
                 item("Package policy","Only the explicitly declared external packages are queried. No APKs bundled, downloaded, installed, removed or configured.");
                 break;
             case "Updates":
-                JSONArray updates=arr("updates");
-                for(int i=0;i<updates.length();i++){
-                    JSONObject a=updates.optJSONObject(i);if(a!=null)item(a.optString("name"),a.optBoolean("published")?a.optString("version","Unknown"):"No published release in bundled snapshot");
-                }
-                item("Update policy","Offline metadata only. Signed update verification and user-approved installation are future work.");
-                item("Weekly notifications","Existing EvoXTV weekly report is delivered through its external scheduled workflow, not by this APK.");
+                item("Installed version",BuildConfig.VERSION_NAME+" · private alpha channel");
+                body.addView(button("Check GitHub releases",()->startActivity(new Intent(this,ReleaseCheckActivity.class))));
+                item("Update policy","Live HTTPS check on request; private repository requires separate authorization. No automatic install.");
                 break;
             case "Notifications":
                 item("Android notifications",HostNotifications.status(this));
-                item("Notification categories","Device status · Task progress · Updates. Only the explicit local test sends a notification; remote alerts are not connected.");
+                item("Notification categories","Device status · Task progress · Updates. Local tests and verified newer-release checks can send notifications. No background network polling.");
                 body.addView(button("Open Android notification settings",()->{try{startActivity(HostNotifications.settings(this));}catch(Exception e){Toast.makeText(this,"Settings unavailable on this device",Toast.LENGTH_SHORT).show();}}));
                 if(Build.VERSION.SDK_INT>=33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS")!=PackageManager.PERMISSION_GRANTED)body.addView(button("Allow notifications",()->requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},4501)));
                 body.addView(button("Send local test notification",()->{boolean ok=HostNotifications.test(this);Toast.makeText(this,ok?"Test submitted to Android":"Notifications disabled or unavailable",Toast.LENGTH_SHORT).show();}));
                 break;
             case "Privacy":
-                item("Local by design","No Internet permission, analytics, advertising ID, device serial, MAC address, IP collection, raw logs, account access, backup or export.");
+                item("Local by design","Internet permission supports local MCP and explicitly requested GitHub HTTPS release checks. No analytics, unique device identifiers, raw logs or account collection.");
                 item("Permissions","RECEIVE_BOOT_COMPLETED restores an enabled periodic job. POST_NOTIFICATIONS is requested only by user action on Android 13+. No elevated access.");
                 item("Scope","App uses Android's documented public APIs and narrowly scoped package visibility. No shell execution or privileged commands.");
                 break;
