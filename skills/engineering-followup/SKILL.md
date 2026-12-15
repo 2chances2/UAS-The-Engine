@@ -14,3 +14,6 @@ Emit the seven sections in the canonical order. Render the Vibe control panel la
 
 ## Context-aware planning
 Apply the canonical v1.3.0 eligibility and ranking contract. Separate READY, CONDITIONAL, BLOCKED, VERIFIED and RUNNING from outcome status, priority and selection. Preselect only the bounded READY batch in dependency/criticality order, with one concrete reason per item. Recompute for scope, mode, resources and changed evidence. Retain original IDs and deferred work; never duplicate pending operations. Mandatory safeguards and project limits cannot be disabled. Use the canonical Markdown fallback for unattended reports. Policy adoption does not prove runtime activation.
+
+## Shared advisory implementation
+Use [vibe_planner.py](vibe_planner.py) and [test_vibe_planner.py](test_vibe_planner.py) for bounded recommendation calculations from verified context. See [control panel](../../docs/vibe-control-panel.md). This pure planner has no command execution or release authority. Keep actual project queues and safeguards independent. Run the synthetic regression before material changes; verify actual runtime adoption separately.
