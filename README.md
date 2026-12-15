@@ -8,6 +8,10 @@
 
 > **Experimental, not a custom ROM.** EvoXTV is independent of Evolution X and manufacturers. No device has full stable qualification. Catalog IDs are not supported devices. Hardware calibration, security, media and accessibility take priority.
 
+## DEV131 · 3D and installation center
+
+[Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.12) · [Distribution](releases/dev131/) · Direct 3D view, verified APK staging, user-authorized installation. Physical staging and permission gate passed; private update and final installer approval unqualified.
+
 ## DEV130 · Alpha.11
 
 [Release](https://github.com/2chances2/UAS-The-Engine/releases/tag/v0.1.0-alpha.11) · [Distribution](releases/dev130/) · DEV128 visual foundation, live scanner and browser integration. Publication verified separately through GitHub Actions.

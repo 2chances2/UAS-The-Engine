@@ -156,6 +156,8 @@ public final class MainActivity extends FullscreenActivity {
     }
     private void dashboard(){
         body.addView(button("Mission Control  /  Engine & command center",()->startActivity(new Intent(this,MissionActivity.class))));
+        body.addView(button("3D engineering memory",()->startActivity(new Intent(this,MissionGraphActivity.class).putExtra("memory3d",true))));
+        body.addView(button("Install / update tools and APKs",()->startActivity(new Intent(this,ToolSetupActivity.class))));
         long[] ram=Diagnostics.memory(this);
         item("Device status", "Android "+Build.VERSION.RELEASE+"  •  "+ram[1]+" MiB available RAM  •  "+Diagnostics.freeMiB(this)+" MiB free storage");
         body.addView(label("Home & notifications",18,ink,true));
@@ -327,6 +329,7 @@ public final class MainActivity extends FullscreenActivity {
                 item("Package policy","Only the explicitly declared external packages are queried. No APKs bundled, downloaded, installed, removed or configured.");
                 break;
             case "Updates":
+                body.addView(button("Download and verify update",()->startActivity(new Intent(this,ToolSetupActivity.class))));
                 item("Installed version",BuildConfig.VERSION_NAME+" · private alpha channel");
                 body.addView(button("Check GitHub releases",()->startActivity(new Intent(this,ReleaseCheckActivity.class))));
                 item("Update policy","Live HTTPS check on request; private repository requires separate authorization. No automatic install.");

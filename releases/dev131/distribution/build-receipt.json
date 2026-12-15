@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0-alpha.12",
+  "source_revision": "dev131-tool-installation",
+  "build": "PASS",
+  "artifacts": [
+    {
+      "filename": "dev131-evoxtv-v0.1.0-alpha.12-light-universal.apk",
+      "sha256": "aa7de1ffd3b79011bad81eb2c41bc1112da94a0092ee02fb5b5be45b14a60426",
+      "edition": "light",
+      "bytes": 558051,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    },
+    {
+      "filename": "dev131-evoxtv-v0.1.0-alpha.12-full-universal.apk",
+      "sha256": "3c789889a60d0ae6512d8aee6fc2c8cac14595c45feff46c723f0a82073cd210",
+      "edition": "full",
+      "bytes": 562147,
+      "signature_verified": true,
+      "alignment_verified": true,
+      "permissions": 4
+    }
+  ],
+  "physical": {
+    "install_both": "PASS",
+    "arm64": "NOT_RUN",
+    "scope": "TCL ARM32 reference via injected navigation",
+    "full_launch_ms": 658,
+    "full_direct_3d": "PASS: Three.js active",
+    "tv_bro_stage": "PASS: SHA-256, package ID and installed certificate matched",
+    "permission_gate": "PASS: request denied pending Android authorization",
+    "native_install_confirmation": "NOT_RUN",
+    "authenticated_update": "NOT_RUN",
+    "light_ui": "NOT_RUN"
+  },
+  "distribution": {
+    "github_blob_readback": "PASS",
+    "source_archive_sha256": "6f92c817d7d06209cf5132f2b72672a8631decf67c9ed4a515731aee552b0ca8"
+  }
+}
