@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "checkpoint": "DEV143 / 1.0.0-alpha.7",
+  "kind": "source-inspected control and execution contract; not live telemetry or full regression",
+  "controls": [
+    {
+      "control": "Run local workflow",
+      "handler": "EngineeringConsole.workflow",
+      "sequence": [
+        "busy guard",
+        "single worker",
+        "scan",
+        "catalog match",
+        "access inventory",
+        "APK fingerprint",
+        "storage measurement",
+        "SQLite summary",
+        "UI completion"
+      ],
+      "state": "IMPLEMENTED; current full physical regression not re-run"
+    },
+    {
+      "control": "Enable/disable monitoring",
+      "handler": "SampleJob.enable/disable",
+      "sequence": [
+        "persist preference",
+        "schedule or cancel Android job 3103",
+        "resource gate",
+        "record scan/catalog evidence",
+        "finish job"
+      ],
+      "state": "IMPLEMENTED; scheduler registration previously verified"
+    },
+    {
+      "control": "Manage Shizuku",
+      "handler": "AuthorizationActivity.requestShizuku",
+      "sequence": [
+        "ping binder",
+        "check SDK server compatibility",
+        "check grant",
+        "official permission prompt if needed",
+        "callback",
+        "render state"
+      ],
+      "state": "Lite connection and prompt observed; grant unverified"
+    },
+    {
+      "control": "Updates / APKs",
+      "handler": "ToolSetupActivity.update/stage/install",
+      "sequence": [
+        "read authenticated release metadata",
+        "select newer eligible edition",
+        "stream download and SHA-256",
+        "package and signer checks",
+        "native installer approval"
+      ],
+      "state": "IMPLEMENTED; authenticated end-to-end update unverified"
+    },
+    {
+      "control": "Verify/export runtime",
+      "handler": "PrivateReceipt.verifyRuntime/exportRuntime",
+      "sequence": [
+        "load manifest",
+        "stream digest and byte count",
+        "compare",
+        "document picker for export"
+      ],
+      "state": "IMPLEMENTED; archive and packaging verified independently"
+    },
+    {
+      "control": "Spatial UI",
+      "handler": "MissionGraphActivity.Bridge.action/tool",
+      "sequence": [
+        "allowlisted action",
+        "native activity or scoped tool",
+        "result to UI"
+      ],
+      "state": "IMPLEMENTED; full current regression unverified"
+    }
+  ],
+  "loops": [
+    {
+      "name": "native foreground",
+      "trigger": "manual control",
+      "execution": "single worker, five sequential steps, no automatic repair loop"
+    },
+    {
+      "name": "native background",
+      "trigger": "Android JobScheduler requested interval 3600000 ms",
+      "execution": "resource-gated sample, not exact real-time interval",
+      "guard": {
+        "min_api": 26,
+        "min_available_ram_mib": 128,
+        "min_free_storage_mib": 512,
+        "max_thermal_status": 2
+      }
+    },
+    {
+      "name": "external development",
+      "trigger": "hourly configured task",
+      "max_assignments_per_cycle": 3,
+      "retries": "up to three only when conditions change",
+      "state": "active; latest previously inspected cycle reconciliation only"
+    },
+    {
+      "name": "local AI experiment",
+      "execution": "Termux script evox-agents.py; one inference slot, two threads, context 512, max output 64 tokens; generated text not executed",
+      "state": "separate experimental runtime, not embedded agent engine"
+    }
+  ],
+  "speed": {
+    "observed": {
+      "readiness_separate_ms": 252.8,
+      "readiness_batched_ms": 107.2,
+      "checks": 4,
+      "scope": "single benchmark, equal results",
+      "source": "DEV143 diagnostics-batch-benchmark.json"
+    },
+    "targets_not_benchmarked": [
+      "per-control p50/p95 latency",
+      "full local workflow duration",
+      "scheduler cycle duration",
+      "incremental build and release duration"
+    ],
+    "policy": "reuse verified dependencies, batch compatible reads, avoid concurrent heavy work, measure before and after, preserve UI responsiveness and authorization"
+  }
+}
