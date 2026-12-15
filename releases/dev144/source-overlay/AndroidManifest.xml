@@ -1,0 +1,52 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-feature android:name="android.software.leanback" android:required="true"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23"/>
+    <queries>
+        <intent><action android:name="android.intent.action.VIEW"/><data android:mimeType="application/vnd.android.package-archive"/></intent>
+        <package android:name="com.phlox.tvwebbrowser"/>
+        <package android:name="com.lonelycatgames.Xplore"/>
+        <package android:name="github.daisukikaffuchino.rebootnya"/>
+        <package android:name="com.termux"/>
+        <package android:name="moe.shizuku.privileged.api"/>
+        <package android:name="dev.koolest"/>
+        <package android:name="org.smarttube.beta"/>
+        <package android:name="com.termux.boot"/>
+        <package android:name="org.xbmc.kodi"/>
+        <package android:name="org.videolan.vlc"/>
+        <package android:name="org.jellyfin.androidtv"/>
+        <package android:name="org.fdroid.fdroid"/>
+        <package android:name="dev.imranr.obtainium"/>
+        <package android:name="com.tvassist"/>
+        <package android:name="dev.vodik7.tvquickactions"/>
+    </queries>
+    <application android:label="@string/app_name" android:icon="@drawable/icon" android:banner="@drawable/tv_banner" android:theme="@style/AppTheme" android:allowBackup="false" android:supportsRtl="true" android:usesCleartextTraffic="false" android:networkSecurityConfig="@xml/dev126_network_security">
+        <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
+        <provider android:name="rikka.shizuku.ShizukuProvider" android:authorities="EVOXTV_PACKAGE.shizuku" android:multiprocess="false" android:enabled="true" android:exported="true" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+        <activity android:name="org.evoxtv.app.MainActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/></intent-filter>
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <activity android:name="org.evoxtv.app.AuthorizationActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.ModuleCenter" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.EngineeringConsole" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.DeviceIntelligenceActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.ReleaseCheckActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.ToolSetupActivity" android:exported="false"/>
+        <provider android:name="org.evoxtv.app.VerifiedApkProvider" android:authorities="EVOXTV_PACKAGE.verified" android:exported="false" android:grantUriPermissions="true"/>
+        <activity android:name="org.evoxtv.app.MissionActivity" android:exported="false"/>
+        <activity android:name="org.evoxtv.app.MissionGraphActivity" android:exported="false"/>
+        <receiver android:name="org.evoxtv.app.StartupCheckReceiver" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/></intent-filter></receiver>
+        <service android:name="org.evoxtv.app.SampleJob" android:exported="true" android:permission="android.permission.BIND_JOB_SERVICE"/>
+    </application>
+</manifest>
