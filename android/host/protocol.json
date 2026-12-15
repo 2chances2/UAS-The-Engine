@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "protocol": "EVOTVX1",
+  "status": "OFFLINE_POLICY_CANDIDATE",
+  "transport": "HOLD_PRIVATE_AUTHENTICATED_BRIDGE",
+  "payload": "EVOTVX1|sequence|issued_epoch_seconds|expires_epoch_seconds|operation",
+  "signature": "ECDSA P-256 / SHA-256 over exact ASCII payload bytes; trusted key provisioned separately, never supplied by untrusted plan",
+  "max_payload_bytes": 512,
+  "max_plan_lifetime_seconds": 86400,
+  "operations": [
+    {
+      "id": "READ_STATUS",
+      "scope": "local read-only"
+    },
+    {
+      "id": "READ_DISPLAY",
+      "scope": "local read-only"
+    },
+    {
+      "id": "READ_CAPABILITIES",
+      "scope": "local read-only"
+    },
+    {
+      "id": "SAMPLE_LOCAL",
+      "scope": "local bounded SQLite sample",
+      "requires": [
+        "local consent",
+        "thermal severity 0–2",
+        "available RAM >=128 MiB",
+        "free storage >=512 MiB"
+      ]
+    }
+  ],
+  "not_implemented": [
+    "network transport",
+    "key enrollment and rotation",
+    "durable per-host sequence and replay ledger",
+    "target binding",
+    "dispatcher and receipt upload",
+    "MCP protocol endpoint"
+  ],
+  "forbidden": [
+    "arbitrary downloaded shell",
+    "automatic root or security changes",
+    "firmware flash",
+    "credential or unique identifier collection",
+    "automatic install"
+  ]
+}

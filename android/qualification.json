@@ -42,5 +42,13 @@
   "background": "SOURCE_IMPLEMENTED; SCHEDULE_AND_ACTUAL_RUN_NOT_YET_VERIFIED",
   "root": "NOT_GRANTED",
   "adb": "EXTERNAL_AUTHORIZED_SHELL_ONLY",
-  "shizuku": "MANAGER_AND_SERVER_OBSERVED; APP_BINDER_NOT_INTEGRATED"
+  "shizuku": "MANAGER_AND_SERVER_OBSERVED; APP_BINDER_NOT_INTEGRATED",
+  "next_candidate": {
+    "status": "HOST_POLICY_AND_ADAPTIVE_NAVIGATION_SOURCE",
+    "physical_baseline": "0.1.0-alpha.3",
+    "new_apk": "NOT_BUILT",
+    "transport": "NOT_CONNECTED",
+    "local_host_policy_tests": "19/19",
+    "note": "Source ahead of installed alpha.3; preserve prior receipt and APK"
+  }
 }

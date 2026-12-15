@@ -34,7 +34,7 @@ public final class MainActivity extends Activity {
     private LinearLayout body;
     private ScrollView scroll;
     private JSONObject snapshot;
-    private String page="Home";
+    private String page="Overview";
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
@@ -48,7 +48,11 @@ public final class MainActivity extends Activity {
         } catch(Exception e) { snapshot=new JSONObject(); }
         LinearLayout root=new LinearLayout(this);
         root.setOrientation(LinearLayout.HORIZONTAL);
-        root.setPadding(dp(28),dp(22),dp(28),dp(22));
+        int widthDp=getResources().getConfiguration().screenWidthDp;
+        int heightDp=getResources().getConfiguration().screenHeightDp;
+        int insetX=Math.max(16,Math.round(widthDp*0.05f));
+        int insetY=Math.max(12,Math.round(heightDp*0.05f));
+        root.setPadding(dp(insetX),dp(insetY),dp(insetX),dp(insetY));
         root.setBackgroundColor(bg);
         ScrollView navScroll=new ScrollView(this);
         LinearLayout nav=new LinearLayout(this);
@@ -57,15 +61,15 @@ public final class MainActivity extends Activity {
         nav.addView(label("PRESERVE · EVOLVE",11,Color.rgb(251,118,195),true));
         nav.addView(label(BuildConfig.FULL?"UAS TV Full":"UAS TV Light",14,muted,false));
         String[] pages=BuildConfig.FULL?
-            new String[]{"Home","Device","Capabilities","Packages","Firmware","Terminal","Automation","Memory","Resources","Manufacturers","Updates","Privacy"}:
-            new String[]{"Home","Device","Packages","Memory","Updates","Privacy"};
+            new String[]{"Overview","Device & tools","Apps & firmware","Automation hub","Settings"}:
+            new String[]{"Overview","Device & tools","Apps & firmware","Automation hub","Settings"};
         Button first=null;
         for(String p:pages) {
             Button btn=button(p,()->show(p)); nav.addView(btn);
             if(first==null) first=btn;
         }
         navScroll.addView(nav);
-        root.addView(navScroll,new LinearLayout.LayoutParams(dp(215),-1));
+        root.addView(navScroll,new LinearLayout.LayoutParams(dp(Math.max(144,Math.min(260,Math.round(widthDp*0.22f)))),-1));
         scroll=new ScrollView(this);
         scroll.setFillViewport(true);
         scroll.setFocusable(true);
@@ -76,7 +80,7 @@ public final class MainActivity extends Activity {
         scroll.addView(body);
         root.addView(scroll,new LinearLayout.LayoutParams(0,-1,1f));
         setContentView(root);
-        show("Home"); if(first!=null) first.requestFocus();
+        show("Overview"); if(first!=null) first.requestFocus();
     }
     private int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
     private TextView label(String s,int size,int color,boolean bold){
@@ -109,6 +113,7 @@ public final class MainActivity extends Activity {
         page=selected;body.animate().cancel();body.removeAllViews();scroll.scrollTo(0,0);body.setAlpha(0.88f);body.animate().alpha(1f).setDuration(140).start();
         body.addView(label(selected,30,ink,true));
         switch(selected){
+            case "Overview":
             case "Home":
                 item("EvoXTV • "+BuildConfig.VERSION_NAME,"Experimental native app. No firmware changes, external AI or automated installation.");
                 JSONObject summary=obj("summary");
@@ -118,6 +123,36 @@ public final class MainActivity extends Activity {
                 item("Local device health",ram[1]+" MiB RAM available · "+Diagnostics.freeMiB(this)+" MiB free storage");
                 item("Background sampling",SampleJob.state(this));
                 body.addView(button("Open local memory",()->show("Memory")));
+                break;
+            case "Device & tools":
+                item("Device detection","Live Android API and local resource observations; no privilege assumed.");
+                item("Host control plane","Offline. Signed plan policy candidate exists; no provisioned trust key or GitHub transport.");
+                body.addView(button("Device and display metrics",()->show("Device")));
+                if(BuildConfig.FULL){
+                    body.addView(button("Capabilities",()->show("Capabilities")));
+                    body.addView(button("Diagnostic terminal",()->show("Terminal")));
+                }
+                break;
+            case "Apps & firmware":
+                body.addView(button("Optional packages",()->show("Packages")));
+                if(BuildConfig.FULL){
+                    body.addView(button("Firmware catalog",()->show("Firmware")));
+                    body.addView(button("Manufacturers",()->show("Manufacturers")));
+                }
+                break;
+            case "Automation hub":
+                item("Background host",SampleJob.state(this));
+                item("Last job",SampleJob.lastResult(this));
+                body.addView(button("Local memory and schedule",()->show("Memory")));
+                if(BuildConfig.FULL){
+                    body.addView(button("AI workflows and rigs",()->show("Automation")));
+                    body.addView(button("Resources",()->show("Resources")));
+                }
+                break;
+            case "Settings":
+                item("Adaptive display",getResources().getConfiguration().screenWidthDp+" × "+getResources().getConfiguration().screenHeightDp+" dp; "+getResources().getDisplayMetrics().densityDpi+" logical DPI");
+                body.addView(button("Update channels",()->show("Updates")));
+                body.addView(button("Privacy",()->show("Privacy")));
                 break;
             case "Device":
                 PackageManager pm=getPackageManager();
@@ -236,5 +271,5 @@ public final class MainActivity extends Activity {
         for(int i=0;i<a.length();i++){JSONObject o=a.optJSONObject(i);if(o!=null)item(o.optString("title"),o.optString("status").replace('_',' '));}
         if(a.length()==0)item("Unavailable","No bundled research records.");
     }
-    @Override public void onBackPressed(){if(!"Home".equals(page))show("Home");else super.onBackPressed();}
+    @Override public void onBackPressed(){if(!"Overview".equals(page))show("Overview");else super.onBackPressed();}
 }
