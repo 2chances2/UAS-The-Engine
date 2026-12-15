@@ -1,0 +1,242 @@
+{
+  "schema": "evoxtv.engineering.v1",
+  "observed_utc_ms": 1797327096893,
+  "edition": "lite",
+  "package": "org.evoxtv.app.light",
+  "version": "1.0.0-alpha.2",
+  "version_code": 17,
+  "device": {
+    "device": "TCL Smart TV Pro",
+    "android": "11 / API 30",
+    "abi": "[armeabi-v7a, armeabi]",
+    "cores": 4,
+    "ram_available_mib": 1109,
+    "ram_total_mib": 2723,
+    "free_storage_mib": 6451,
+    "thermal_severity": 0,
+    "TV": true,
+    "USB_host_declared": true,
+    "PiP_declared": false,
+    "display": "1920 x 1080 @ 60 Hz",
+    "kernel": "4.19.116+",
+    "security_patch": "2025-03-05",
+    "build_id": "AR2101",
+    "build_type": "user",
+    "bootloader_version": "01.01.250507"
+  },
+  "catalog": {
+    "source_commit": "33ba37075a03584bbe886b5a538f74f7390838d391388f3076be523b9d3b07bc",
+    "catalog_devices": 548,
+    "catalog_documents": 11,
+    "catalog_sha256": "e0a9c7f933f7e72c283feea6d3888d810ad84a1f564f05592a2cdf00390c1db1",
+    "reference_candidates": [
+      {
+        "id": "tcl-75q750g-na-reference",
+        "reference_model": "75Q750G",
+        "matches": 4,
+        "fields": 5,
+        "device_match": true,
+        "board_match": true,
+        "platform_match": true,
+        "sdk_match": true,
+        "commercial_model_match": false,
+        "qualification": "REFERENCE_CANDIDATE_NOT_CERTIFIED"
+      }
+    ],
+    "brand_catalog_count": 94,
+    "manufacturer": "TCL",
+    "model": "Smart TV Pro",
+    "device": "G05",
+    "board": "C05",
+    "hardware": "mt5889",
+    "sdk": 30
+  },
+  "installed_apk": {
+    "bytes": 216778084,
+    "sha256": "2a1dbce15b5015ce1fe61f56f5455a50f05725a5b7c1f58ffd954305a0b0c14f",
+    "version": "1.0.0-alpha.2"
+  },
+  "access": [
+    {
+      "name": "android.permission.RECEIVE_BOOT_COMPLETED",
+      "state": "GRANTED",
+      "action": "Android manifest permission"
+    },
+    {
+      "name": "android.permission.POST_NOTIFICATIONS",
+      "state": "NOT_APPLICABLE_ON_THIS_API",
+      "action": "Android manifest permission"
+    },
+    {
+      "name": "android.permission.INTERNET",
+      "state": "GRANTED",
+      "action": "Android manifest permission"
+    },
+    {
+      "name": "android.permission.REQUEST_INSTALL_PACKAGES",
+      "state": "APPROVED_IN_SETTINGS",
+      "action": "Android manifest permission"
+    },
+    {
+      "name": "Install APKs",
+      "state": "GRANTED",
+      "action": "Android install unknown apps settings"
+    },
+    {
+      "name": "Notifications",
+      "state": "Available — test only on request",
+      "action": "Android notification settings"
+    },
+    {
+      "name": "ADB debugging",
+      "state": "SETTING_ENABLED; HOST AUTHORIZATION UNVERIFIED",
+      "action": "Developer options and physical host confirmation"
+    },
+    {
+      "name": "Shizuku",
+      "state": "INSTALLED; SERVICE GRANT UNVERIFIED",
+      "action": "Open Shizuku and approve supported access"
+    },
+    {
+      "name": "Accessibility",
+      "state": "NOT_REQUESTED",
+      "action": "Only enable a service when its function requires it"
+    },
+    {
+      "name": "Screen overlay",
+      "state": "NOT_GRANTED",
+      "action": "Not required for local diagnostics"
+    },
+    {
+      "name": "Shared files",
+      "state": "USER_SELECTION_REQUIRED",
+      "action": "Android file picker; scoped storage"
+    },
+    {
+      "name": "Root / signature permissions",
+      "state": "UNAVAILABLE_TO_NORMAL_APK",
+      "action": "No bypass or blanket grants"
+    },
+    {
+      "name": "Firmware / bootloader",
+      "state": "NOT_AUTHORIZED",
+      "action": "No protected partition writes"
+    }
+  ],
+  "configuration": {
+    "monitor_enabled": true,
+    "monitor_status": "Enabled; OS schedules periodic samples",
+    "local_only_default": true,
+    "data_bytes": 421888,
+    "cache_bytes": 33339
+  },
+  "runtime": {
+    "package_count": 80,
+    "archive_sha256": "e4922c06b1add7dbb41ccc7fbe82b1d81a17d46f3a74cf7f48ee89eec6a8fd5c",
+    "archive_bytes": 216061516,
+    "execution": "external-authorized-termux-only"
+  },
+  "app_operation_log": [
+    {
+      "operation": "native_fingerprint",
+      "status": "RECORDED",
+      "observed": 1797327096881
+    },
+    {
+      "operation": "native_scan",
+      "status": "PASS",
+      "observed": 1797327096312
+    },
+    {
+      "operation": "workflow_complete",
+      "status": "PASS",
+      "observed": 1797326769332
+    },
+    {
+      "operation": "workflow_storage",
+      "status": "PASS",
+      "observed": 1797326769324
+    },
+    {
+      "operation": "workflow_fingerprint",
+      "status": "RECORDED",
+      "observed": 1797326769304
+    },
+    {
+      "operation": "native_fingerprint",
+      "status": "RECORDED",
+      "observed": 1797326769298
+    },
+    {
+      "operation": "workflow_access",
+      "status": "PASS",
+      "observed": 1797326767163
+    },
+    {
+      "operation": "workflow_catalog",
+      "status": "PASS",
+      "observed": 1797326767150
+    },
+    {
+      "operation": "workflow_scan",
+      "status": "PASS",
+      "observed": 1797326767123
+    },
+    {
+      "operation": "native_scan",
+      "status": "PASS",
+      "observed": 1797326767105
+    },
+    {
+      "operation": "monitor_catalog",
+      "status": "PASS",
+      "observed": 1797325632874
+    },
+    {
+      "operation": "native_scan",
+      "status": "PASS",
+      "observed": 1797325632857
+    },
+    {
+      "operation": "workflow_complete",
+      "status": "PASS",
+      "observed": 1797325628285
+    },
+    {
+      "operation": "workflow_storage",
+      "status": "PASS",
+      "observed": 1797325628275
+    },
+    {
+      "operation": "workflow_fingerprint",
+      "status": "RECORDED",
+      "observed": 1797325628265
+    },
+    {
+      "operation": "native_fingerprint",
+      "status": "RECORDED",
+      "observed": 1797325628256
+    },
+    {
+      "operation": "workflow_access",
+      "status": "PASS",
+      "observed": 1797325628242
+    },
+    {
+      "operation": "workflow_catalog",
+      "status": "PASS",
+      "observed": 1797325628229
+    },
+    {
+      "operation": "workflow_scan",
+      "status": "PASS",
+      "observed": 1797325628208
+    },
+    {
+      "operation": "native_scan",
+      "status": "PASS",
+      "observed": 1797325628193
+    }
+  ],
+  "privacy": "No account data, personal app list, notifications, raw logcat, network identifiers, device serials, credentials, or arbitrary log messages. Historical raw payloads are never exported."
+}
