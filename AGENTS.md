@@ -51,5 +51,7 @@ Load [skills/privacy-memory/SKILL.md](skills/privacy-memory/SKILL.md) before mem
 ## Operational Workflow & File Generation v2
 Read [VALIDATION_IMPLEMENTATION_CHECKLIST.md](VALIDATION_IMPLEMENTATION_CHECKLIST.md) and [VALIDATION_PROJECT_ADDENDUM.md](VALIDATION_PROJECT_ADDENDUM.md) before every implementation, generation, dispatch or release cycle. Follow [PRIVACY.md](PRIVACY.md) and the [privacy-memory skill](skills/privacy-memory/SKILL.md). Record trajectory, verified files, authorized communications, pending tasks, evidence and checkpoints. Existing stricter project rules remain authoritative. Unverified applicable gates remain HOLD; documentation adoption is not runtime qualification.
 
-## Universal engineering follow-up v1.2.0
+## Universal engineering follow-up v1.3.0
 Read [engineering-followup-format.md](docs/engineering-followup-format.md) at the start of each engineering cycle. Use the [shared engineering-followup skill](https://github.com/2chances2/UAS-The-Engine/blob/main/skills/engineering-followup/SKILL.md). Apply the seven-section report, verified evidence, retry history, independent release gates and final Vibe control panel. Preserve all existing project-specific instructions and approval limits.
+
+Use the canonical context-aware Vibe planner: rank eligible assignments by dependencies, criticality, actual evidence, resources and project limits. Preselect only a bounded READY batch; show blocked/conditional/running work separately and retain all queues. Mandatory safeguards cannot be disabled. Automated cycles must load current policy before planning.
