@@ -17,9 +17,10 @@ def verify(v, filename, badging, edition):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("apk",type=Path)
+    p.add_argument("--manifest",type=Path,default=Path(__file__).with_name("VERSION.json"))
     p.add_argument("edition",choices=["lite","full"])
     a=p.parse_args()
-    v=json.loads(Path(__file__).with_name("VERSION.json").read_text())
+    v=json.loads(a.manifest.read_text())
     verify(v,a.apk.name,subprocess.check_output(["aapt","dump","badging",str(a.apk)],text=True),a.edition)
     subprocess.run(["apksigner","verify","--verbose",str(a.apk)],check=True)
     print("VERSION_GATE_PASS")
