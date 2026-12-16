@@ -1,6 +1,8 @@
 import argparse,json,re,subprocess
 from pathlib import Path
 def verify(v, filename, badging, edition):
+    if edition not in ('lite','full'):
+        raise ValueError('invalid edition')
     version=v["version"]
     if not re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)-alpha\.(0|[1-9]\d*)",version):
         raise ValueError("invalid candidate SemVer")
