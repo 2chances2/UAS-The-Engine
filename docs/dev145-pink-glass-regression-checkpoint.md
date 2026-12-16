@@ -1,0 +1,2 @@
+# Pink Glass regression checkpoint
+Both devices offline per registry. Executed Python overlay copied from fetched repository source in local container: six checks passed (transform, missing anchor, duplicate anchor, already transformed rejection, CLI input preservation, output overwrite rejection). Synthetic fixture, not exact Alpha.10 source. Local overlay SHA256 55c9b1faf61f33e6bc78957e622f8bcade878ee288d39f09ab3f0f444b52b186. No APK build or device change. Exact source recovery, full rendering, local and portfolio sync pending. Stock 0/15.
