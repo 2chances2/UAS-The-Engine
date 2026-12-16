@@ -18,3 +18,8 @@ class VersionTests(unittest.TestCase):
     def test_invalid_semver(self):
         self.v['version']='1.0.0-alpha.09'
         with self.assertRaises(ValueError): verify(self.v,self.name,self.badging,'lite')
+
+    def test_unknown_edition(self):
+        for edition in ('unknown','light',''):
+            with self.subTest(edition=edition), self.assertRaises(ValueError):
+                verify(self.v,self.name.replace('lite',edition),self.badging.replace('.light','.full'),edition)
