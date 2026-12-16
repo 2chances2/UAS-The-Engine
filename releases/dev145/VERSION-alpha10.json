@@ -1,0 +1,14 @@
+{
+  "project": "EvoXTV",
+  "revision": "DEV145",
+  "version": "1.0.0-alpha.10",
+  "androidVersionCode": 25,
+  "status": "signed_candidate_historical_receipt_physical_pending",
+  "abi": "armeabi-v7a",
+  "baseline": {
+    "revision": "DEV145",
+    "version": "1.0.0-alpha.9",
+    "androidVersionCode": 24
+  },
+  "artifactPattern": "evoxtv-v{version}-{revision}-arm32-{edition}.apk"
+}
