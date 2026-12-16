@@ -4,3 +4,6 @@ User preference recorded 2026-12-15: proceed autonomously through routine engine
 
 ## Shared context-aware planner
 Before each cycle load the current approved [engineering-followup-format.md](engineering-followup-format.md) and shared engineering-followup skill. Apply the v1.3.0 eligibility, priority and resource-budget rules (or a later approved version), retain all ten priorities and fifteen stock gates, preselect only the bounded eligible batch, and recover outstanding calls without duplicate execution. Report in the seven-section order with Vibe last or the Markdown fallback when interactive rendering is unavailable. Existing automation schedule, authorization, build lock and project limits remain unchanged.
+
+## EvoXTV execution budget amendment (2026-12-16)
+User-approved project-specific maximum: 20 eligible scoped assignments per cycle, superseding the previous three-assignment cap. This is a ceiling, not a quota or concurrency increase. Preserve recurrence, exclusive build locking, three retries per changed transient failure, all ten priorities, fifteen independent stock gates, authorization and release safeguards.
