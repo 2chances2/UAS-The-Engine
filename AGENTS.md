@@ -60,3 +60,6 @@ Use the approved [Vibe control panel](docs/vibe-control-panel.md) and its shared
 
 ## Portfolio monitor and status records
 After each bounded engineering cycle, record sanitized evidence and update the [central portfolio monitor](https://github.com/2chances2/UAS-Monitor-Status) according to its refresh contract. Preserve native queues, original receipts and independent release gates; do not treat the monitor as live telemetry or execution authority. Verify GitHub read-back and synchronize approved Basic Memory and local records; record unavailable destinations. The standalone UAS-Monitor-Status repository is the canonical private monitor; preserve the original Engine monitor directory as historical evidence.
+
+## Universal production-readiness skill v1.0.0
+Load [skills/production-readiness/SKILL.md](skills/production-readiness/SKILL.md) at the start of every engineering cycle and before shipping. Evaluate all 50 controls against the exact release scope; unresolved applicable controls HOLD production, N/A requires evidence-based rationale. Preserve the independent 12 privacy controls, project gates and approval limits. New repositories inherit this skill. Documentation adoption is not technical enforcement.

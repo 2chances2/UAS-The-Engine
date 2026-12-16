@@ -20,3 +20,6 @@ Use [vibe_planner.py](vibe_planner.py) and [test_vibe_planner.py](test_vibe_plan
 
 ## Release progression
 Render the canonical release pathway selector R0-R7 in every Vibe panel, separate from development mode. Recommend the earliest actionable prerequisite from verified project-specific evidence. Never default to production; R5 requests exact candidate/target and applicable approvals, not automatic promotion. Unknown or failed gates HOLD. Preserve rollback, privacy, resource and authorization protections. The advisory planner remains v1.3.0.
+
+## Universal production readiness
+Load [production-readiness](../production-readiness/SKILL.md) at cycle start and release review. Map all 50 controls into the existing queue and seven-section report; use evidence-backed PASS or justified N/A before production review. Preserve all independent project and privacy gates.

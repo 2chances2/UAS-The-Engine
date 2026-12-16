@@ -48,3 +48,6 @@ Default private; least privilege; authenticated access; encrypted sensitive stor
 Record project alias, policy version, scope, UTC timestamp, artifact digest (not a digest of an identifier), 12 outcomes with sanitized evidence references, destination class, final PASS/HOLD and remediation queue. Do not record raw values, real identifiers, secrets or personal records. Never count a checkbox, a policy document or a scan alone as verified PASS.
 
 Initial technical verification: 0/12. Installing this skill is not evidence of automatic enforcement, retroactive sanitization or activation inside external plugins. Load it through the applicable agent runtime; verify activation separately.
+
+## Production readiness integration
+For engineering and releases, also load [production-readiness](../production-readiness/SKILL.md). Its 50 assessments supplement, never replace, the independent twelve privacy controls. Store only sanitized evidence; unverified applicable gates remain HOLD.
