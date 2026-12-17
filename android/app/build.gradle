@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'org.evoxtv.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.evoxtv.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 5
+        versionName '0.1.0-alpha.5'
+    }
+    flavorDimensions += 'edition'
+    productFlavors {
+        light { dimension 'edition'; applicationIdSuffix '.light'; resValue 'string', 'app_name', 'UAS TV Light'; buildConfigField 'boolean', 'FULL', 'false' }
+        full { dimension 'edition'; applicationIdSuffix '.full'; resValue 'string', 'app_name', 'UAS TV Full'; buildConfigField 'boolean', 'FULL', 'true' }
+    }
+    buildFeatures { buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildTypes { release { minifyEnabled false } }
+}
+// No third-party runtime libraries, embedded APKs or privileged permissions.

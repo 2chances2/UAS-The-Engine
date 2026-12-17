@@ -1,0 +1,5 @@
+# Alpha.3 access and background work
+
+Project identity: EvoXTV; use project or account handle instead of personal names in new records. Do not rewrite historical commits. Root is not established; ADB host shell UID 2000 and Shizuku service were observed on the reference device. No `su` binary in ADB path. Android app remains sandboxed. Shizuku API integration is an explicitly reviewed future adapter; no silent grants. The terminal is a read-only allowlisted command interface, not a root shell. Background sampling is opt-in, hourly, persisted through Android JobScheduler, storage-not-low constrained, local only, bounded to 168 samples. Stop and clear controls are provided. RECEIVE_BOOT_COMPLETED is the only requested permission; the JobService is protected by BIND_JOB_SERVICE. No continuous remote command listener, no network or private identifiers. Reboot and steady-state behavior require separate tests.
+
+Inspired by Evolution X's visual direction; independent design and branding. Upstream API: https://github.com/RikkaApps/Shizuku-API . Android jobs: https://developer.android.com/reference/android/app/job/JobScheduler .

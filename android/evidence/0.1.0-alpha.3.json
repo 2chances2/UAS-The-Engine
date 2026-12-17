@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "version": "0.1.0-alpha.3",
+  "reference": "TCL 75Q750G",
+  "receipt": {
+    "source_revision": "2f572e334f0beef818eb4f52b9bd378aa4abcfdfc9771970716dc5c48c4140c0",
+    "build": "PASS",
+    "artifacts": [
+      {
+        "edition": "light",
+        "filename": "UAS-TV-Light-0.1.0-alpha.3.apk",
+        "bytes": 45672,
+        "sha256": "4f1dbc13e71e327bb626b6e4350b80c1a2aac7682397123bf68d76c26e6ffdf0",
+        "signature_verified": true,
+        "alignment_verified": true,
+        "permissions": 1,
+        "activity": "org.evoxtv.app.MainActivity"
+      },
+      {
+        "edition": "full",
+        "filename": "UAS-TV-Full-0.1.0-alpha.3.apk",
+        "bytes": 49768,
+        "sha256": "31a9367a01d76501f9c0442e189779be5d1e2b6bd54ad2f4f3f0e8dcce4b2518",
+        "signature_verified": true,
+        "alignment_verified": true,
+        "permissions": 1,
+        "activity": "org.evoxtv.app.MainActivity"
+      }
+    ],
+    "signing": "local development only",
+    "physical": "SCOPED_PASS",
+    "physical_results": [
+      {
+        "edition": "light",
+        "upgrade": "PASS",
+        "version_verified": true,
+        "launch": "PASS",
+        "foreground": true,
+        "launch_total_ms": 1816
+      },
+      {
+        "edition": "full",
+        "upgrade": "PASS",
+        "version_verified": true,
+        "launch": "PASS",
+        "foreground": true,
+        "launch_total_ms": 630
+      }
+    ],
+    "alpha2_artifacts_preserved": true,
+    "alpha3_ui_checks": [
+      {
+        "test": "Dashboard health summary",
+        "pass": true
+      },
+      {
+        "test": "Terminal navigation",
+        "pass": false
+      }
+    ],
+    "ui_scope": "Selected changed features; local-only UI observation, no raw UI dump retained; no reboot",
+    "alpha3_ui_recheck": []
+  },
+  "receipt_sha256": "df1e2c898d09b37399d81a29d45e5732299815f3e3025fe1e8e82b8e31a927b8",
+  "limitations": [
+    "Only scoped installation and launch passed for both editions",
+    "Dashboard health summary passed; first terminal navigation sequence selected wrong page; retry stopped when foreground changed",
+    "SQLite and background worker not physically tested",
+    "Alpha.2 artifacts preserved; downgrade not exercised",
+    "No signing keys, private device paths, unique identifiers or raw logs included",
+    "Local command-line build, not Gradle or stable release"
+  ]
+}

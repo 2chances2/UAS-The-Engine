@@ -1,0 +1,79 @@
+{
+  "status": "DEVELOPMENT_APK_SCOPED_PHYSICAL_PASS",
+  "version": "0.1.0-alpha.3",
+  "flavors": [
+    "light",
+    "full"
+  ],
+  "build": "PASS_COMMAND_LINE",
+  "apk": "TWO_LOCAL_DEVELOPMENT_SIGNED_APKS",
+  "physical": "PASS_UPGRADE_LAUNCH_BOTH; DASHBOARD_PASS; TERMINAL_NAV_TEST_FAILED; RECHECK_FOREGROUND_CHANGED",
+  "permissions": [
+    "android.permission.RECEIVE_BOOT_COMPLETED"
+  ],
+  "native_modules": [
+    "public Android hardware declarations",
+    "RAM/storage",
+    "display mode",
+    "kernel version prefix",
+    "package launch center",
+    "curated firmware registry",
+    "deterministic module eligibility",
+    "allowlisted diagnostic terminal",
+    "bounded SQLite samples",
+    "opt-in periodic job",
+    "local job outcome",
+    "dashboard health summary"
+  ],
+  "external_agent_execution": "HOLD",
+  "legacy_migration": "PARTIAL_READ_ONLY",
+  "publication": "HOLD",
+  "toolchain": {
+    "platform": "android-35 r02",
+    "platform_sha256": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
+    "r8": "8.9.35",
+    "r8_sha256": "204b2fc2b0f4e888dc0ef748b58090def1bf4185068d36abbb94841dbc7107a8",
+    "note": "Official downloads independently verified against provider SHA-1; local SHA-256 recorded.",
+    "sdk_jar_sha256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b"
+  },
+  "gradle": "NOT_RUN",
+  "receipt": "evidence/0.1.0-alpha.3.json",
+  "previous_evidence": "evidence/0.1.0-alpha.2.json",
+  "background": "SOURCE_IMPLEMENTED; SCHEDULE_AND_ACTUAL_RUN_NOT_YET_VERIFIED",
+  "root": "NOT_GRANTED",
+  "adb": "EXTERNAL_AUTHORIZED_SHELL_ONLY",
+  "shizuku": "MANAGER_AND_SERVER_OBSERVED; APP_BINDER_NOT_INTEGRATED",
+  "next_candidate": {
+    "status": "NATIVE_ADAPTIVE_APK_BUILD_PASS",
+    "physical_baseline": "0.1.0-alpha.3",
+    "new_apk": "TWO_DEVELOPMENT_SIGNED_APKS_VERIFIED",
+    "transport": "NOT_CONNECTED",
+    "local_host_policy_tests": "19/19",
+    "note": "Source ahead of installed alpha.3; preserve prior receipt and APK",
+    "version": "0.1.0-alpha.4",
+    "layout_tests": "17/17 JVM checks, 153 geometry combinations; native rendered layout pending",
+    "screen_policy": "window dp, font scale, TV safe area; stacked or rail; no system changes",
+    "receipt": "evidence/0.1.0-alpha.4.json",
+    "physical": "NOT_INSTALLED_OR_LAUNCHED; foreground not EvoXTV",
+    "prior_artifacts": "alpha.2 and alpha.3 verified preserved"
+  },
+  "guided_candidate": {
+    "version": "0.1.0-alpha.5",
+    "status": "SOURCE_CANDIDATE",
+    "default": "GUIDED",
+    "advanced": "FULL_OPT_IN",
+    "github_transport": "NOT_CONNECTED",
+    "apk": "NOT_BUILT",
+    "tests": "19/19 JVM checks passed on reference TV Java toolchain",
+    "scheduler_gate": "SOURCE_ENFORCED; Android background execution not tested",
+    "physical": "NOT_RUN",
+    "source_revision": "949ca8d4a0c758dda25d9c137c98c24e693d73093cfbe1f8c33237a4ed28f11d",
+    "launcher": "DUAL_LAUNCHER_FILTER_SOURCE",
+    "notifications": "THREE_LOCAL_CHANNELS; TEST_ON_REQUEST; Android 13+ runtime permission",
+    "candidate_permissions": [
+      "android.permission.RECEIVE_BOOT_COMPLETED",
+      "android.permission.POST_NOTIFICATIONS"
+    ],
+    "notification_settings": "Native action with per-app details fallback; physical resolver check: direct unavailable, details available"
+  }
+}

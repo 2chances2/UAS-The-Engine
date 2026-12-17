@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "version": "0.1.0-alpha.2",
+  "reference": "TCL 75Q750G / Android 11 API 30",
+  "evidence_scope": "Local device build and scoped app installation/foreground launch; Full D-pad focus and page heading checks. No unique device identifiers, raw logs, keys, or private paths.",
+  "receipt": {
+    "source_revision": "cd30815dbed5deafd7c088b191e8a37d7fbd01ec4ad2876c2620fd9b7a1add6c",
+    "code_revision": "0c166d0b51751525e5cbb692317a6826e518e32ca4cfdd460da6d93f0702489c",
+    "build": "PASS",
+    "method": "repackage identical compiled DEX with corrected activity manifest",
+    "sdk_jar_sha256": "4566663c3876e022b4fa4ced8c8697c4ab1688267f090114fd92d027b32e619b",
+    "artifacts": [
+      {
+        "edition": "light",
+        "filename": "UAS-TV-Light-0.1.0-alpha.2.apk",
+        "bytes": 33384,
+        "sha256": "35b026ed50ecceaaf4faac170c0e6e6bd80039885c92656cf3dca38d04b52bff",
+        "dex_sha256": "f98bb6b377d3a2f01cdb22e3bbf2ab5c753206b7ac34c7f76fe66d59d71741bf",
+        "signature_verified": true,
+        "alignment_verified": true,
+        "permissions": 0,
+        "activity": "org.evoxtv.app.MainActivity"
+      },
+      {
+        "edition": "full",
+        "filename": "UAS-TV-Full-0.1.0-alpha.2.apk",
+        "bytes": 33384,
+        "sha256": "78584e9b552653d75ebb4956454a360452471b64f49c58e5c84941efe152ae3e",
+        "dex_sha256": "8179f2ce7ba530abe8ea54f0dc576951f92ea15441afefdf16af39abb9a0258c",
+        "signature_verified": true,
+        "alignment_verified": true,
+        "permissions": 0,
+        "activity": "org.evoxtv.app.MainActivity"
+      }
+    ],
+    "signing": "local development only",
+    "physical": "SCOPED_PASS",
+    "physical_results": [
+      {
+        "edition": "light",
+        "install": "PASS",
+        "launch": "PASS",
+        "foreground_verified": true
+      },
+      {
+        "edition": "full",
+        "install": "PASS",
+        "launch": "PASS",
+        "foreground_verified": true
+      }
+    ],
+    "ui_checks": [
+      {
+        "test": "Home visible / focus",
+        "pass": true
+      },
+      {
+        "test": "Device",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Capabilities",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Packages",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Firmware",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Automation",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Resources",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Manufacturers",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Updates",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      },
+      {
+        "test": "Privacy",
+        "pass": true,
+        "focused": true,
+        "heading": true
+      }
+    ],
+    "ui_scope": "Scoped D-pad and visible headings; no raw UI trees persisted; if foreground changes, stop"
+  },
+  "receipt_sha256": "6c323233e160e19c3f54f1e3b55ba055dd98d70c50c226103b81a872b26bbc4e",
+  "limitations": [
+    "Development signing only, no APK upload or production release",
+    "No legacy parity, package launch, sustained performance, recovery, external agent or online update validation",
+    "No Gradle build or other physical hardware qualification",
+    "Original firmware, launcher and existing controller untouched"
+  ]
+}
