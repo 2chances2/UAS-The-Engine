@@ -9,7 +9,7 @@ Every engineering follow-up must use this exact order:
 3. **Pending assignments and blockers** — retain unresolved items, dependencies, next recovery action and any approval needed.
 4. **Execution results and retry history** — timestamps, commands, exit status, hashes, test results, attempt count and changed conditions.
 5. **Recommendations and next development priorities** — rank eligible assignments and explain dependencies.
-6. **GitHub, Basic Memory and local execution records** — exact paths, commit IDs, checksums and verified synchronization status for each destination; disclose inaccessible destinations.
+6. **GitHub, UAS-Memory and local execution records** — exact paths, commit IDs, checksums and verified synchronization status for each destination; disclose inaccessible destinations.
 7. **Vibe development control panel** — interactive, always last, with recommended assignments preselected.
 
 ## Universal applicability
@@ -23,7 +23,7 @@ Use this standard for source repositories, reusable skill specifications, resear
 - [ ] Record commands, exit status, hashes, tests and retry history.
 - [ ] Check preservation of existing functionality, UI, data and protected settings.
 - [ ] Recommend next eligible assignments in dependency order.
-- [ ] Verify GitHub, Basic Memory and local receipts independently.
+- [ ] Verify GitHub project, UAS-Memory and local receipts independently.
 - [ ] Verify applicable production gates, regression, deployment, rollback and post-deployment evidence.
 - [ ] Disclose any unverified result, inaccessible destination or deviation.
 - [ ] Render the interactive Vibe panel last, with recommended assignments preselected.
@@ -33,7 +33,7 @@ Preserve existing policy, UI, data and firmware. Show all ten priorities as sele
 
 ## Vibe development control panel
 
-Provide selectable assignment IDs and titles, recommended defaults, execution mode and project-specific limits. Offer a single action to submit selected assignments for the next cycle. Include options for actual execution evidence, GitHub/Basic Memory synchronization and local records. Selections indicate intent, not execution or PASS. If interactive rendering is unavailable, provide a Markdown checklist fallback. No report content should follow the panel.
+Provide selectable assignment IDs and titles, recommended defaults, execution mode and project-specific limits. Offer a single action to submit selected assignments for the next cycle. Include options for actual execution evidence, GitHub/UAS-Memory synchronization and local records. Selections indicate intent, not execution or PASS. If interactive rendering is unavailable, provide a Markdown checklist fallback. No report content should follow the panel.
 
 EvoXTV checklist (all ten user-selected priorities retained; preselection in live reports follows current recommendations and explicit user selections):
 
@@ -95,3 +95,6 @@ After each bounded cycle, follow [monitor refresh contract](https://github.com/2
 
 ## L6 conditional autonomous development merge amendment (2026-12-16)
 Apply the [owner-authorized canonical L6 policy](https://github.com/2chances2/UAS-The-Engine/blob/main/docs/l6-conditional-development-merge-policy.md). Prior blanket restrictions on automatic development merges remain effective until each repository and execution host has independently qualified the L6 activation and per-PR gates. No monitor execution authority, automatic release, production deployment, spending, destructive action or changes to existing schedules or worker limits. This amendment records authorization only; runtime remains HOLD until evidence permits activation.
+
+## GitHub-native UAS Memory amendment (2026-12-16)
+Apply the [primary engineering memory policy](https://github.com/2chances2/UAS-Memory/blob/main/docs/memory-provider-cutover-policy.md) and [routing index](https://github.com/2chances2/UAS-Memory/blob/main/memory/index.md). UAS-Memory via the existing authenticated GitHub interface replaces routine engineering memory writes to Basic Memory. Basic Memory remains a legacy read/export source only for migration, verification and recovery. Keep original project evidence and restricted local records, use sanitized immutable memory receipts, verify readback and retain all existing limits, authority, privacy and release gates. No live custom MCP endpoint is required for this workflow or claimed. This supersedes prior memory-destination wording only; schedules and execution authority do not change.
