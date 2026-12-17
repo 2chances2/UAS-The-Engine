@@ -1,7 +1,7 @@
 ---
 name: production-readiness
 description: Evaluate all 50 production-readiness controls before shipping any UAS application, script, service, API, automation, or release artifact. Use at planning, candidate qualification, staging, release review and post-release validation.
-version: "1.0.0"
+version: "1.1.0"
 ---
 
 # Universal production-readiness checklist (Vibe coding)
@@ -78,11 +78,32 @@ Every item must be evaluated for the exact candidate and intended deployment sco
 
 ## Evidence and applicability
 
-Use PASS, PARTIAL, FAIL, HOLD or N/A per item. PASS requires actual reproducible evidence tied to the candidate revision, artifact SHA-256, target, test scope and UTC observation time. PARTIAL, FAIL, missing or stale evidence is HOLD for production. N/A requires a specific architecture/scope reason; unknown is not N/A. Do not require web-only features in an offline CLI, nor skip equivalent local controls that apply. Never invent metrics, tests, privacy compliance or production acceptance. Keep sanitized references, not raw sensitive payloads.
+Use PASS, PARTIAL, FAIL, HOLD or N/A per item. PASS requires actual reproducible evidence tied to the candidate revision, artifact SHA-256, target, test scope and UTC observation time. PARTIAL, FAIL and HOLD are specific qualification blockers; missing or stale evidence leaves qualification pending. Neither permits production approval. N/A requires a specific architecture/scope reason; unknown is not N/A. Do not require web-only features in an offline CLI, nor skip equivalent local controls that apply. Never invent metrics, tests, privacy compliance or production acceptance. Keep sanitized references, not raw sensitive payloads.
+
+## Evidence-driven qualification — owner-approved rule v1.1.0 (2026-12-17)
+
+**No blanket Production HOLD.** Qualification is candidate-specific and evidence-driven. At each authorized bounded cycle, automatically reassess the exact candidate and advance its readiness label as soon as every applicable gate is verified, without waiting for an arbitrary date or repeating unchanged work. This does not authorize release or deployment.
+
+| Readiness label | Evidence-based condition |
+|---|---|
+| DEVELOPMENT | No exact candidate identity, artifact or target scope available. |
+| QUALIFICATION_PENDING | Exact candidate exists; required assessments, evidence, freshness checks or applicability rationale are missing or stale. |
+| QUALIFICATION_BLOCKED | A specific applicable assessment is FAIL, PARTIAL or HOLD; identify its blocker and next action. |
+| QUALIFIED | All 50 production and 12 independent privacy assessments plus every applicable project/native/recovery gate pass, or have independently justified N/A where policy allows it. Exact candidate identity, artifact digest, target and evidence scope agree; evidence is current and independently verified. |
+| APPROVED | QUALIFIED plus the separate, applicable recorded production approval and verified deployment authority. |
+| RELEASED | APPROVED plus actual authorized publication/deployment and verification on the intended target. |
+
+Canonical required controls remain 50 + 12, with their stable IDs and independent statuses; supplemental legacy checks and project-specific requirements remain additive (including all 15 EvoXTV stock gates). Do not mark any applicable native gate N/A to avoid physical qualification. A score or number of passing fixture tests is not equivalent to full qualification. Do not count the eight common portfolio evidence dimensions as the 62-control ledger. Missing candidate manifests, duplicate control IDs, missing controls, stale or conflicting evidence, unverified N/A or unresolved blockers prevent qualification. PASS and justified N/A require evidence and independent review tied to this exact candidate and target. Regress or reopen readiness when evidence changes, becomes stale or is invalidated.
+
+Legacy machine-readable `release: HOLD` remains a compatibility value for nonapproved candidates; it is not a permanent policy lock or a directive to stop eligible development. In user-facing reports show the readiness label and the specific missing evidence or failed gate; only use HOLD for an actual unresolved gate or authority restriction. Keep the latest working version distinct from development and production qualification; never promote merely because a version number increased. Approval and actual deployment remain separate; automatic label advancement to QUALIFIED has no side effects. No self-approval, automatic merge bypass, production authorization, changes to permissions, new schedules, spending, destructive operations or deployment. Existing stricter project controls prevail. This amendment is owner-directed governance, not runtime enforcement or an expansion of L6, worker or native authority.
+
+The [advisory reference evaluator and synthetic tests](https://github.com/2chances2/UAS-The-Engine/tree/main/skills/production-readiness) validate the readiness projection on independently verified inputs. Run `python3 -m unittest discover -s skills/production-readiness -p 'test_qualify.py'`. The host must supply the independently verified, exact current candidate scope, canonical project/native inventory, evidence and review/freshness decisions; the evaluator cannot verify external evidence, approve or deploy. It always returns execution and release authority false. No scope or evidence from the UI alone can qualify a candidate.
+
+For shared reference, read the canonical [production readiness skill](https://github.com/2chances2/UAS-The-Engine/blob/main/skills/production-readiness/SKILL.md) plus [privacy policy](https://github.com/2chances2/UAS-The-Engine/blob/main/PRIVACY.md); where a repository-local privacy file is unavailable, this reference does not reconstruct missing private source-policy evidence or grant permission to migrate/export raw material. All restricted enrollment constraints remain binding.
 
 ## Execution and release contract
 
-At cycle start, load this skill and map all 50 items to the existing project queue; reuse verified evidence only when its scope remains valid. Prioritize security, privacy, financial correctness and recovery; select only bounded eligible tasks under project limits. Reassess affected controls after material changes. Before shipping, all applicable controls must be PASS and all other items justified N/A, plus independent privacy, release and project-specific gates and required owner approval. R0–R7 and Vibe planning remain advisory; no automatic promotion, cost, restart, permission bypass, history rewrite or disclosure. Local checks are not mandatory remote branch protection. A documentation commit is not runtime activation or qualification.
+At cycle start, load this skill and map all 50 items to the existing project queue; reuse verified evidence only when its scope remains valid. Prioritize security, privacy, financial correctness and recovery; select only bounded eligible tasks under project limits. Reassess affected controls after material changes. Before shipping, all applicable controls must be PASS and all other items justified N/A, plus independent privacy, release and project-specific gates and required owner approval. R0–R7 and Vibe planning remain advisory. Automatic evidence-driven readiness advancement to QUALIFIED is required when every applicable gate verifies; no automatic production approval, deployment, cost, restart, permission bypass, history rewrite or disclosure. Local checks are not mandatory remote branch protection. A documentation commit is not runtime activation or qualification.
 
 Record a sanitized 50-item decision ledger with item ID, status, evidence reference, candidate scope, timestamp, blocker or N/A rationale and next action. Include counts with denominators, retain original IDs and blockers, link evidence in the seven-section engineering follow-up, and place the Vibe panel last. Synchronize approved GitHub, Basic Memory, local records and portfolio evidence without duplicating work. New repositories must inherit this skill and its AGENTS.md reference; preserve existing policies and verify actual adoption.
 
