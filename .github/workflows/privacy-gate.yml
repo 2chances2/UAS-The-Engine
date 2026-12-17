@@ -6,10 +6,29 @@ jobs:
   privacy-precheck:
     runs-on: ubuntu-latest
     steps:
+      - name: Select Git object format for exact workflow revision
+        shell: bash
+        run: |
+          case "${GITHUB_SHA}" in
+            (*[!0-9a-f]*|'') echo 'Invalid workflow revision' >&2; exit 1 ;;
+          esac
+          case "${#GITHUB_SHA}" in
+            40) format=sha1 ;;
+            64) format=sha256 ;;
+            *) echo 'Unsupported workflow revision format' >&2; exit 1 ;;
+          esac
+          printf 'GIT_DEFAULT_HASH=%s\n' "$format" >> "$GITHUB_ENV"
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
           fetch-depth: 0
+      - name: Verify exact checkout
+        shell: bash
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse --show-object-format)" = "$GIT_DEFAULT_HASH"
+      - name: Qualification engine unit tests
+        run: python3 -m unittest discover -s skills/production-readiness -p 'test_qualify.py' -v
       - name: Synthetic unit tests
         run: python3 -m unittest discover -s security/tests -v
       - name: Scan committed snapshot (counts only)
