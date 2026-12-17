@@ -1,3 +1,24 @@
+# Changelog
+
+## 2026-12-17 — current candidate and engineering evidence
+
+**Project checkpoint:** DEV145 · **1.0.0-alpha.10** separate signed candidate (historical scoped receipt; physical acceptance pending). The [Alpha.9 proposed manifest](releases/dev145/VERSION.json) remains the older portfolio scoring reference. DEV144 / Alpha.8 remains the last reported installed baseline in the retained evidence; no newer installation inferred. DEV136 / Alpha.1 is the last confirmed historical published release.
+
+- **Recorded readiness:** QUALIFICATION_BLOCKED — signed Lite candidate verification and overlay rejection receipts do not qualify Full, stock upgrade, installed signer comparison, native inference or physical acceptance.
+- **Stock qualification:** 0/15 physical gates; [canonical registry](infrastructure/workflows/stock-tv-qualification.json).
+- **CI:** SHA-256 checkout repaired and exact revision verified in [run 50059816972](https://github.com/2chances2/UAS-The-Engine/actions/runs/50059816972). 35/35 unit tests passed; full tracked privacy precheck failed (4 email-review matches, 40 unsupported artifacts). Findings require independent review; no privacy bypass.
+- **Evidence:** [Alpha.10 manifest](releases/dev145/VERSION-alpha10.json) · [Lite verification](docs/dev145-alpha10-lite-verification-2229.md) · [Physical overlay checkpoint](docs/dev145-pink-glass-physical-checkpoint.md).
+
+- Documentation refresh: exact SHA-256 checkout and both test steps passed again [run 50062204525](https://github.com/2chances2/UAS-The-Engine/actions/runs/50062204525); the tracked privacy precheck still reported the same 4 email-review matches and 40 unsupported artifacts. No bypass or release.
+- Pink Glass branch visual source: six protected transformation anchors, reverse parity, corrected rejection 3/3. No newer build/install or live inference verification from that overlay.
+
+### Documentation organization
+
+- Product README presents the newest actual design, implemented features and entry points; engineering progress belongs here, in immutable receipts and in the project's progress records.
+- [Previous complete front-page checkpoint](https://github.com/2chances2/UAS-The-Engine/blob/7f18226900561348f88c929e54a55c284fca0d64dd3655ddae1b6c03afdc9f15/README.md) preserves earlier detailed progress, design graphics or links and historical notes. No application artifact, qualification gate or authority changed by the documentation revision.
+
+---
+
 # DEV136 — 1.0.0-alpha.1 (2026-12-15)
 
 Major prerelease: conventional terminal installer, Full spatial and Lite monitor, embedded verified SQLite catalog, native five-step workflows with progress, scoped permission inventory, persistent SQLite evidence and periodic local monitoring. Both final builds installed and both workflows passed; Lite scheduled evidence verified. Local npm and selected MCP operations updated to the current release. No full toolchain inside APK, no embedded LLM, no stable claim. [Qualification](releases/dev136/README.md).
