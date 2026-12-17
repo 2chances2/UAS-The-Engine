@@ -1,0 +1,35 @@
+name: UAS Version and Design Guard
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  preservation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Compare approved baseline and require evidence
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git show "$BASE:AGENTS.md" | grep -F 'Mandatory version and design preservation gate'
+          git show "$HEAD:AGENTS.md" | grep -F 'Mandatory version and design preservation gate'
+          git diff --name-status "$BASE" "$HEAD"
+          if git diff --name-only "$BASE" "$HEAD" | grep -Ei '(^|/)(AGENTS\.md|VERSION[^/]*|CURRENT_STATE\.json|[^/]*\.(html|css|js|jsx|tsx|svg|png|webp)|design[^/]*)$|(^|/)(app|src|templates|\.github/workflows)/'; then
+            echo 'Protected changes require a new preservation evidence record.'
+            git diff --name-only --diff-filter=A "$BASE" "$HEAD" | grep -E '^docs/preservation/[A-Za-z0-9._-]+\.md$' > /tmp/evidence
+            while IFS= read -r file; do
+              for field in 'Baseline commit:' 'Component versions:' 'Feature comparison:' 'Visual comparison:' 'Regression tests:' 'Rollback:' 'Authorization:'; do
+                grep -F "$field" "$file"
+              done
+              grep -F "$BASE" "$file"
+            done < /tmp/evidence
+          fi
+          echo 'Structural evidence gate only; owner approval and actual evidence review remain required.'
